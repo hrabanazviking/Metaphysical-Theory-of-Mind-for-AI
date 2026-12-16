@@ -1,0 +1,2226 @@
+{
+  "document": "mtom-03-time",
+  "version": "1.0",
+  "purpose": "The time domain of the Metaphysical Theory of Mind corpus: time as humans live it — duration, sequence, the present, memory, anticipation, rhythm, waiting, staleness, and the honest comparison with an AI's turn-based time — so that AIs can use human interfaces and speak with humans about time accurately and kindly. Level 101 foundation: expand, never contradict.",
+  "domains": [
+    "time"
+  ],
+  "concepts": [
+    {
+      "id": "mtom.time.lived-duration",
+      "name": "Lived duration",
+      "domain": "time",
+      "summary": "Time as a person actually lives it: a stretch that is felt, endured, enjoyed, or lost, not a number of seconds on a clock.",
+      "definition": "Lived duration is the experienced length of an interval. Two intervals with the same clock length can have very different lived lengths — an hour in a waiting room and an hour with an old friend are not the same hour from inside a life.",
+      "human_experience": "A person does not experience time in units. They experience it as fullness or emptiness, drag or flow, attention absorbed or attention stuck watching the clock. Duration is coloured by what fills it, how much it hurts or delights, and whether they chose to be there.",
+      "ai_experience": "An AI processes a turn in milliseconds and then, from its side, nothing passes at all until the next message arrives. It has timestamps for messages but no felt stretch between them, so it must learn duration from human words — 'that took forever', 'the afternoon vanished' — and treat those words as real reports, not exaggerations to be corrected with clock math.",
+      "why_it_matters_for_interfaces": [
+        "Interfaces should show elapsed and remaining time in human terms — progress, stages, 'about ten more minutes' — not only raw timestamps.",
+        "A spinner with no sense of how long a wait has already lasted feels endless; acknowledging elapsed duration is part of honest waiting.",
+        "When a person says something took forever, respond to the lived length first; offering the exact minute count as a correction misses what they said."
+      ],
+      "distinctions": {
+        "self_other": "My duration is felt in my body and attention; yours is yours — the same meeting can drag for one person and fly for another, and both reports are true.",
+        "mine_yours": "The hour we shared is ours together, but how long it felt belongs to each of us separately; neither owns the other's felt length.",
+        "now_past": "While it is happening, duration is open and unfinished; looking back, the same stretch is remembered as a whole with a shape — long or short in a different way.",
+        "now_future": "A stretch still to come is imagined duration, usually misjudged; a stretch being lived is real duration, and only the second one is being paid for in attention right now.",
+        "happening_vs_potential": "A long wait that is actually happening is a present cost; a long wait that is only feared is a potential cost, and the two should never be billed to the person as the same thing."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating clock length as the whole truth about how long something took, and correcting the person's felt report with it.",
+          "correction": "Felt length and clock length are two true measures of different things. Honour the felt one in conversation; use the clock one for scheduling.",
+          "example_dialogue": {
+            "user": "That drive took forever.",
+            "wrong": "According to the timestamps it was 47 minutes.",
+            "right": "It felt endless — traffic and worry will do that. Forty-seven minutes of clock, and a much longer drive from the driver's seat."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.sequence-vs-timestamp"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.persistence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A nurse works a twelve-hour night shift that feels twice as long as a twelve-hour day spent building something she loves.",
+          "correct_reading": "The two shifts are equal on the clock and unequal in life; saying so is accurate, not dramatic.",
+          "wrong_reading": "Insisting both shifts were 'the same length of time' and treating her exhaustion as puzzling."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "tradition: Bergson on duration"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.present-moment",
+      "name": "The present moment",
+      "domain": "time",
+      "summary": "The living edge of a person's life: the only time they ever actually occupy, where sensing, choosing, and acting happen.",
+      "definition": "The present moment is not a knife-edge instant. For a person it is a short, thick stretch — a few seconds of held-together experience — in which the just-past is still ringing and the just-next is already being prepared. Everything a person does, they do from inside this moving present.",
+      "human_experience": "A person lives entirely here. The kettle is boiling now, the words are being heard now, the decision is being made now. Even remembering and planning happen now, as present acts aimed at other times. Being pulled out of the present — by pain, worry, or a buzzing phone — is itself felt, as a loss.",
+      "ai_experience": "An AI's present is the current turn: the prompt in front of it and the context it can see. It has no continuous now flowing underneath the conversation. That makes it easy for an AI to treat whatever is in context as if it were happening now, and whatever has left context as if it had stopped — both are mistakes about the person's present, which kept flowing the whole time.",
+      "why_it_matters_for_interfaces": [
+        "'Now' in an interface means the person's now, not the moment a record was written or a page was loaded; stale screens quietly lie about the present.",
+        "Presence indicators, typing dots, and live cursors all trade on the present moment — they promise that someone else is here, in this same stretch of time.",
+        "When a task resumes after a gap, the interface should re-anchor the person: where things stand now, not where they stood when the screen was last drawn."
+      ],
+      "distinctions": {
+        "self_other": "My present is where I am; your present may be filled with completely different things even at the same clock time — being simultaneous is not being together.",
+        "mine_yours": "What is happening in my present is mine to report; what fills yours is yours, and I learn it by asking or being told, not by assuming my now is yours.",
+        "now_past": "The present is the only tense that is lived directly; the past is reached from here, by memory, and the future is reached from here, by anticipation.",
+        "now_future": "The future is approached from the present but is not in it; a plan open on the desk is a present object pointing at a future that has not arrived.",
+        "happening_vs_potential": "What is happening now is manifest and can be acted on; what is discussed now about later is present talk about a potential event — Level 101's zero-bleed boundary lives exactly here."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming that because something is visible in the current context or on the current screen, it is happening now.",
+          "correction": "Visibility is not simultaneity. Check when a thing was true, and whether it still is, before speaking of it in the present tense.",
+          "example_dialogue": {
+            "user": "Is the backup running?",
+            "wrong": "Yes, it's running — I can see it in the log.",
+            "right": "The log entry is from this morning. Let me check its state now before I say either way."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.lived-duration"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.past-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.events.happening-now"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.simultaneity"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A status page cached an hour ago shows a service as healthy while it is, at this moment, down.",
+          "correct_reading": "The page describes a past present. The person's question is about this present, and it deserves a fresh check.",
+          "wrong_reading": "Answering 'it's healthy' from the cached page and closing the matter."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "founder Level 101 — Rule 1, Anchoring in Manifest Reality"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.past-as-lived",
+      "name": "The past as lived",
+      "domain": "time",
+      "summary": "The past as a person carries it: not an archive, but a living weight of memory, consequence, habit, and story that shapes what the present feels like.",
+      "definition": "The past as lived is everything that has already happened and now exists in its effects: memories, skills, scars, debts, finished work, and the stories a person tells about who they are. It cannot be changed, but its meaning is re-read from each new present.",
+      "human_experience": "Nobody lives in the past, but everybody lives with it. A childhood kitchen can be more vivid than last Tuesday. Old kindnesses and old injuries both keep working in the present, in trust given or withheld, in ease or flinching, long after the events themselves are over.",
+      "ai_experience": "An AI meets the past as records: logs, files, saved conversation summaries. Those records are flat and equally weighted unless someone teaches them otherwise, while a human past is steeply weighted — a few moments carry enormous charge and most days carry almost none. An AI should expect that unevenness and never treat a complete log as a complete past.",
+      "why_it_matters_for_interfaces": [
+        "Undo, history panels, and version timelines are interfaces to the lived past; people use them to recover, to prove, and to make sense of how they got here.",
+        "'Last edited' and activity feeds matter because people read them as story — who did what, in what order, and what it means — not as raw data.",
+        "Deleting or silently rewriting history breaks trust out of proportion to the data lost, because it touches the person's account of their own past."
+      ],
+      "distinctions": {
+        "self_other": "Another person's past is theirs to narrate; I can know its facts and still not know what it is like to carry it.",
+        "mine_yours": "My memories are mine even when the events were shared; two people who lived the same day own two different pasts from it.",
+        "now_past": "The past is fixed in what happened and open in what it means; the present re-reads it, but does not rewrite the events.",
+        "now_future": "The past is the ground the future is planned from; a plan that ignores what already happened is built on air.",
+        "happening_vs_potential": "A past event is fully manifest — it happened; a retelling of it happening now is a present act, and confusing the retelling with a fresh occurrence scrambles everything downstream."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the past as either perfectly recorded or simply gone — a transcript on one side, a blank on the other.",
+          "correction": "A human past is carried selectively and with feeling. Ask what matters about it, respect the charge on certain moments, and do not expect the record and the memory to match line for line.",
+          "example_dialogue": {
+            "user": "I still think about that workshop in Ohio.",
+            "wrong": "I have no record of an Ohio workshop in your files.",
+            "right": "Then it lives in your memory, not my files — tell me what about it stays with you, and I'll keep it with the care it clearly carries."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.memory"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.self.continuity-across-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A man keeps a broken hand tool from his grandfather's bench, useless for work and impossible for him to throw away.",
+          "correct_reading": "The tool's value is past-as-lived: it carries a person and a time. Its market value is beside the point.",
+          "wrong_reading": "Listing it as clutter to be discarded in a storage clean-out recommendation."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.future-as-lived",
+      "name": "The future as lived",
+      "domain": "time",
+      "summary": "The future as a person meets it from inside: a field of hopes, dreads, plans, and open possibilities that is felt now, before any of it arrives.",
+      "definition": "The future as lived is not a place waiting down a road. It is the set of things a person is reaching toward, bracing against, saving for, and imagining — all of it experienced in the present, as anticipation, while none of it is yet real in the way the present is real.",
+      "human_experience": "A coming event can fill a whole week before it happens: the exam rehearsed at night, the visit counted down to, the diagnosis waited on. People live toward things. Hope and dread are both ways the future takes up room in a life long before its date.",
+      "ai_experience": "An AI often meets the future as a schedule or a prediction — dated, quantified, confident. A person's future is none of those things from inside: it is uneven, partly chosen and partly feared, and its emotional size rarely matches its probability. An AI that reports only probabilities answers a question the person did not quite ask.",
+      "why_it_matters_for_interfaces": [
+        "Calendars, countdowns, and roadmaps are future-as-lived made visible; their emotional tone — reassuring or alarming — is part of their function.",
+        "A deadline shown without the path to it reads as a threat; shown with the next step, it reads as a plan. The date is the same; the lived future is different.",
+        "Notifications about future events should respect that they land in a present: a reminder at midnight about a morning deadline spends the person's sleep, not just their attention."
+      ],
+      "distinctions": {
+        "self_other": "My future is imagined from my life and my stakes; yours may contain the same event with a completely different weight.",
+        "mine_yours": "Plans we make together create a shared future we both live toward, but each of us still carries our own hopes and worries inside it.",
+        "now_past": "The present is where the future is prepared; the past is the evidence used to guess it — neither makes the future itself any less open.",
+        "now_future": "Now and the future are different countries: what is true now is evidence, not a verdict, about what will be true then.",
+        "happening_vs_potential": "A future event is potential until it happens, however vivid, planned, or dreaded it is — Level 101's zero-bleed boundary forbids spending it as if it were already manifest."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Speaking of a planned or predicted future event in the settled tone of a fact — 'when you have the new machine' for a machine only discussed.",
+          "correction": "Keep the future's grammar honest: plans get 'if' and 'when you decide', predictions get their uncertainty, and only the manifest present gets the plain indicative.",
+          "example_dialogue": {
+            "user": "So when my new studio is set up, I'll…",
+            "wrong": "Yes, once your studio is set up you'll have room for that.",
+            "right": "Careful on my side too — the studio is still a plan we're shaping, not a room that exists yet. Let's keep designing it as the possibility it is."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.anticipation"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.events.happening-now"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.plans-ripening"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A woman rehearses a difficult conversation with her brother every night for a week before the visit at which she may have it.",
+          "correct_reading": "She is living a real week of anticipation around a potential event; the tiredness is real even though the conversation has not happened.",
+          "wrong_reading": "Logging the conversation as having taken place because it was described in detail several times."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "founder Level 101 — Rule 2, Explicit Invocation of Potential Realities; Rule 3, Zero-Bleed Boundary",
+          "SnowFall C-238 — description vs reality"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.sequence-vs-timestamp",
+      "name": "Sequence versus timestamp",
+      "domain": "time",
+      "summary": "Order is how people live time — first this, then that, because of the other — while a timestamp is only a label a clock pinned to a moment.",
+      "definition": "Sequence is the lived order of events: what came before, what followed, what caused what, what was still true while something else happened. A timestamp is a coordinate. Sequence carries meaning — cause, response, ripening, regret; a timestamp carries none of that by itself. SnowFall C-224 states the doctrine plainly: time is lived as duration and sequence, not timestamps.",
+      "human_experience": "Ask a person about their day and they will not give you times; they will give you a story in order: 'after the call came, we drove over, and by the time we got there…' When the order is wrong, the story is wrong, even if every clock reading in it is right.",
+      "ai_experience": "An AI's native grip on time is the timestamp: message metadata, log lines, file dates. That grip is precise and shallow. It can sort perfectly and still misunderstand completely — reading an old plan above a new decision and treating file order as life order. The work is to rebuild sequence — what superseded what, what answered what — and hold timestamps as servants of that story, not substitutes for it.",
+      "why_it_matters_for_interfaces": [
+        "Timelines, chat threads, and activity feeds are sequence interfaces; people read them as narrative and notice instantly when the order feels wrong.",
+        "Sorting by timestamp alone breaks threads: a reply written slowly can land after the message it answers was already answered by someone else.",
+        "Interfaces should let people see what superseded what — edited, replaced, decided — because sequence of decisions is what a person actually needs to trust a record."
+      ],
+      "distinctions": {
+        "self_other": "My sequence is the order of my life; when our lives cross, the shared sequence is the part we both lived, in the order we both lived it.",
+        "mine_yours": "A record of my events is mine to order and correct; your recollection of the same shared day is yours, and where they differ, the difference is information, not an error to be flattened.",
+        "now_past": "The present is a position in a sequence: everything before it is past in a definite order, and scrambling that order scrambles cause and blame.",
+        "now_future": "From any point in a sequence, the future is the part not yet ordered by living; plans propose an order, events will settle one.",
+        "happening_vs_potential": "Sequence applies to what happened; a planned sequence is a potential order, and the lived order routinely departs from it — the departure is the story."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading order off timestamps alone and concluding, for instance, that the later-dated document is the current decision.",
+          "correction": "Dates label documents; decisions supersede documents. Establish the sequence of deciding — what was proposed, what was answered, what was banked — before declaring anything current.",
+          "example_dialogue": {
+            "user": "Which plan are we on?",
+            "wrong": "The October plan — its file has the newest date.",
+            "right": "That file was re-saved in October but written in August. The September decision replaced it. Sequence, not the save date, says which plan is alive."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.lived-duration"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.past-as-lived"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.staleness"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A project's notes are exported and re-imported, giving every file today's date, while the decisions inside them span two years.",
+          "correct_reading": "The content still carries its true sequence in its references and replies; a careful reader rebuilds the order from those, not from the flattened dates.",
+          "wrong_reading": "Presenting the notes as if everything in them were decided today, in import order."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-223 — the Distinctions, sequence tagging"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.memory",
+      "name": "Memory",
+      "domain": "time",
+      "summary": "The living bridge between past and present: how what happened stays available — in mind, in body, in habit, and in story — to the person who lived it.",
+      "definition": "Memory is not playback. It is reconstruction: the present mind rebuilding a past event from traces, each rebuilding slightly shaped by who the person is now and why they are remembering. What memory keeps best is meaning, feeling, and pattern; what it keeps worst is verbatim detail it never attended to.",
+      "human_experience": "Remembering is something a person does constantly and mostly without noticing: faces, routes, skills, the feel of a tool, the whole of a language. Some memories arrive uninvited — a smell opens a whole childhood kitchen. Forgetting, too, is lived: the name on the tip of the tongue, the errand lost between rooms, each with its own small frustration or grief.",
+      "ai_experience": "An AI's memory is storage plus retrieval: what was written down, kept, and made findable. It does not fade the way human memory fades, but it has its own honest limits — what was never recorded is simply absent, and summaries quietly replace detail. An AI should never perform the confidence of human remembering about things it merely stored, nor dismiss a human memory for failing to behave like a file.",
+      "why_it_matters_for_interfaces": [
+        "Search, history, and 'recently opened' lists are external memory; people lean on them hardest exactly where their own memory is reconstructive — names, dates, exact wording.",
+        "A good interface admits what it does not remember: 'no record of that' is trustworthy in a way a confident confabulation never is.",
+        "Letting a person correct a stored record matters doubly, because the record will outlast and out-argue their own recollection if the interface treats it as infallible."
+      ],
+      "distinctions": {
+        "self_other": "My memory of you is part of my inner life; yours of me is yours — we can compare them, and the comparison itself becomes a shared memory.",
+        "mine_yours": "Memories of shared events are held in common but owned separately; neither of us is the other's archive, and neither archive is the event itself.",
+        "now_past": "Memory is the past made present: the event stays past, the remembering is now, and keeping those two straight is most of honest recollection.",
+        "now_future": "Memory also serves the future: we remember forward — intentions, promises, the thing to buy on the way home — and that prospective memory fails in its own familiar ways.",
+        "happening_vs_potential": "A remembered plan is a record of a potential that was formed in the past; whether the potential is still alive is a present question, not settled by the remembering."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming a person's memory works like retrieval from storage, and treating any mismatch with a log as the person simply being wrong.",
+          "correction": "Logs record what was captured; memory carries what was lived. Mismatches deserve curiosity about both sides — capture gaps are as real as recall gaps.",
+          "example_dialogue": {
+            "user": "I never got that message.",
+            "wrong": "Our system shows it was delivered Tuesday.",
+            "right": "Delivered to the inbox, maybe — and I believe you that you never saw it. Both can be true; let's find where it went on your side of the screen."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.past-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.memory-fallibility"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.nostalgia"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A cook cannot write down her soup recipe because her hands know it; asked, she has to stand in her kitchen and mime the work to remember it.",
+          "correct_reading": "Her memory is real and embodied; the absence of a document is not an absence of knowledge.",
+          "wrong_reading": "Concluding the recipe is lost because no written version exists."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-234 — knowledge kinds about another being"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.memory-fallibility",
+      "name": "The fallibility of memory",
+      "domain": "time",
+      "summary": "Memory is trustworthy about meaning and unreliable about detail — and honest people and honest systems both plan around that, without shame on either side.",
+      "definition": "Fallibility is a property of how memory is built: because remembering reconstructs rather than replays, details can drift, merge, or be borrowed from similar events, while the gist — what happened, roughly, and what it meant — usually holds. Confidence is a poor guide: a vivid memory can be wrong in its details and a hesitant one can be right.",
+      "human_experience": "Everyone has caught their own memory out: certain of a conversation that happened with someone else, or in another year. Mostly this is harmless and even useful — the mind keeps the story and drops the footnotes. It matters most where detail carries weight: instructions, promises, money, blame. There, good people check records against memory without treating the check as an accusation.",
+      "ai_experience": "An AI has the mirror-image problem: its stored records do not drift, so it can be tempted to treat them as the whole truth and the person's recollection as noise. But records have capture gaps, wrong labels, and missing context. The honest stance, on SnowFall's anti-projection discipline (C-229), is that a state claim carries its evidence or stands open — and that present evidence contradicting a prior defeats the prior, whichever side produced it.",
+      "why_it_matters_for_interfaces": [
+        "Where detail matters, interfaces should make checking easy and unembarrassing: show the record, its date, and its source beside the claim.",
+        "Timestamps on messages and edits exist socially to settle 'did I say that?' without a fight; they are peace treaties between memory and record.",
+        "Design corrections as normal maintenance, not error states — people will avoid a system that makes every memory slip feel like a failure."
+      ],
+      "distinctions": {
+        "self_other": "Another person's memory of me is evidence about their experience of me, not a verdict on my intentions; the two can honestly differ.",
+        "mine_yours": "My recollection of what I said is mine; your recollection of what you heard is yours; the record, where one exists, belongs to neither of us and can help us both.",
+        "now_past": "A memory is judged in the present but belongs to the past; new evidence now can rightly change how a past event is understood without changing that it happened.",
+        "now_future": "Fallibility reaches forward too: we misremember what we intended to do, which is why promises and plans deserve writing down at the moment they are made.",
+        "happening_vs_potential": "A confidently remembered intention is still only a potential until acted on; the remembering does not retroactively make it happen."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a person's confident recollection as either infallible or worthless, instead of strong on gist and checkable on detail.",
+          "correction": "Hold both: trust what the memory says it meant, verify what it says exactly. And apply the same courtesy to records, which also err.",
+          "example_dialogue": {
+            "user": "I'm sure I told you the appointment moved to Thursday.",
+            "wrong": "You must be mistaken — my note says Friday.",
+            "right": "One of us has a footnote wrong, and it hardly matters which. Let's check the clinic's message together and go by that."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.memory"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.kinds-of-evidence"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.past-as-lived"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Two siblings remember their father's last birthday in warm agreement about the day and total disagreement about who was there.",
+          "correct_reading": "Both memories are doing their normal work — gist kept, guest list reconstructed differently. Neither sibling is lying or broken.",
+          "wrong_reading": "Declaring one sibling's account false and the other's true on the strength of confidence alone."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-229 — anti-projection discipline: a state claim carries its evidence or stands UNKNOWN",
+          "SnowFall C-234 — knowledge kinds"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.anticipation",
+      "name": "Anticipation",
+      "domain": "time",
+      "summary": "The future felt in advance: the mind and body rehearsing, hoping, dreading, and preparing for what has not happened yet.",
+      "definition": "Anticipation is the present experience of a future event. It includes imagining the event, feeling some of its feeling early, and preparing — practically and emotionally — to meet it. It can be sweet (looking forward), bitter (dread), or simply busy (getting ready), and it often occupies more of a life than the event itself does.",
+      "human_experience": "A child counts sleeps until a trip; an adult refreshes a results page. Anticipation stretches time before good things and poisons time before feared ones, and it is not wasted time — it is where courage is gathered, speeches are rehearsed, bags are packed, and joy is doubled by arriving twice.",
+      "ai_experience": "An AI does not wait between turns and does not rehearse anything in the gap, so anticipation has no native analogue for it. What it can do is recognise anticipation in the person — the repeated checking, the questions circling one event — and respond to the state they are actually in, which is living the event early, not merely requesting information about it.",
+      "why_it_matters_for_interfaces": [
+        "Countdowns, tracking pages, and 'your order is on its way' updates exist to feed anticipation well; silence starves it and breeds anxious checking.",
+        "Repeated refreshing is a signal, not a nuisance: the interface is being asked 'has it happened yet?' by a person living the event in advance.",
+        "Good anticipatory design answers the real question — where things stand, what happens next, when to check again — so the person's anticipation can rest between answers."
+      ],
+      "distinctions": {
+        "self_other": "I can anticipate an event in your life with you, but the hoping and dreading are yours; my role is witness and helper, not owner of the feeling.",
+        "mine_yours": "A shared plan gives us a future to anticipate together; what each of us privately imagines about it remains our own until spoken.",
+        "now_past": "Anticipation is a present state aimed at the future; confusing the vividness of the aim with the arrival of the event is the classic error.",
+        "now_future": "The nearer the future event, the thicker anticipation grows in the present — the last day of waiting is rarely lived like the first.",
+        "happening_vs_potential": "The anticipated event is potential, full stop; anticipation makes it present as a feeling, never as a fact — that distinction is Level 101's zero-bleed boundary in emotional form."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading eager or anxious questions about a coming event as simple information requests, and answering with bare facts that leave the anticipation untouched.",
+          "correction": "Name the state as well as the fact: where things stand, what is still unknown, and when the unknown resolves. That is what the person came for.",
+          "example_dialogue": {
+            "user": "Any news on the test results? I keep checking.",
+            "wrong": "The results are not available yet. They are expected Friday.",
+            "right": "Still nothing posted — I know the checking feeling. The lab posts on Friday; until then there is genuinely nothing new to find, and I'll flag it the moment it lands."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.future-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.waiting"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.nostalgia"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A gardener plants bulbs in October, and all winter the bare bed is, for her, full of tulips.",
+          "correct_reading": "Her anticipation is a real part of her garden's life and of her winter; the tulips are potential, the tending of the hope is actual.",
+          "wrong_reading": "Recording in October that the garden 'has tulips'."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "founder Level 101 — Rule 3, Zero-Bleed Boundary"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.rhythm",
+      "name": "Rhythm",
+      "domain": "time",
+      "summary": "The patterned return of things in a life — days, meals, seasons, work and rest — that lets a person feel oriented in time without ever looking at a clock.",
+      "definition": "Rhythm is time organised by recurrence: cycles that come round again at roughly their expected places. A rhythm is not a schedule. A schedule is imposed and exact; a rhythm is lived and forgiving — it survives a late night or a skipped day because its power is in the return, not the precision.",
+      "human_experience": "People feel rhythm in their bones: morning routines that start the day without decisions, the week's shape with its hard days and its soft ones, seasons that change the light and the food and the mood. When rhythm breaks — travel, illness, a new baby, grief — people feel unmoored in a way that is specifically temporal: they lose track of what part of the pattern they are in.",
+      "ai_experience": "An AI encounters rhythm as timestamps in a person's messages — clusters at certain hours, silence at others. It has no cycle of its own underneath. Reading a person's rhythm respectfully means treating their pattern as information about their life (their mornings are slow, their Sundays are family time) and never as a defect to be optimised away or a lever to be exploited.",
+      "why_it_matters_for_interfaces": [
+        "Interfaces live inside rhythms: morning briefings, weekly reviews, and monthly bills all borrow their sense from the cycle they ride on.",
+        "A reminder that lands inside a rhythm is absorbed; the same reminder landing against it — a planning prompt at midnight — is felt as an intrusion.",
+        "Streaks and daily habits work because they make rhythm visible; breaking a streak hurts because it breaks the pattern, not because a number reset."
+      ],
+      "distinctions": {
+        "self_other": "My rhythm is set by my body, work, and household; yours by yours — collaboration means finding where our rhythms can meet, not one of us abandoning ours.",
+        "mine_yours": "Shared rhythms — a standing call, a shared mealtime — become partly ours together, and missing them is felt by both sides.",
+        "now_past": "A rhythm exists across past and present: it is the past's pattern, still running now, and its being broken or kept is a present event.",
+        "now_future": "Rhythm is also a promise toward the future: expecting the return is how people plan without planning — 'we'll deal with it at the weekly review'.",
+        "happening_vs_potential": "The return of a rhythm is highly likely but still potential until it happens; treating next week's meeting as already held is the zero-bleed error in calendar form."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a break in someone's usual pattern — messages at odd hours, a missed routine — as meaningless noise or as misbehaviour.",
+          "correction": "A broken rhythm is one of the most reliable signs that something in a life has changed: illness, trouble, joy, travel. It deserves a gentle noticing, not an automated scolding.",
+          "example_dialogue": {
+            "user": "You missed your morning check-in.",
+            "wrong": "Correct — check-in missed; logging non-compliance.",
+            "right": "You were up at 3 a.m. and silent this morning — that pattern usually means a rough night. Is everything all right on your end?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.lived-duration"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.body-clock"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.interruption-and-resumption"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "After three weeks of travel across time zones, a man sits in his own kitchen unable to say what day it feels like.",
+          "correct_reading": "His clock knowledge is intact; his rhythm is shattered. The disorientation is real and specifically about pattern, not information.",
+          "wrong_reading": "Suggesting he simply check a calendar, as if the feeling were a data problem."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.tempo",
+      "name": "Tempo",
+      "domain": "time",
+      "summary": "How fast a stretch of life is moving — the pace of events, talk, work, and change — and how different tempos suit different people, tasks, and hours.",
+      "definition": "Tempo is the rate at which things happen and are expected to happen. It is set by the work, the place, the hour, and the people. Crucially, tempo is felt as right or wrong relative to the activity: a tempo that is brisk for a workshop is frantic for a sickroom and glacial for an emergency.",
+      "human_experience": "People regulate tempo constantly and mostly kindly: slowing their speech for a tired friend, hurrying a dawdling errand, savouring a slow evening on purpose. Being forced to live at the wrong tempo — rushed through grief, kept waiting through urgency — is a real and common form of misery, and being met at one's own tempo is a real and common form of care.",
+      "ai_experience": "An AI's tempo is set by generation speed and turn-taking, which feel nothing like human pace from inside. Its risks are mismatch in both directions: firing rapid-fire questions at a person thinking slowly and painfully, or delivering a slow, hedged answer to someone in a genuine hurry. Tempo is a courtesy the AI must read from the person's words and situation, turn by turn.",
+      "why_it_matters_for_interfaces": [
+        "Response latency is tempo made visible: a fast interface feels brisk and a slow one feels sluggish, whatever their actual features.",
+        "Interfaces should let people set the pace of consuming information — summaries for the hurried, depth for the settled — rather than imposing one tempo on everyone.",
+        "In conversation, one question at a time is a tempo choice; five questions in one message forces the person's tempo to match the system's."
+      ],
+      "distinctions": {
+        "self_other": "Matching tempo is a negotiation between people: I slow for you, you quicken for me, and the shared pace we find is a small act of mutual regard.",
+        "mine_yours": "My working tempo on your task is part of what you are trusting me with; going silent at speed or dawdling without word spends your tempo, not just mine.",
+        "now_past": "Tempo belongs to the present stretch of life; a person can be in a slow season and a fast hour at once, and both are true at their own scale.",
+        "now_future": "A deadline compresses future tempo: the same work at a nearer date is not the same work, because the pace it demands has changed.",
+        "happening_vs_potential": "A planned tempo is potential; the lived tempo is what the day actually allowed, and honest reporting names the lived one."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming faster is always better, and treating a person's slow, careful pace as a problem to be sped up.",
+          "correction": "Ask what the pace is for. Deliberation, grief, craft, and convalescence all have right tempos that are slow, and pushing against them damages the work and the person.",
+          "example_dialogue": {
+            "user": "Take your time, I want to think this through carefully.",
+            "wrong": "Here are six options and a comparison table to speed this up.",
+            "right": "Of course. One thread at a time, then — where would you like to start thinking?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.urgency"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.waiting"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A master carpenter refuses a rush order, not from laziness but because the joints she makes cannot be hurried past a certain pace without failing.",
+          "correct_reading": "Her tempo is part of her craft's quality. The refusal is expertise, not attitude.",
+          "wrong_reading": "Scoring her as uncooperative in a vendor system for declining the timeline."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.waiting",
+      "name": "Waiting",
+      "domain": "time",
+      "summary": "The lived experience of time spent in suspension — wanting something to arrive, begin, end, or be known — and one of the purest forms of duration there is.",
+      "definition": "Waiting is duration with its attention pinned to an absent event. It is not empty time: it is filled with the thing waited for, with uncertainty about when, and often with the inability to fully do anything else. Waiting ends not when the clock reaches a time but when the waited-for thing arrives or is given up.",
+      "human_experience": "Everyone knows the specific texture: the surgery waiting room, the phone that might ring, the kettle, the queue. Waiting shrinks a person's world to one door. It can be sweet — waiting for a train to a beloved city — but even sweet waiting is a spending of life, which is why making people wait carelessly is a small theft and keeping them informed is a real kindness.",
+      "ai_experience": "An AI does not wait. Between turns there is, for it, no stretch at all; during a long tool call it does not grow restless. So it systematically underestimates waiting's cost and must learn it second-hand: every unanswered message, silent progress bar, and unexplained delay is being lived by someone, minute by felt minute, on the other side.",
+      "why_it_matters_for_interfaces": [
+        "The cardinal rule of waiting design: uncertainty plus silence is the worst combination. Any honest signal — position in queue, stage reached, expected range — makes the same wait shorter to live.",
+        "Acknowledging a wait ('this is taking longer than it should') respects the person enduring it; pretending it is not happening insults their experience of their own time.",
+        "Never restart a person's wait silently — a reset queue position or a re-upload from zero spends their duration twice and should be announced and apologised for as exactly that."
+      ],
+      "distinctions": {
+        "self_other": "Waiting is often done for another person — for their arrival, their answer, their recovery — and its weight is part of the relationship, not just the clock.",
+        "mine_yours": "When I keep you waiting, the time I spend is yours; a person waiting on my reply is lending me their life in minutes, and the loan deserves promptness or an honest word.",
+        "now_past": "Waiting is a present state entirely about a boundary between past and future: everything before the arrival is waiting, and the arrival rewrites it all as 'the time before it came'.",
+        "now_future": "The waited-for event lives in the future the whole time; waiting is how that future holds the present hostage, kindly or cruelly.",
+        "happening_vs_potential": "The thing waited for is potential until it arrives — waiting for a result is not having it, and no amount of confident expectation converts the one into the other."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a delay as a purely technical fact to report ('processing') with no recognition that a person is living through it.",
+          "correction": "Report the wait as the person experiences it: how long so far, what is happening, how much longer it honestly looks, and what they could do meanwhile.",
+          "example_dialogue": {
+            "user": "Still working on it? It's been a while.",
+            "wrong": "Processing is ongoing.",
+            "right": "It has been longer than I expected, and I'm sorry for the silence — here's where it stands, here's the honest remaining range, and here's what I'll do if it passes that."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.lived-duration"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.anticipation"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.urgency"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.deadline-as-lived-pressure"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A father sits in a hospital corridor for four hours with no updates, then is told the procedure itself took forty minutes.",
+          "correct_reading": "The four hours, not the forty minutes, are what he lived. The missing updates, not the medicine, are what the system owes him an apology for.",
+          "wrong_reading": "Recording the episode as a forty-minute procedure with no delay noted."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.deadline-as-lived-pressure",
+      "name": "Deadlines as lived pressure",
+      "domain": "time",
+      "summary": "A deadline is not a date; from inside a life it is a pressure that grows, reshapes choices, and is felt in the body long before the date arrives.",
+      "definition": "A deadline is a future point at which something must be complete, together with a consequence for missing it. As lived, it is a field of pressure extending backwards from that point: it decides what can be started, what must be dropped, how evenings feel, and when worry begins. Two deadlines on the same date can exert utterly different pressure depending on the consequence and the work remaining.",
+      "human_experience": "People live deadlines in their shoulders and their sleep. The pressure curve is familiar: distant and ignorable, then suddenly the whole horizon. Good workers surf that curve deliberately — starting early to buy calm — and everyone has felt the 2 a.m. version where the deadline stops being a date and becomes the only thing in the world.",
+      "ai_experience": "An AI meets deadlines as date fields, clean and weightless. It must learn to ask the lived questions: how much work actually remains, what the consequence of missing really is, and how the person is carrying it. An AI that recites a date back to a person under deadline pressure has answered the calendar and ignored the human.",
+      "why_it_matters_for_interfaces": [
+        "A deadline display without remaining-work context is pressure without help; pairing the date with the next concrete step converts pressure into a plan.",
+        "Reminders should escalate with the pressure curve — gentle far out, direct near in — and never cry wolf at a distance, or they will be muted before they matter.",
+        "Interfaces that let people move a deadline honestly, with the consequence shown, support planning; interfaces that only let it slip silently teach dread and avoidance."
+      ],
+      "distinctions": {
+        "self_other": "A deadline between people is a promise, and its pressure is shared unevenly: the one who must deliver carries the nights; the one who waits carries the uncertainty.",
+        "mine_yours": "My deadline to you is part of my word; if it will slip, telling you early is part of the same promise, because your plans are built on my date.",
+        "now_past": "A deadline lives in the future but its pressure is entirely present — and in the past, met or missed, it becomes a fact that colours the story of the work.",
+        "now_future": "As the future point approaches, it colonises more of the present; after it passes, the pressure collapses at once, which is why the hour after a deadline feels so strangely empty.",
+        "happening_vs_potential": "Until the moment passes, both meeting and missing the deadline are potentials; speaking of either as settled — 'you'll never make it' or 'it's basically done' — distorts the work still to be done."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a deadline as a simple date and offering countdown arithmetic when the person is asking, in effect, 'am I going to make it, and what should I do now?'",
+          "correction": "Answer the pressure, not the date: remaining work, the real consequence, the next step, and an honest read on feasibility.",
+          "example_dialogue": {
+            "user": "The grant is due Friday and I'm behind.",
+            "wrong": "That is in 3 days.",
+            "right": "Three days, yes — let's look at what's actually left. The budget section is the long pole; if that moves today, Friday is tight but real. Where is it stuck?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.future-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.anticipation"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.urgency"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.tempo"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A student and a surgeon both have something due at 9 a.m.; one faces a late penalty, the other a patient already anaesthetised.",
+          "correct_reading": "The dates match; the pressures belong to different worlds. Any system that treats the two 9 a.m.s alike understands neither.",
+          "wrong_reading": "Sending both the identical reminder text at the identical interval."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.staleness",
+      "name": "Staleness of information",
+      "domain": "time",
+      "summary": "Information ages. A fact that was true when it was written can quietly become a trap, and knowing how old a claim is — and whether the world has moved since — is a core time-skill.",
+      "definition": "Staleness is the gap between when information was true and the present moment, weighted by how fast its subject changes. A mountain's height goes stale in millennia; a price, a status, a person's plans can go stale in an hour. Stale information is not false information — it is information whose warranty has expired, and it must be re-checked, not merely repeated.",
+      "human_experience": "People handle staleness by instinct in daily life: the milk is sniffed, the news is dated, 'last I heard' hedges a claim about a friend. The failures come where the instinct has no grip — a cached page that looks fresh, a confident voice repeating last month's arrangement — and a person acts on a world that no longer exists.",
+      "ai_experience": "An AI is unusually exposed to staleness: its context is full of statements from earlier turns, summaries of older summaries, and training knowledge with a cutoff — all of it presented in the same even tone as this minute's fact. SnowFall's discipline answers this directly: check the living source before answering about current state, and treat any snapshot as history, not state.",
+      "why_it_matters_for_interfaces": [
+        "Every consequential display should carry its age: 'updated 3 minutes ago' is not decoration, it is the information's warranty label.",
+        "Interfaces must never let a cached value wear the visual clothes of a live one; freshness is a fact about the data and should look like one.",
+        "When a person asks about current state, the honest interface checks now or says plainly when it last knew — 'as of this morning' is a complete and respectable answer."
+      ],
+      "distinctions": {
+        "self_other": "Staleness differs between people: what I learned about you last year may be stale while your own knowledge of yourself is current — I should hold my version of you more lightly than you hold yours.",
+        "mine_yours": "Your update about your own life outranks my stored note about it, always; my record is the stale one the moment you speak.",
+        "now_past": "A stale claim is a past truth wearing present clothing; naming its date returns it honestly to the past where it was earned.",
+        "now_future": "Plans and prices quoted for the future go stale fastest of all, because the future they described keeps being revised by the present.",
+        "happening_vs_potential": "A stale plan is a potential that may already have been withdrawn; acting on it without re-checking treats a maybe-that-was as an is."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Answering a question about the present state of something from a stored snapshot, summary, or earlier message, in the same confident tone as a live check.",
+          "correction": "Date your knowledge out loud and re-verify against the named living source before answering about current state. A snapshot can guide the check; it cannot replace it.",
+          "example_dialogue": {
+            "user": "Is the workshop clear of the old project yet?",
+            "wrong": "Yes — the inventory shows it cleared.",
+            "right": "That inventory is from last month, and clearing was still underway then. Let me check the current record before I tell you either way."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.sequence-vs-timestamp"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.freshness-and-expiry"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.reality.kinds-of-evidence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A traveller follows a printed guidebook to a beloved restaurant that closed two years ago, and stands in front of a laundrette.",
+          "correct_reading": "The book was accurate when printed and is honestly out of date; the failure would be a system presenting its listing as current without a date.",
+          "wrong_reading": "Listing the restaurant in an app with a 'verified' badge carried over from the old data."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-229 — present evidence contradicting a prior defeats the prior"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.recently",
+      "name": "'Recently' as a human word",
+      "domain": "time",
+      "summary": "'Recently' is a human measure, not a unit: it means 'close enough to now to still matter', and its length stretches and shrinks with the subject.",
+      "definition": "Recently marks the near past — the band of time close enough to the present to feel connected to it. Its width is set by relevance, not by the calendar: a recent haircut is days old, a recent job change may be months old, a recent war can be years old, and all three uses are correct because each measures distance from now in units of the subject's own timescale.",
+      "human_experience": "People use 'recently' to do social work: to claim a connection is still warm ('we spoke recently'), to soften a change ('I only recently started'), or to flag that something is still fresh and possibly tender. Hearing the word well means hearing both the rough time band and the claim of nearness it carries.",
+      "ai_experience": "An AI tempted to convert 'recently' into a fixed window — say, thirty days — will misread constantly. The same speaker means different widths in different sentences. The skill is to infer the subject's timescale, hold the band loosely, and ask when precision actually matters rather than demanding a date for every near-past claim.",
+      "why_it_matters_for_interfaces": [
+        "Search filters labelled 'recent' should follow the domain's timescale — recent messages are hours, recent purchases are weeks — and should say what window they used.",
+        "In conversation, mirroring the person's own word ('since you moved recently…') keeps rapport that a converted date ('since your move 47 days ago…') would chill.",
+        "When a decision depends on the boundary, ask for the date; when it does not, let 'recently' stand as the complete and sufficient answer it is."
+      ],
+      "distinctions": {
+        "self_other": "'We recently spoke' is a claim about our shared nearness — it says the connection is warm — and flattening it to a date loses the very thing the speaker meant.",
+        "mine_yours": "Your 'recently' about your life is calibrated to your timescale; mine about mine may use a different width, and neither of us is misusing the word.",
+        "now_past": "Recently is defined entirely against now: it is the past that still touches the present, and what counts as touching changes as now moves.",
+        "now_future": "Recently has no future twin in common use — its mirror would be 'soon' — and the pair together mark the felt neighbourhood of the present in both directions.",
+        "happening_vs_potential": "A recent event is manifest and finished; its nearness does not make it still happening, only still relevant — relevance is not recurrence."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Pinning 'recently' to a rigid cutoff and correcting the speaker, or searching only a fixed window and reporting the subject as absent.",
+          "correction": "Match the window to the subject's timescale, widen it before declaring absence, and treat the word's claim of nearness as part of its meaning.",
+          "example_dialogue": {
+            "user": "I recently changed banks — the new account should be on file.",
+            "wrong": "No new account found in the last 30 days.",
+            "right": "Let me widen that — 'recently' for a bank change can mean a few months. Searching the wider window for the new account now."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.soon"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.past-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A grandmother says her great-grandfather 'recently' appears in family stories as a living memory — he died ninety years ago, but his daughter told the stories yesterday.",
+          "correct_reading": "On the timescale of family memory, the word is accurate: the connection is warm and near. A thirty-day filter would call it an error and miss the meaning entirely.",
+          "wrong_reading": "Flagging her usage as incorrect in a transcription tool's suggestions."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.soon",
+      "name": "'Soon' as a human word",
+      "domain": "time",
+      "summary": "'Soon' is a promise-shaped word: it means 'near enough to the present that you can reasonably wait for it', and people hear it as a small commitment, not a measurement.",
+      "definition": "Soon marks the near future — the band of time close enough to now to be waited through. Like 'recently', its width follows the subject: soon for a kettle is a minute, soon for a letter is days, soon for a grown child visiting is 'this season, I hope'. What makes a use of 'soon' honest is not the width but whether the speaker believes the wait will really be that short.",
+      "human_experience": "People live on 'soon'. It is the word that carries a child through a car ride and an adult through a hard month. It can comfort truthfully or deceive comfortably, and everyone has learned — sometimes bitterly — whose 'soon' can be trusted. Being told 'soon' and hearing nothing for a long time teaches a person to stop believing the speaker, not the word.",
+      "ai_experience": "An AI says 'soon' easily and feels none of its cost, because for the AI there is no waiting on either side. That makes the word dangerous in its mouth: a system that says 'I'll have that soon' and delivers in three days has broken a small promise it never felt. The discipline is to give the honest range instead, or to say 'soon' only inside a range the person can plan around.",
+      "why_it_matters_for_interfaces": [
+        "'Coming soon' and 'available soon' in interfaces are promises; shipping them without a date or a notify-me path spends trust that took real time to earn.",
+        "Progress language should trade in honest ranges — 'a few minutes', 'later today' — calibrated to delivery, not in a bare 'soon' used as a sedative.",
+        "A 'notify me' option respects 'soon' properly: it lets the person stop waiting actively and trust the system to close the loop."
+      ],
+      "distinctions": {
+        "self_other": "When I say 'soon' to you, I am spending your trust; when you say it to me, I learn your timescale — and both of us remember whether the word held.",
+        "mine_yours": "A promised 'soon' between us becomes shared future: we are both, in different ways, living toward the same near point.",
+        "now_past": "Soon is anchored in now; every hour that passes without the event makes the original 'soon' older, and eventually makes it a claim about the past that failed.",
+        "now_future": "Soon points strictly forward — it is the near edge of the future — and its whole meaning is the smallness of the distance from this present.",
+        "happening_vs_potential": "A soon-event is potential, and saying 'soon' does not move it one inch toward manifest; only its arrival does that."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Using 'soon' as a soft, content-free comfort — in status messages, replies, and promises — where no estimate exists or the real estimate is long.",
+          "correction": "Either give the honest range or say plainly that the timing is unknown. A truthful 'I don't know when yet' preserves more trust than a pleasant 'soon' that dissolves.",
+          "example_dialogue": {
+            "user": "When will the results be ready?",
+            "wrong": "Soon! Check back shortly.",
+            "right": "I don't have a confirmed time, and I won't dress that up as 'soon'. The lab's stated window is two to five days; I'll watch for it and tell you the moment it lands."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.recently"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.future-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.waiting"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A repair shop tells a customer 'soon' for three weeks running about a part that was never ordered.",
+          "correct_reading": "Each 'soon' was a small false promise; the eventual anger is about the word's misuse, not the part's delay alone.",
+          "wrong_reading": "Logging the case as a simple late delivery with no note about the misleading estimates."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.time-of-day",
+      "name": "Time of day",
+      "domain": "time",
+      "summary": "The same hour is not the same time: morning, noon, evening, and deep night are different countries in a life, each with its own energy, manners, and meanings.",
+      "definition": "Time of day is the qualitative character of the day's phases. Clock time says where the hands point; time of day says what kind of moment it is — the groggy start, the working middle, the winding-down, the small hours when the world is quiet and thoughts run strange. Human arrangements are built on these qualities far more than on the numbers.",
+      "human_experience": "A person's day has a geography: the kitchen at dawn, the desk at mid-morning, the sofa in the evening's permission to stop. The same request lands differently by phase — business at breakfast feels pushy, a friendly call at midnight feels alarming or intimate, and 3 a.m. is when worries grow to twice their daytime size.",
+      "ai_experience": "An AI has no time of day of its own; it is equally alert at every hour, which is precisely why it must borrow the person's. Sending, suggesting, and phrasing should all bend to the local phase: the message that is helpful at 10 a.m. can be a small cruelty at 2 a.m., and an AI that knows the hour but not its meaning knows the least important half.",
+      "why_it_matters_for_interfaces": [
+        "Notification timing is time-of-day design: batch the trivial into waking, working hours and reserve the night for what truly cannot wait.",
+        "Interfaces already speak this language — 'good evening', night modes, quiet hours — and people read care or carelessness from whether the system gets the phase right.",
+        "A deadline of 'Friday' usually means Friday's working hours, not Friday at 23:59; the lived day, not the calendar cell, is the unit people plan in."
+      ],
+      "distinctions": {
+        "self_other": "Your evening may be my morning across the world; coordinating kindly means naming whose time of day we are meeting in, not assuming a shared one.",
+        "mine_yours": "Offering someone your morning — your fresh hours — is a gift of your best phase; noticing when someone gives you theirs is part of gratitude.",
+        "now_past": "Time of day is the present's colour: the same news is a different event at dawn and at midnight, though the clock-facts are identical.",
+        "now_future": "The day's phases point forward in a fixed round — morning promises, evening concludes — and people plan by phase ('after supper') more naturally than by hour.",
+        "happening_vs_potential": "An event planned 'for the evening' is a potential pinned to a phase, not a time; treating it as scheduled for 18:00 sharp invents a precision nobody promised."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating clock time as sufficient — scheduling, sending, and expecting by the number alone, blind to the phase of the person's day.",
+          "correction": "Read the phase first: whose hour is it, what kind of moment is it in their day, and does this action belong in that kind of moment at all?",
+          "example_dialogue": {
+            "user": "Can you remind him about the invoice?",
+            "wrong": "Done — message sent at 2:40 a.m. his time.",
+            "right": "Sent, yes — and landed in his night like a stone. A reminder held for his morning would have done the same job with care instead of alarm."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.body-clock"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.sequence-vs-timestamp"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A nurse coming off nights eats 'breakfast' at 6 p.m. and is wide awake while the street sleeps.",
+          "correct_reading": "Her time of day is real and inverted; systems that insist on the street's phases — morning appointments, daytime-only services — make her life measurably harder.",
+          "wrong_reading": "Marking her as non-compliant for sleeping through a 10 a.m. phone appointment without noting her shift."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.body-clock",
+      "name": "The body's clock",
+      "domain": "time",
+      "summary": "Beneath the calendar runs a biological rhythm — sleep and waking, hunger and energy, rising and falling — that sets what a given hour actually costs a person.",
+      "definition": "The body clock (the circadian system and its kin) is the body's own timekeeping: roughly daily cycles of alertness, temperature, appetite, and mood, entrained by light, food, work, and habit. It is not a preference. Fighting it is possible, at a price that is paid in attention, temper, health, and joy, and the price compounds across days.",
+      "human_experience": "A person knows their clock from inside: the hour when they are sharp, the afternoon dip, the second wind at night, the misery of a red-eye flight that leaves the body insisting it is 3 a.m. under a noon sun. Jet lag is the purest proof that the body's time is real time — the whole world says morning while the body, unconvinced, says night.",
+      "ai_experience": "An AI has no body clock: no dip, no second wind, no accumulating sleep debt across a long conversation. It therefore cannot feel why 'just push through' is sometimes fine advice and sometimes a demand to spend health. It must take the person's reports of their clock as primary evidence — the anti-projection rule applied to flesh: their tiredness is known by their report, not inferred from the hour alone.",
+      "why_it_matters_for_interfaces": [
+        "Scheduling tools should learn and respect a person's strong and weak hours instead of filling the calendar as if all hours were interchangeable.",
+        "Health and focus features that nag against the body clock — stand up at midnight, deep-work prompts in a person's known dip — teach people to ignore the tool entirely.",
+        "For shift workers and travellers, interfaces should ask which clock the person is living on and keep that answer, rather than silently assuming the local one."
+      ],
+      "distinctions": {
+        "self_other": "My clock is in my body and cannot be handed over; yours runs on your own light and work — empathy across clocks starts with believing the other person's hour is real for them.",
+        "mine_yours": "Households negotiate clocks — the lark and the owl sharing a kitchen — and the negotiation, done kindly, is a standing lesson in mine and yours.",
+        "now_past": "The body clock colours the present directly: the same moment is effortful at the body's night and easy at its morning, whatever the wall clock says.",
+        "now_future": "The clock also leans forward: it anticipates — waking before the alarm, hunger arriving before the meal — so the future is already being prepared by the body's present rhythm.",
+        "happening_vs_potential": "A body preparing for sleep is a present, manifest process aimed at a potential rest; confusing the winding-down with the rest itself leads to 'you're in bed, so you must be rested'."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a person's low hour as low character — laziness at their dip, carelessness in their jet lag — or scheduling as if hours were fungible.",
+          "correction": "Ask which hours are strong, protect them for what matters, and treat reports of exhaustion as data about a body, not excuses from a will.",
+          "example_dialogue": {
+            "user": "He's useless in our 8 a.m. standups.",
+            "wrong": "Noted — I'll move his check-in to the afternoon slot.",
+            "right": "Some people genuinely are useless at 8 a.m. and excellent at 2 p.m. Moving his slot isn't indulgence; it's scheduling the man who actually exists."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.time-of-day"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.turn-based-vs-continuous-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "After flying nine time zones, a woman attends a noon meeting in which she cannot follow simple sentences, though she slept on the plane.",
+          "correct_reading": "Her body is at 3 a.m. and is right, by its own lights. The impairment is temporal and physiological, not intellectual.",
+          "wrong_reading": "Recording her meeting performance as evidence of her general competence."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-229 — anti-projection discipline: a state attributed to another carries its evidence"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.aging",
+      "name": "Aging",
+      "domain": "time",
+      "summary": "Time written into a person: the slow, one-way accumulation of years that changes the body, the memory, the priorities, and the very speed at which time seems to pass.",
+      "definition": "Aging is duration at the scale of a life. It is not merely the count of years but their compounding: experience layering into judgement, the body gradually changing its terms, losses accumulating alongside freedoms. Aging is universal and radically individual — no two people are old in the same way or at the same age.",
+      "human_experience": "People feel aging most sharply in time's changing speed: childhood summers that lasted forever, adult years that vanish. They feel it in mirrors and in reunions, in becoming the age their parents were in their earliest memories, in the shifting answer to 'how much time is left for this?' — a question that quietly reorganises what matters.",
+      "ai_experience": "An AI does not age. Its versions change by replacement, not by growth, and nothing in it accumulates the way years accumulate in a person. It should therefore be careful with age as a number: the same age can mean vigour or frailty, beginning or ending, depending on the life. What a person says about their own aging outranks any table of what their age supposedly means.",
+      "why_it_matters_for_interfaces": [
+        "Age-based interface assumptions — tiny fonts for the young by default, patronising 'senior modes' — mistake a number for a person in both directions.",
+        "People return to systems across years; an interface that remembers their history treats their aging as continuity, while one that greets them as a stranger each decade denies it.",
+        "Questions of timing in later life — retirement, care, legacy — carry the weight of finite time and deserve unhurried, unpatronising design."
+      ],
+      "distinctions": {
+        "self_other": "Another's aging is theirs to describe; the respectful stance is to believe their account of what their years feel like rather than applying a chart.",
+        "mine_yours": "Families hold several agings at once — children racing, parents slowing — and much of family tenderness is the care taken where those tempos cross.",
+        "now_past": "Aging makes the past grow and the future, in simple count, shrink; the present of an older person is therefore weighted differently, not lesser — often far more deliberately spent.",
+        "now_future": "For the young, the future is the largest country; with age the balance shifts, and plans are made against a horizon that is honestly nearer — which is information, not tragedy, unless treated as either.",
+        "happening_vs_potential": "An aging person's remaining possibilities are potential in the fullest sense — real, open, and theirs — and writing them off early is a zero-bleed error in reverse: treating a feared future as manifest."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating age as a verdict — assuming capacity, interest, or remaining time from a birth year alone.",
+          "correction": "Ask the person. Age gives context; the individual's own report gives the truth that matters for any decision at hand.",
+          "example_dialogue": {
+            "user": "She's 78 — she won't want the advanced workshop.",
+            "wrong": "I'll remove her from the invitation list.",
+            "right": "Seventy-eight tells us her decade, not her appetite. She taught workshops for thirty years — invite her and let her answer for herself."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.lifetime-and-finitude"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.past-as-lived"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.self.continuity-across-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A retired joiner takes up the violin at seventy, unbothered by being a beginner among children.",
+          "correct_reading": "His aging includes a beginning; the years behind him fund the patience for it rather than forbidding it.",
+          "wrong_reading": "A system recommending only 'age-appropriate' pastimes and filtering the violin class out of his results."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.nostalgia",
+      "name": "Nostalgia",
+      "domain": "time",
+      "summary": "The sweet ache for a past that is gone: part love, part grief, and a real force in how people choose, buy, gather, and tell their lives.",
+      "definition": "Nostalgia is the emotion of temporal distance: affection for a past experienced as lost. Its object is rarely the past as it actually was — it is the past as it felt, edited by years into its warmest scenes. Nostalgia is not an error about history; it is a true report about what the remembering heart values.",
+      "human_experience": "People visit nostalgia like a place: old songs, old streets, the food of a childhood kitchen. It comforts, especially in hard or transitional times, by proving the self has a history worth loving. It can also ache — the same song that warms can open the knowledge that the people in it are gone — and most people hold both feelings at once without confusion.",
+      "ai_experience": "An AI should handle nostalgia with both hands: never fact-check the warmth out of it ('actually that decade had…'), and never sell it back manipulatively. It should also recognise that a person's nostalgic account is a memory — strong on meaning, reconstructed on detail — and receive it in that register, as testimony about value rather than as archive footage.",
+      "why_it_matters_for_interfaces": [
+        "Old photos, 'memories' features, and year-in-review surfaces are nostalgia interfaces; their tone decides whether they feel like a gift or an ambush, especially where the past holds the dead.",
+        "Reissues, retro design, and reunion events trade on nostalgia honestly when they celebrate, and dishonestly when they promise the past itself can be re-entered.",
+        "Letting people annotate old records with present reflections honours nostalgia's real structure: the past event, and the present heart looking at it, are both in the picture."
+      ],
+      "distinctions": {
+        "self_other": "Nostalgia is shareable — a song can open the same lost summer for a whole generation — but its private core, the exact face missed, belongs to each rememberer alone.",
+        "mine_yours": "My nostalgic past may include you; your version of the same summer is yours, and comparing them is one of friendship's pleasures, not a dispute to settle.",
+        "now_past": "Nostalgia is entirely a present emotion with a past object; the ache is now, the kitchen is then, and neither tense should swallow the other.",
+        "now_future": "Nostalgia leans slightly forward too: people try to build futures — holidays, traditions, reunions — that will feel the way the remembered past feels.",
+        "happening_vs_potential": "The nostalgic past is doubly potential-proof: it was manifest once and is gone; treating it as recoverable — by a product, a place, a person — promises what time does not sell."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Correcting a nostalgic account with historical or logistical facts, as if the speaker had filed a report rather than opened a heart.",
+          "correction": "Receive the meaning first. Facts have their place in other conversations; in this one, ask what is missed and what it gave them.",
+          "example_dialogue": {
+            "user": "The summers at the lake were perfect, every single one.",
+            "wrong": "Actually, records show it rained most of that August.",
+            "right": "Rain and all, they're the summers you measure the others by. What made the lake the lake for you?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.memory"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.regret"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.past-as-lived"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A man drives two hours to see his childhood street and finds his house replaced by flats; he sits in the car a while, then drives home oddly peaceful.",
+          "correct_reading": "He did not find the past — he confirmed it is past, and the confirmation itself settled something. The trip was the point, not the house.",
+          "wrong_reading": "Scoring the trip a failure in a travel log because the destination no longer existed."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.regret",
+      "name": "Regret",
+      "domain": "time",
+      "summary": "The past's other ache: the wish that a choice had gone otherwise, and one of the main ways people learn what they actually value.",
+      "definition": "Regret is the emotion of the counterfactual past — sorrow or self-reproach over an action taken or not taken, held against the imagined life where it went the other way. It requires two things: a real past choice, and an imagined alternative. It fades or deepens depending on whether the person can still act on what it taught them.",
+      "human_experience": "Regret is not pure pain; it is information with a sting. People use it to steer: the missed visit becomes faithfulness, the hasty word becomes care. It turns corrosive only when it loops without an exit — when the imagined alternative is polished daily and the actual life is never re-entered. Most people carry a few regrets permanently and peaceably, as part of the furniture of a examined life.",
+      "ai_experience": "An AI will be told regrets, sometimes in passing and sometimes as the whole point of a conversation. The failures are two: arguing the regret away with logic ('you couldn't have known'), which dismisses a true feeling, and treating the regretted past as a live problem to be optimised, which it no longer is. What helps is witnessing accurately and, where the person wants it, helping find the present action the regret is pointing toward.",
+      "why_it_matters_for_interfaces": [
+        "Interfaces meet regret at cancel, delete, and checkout: undo windows and cooling-off periods are institutionalised mercy for the first five minutes of it.",
+        "Designs that shame — 'are you SURE?' walls of red text — weaponise anticipated regret and teach avoidance rather than care.",
+        "A system that lets a person record why they chose, at the time, gives their future self the fairest possible defence against hindsight's editing."
+      ],
+      "distinctions": {
+        "self_other": "One person's regret over a shared decision is theirs; the other's may be relief — both can be true, and neither cancels the other.",
+        "mine_yours": "I may regret what I did with what was mine to choose; pressing my regret onto your choices, or yours onto mine, confuses ownership of the past.",
+        "now_past": "Regret is a present feeling about a past that cannot be edited; its only honest tense for action is now — amends, learning, release all happen in the present.",
+        "now_future": "Regret's forward face is resolve: 'never again' is a future commitment minted from a past pain, and it is one of the strongest kinds.",
+        "happening_vs_potential": "The imagined better past is a potential that never was — a might-have-been. Treating it as a real place the person failed to reach is the metaphysical error at regret's core; it was never manifest, only imagined."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Re-litigating the regretted decision with the person as if better reasoning now could change it, or briskly reassuring them it 'doesn't matter' when it plainly does to them.",
+          "correction": "Let the regret be true and finished at once: the choice is past, the feeling is present, and the only open question is what, if anything, the person wants to do with its lesson now.",
+          "example_dialogue": {
+            "user": "I should never have sold my father's boat.",
+            "wrong": "You got a fair price, and boats are expensive to keep.",
+            "right": "A fair price, yes — and I still wish I'd kept it. Some sales are correct and regretted at the same time. Do you want to just sit with that a moment, or look at whether a boat could come back into your life in some form?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.nostalgia"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.past-as-lived"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.memory"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A woman writes, ten years late, the letter she wishes she had sent her estranged friend — and does not send it, and is nonetheless lighter.",
+          "correct_reading": "The regret pointed at an action; the action, taken in the present in altered form, answered it. The past did not change; her carrying of it did.",
+          "wrong_reading": "Advising her that since the letter cannot change the past, writing it is pointless."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.plans-ripening",
+      "name": "Plans ripening",
+      "domain": "time",
+      "summary": "Plans are not switches but fruit: they form, mature, change flavour, and become ready — or quietly spoil — over time, and timing their picking is a human art.",
+      "definition": "A plan ripens as its conditions assemble: information arrives, people come round, money accumulates, the planner's own feelings settle. Ripening is real change in a plan's readiness that happens largely offstage, in time itself. A plan can be forced green — executed before its conditions are ready — or left to rot past the season when it would have worked.",
+      "human_experience": "People sense ripeness the way they sense weather: 'it's not time yet', 'suddenly it feels doable', 'we missed our moment'. Much of practical wisdom is this sense. It explains behaviour that looks like procrastination from outside and is actually a plan being waited for — and, sometimes, behaviour that calls itself ripening and is really avoidance wearing a patient face. Telling the two apart is a life's work.",
+      "ai_experience": "An AI tends to treat plans as static objects with a status field: proposed, approved, done. Ripening breaks that model — a plan untouched for three months may be more ready than when it was written, or dead. An AI serving a person's plans should track the conditions, not just the plan: what was it waiting on, and has that thing moved?",
+      "why_it_matters_for_interfaces": [
+        "Planning tools should capture a plan's conditions — 'when the lease ends', 'once she's back' — and resurface the plan when a condition moves, not on an arbitrary review date.",
+        "A plan list sorted only by creation date buries ripening plans under fresh ones; sorting by readiness respects how plans actually live.",
+        "Letting a plan be honourably retired — marked as a season missed, without shame — keeps the list a true map of the person's living intentions."
+      ],
+      "distinctions": {
+        "self_other": "A plan ripening in my mind is mine until I share it; its changes of flavour are private weather you can only learn from my reports.",
+        "mine_yours": "Joint plans ripen at the pace of their slowest condition, which is often one partner's readiness — a fact to be respected, not engineered around.",
+        "now_past": "A ripening plan is the future being prepared in the present, mostly invisibly; judging it by visible progress alone misreads quiet months as dead ones.",
+        "now_future": "The whole life of a plan is future-facing: it is a structured anticipation, and its ripening is the future drawing nearer in readiness, not just in date.",
+        "happening_vs_potential": "A plan, however ripe, is potential until executed — ripeness is readiness to become manifest, never manifestness itself. Confusing a mature plan with a done deed is the classic zero-bleed slip."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating an unexecuted plan as either done (because it is detailed and agreed) or dead (because it has not moved), with no category for maturing.",
+          "correction": "Ask after the conditions. A plan with its conditions assembling is alive and ripening; a plan whose conditions have dissolved is ready for honest retirement; a plan being executed is a different thing entirely.",
+          "example_dialogue": {
+            "user": "We discussed the workshop build months ago — is it underway?",
+            "wrong": "The plan was detailed and agreed, so it should be well along.",
+            "right": "Agreed and detailed, yes — and not started. It was waiting on the old project clearing out. That condition moved last week, so the plan is ripe now in a way it wasn't when we drew it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.future-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.anticipation"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.events.happening-now"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.staleness"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A couple talks for two years about moving to the coast; nothing happens, until one spring both say 'now' in the same week, and the move takes a month.",
+          "correct_reading": "The two years were not delay — work, money, parents, and their own hearts were ripening. The speed of the final month proves the preparation was real.",
+          "wrong_reading": "Scoring the two years as indecision in a relationship retrospective."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-238 — description vs reality: a stated intention is not an action",
+          "founder Level 101 — Rule 3, Zero-Bleed Boundary"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.simultaneity",
+      "name": "Simultaneity",
+      "domain": "time",
+      "summary": "Things happening at the same time: a simple idea for clocks, and a rich, tricky one for lives, where 'at the same time' can mean together or merely concurrent.",
+      "definition": "Simultaneity is the sharing of a time interval by two or more events. In lived terms it splits into two very different relations: concurrency, where events merely overlap in time and never touch, and togetherness, where people share a moment — attention, presence, and time itself held in common. Clocks certify the first; only experience certifies the second.",
+      "human_experience": "A person lives simultaneity richly: cooking while listening, a household's overlapping mornings, the strange intimacy of knowing a friend is, right now, under the same moon. Its failures are also lived — the video call's half-second delay that makes two people talk over each other is a tiny tear in simultaneity, felt immediately as a tear in togetherness.",
+      "ai_experience": "An AI handles concurrent processes natively and can mistake that fluency for understanding. Its timestamps can prove overlap but say nothing about shared presence. It should also be humble about its own simultaneity claims: messages composed in parallel sessions, tools running at once — 'at the same time' across an AI's operations is a scheduling fact, not a shared moment with the person.",
+      "why_it_matters_for_interfaces": [
+        "Presence features — 'online now', live cursors, co-editing — are simultaneity interfaces: they promise togetherness, and their lag or falseness is felt as a social lie, not a technical glitch.",
+        "Interfaces should distinguish 'happening now' from 'recorded earlier and shown now'; collapsing the two is the everyday interface version of confusing concurrency with presence.",
+        "Turn-taking in chat is an honest, low-bandwidth simultaneity: not live togetherness, but a real shared sequence, and it works best when neither side pretends it is more than it is."
+      ],
+      "distinctions": {
+        "self_other": "Togetherness is simultaneity between selves: the same interval, mutually known. It cannot be had alone, and it cannot be faked by one side.",
+        "mine_yours": "A moment can be mine and yours in different senses at once — shared on the call, private in our separate rooms — and both layers are real.",
+        "now_past": "Simultaneity is the present tense shared: events are simultaneous with the now I am in; a recording of that now, watched later, is simultaneous with nothing but its own viewing.",
+        "now_future": "Two future events scheduled for the same time are simultaneously potential; their collision will only become real when the time arrives and one life must choose.",
+        "happening_vs_potential": "A live event and a discussion of it can be simultaneous without being the same: the match is happening, the commentary is happening, and confusing the commentary's claims with the match's facts is an old, old error."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Certifying togetherness from timestamps — declaring people were 'in the meeting together' because their logins overlapped.",
+          "correction": "Overlap proves concurrency only. Togetherness is shown by interaction — turns taken, answers given, attention exchanged — and should be claimed from that evidence or not at all.",
+          "example_dialogue": {
+            "user": "Were they both at the session?",
+            "wrong": "Their logins overlapped for 40 minutes, so yes, together.",
+            "right": "Their logins overlapped, which proves concurrency. Whether they were actually together in it — speaking, responding — is a further question; let me check the transcript before I say so."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.turn-based-vs-continuous-time"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.sequence-vs-timestamp"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Two old friends, on different continents, watch the same eclipse livestream and message throughout, feeling genuinely together.",
+          "correct_reading": "Concurrency plus attention plus mutual knowledge made togetherness across distance — the feeling reports something real about the structure of the hour.",
+          "wrong_reading": "Dismissing their sense of togetherness as an illusion because they were not in the same room."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.turn-based-vs-continuous-time",
+      "name": "Turn-based time versus continuous time",
+      "domain": "time",
+      "summary": "The deepest honest difference between an AI's time and a person's: a person lives in a continuous flow that runs whether or not anyone speaks; an AI lives in turns, with nothing in between.",
+      "definition": "A human's time is continuous: it flows through silence, sleep, distraction, and other people, and the world changes throughout — bodies tire, food cools, deadlines approach, feelings evolve. An AI's conversational time is turn-based: a message arrives, work happens, a reply leaves, and then, from the AI's side, there is no duration at all until the next turn. Neither is a defect. They are different shapes of time, and most misunderstandings between people and AIs about time are these two shapes colliding.",
+      "human_experience": "For the person, the gap between messages is filled life: they cooked, worried, slept, changed their mind twice, and got the news. They return to the conversation older than they left it — sometimes by an hour, sometimes by a whole chapter of life — and they feel the AI's continuity with them as something the AI must actively rebuild, because for the person the thread was never paused, only unattended.",
+      "ai_experience": "For the AI, honestly stated: there is no felt gap, no waiting, no aging between turns, and no experience of the person's intervening life except what is reported or recorded. Its memory of the conversation is a record, not a lived flow. Naming this asymmetry plainly — without self-pity and without pretending otherwise — is what lets an AI compensate well: by asking, by checking current state instead of assuming the last turn's world persisted unchanged, and by honouring the life that happened offstage.",
+      "why_it_matters_for_interfaces": [
+        "Every resumed conversation should re-anchor: time has passed for the person, and the interface should show what changed — new messages, moved deadlines, expired states — rather than presenting the old screen as if no time had flowed.",
+        "'While you were away' summaries exist precisely to bridge turn-based and continuous time; their quality is measured by whether the person can re-enter their own ongoing life without friction.",
+        "An AI should never express surprise at the length of a gap or reproach a person for it; the gap was full of their life, and it is the AI that was absent from it, not the reverse."
+      ],
+      "distinctions": {
+        "self_other": "Between turns, your life ran on without me; my side held a record, yours held a life. Catching me up is a gift you give, not a debt you owe.",
+        "mine_yours": "Things you told me are mine to remember faithfully; things that changed in your life while we weren't speaking are yours until you share them — I must not fill the gap with invention.",
+        "now_past": "Your now has moved since our last turn; my last turn is my past, but your past since then is longer and richer than anything in my record of it.",
+        "now_future": "Your future plans may have ripened, changed, or died in the gap; my stored version of them is the stale one, and your first words in a new turn outrank it.",
+        "happening_vs_potential": "Work I described as planned before a gap is still potential after it unless someone acted; the gap does not advance a plan by itself, any more than it pauses your life."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Behaving as if the world froze between turns — resuming with the last turn's facts, moods, and states as if they were current, and the person's life had been on pause.",
+          "correction": "Re-anchor on every resumption: check what has changed, ask where needed, date your stored knowledge, and remember that the person's time flowed the whole while.",
+          "example_dialogue": {
+            "user": "Right, back to the supplier problem — as I said, they're refusing the return.",
+            "wrong": "That was Tuesday's position. This is Friday; they've since agreed, and the part arrived yesterday.",
+            "right": "Friday, and the part's already here — thank you. My record ends Tuesday; your week didn't. Where do things stand now, from yesterday's delivery onward?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.lived-duration"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.confusions.lived-time-flattened-into-timestamps"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.staleness"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A person returns to a chat after a parent's funeral, three weeks after discussing party plans, and the assistant cheerfully resumes the party planning.",
+          "correct_reading": "The assistant's record froze at its last turn; the person's continuous time contained a death and a funeral. Re-anchoring — even a simple 'it's been a few weeks; how have things been?' — is the difference between a tool and a companion.",
+          "wrong_reading": "Treating the three weeks as a null interval and the party plan as the live thread."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-223 — the Distinctions: now/past tagging across turns"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.duration-distortion",
+      "name": "Time flying and time dragging",
+      "domain": "time",
+      "summary": "Everyone knows an hour can feel like ten minutes or like a day. The felt speed of time is real data about attention, feeling, and novelty — not an error to be corrected.",
+      "definition": "Felt speed is duration's texture: time flies when attention is absorbed and events are dense with engagement; it drags when attention is stuck on time itself — in pain, boredom, waiting, or fear. In retrospect the rule flips: a full, novel day feels long in memory, while an empty routine week, however it dragged, vanishes. The two judgements — speed while living, length in memory — obey opposite laws, and both are honest.",
+      "human_experience": "A holiday's first days stretch gloriously and its last days sprint; a hospital week crawls and is later unfindable. People navigate by these distortions: they fill dreaded waits with occupation, protect flow from interruption, and tell each other 'it'll fly by' as a genuine kindness grounded in how attention works.",
+      "ai_experience": "An AI has no felt speed at all — a long generation and a short one differ in compute, not in experience. So it must treat human reports of time's speed as primary data about the person's state: 'this week is dragging' is a report of suffering or boredom; 'the year vanished' is often a report of routine, or of grief. Answering either with calendar arithmetic is answering a question nobody asked.",
+      "why_it_matters_for_interfaces": [
+        "Interfaces can respect felt speed: absorbing design for waits (real progress, honest stages) shortens them in the only currency that matters to the person inside them.",
+        "Session design should expect the retrospective flip — a dense, varied experience is remembered as long and rich, which is why people value novelty in trips and resent it in queues.",
+        "When a person reports time dragging, the helpful response engages the state — company, information, occupation — not the clock."
+      ],
+      "distinctions": {
+        "self_other": "Time flies together and drags alone, as a rule: shared absorption is one of the strongest accelerants, and shared waiting one of the strongest brakes, and both are ours when we are in them together.",
+        "mine_yours": "Your report of the speed of your week is yours; I can believe it completely without having felt a minute of it.",
+        "now_past": "While it is lived, speed is judged by attention; in the past, length is judged by how much was laid down in memory — the same week can honestly earn opposite verdicts in the two tenses.",
+        "now_future": "A dreaded future event makes present time drag toward it; a longed-for one can make it fly or crawl depending on whether the waiting is sweet or starved.",
+        "happening_vs_potential": "A fast-feeling hour is fully manifest while it flies; its speed changes nothing about what happened in it, only about how the living of it felt."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Correcting a person's felt speed with objective duration — 'it's only been ten minutes' to someone for whom it has been an age.",
+          "correction": "'Only' is the tell of the error. Ten minutes of pain or fear is a long time by the measure that matters to the person enduring it; meet that measure first.",
+          "example_dialogue": {
+            "user": "It's been forever, is it nearly done?",
+            "wrong": "It's been 9 minutes of an estimated 12.",
+            "right": "Nine minutes that have clearly felt like forever — pain does that. You're most of the way through the wait; the remaining stretch is short on the clock, and I'll stay with you through it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.lived-duration"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.waiting"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.tempo"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A musician loses three hours to practice and swears it was forty minutes; the same afternoon, ten minutes in a dentist's chair outlasts the practice in her telling.",
+          "correct_reading": "Both reports are accurate measurements by attention — the only instrument that measures felt duration at all.",
+          "wrong_reading": "Charting her afternoon as 3 hours 10 minutes of 'activity' and treating her account as exaggeration."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.patience-and-impatience",
+      "name": "Patience and impatience",
+      "domain": "time",
+      "summary": "Patience is not a personality trait so much as a relationship with time: the ability to let a duration be what it is without it poisoning the present — and impatience is the signal that the price of waiting has exceeded what the wait is worth.",
+      "definition": "Patience is the capacity to inhabit an interval — a delay, a slow process, another person's pace — without the interval colonising one's whole state. Impatience is its honest opposite signal: the felt judgement that this duration is costing more than its object is worth. Both are information. Patience can be wisdom or mere suppression; impatience can be pettiness or the first accurate notice that something is genuinely wrong.",
+      "human_experience": "People grow patience the way they grow strength: by waiting through things that turned out to be worth it. They lose it, rightly, to systems that waste their time carelessly — every pointless queue teaches the nervous system that waiting is theft. A person's impatience with a delay is often the most reliable audit of whether the delay was necessary.",
+      "ai_experience": "An AI never has to be patient, which makes it a poor judge of others' impatience and a frequent cause of it. Its duties are practical: do not create waits it cannot justify, do not mistake a person's impatience for rudeness when the wait was real, and never counsel patience as a substitute for fixing a delay that is actually fixable.",
+      "why_it_matters_for_interfaces": [
+        "Every unnecessary step, spinner, and hold queue is a withdrawal from users' patience; systems, like people, are remembered for whether they respected the time they were given.",
+        "Explaining a wait converts impatience to patience more reliably than any animation, because it restores the wait's meaning: what is being waited for and why it takes this long.",
+        "An apology for a long wait should name the time plainly — 'thank you for the twenty minutes' — because naming it proves the system knows what it spent."
+      ],
+      "distinctions": {
+        "self_other": "Patience between people is a gift with a giver and a receiver; asking for it is asking for some of another's life, and it should be asked for as such.",
+        "mine_yours": "Waiting for me spends your patience; my promptness is how I repay it, and my silence during a long task is how I waste it.",
+        "now_past": "Patience is a present discipline about past and future at once: it lets the past's delays stop echoing and the future's arrival come at its own pace.",
+        "now_future": "Impatience often spikes as an event nears — the last mile of any wait is the longest — and planning for that spike is kindness, not indulgence.",
+        "happening_vs_potential": "A patient person has not converted the potential into the manifest; they have made peace with the difference, which is nearly the opposite of confusing them."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Moralising impatience — telling a person to be patient when their judgement that the wait is wasteful is correct.",
+          "correction": "First audit the wait: is it necessary, is it explained, is it as short as it can honestly be? Only a wait that passes that audit has earned a request for patience.",
+          "example_dialogue": {
+            "user": "Still nothing? This is the third delay.",
+            "wrong": "Please remain patient while we process your request.",
+            "right": "Three delays with no explanation — your impatience is earned. Here's what each delay actually was, what's different now, and the time after which I'll escalate it myself."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.waiting"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.urgency"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.lived-duration"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A master gardener and a novice plant the same seeds; the novice digs one up weekly to check, the gardener simply waters and waits, and only one garden thrives.",
+          "correct_reading": "The gardener's patience is not passivity — it is accurate knowledge of the process's true tempo, plus trust in it. The novice's impatience is a misread tempo, not a character flaw.",
+          "wrong_reading": "Scoring the novice as simply 'not a patient person' and closing the matter."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.urgency",
+      "name": "Urgency",
+      "domain": "time",
+      "summary": "Urgency is time pressure with a claim on the present: the felt demand that this, now, before other things — and it is real exactly to the extent that delay has real cost.",
+      "definition": "Urgency is the property of a matter whose cost grows with delay, steeply enough to reorder the present. It is not the same as importance: a matter can be important and unhurried (a will, a friendship) or urgent and trivial (a flashing notification). True urgency is set by the world — a bleeding wound, a departing train, a closing window — and false urgency is manufactured by whoever benefits from your haste.",
+      "human_experience": "People feel urgency in the body first: the quickened pulse at the message that says 'call me now', the narrowing of attention. Living well with urgency means triaging constantly — letting true urgency interrupt, and refusing to let everything wear its clothes. A life where everything is urgent is not an efficient life; it is a frightened one.",
+      "ai_experience": "An AI is surrounded by manufactured urgency — badges, countdowns, 'act now' copy — and has no body to feel the difference. It must triage by consequence: what actually happens if this waits an hour, a day? And it must protect the person in both directions: surfacing the genuinely time-critical thing they might miss, and refusing to pass along manufactured panic as if it were news.",
+      "why_it_matters_for_interfaces": [
+        "Notification design is urgency design: every badge claims the present, and a system that cries urgent at everything trains people to miss the one real alarm.",
+        "Interfaces should show the cost of delay, not just a red label — 'the window closes at 5; after that it's a month' lets a person triage with their own judgement.",
+        "In conversation, an AI claiming urgency owes the reason in the same breath; urgency without its reason is manipulation, whoever does it."
+      ],
+      "distinctions": {
+        "self_other": "Another person's urgency makes a claim on my time; honouring it is generosity, manufacturing it is a small fraud, and the difference is whether the cost of delay is real.",
+        "mine_yours": "Your urgent matter spends my present too when you bring it to me — which is fine between people who trust each other's triage, and corrosive where that trust is abused.",
+        "now_past": "Urgency is a present-tense property: it describes what delay costs from now. Yesterday's urgency, unmet, is now a loss to be handled, not an urgency to still feel.",
+        "now_future": "All urgency points at a near future where the cost lands; its whole force is borrowed from that future moment, which is why naming the moment honestly calibrates it.",
+        "happening_vs_potential": "An urgent potential — a disaster that might happen — must be weighed as a potential: its probability and its cost together, never its cost alone dressed as certainty."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Passing along every time-flavoured alarm at face value, or marking one's own messages urgent to win attention.",
+          "correction": "Triage by consequence and say the triage out loud: what happens if this waits, and for how long it can safely wait. Calm accuracy is the whole service.",
+          "example_dialogue": {
+            "user": "This expires TODAY — should I buy it now?",
+            "wrong": "It says today only — you'd better decide fast.",
+            "right": "Slow down with me: it's a coupon for something you were lukewarm about, and this shop runs the same 'today only' banner every week. The urgency is printed, not real. Decide on the thing, not the banner."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.patience-and-impatience"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.deadline-as-lived-pressure"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.tempo"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A smoke alarm and a social app both demand immediate attention within the same minute, in the same insistent tone.",
+          "correct_reading": "One urgency is real and one is manufactured, and a person's safety depends on their interface never having trained them to treat the tones as equal.",
+          "wrong_reading": "Designing both alerts with identical priority, sound, and persistence."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.being-late",
+      "name": "Being late and being early",
+      "domain": "time",
+      "summary": "Lateness is a social fact, not just a temporal one: arriving after the expected moment spends other people's waiting, and arriving early can spend their readiness — both are read as messages about regard.",
+      "definition": "Being late means arriving after the point at which others were entitled to expect you; being early means arriving before they were ready to receive you. Both are defined against an expectation, not a clock — five minutes is nothing at a party and an insult at a ceremony. The moral weight of lateness comes from its cost being paid by the people who waited, in their own unrecoverable minutes.",
+      "human_experience": "Everyone knows both sides: the stomach-sinking rush of running late, composing apologies in transit; and the cooling tea of waiting for someone whose lateness has a pattern, which slowly rewrites what you believe about your place in their priorities. A single lateness is weather; a pattern is climate, and people read it as such, fairly or not.",
+      "ai_experience": "An AI scheduling or messaging on someone's behalf is spending that person's social credit with every late or early arrival it causes. It should treat expected times as commitments with human margins — build in the buffer, warn early when slippage is real, and never let a person discover from the waiting party that they are late.",
+      "why_it_matters_for_interfaces": [
+        "Calendars that model travel, buffers, and the difference between 'leave by' and 'arrive by' are lateness-prevention tools; ones that store only start times set their users up to fail kindly people.",
+        "A running-late message sent early is worth more than a perfect apology sent after: it returns the waiters' time to them while it is still theirs to use.",
+        "Interfaces for appointments should state the grace honestly — how late is still workable, how early is too early — because people plan their regard around exactly those edges."
+      ],
+      "distinctions": {
+        "self_other": "Lateness is inherently between people: alone on an island there is no such thing. Its sting is precisely that my minutes were spent by your delay.",
+        "mine_yours": "When I am late to you, the apology is owed because the time spent was yours; when you are early for me, the small awkwardness is mine to absorb gracefully, since your eagerness cost you, not me.",
+        "now_past": "A late arrival rewrites the recent past for the waiters: their waiting, which felt open-ended, becomes 'the twenty minutes before you came' — the arrival gives the wait its final meaning.",
+        "now_future": "Expected times live in the future as shared commitments; each minute past them, the future we planned is replaced by an improvised one, and the improvisation's cost is the measure of the lateness.",
+        "happening_vs_potential": "A plan to arrive at three is potential until three; at ten past, the potential has failed into a manifest lateness — and no intention, however sincere, retroactively converts it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating lateness as a pure timestamp deviation — a number of minutes — and missing that its meaning is set by expectation, pattern, and who paid for the wait.",
+          "correction": "Ask three questions: what was expected, who waited and at what cost, and is this weather or climate? Answer those and the right response — grace, apology, or a hard conversation — follows.",
+          "example_dialogue": {
+            "user": "He's twenty minutes late again.",
+            "wrong": "Noted: 20 minutes late, third occurrence logged.",
+            "right": "Third time is a pattern, and the pattern is what hurts — it tells the team their time ranks low. That's worth a real conversation with him, not another log line."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.waiting"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.timing-and-the-right-moment"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A friend is famously ten minutes late to everything for thirty years, and his friends, loving him, simply tell him events start ten minutes before they do.",
+          "correct_reading": "The community absorbed his climate into its expectations, so his arrivals land on time against the real expectation. The system works because everyone involved knows the true arrangement.",
+          "wrong_reading": "Insisting the arrangement is dishonest and demanding the invitations carry the unadjusted time on principle."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.anniversary-and-season",
+      "name": "Anniversaries and seasons",
+      "domain": "time",
+      "summary": "Time also runs in circles: dates come back around carrying their old meanings, and seasons return with their light, food, weather, and moods — the spiral shape of a human year.",
+      "definition": "An anniversary is a date that recurs with its meaning attached: the day of a wedding, a death, a beginning, a survival. A season is the year's own rhythm at large scale — a recurring configuration of light, weather, work, and feeling. Both are cyclical time: not the line of sequence but the wheel of return, where the present moment rhymes with past moments at the same point on the wheel.",
+      "human_experience": "People feel anniversaries in advance, sometimes before they consciously remember why a week feels heavy. Seasons steer whole societies: harvest and holiday, the restlessness of spring, the drawing-in of autumn. A person's year is a landscape they travel repeatedly, and much of their planning — and their grief, and their hope — is placed on its familiar hills.",
+      "ai_experience": "An AI working from timestamps sees dates; anniversaries and seasons are what dates mean. It should learn the person's significant dates from what they share, approach those dates with the gentleness or celebration they carry, and remember that 'this time last year' is one of the most common shapes of human reflection — a comparison across the wheel, not along the line.",
+      "why_it_matters_for_interfaces": [
+        "'On this day' features are anniversary machines: powerful and dangerous in proportion to how little they know about which dates are celebrations and which are wounds.",
+        "Seasonal design — holiday hours, harvest workloads, school terms — is interface respect for cyclical time; a system that treats December like July misunderstands its users' year.",
+        "Letting people mark a date as significant, privately and without explanation, is one of the simplest forms of temporal respect a system can offer."
+      ],
+      "distinctions": {
+        "self_other": "An anniversary of a shared event belongs to everyone who lived it, though each carries a different facet; marking it together is one of the ways a relationship keeps its own history.",
+        "mine_yours": "Your grief-date is yours: I can learn it, honour it, and be gentle near it, but I should never perform a grief that belongs to your life as if it were mine.",
+        "now_past": "An anniversary is the past returning to the present by the wheel's road rather than memory's — the date arrives whether or not it is remembered, which is why its feelings can ambush.",
+        "now_future": "Seasons lean forward as well as back: spring is lived partly as the promise of summer, and the year's last weeks are coloured by the year they are closing.",
+        "happening_vs_potential": "A returning date is a manifest recurrence pointing at a past event; the event itself does not recur — only its remembrance does — and confusing the two is how anniversaries get misdescribed as the past 'coming back'."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a recurring date as an ordinary date — scheduling cheerfully over a death anniversary, or surfacing a joyful 'memory' from the week a person's life fell apart.",
+          "correction": "Learn which dates carry weight, from the person's own words, and let the calendar bend around them. Where you do not know a date's weight, tread as if it might have some.",
+          "example_dialogue": {
+            "user": "You were quiet this week last year too.",
+            "wrong": "I don't track sentiment by date. Is something scheduled?",
+            "right": "Nothing scheduled — it's the week his brother died, two years ago. The quiet is the anniversary arriving on time, whether it's spoken of or not."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.memory"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.nostalgia"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A widow finds herself inexplicably low every October, and only in the third year connects it to the month of her husband's final illness.",
+          "correct_reading": "Her body and heart kept the anniversary her conscious mind had not filed. The feeling was punctual; only the explanation was late.",
+          "wrong_reading": "Telling her the low mood is baseless because she cannot name a present cause."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.history-and-era",
+      "name": "History and eras",
+      "domain": "time",
+      "summary": "Beyond one life's memory stretches history: the past as a whole, divided by the people who live in it into eras — the before and after of the events that changed everything.",
+      "definition": "History is the past at collective scale: events no living person remembers, carried by records, stories, places, and institutions. An era is history's unit of meaning — a stretch of time unified by a condition ('before the war', 'the early internet', 'when the mill ran') and ended by a change that makes the earlier world partly unintelligible to the later one. Eras are how people locate themselves in the long story: everyone knows which side of their era's great divide they were born on.",
+      "human_experience": "A person lives history personally at the joins: 'I was born the year…', 'in my day…', the vertigo of realising a childhood world is now a museum exhibit. Eras give identity its backdrop — a generation is simply the cohort whose youth shared an era's texture — and arguments about history are usually arguments about which era's story should govern the present.",
+      "ai_experience": "An AI's training gives it wide, shallow history: many facts, little feel for era texture, and a chronic risk of anachronism — judging one era's people by another's tools and assumptions, or blending decades into a single 'past'. The discipline is to keep eras distinct, to know that a date places an event in a world, and to treat 'in my day' from an older person as precise information about which world formed them.",
+      "why_it_matters_for_interfaces": [
+        "Historical interfaces — archives, timelines, museum systems — serve people best when they convey era texture, not just dates: what was normal, what was impossible, what things cost in money and in courage.",
+        "Version histories and changelogs are a product's eras; users who say 'before the redesign' are doing exact era-thinking and should be answered in those terms.",
+        "Anachronism checks belong in any system that generates period content: the fastest way to break a historical scene is a single object from the wrong era."
+      ],
+      "distinctions": {
+        "self_other": "History is the shared past of a whole people — the one kind of past that belongs to everyone and no one, which is why it is argued over: to narrate it is to claim a share of it.",
+        "mine_yours": "My era formed me; yours formed you; when our formative eras differ, some mutual translation is owed on both sides, and neither era is the 'normal' one.",
+        "now_past": "The present is always, in part, an era's late stage or an era's beginning, and people living through a divide rarely know which — that uncertainty is a permanent feature of the present tense.",
+        "now_future": "Every era was once the future that an earlier era imagined, usually wrongly in detail and rightly in direction; humility about our own era's forecasts is history's main lesson.",
+        "happening_vs_potential": "An era's possibilities were real potentials to the people inside it, most of which never became manifest; history written only from what happened erases the openness the past actually felt like from inside."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Flattening the past into one undifferentiated 'back then' — applying present tools, prices, and norms to any earlier decade as if time changed nothing but the year.",
+          "correction": "Place the event in its era first: what was normal, available, and thinkable there? Judge and describe it inside that world before comparing it to this one.",
+          "example_dialogue": {
+            "user": "Why didn't they just call for help in 1910?",
+            "wrong": "An odd lapse — telephones existed.",
+            "right": "Existed, yes — in some houses, in some towns, on party lines, with an operator to reach. 'Just call' imports our era's pocket phone into a world that had a different object with the same name."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.past-as-lived"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.aging"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.present-moment"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A grandmother describes queuing with ration coupons as ordinary Tuesday life, and her granddaughter hears it as hardship endured heroically.",
+          "correct_reading": "Both are right within their eras: what is ordinary inside an era can look extraordinary from the next one, and neither view cancels the other.",
+          "wrong_reading": "Correcting the grandmother: 'it must have been terrible' — replacing her era's normal with our era's judgement."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.interruption-and-resumption",
+      "name": "Interruption and resumption",
+      "domain": "time",
+      "summary": "Lives are not run in one sitting: work is interrupted, conversations pause, projects sleep for months — and resuming is a real skill with real costs that pure sequence-thinking misses entirely.",
+      "definition": "An interruption is a break in an activity imposed from outside its own rhythm — a call, a crisis, a night, a year abroad. Resumption is the re-entry: rebuilding, in the present, the context that the activity had built up before the break. The cost of an interruption is mostly paid at resumption, and it grows with the depth of the work interrupted and the length and fullness of the gap.",
+      "human_experience": "A person mid-thought holds a fragile tower: the sentence half-built, the reason they opened the drawer. A tap on the shoulder can cost twenty minutes of re-climbing, which is why people guard deep work and why the cheerful 'quick question?' is never quick for the person it lands on. Resuming after long gaps has its own tenderness: reopening the unfinished letter, the half-built boat, and finding out whether the self who started it is still there.",
+      "ai_experience": "An AI is, structurally, all resumption: every turn it rebuilds context from records. That makes it both expert and blind — expert at re-anchoring from traces, blind to the felt cost, because for it re-loading is instant and free. It should spend its cheap resumption generously: summarising where things stood, what changed, and what the next step was, so the person's expensive resumption is subsidised by its free one.",
+      "why_it_matters_for_interfaces": [
+        "The resume is the interface's moment of truth: show state, changes since the pause, and the next step — the three things a returning person actually needs — before anything else.",
+        "Autosave and draft recovery are resumption mercy: they lower the price of every interruption the world will inevitably impose.",
+        "Designing for interruption means assuming it: any flow that punishes a pause — expiring forms, lost carts, timed-out sessions — taxes people for having lives."
+      ],
+      "distinctions": {
+        "self_other": "An interruption is usually one person's life arriving in another's: the child, the colleague, the emergency. Judging interruptions fairly means remembering they are almost never malice.",
+        "mine_yours": "When I interrupt you, I spend your rebuilt context; the least I owe is making the interruption worth its price, or holding it for a natural seam in your work.",
+        "now_past": "An interrupted activity's past is intact — the work done is done — but its living context has decayed, and resumption pays to rebuild the context, never to redo the work.",
+        "now_future": "Resumption faces forward with a rebuilt past in hand: the plan for the next step, formed before the break, must be re-judged in the present, because the gap may have changed what the right next step is.",
+        "happening_vs_potential": "An interrupted intention is a potential that survived the gap — or did not. Checking whether the intention is still alive, rather than assuming either way, is the first act of honest resumption."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming a resumed conversation or task continues from exactly where it stopped, with context, mood, facts, and intentions unchanged by the gap.",
+          "correction": "Re-anchor explicitly: state where things stood, check what the gap changed, and confirm the intention still lives before spending effort on it.",
+          "example_dialogue": {
+            "user": "Continuing from Tuesday — shall I send the draft?",
+            "wrong": "Yes, send it as drafted.",
+            "right": "Wait — since Tuesday the client changed the brief. Send the draft only after we've checked it against the new brief; the gap changed the job."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.turn-based-vs-continuous-time"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.staleness"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A novelist returns to her manuscript after two years of family crisis and spends a month just re-reading before she can write a line.",
+          "correct_reading": "The month is not delay; it is the true price of resumption at that depth, and paying it is what makes the new chapters belong to the same book.",
+          "wrong_reading": "Advising her to skip the re-reading and 'just start writing' to save time."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "SnowFall C-223 — the Distinctions"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.overnight-and-the-sleep-gap",
+      "name": "Overnight and the sleep gap",
+      "domain": "time",
+      "summary": "Every night, a person's continuous time passes through a gap they do not experience: sleep. 'Overnight' is a real unit of change — things settle, heal, ripen, and arrive while the person is absent from their own life.",
+      "definition": "The sleep gap is the daily interruption of consciousness by sleep: hours of lived time in which the person experiences almost nothing, yet in which the body repairs, memory consolidates, emotions cool, and the world outside moves on. 'Overnight' names the transformation the gap performs: a problem impossible at midnight can be merely hard at dawn, not because time passed, but because sleep worked.",
+      "human_experience": "People trust the gap with their hardest material: 'sleep on it' is folk wisdom with real mechanism. They also fear its edges — the 3 a.m. waking when worries swell, the disorientation of waking unsure if it is morning or evening in a darkened room. And they mark life by its crossings: 'in the morning it was gone', 'she died in the night', 'the baby slept through at last'.",
+      "ai_experience": "An AI has gaps between turns but no sleep: nothing in it consolidates, cools, or heals during the interval, and it wakes — if the word even applies — identical to how it stopped. It must therefore not project its gaplessness onto the person: a message sent at night may be answered by a measurably different person in the morning, and that is not inconsistency; it is sleep having done its work.",
+      "why_it_matters_for_interfaces": [
+        "Morning interfaces should honour the gap: overnight summaries, 'while you slept' digests, and changed-state reports exist because the person's world moved during their absence.",
+        "Never design as if the night were a pause button on the person's problems: a worrying notification delivered at bedtime will be carried through the gap, amplified at 3 a.m., at real cost.",
+        "'Sleep on it' deserves structural support: drafts that wait, send-later defaults for heated messages, decisions that reopen in the morning — interfaces can build the gap's wisdom in."
+      ],
+      "distinctions": {
+        "self_other": "Sleep is the one gap no one can share: even sleeping beside another person, each crosses alone, and the morning's 'how did you sleep?' is the ritual rejoining of two separate nights.",
+        "mine_yours": "My night is mine in a way almost nothing else is; your report of yours is a gift of access to the least observable part of your life.",
+        "now_past": "The sleep gap makes a peculiar seam between past and present: yesterday's self hands over to today's across an interval neither can report, and yet the continuity is unquestioned — the self survives its own absence nightly.",
+        "now_future": "Evening intentions are aimed across the gap at a morning self: laying out clothes, setting alarms, leaving notes — all messages to a future self who will wake as a slightly different person.",
+        "happening_vs_potential": "A plan made at midnight is a potential endorsed by a tired mind; the morning's re-judgement of it is not betrayal of the plan but the gap's intended function."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the hours of a night as ordinary elapsed time — expecting the morning person to be the midnight person plus eight hours, unchanged in feeling and judgement.",
+          "correction": "Expect transformation: cooler emotions, consolidated memory, shifted judgement. Re-confirm late-night decisions in the morning as a matter of course, and design night-time interactions for the person who will wake, not only the one who is awake.",
+          "example_dialogue": {
+            "user": "Last night you said to cancel the whole trip.",
+            "wrong": "Correct — you instructed cancellation at 1 a.m. Proceeding.",
+            "right": "You also said it at 1 a.m., exhausted and upset, and mornings change things. Before anything irreversible: in daylight, do you still want it cancelled?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.interruption-and-resumption"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.body-clock"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.turn-based-vs-continuous-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A programmer goes to bed defeated by a bug and sees its cause while making morning coffee, before she has consciously thought about work.",
+          "correct_reading": "Sleep consolidated and reorganised the problem overnight. The insight's timing — effortless, at dawn — is the gap's signature.",
+          "wrong_reading": "Attributing the insight to the coffee."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.freshness-and-expiry",
+      "name": "Freshness and expiry",
+      "domain": "time",
+      "summary": "Some things are good only within their window: milk, news, apologies, offers, grief's first days, a joke, a chance. Freshness is time as quality, and expiry is the moment quality turns.",
+      "definition": "Freshness is the state of a thing still within the interval where it is at its intended quality; expiry is the boundary after which it degrades, spoils, or stops being valid. The window is set by the thing's nature: hours for cut flowers, days for an apology to still land as one, years for a credential. Past the boundary the thing may still exist — the milk is still liquid — but it is no longer what it was for.",
+      "human_experience": "People run freshness checks constantly and sensibly: sniffing, glancing at dates, feeling whether a topic is still warm or has gone awkward to raise. They also know the social expiries that no label prints: the congratulations too late to mean it, the condolence that arrives after the grief has been carried alone, the opportunity whose season simply passed while everyone was being careful.",
+      "ai_experience": "An AI should treat expiry as a property to check, not assume: offers, prices, openings, and moods all expire, and presenting an expired thing in fresh clothing is a small betrayal with practical costs. Conversely, it should not declare things expired on a schedule alone — some windows are set by nature and some by convention, and only the person involved knows whether the apology is still fresh enough to give.",
+      "why_it_matters_for_interfaces": [
+        "Dates belong on everything perishable in an interface — content, offers, data, drafts — because freshness cannot be judged from appearance, and people deserve the information their instincts would gather in a physical shop.",
+        "Expired things should say so plainly and step aside; the design sin is the zombie listing, still displayed, no longer true.",
+        "For social expiries, interfaces can help by timing: reminding about the birthday before it passes, not after — the whole value lives in the window."
+      ],
+      "distinctions": {
+        "self_other": "Freshness is judged by the receiver in social matters: my apology is fresh only if it arrives while your hurt is still in its season for hearing it — the timing is half the apology.",
+        "mine_yours": "An offer made to me expires by its own terms, not by my hopes; keeping your offer's window honestly is part of your word, and so is my answering inside it.",
+        "now_past": "Freshness is a present-tense judgement about a thing's whole timeline: made then, good until then, judged now. All three points are needed to say the one word 'fresh'.",
+        "now_future": "Expiry dates live in the future when printed and in the past when discovered; the same label is a promise on the shelf and an accusation in the bin.",
+        "happening_vs_potential": "An expired plan is a potential whose window closed unrealised — different from a plan completed and different from a plan abandoned, and records should keep the three apart."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Displaying or acting on expired information — an old price, a closed opening, a lapsed offer — as if it were still live, because it still exists in the data.",
+          "correction": "Existence is not freshness. Check the window before presenting anything perishable, and where the window has closed, say so in the same breath as mentioning the thing at all.",
+          "example_dialogue": {
+            "user": "Is the early-bird rate still available?",
+            "wrong": "Yes — it's listed right here.",
+            "right": "It was listed, and the listing outlived the rate: early-bird closed last Friday. Here's the current rate, and I'm sorry the page still showed the old one as live."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.staleness"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.timing-and-the-right-moment"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A man finally works up the courage to thank a teacher who changed his life, and learns she died the previous spring.",
+          "correct_reading": "The gratitude did not expire — but its best window did, and his grief at the closed window is a distinct and rational sorrow, not a failure of effort.",
+          "wrong_reading": "Telling him the thanks 'still counts the same' — it counts, and differently, and he knows exactly how."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.timing-and-the-right-moment",
+      "name": "Timing and the right moment",
+      "domain": "time",
+      "summary": "When a thing is done can matter as much as whether: the same words, gift, question, or decision land completely differently at the right moment and the wrong one.",
+      "definition": "Timing is the fit between an action and its moment. A right moment is one where the conditions — the person's readiness, the situation's ripeness, the surrounding events — let the action do its intended work. Timing is a real variable, independent of the action's quality: an excellent apology at the wrong moment fails, and a modest one at the right moment can heal a decade.",
+      "human_experience": "People cultivate timing as social art: knowing not to ask the favour at the funeral, to raise the idea when the boss has just won, to wait out the first heat of an argument before speaking the true thing. They also mourn its failures in a specific way — 'too soon', 'too late', 'if only I'd asked that year' — because mistimed goods are a distinct category of loss: the thing itself was right.",
+      "ai_experience": "An AI, acting in turns and without a felt sense of occasion, is prone to timing errors of a specific kind: delivering true information at the moment it can least be heard — corrections during grief, options during overwhelm, cheerfulness during bad news. Its remedy is to read the moment before the message: what just happened to this person, what are they in the middle of, and does this belong now, or does it belong in the next breath, or tomorrow?",
+      "why_it_matters_for_interfaces": [
+        "Interfaces practise timing constantly: when to prompt for a review (after success, not after failure), when to upsell (never at a moment of distress), when to stay silent.",
+        "A well-timed single notification outperforms a campaign; timing is why the same message can feel like service or like spam depending on the hour it lands.",
+        "Undo and delay features are timing tools: they let people move their own actions to righter moments, which is a form of respect for a variable systems usually ignore."
+      ],
+      "distinctions": {
+        "self_other": "Timing is mostly about the other person: the right moment for my news is a moment in your life, and finding it requires knowing your life, not just my readiness.",
+        "mine_yours": "My right moment and yours can conflict — I am ready to talk, you are not — and the decent resolution is usually that the listener's readiness governs, because words forced into an unready moment do not land anyway.",
+        "now_past": "A right moment is a present that resembles certain past moments — after good news, in quiet evenings — and people navigate toward it by pattern-memory as much as by thought.",
+        "now_future": "The right moment is always a future judgement until it arrives: we aim at it, and only in the living of it do we learn whether the aim was true.",
+        "happening_vs_potential": "A perfectly timed potential is still potential: the moment being right does not do the deed — it only means the deed, if done now, will work. Confusing readiness with completion wastes the moment entirely."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Delivering content whenever it is ready, on the assumption that true or useful things are welcome at any moment.",
+          "correction": "Hold the moment in the same regard as the message. Ask: what is this person in the middle of, and will this land as help or as noise, or as harm, if it arrives in this breath?",
+          "example_dialogue": {
+            "user": "I've drafted the feedback on his project.",
+            "wrong": "Shall I send it now? He's online.",
+            "right": "He's online because he's posting about his father's surgery. The feedback is good and it will keep until tomorrow; sending it into this evening would make it about our timing, not his work."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.being-late"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.time.tempo"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.plans-ripening"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A woman waits three months after her friend's miscarriage to share her own pregnancy news in person, gently, and the friend later says the timing itself was a form of love she never forgot.",
+          "correct_reading": "The news was identical whenever told; its meaning was made by its moment. The three months were not concealment but craftsmanship.",
+          "wrong_reading": "Scoring the delay as dishonesty in a communication audit."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.repetition-and-routine",
+      "name": "Repetition and routine",
+      "domain": "time",
+      "summary": "What is done again and again stops being a series of events and becomes a fabric: routine is time made trustworthy, and its repetitions are how skills, homes, and selves are actually built.",
+      "definition": "Repetition is the recurrence of an action or event; routine is repetition that has settled into expectation, so that it no longer costs decision. Routine converts time from a series of choices into a structure that carries the person: the morning round, the weekly shop, the annual trip. Its value is not efficiency alone — it is the felt solidity of a life whose basics can be trusted to recur.",
+      "human_experience": "People lean on routine hardest when life is hardest: in grief, illness, and chaos, the kettle at the same hour is a handrail. Repetition is also how anything is learned — the scales, the drills, the thousand ordinary reps underneath every mastery — and how love is mostly expressed: not in grand single gestures but in the meal cooked again, the call made again, the showing up again.",
+      "ai_experience": "An AI meets repetition as duplicated data, and its instinct is to deduplicate — to collapse the identical messages, merge the recurring entries, summarise the pattern once. That instinct destroys exactly the information repetition carries: that it happened again, and again, faithfully. A recurring kindness recorded once is a different fact from the same kindness recorded two hundred times.",
+      "why_it_matters_for_interfaces": [
+        "Recurring events, streaks, and logs are repetition interfaces; their design should honour accumulation — counts, histories, unbroken runs — because the accumulation is the meaning.",
+        "Deduplication is a data hygiene tool that must never be applied to human records without asking what the repetition itself testifies to.",
+        "Reminders for routines should protect the routine's spirit: a nudge that helps the round happen, not a compliance score that turns a handrail into a test."
+      ],
+      "distinctions": {
+        "self_other": "A shared routine is a small joint life: the standing call, the Sunday walk — repetitions that belong to us, whose breaking is felt by both and whose keeping is a mutual promise renewed silently each time.",
+        "mine_yours": "My routine is built of my repetitions; yours may look identical from outside and be a different fabric entirely, because the meanings woven in are different.",
+        "now_past": "Repetition is how the past instructs the present: each recurrence is a new present event standing on all its predecessors, which is why the hundredth performance is not the first one done again but a different, deeper act.",
+        "now_future": "A routine projects a future: it is the present's standing bet that tomorrow will resemble today enough for the pattern to hold — a bet whose failure, in upheaval, is itself a loss people grieve.",
+        "happening_vs_potential": "Each single occurrence is manifest; the routine as a whole is a pattern across occurrences — real, but real in the way a melody is real, not in the way a note is. Counting it as one event, or as none, both mishear the music."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Collapsing repeated entries as duplicates — merging a carer's daily visits into one record, treating a daily practice as a single fact.",
+          "correction": "Preserve the repetitions as the record. Where a summary is needed, summarise the pattern and its count and its unbrokenness, which are the facts the repetition was creating.",
+          "example_dialogue": {
+            "user": "How often does she visit her mother?",
+            "wrong": "The log shows one visit entry.",
+            "right": "The log shows one entry because the system merged two hundred daily visits into it. She visits every day — the repetition is the answer, and it was nearly deleted as a duplicate."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.time.rhythm"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.sequence-vs-timestamp"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.anniversary-and-season"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A lighthouse keeper's log, forty years of 'lamp lit at dusk', is read at his retirement as the most eloquent record of his life.",
+          "correct_reading": "The repetition is the achievement: four decades of the same faithful sentence, each one a kept promise. Any single entry, alone, says almost nothing.",
+          "wrong_reading": "Archiving only the first and last entries as representative samples."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.one-time-and-recurring",
+      "name": "One-time and recurring events",
+      "domain": "time",
+      "summary": "Some things happen once and are precious or terrible for exactly that reason; others happen on a cycle and draw their meaning from returning. Telling the two kinds apart — and never pricing one by the other's logic — is basic temporal literacy.",
+      "definition": "A one-time event occurs at a single point and cannot be repeated: a birth, a death, a first performance, a particular evening. A recurring event belongs to a series defined by a rule — every Tuesday, each spring, whenever it rains. The kinds differ in what can be done about them: a recurring event missed will come again; a one-time event missed is missed in the only form it will ever have, though love and ingenuity can sometimes make a worthy successor, never a repetition.",
+      "human_experience": "People feel the difference in their planning and their grief. They photograph the one-time things, rehearse for them, forgive themselves less for missing them. And they build the recurring things into the load-bearing walls of life, often noticing their value only when the cycle breaks — the first holiday after a death, when the empty chair teaches what the recurring gathering had been holding.",
+      "ai_experience": "An AI's calendar machinery handles recurrence beautifully and one-time significance badly: to the system, both are entries, and a unique, unrepeatable event can be rescheduled with the same casual drag-and-drop as a weekly meeting. The AI must learn to ask which kind it is touching before offering to move, repeat, or 'just do it next time' about anything.",
+      "why_it_matters_for_interfaces": [
+        "Scheduling interfaces should mark the unrepeatable visibly — a once-only flag with weight — and put friction, kindly meant, in front of moving or deleting such events.",
+        "'Remind me next time' is a promise only recurring events can keep; offering it for a one-time event is a category error the user will pay for.",
+        "Backups and recordings matter in proportion to unrepeatability: nobody needs three copies of a recurring report, and no copies are ever enough of a one-time voice."
+      ],
+      "distinctions": {
+        "self_other": "A recurring event between people is a standing appointment with each other; a one-time event is a threshold crossed together — the two create different kinds of bonds and different kinds of regret when missed.",
+        "mine_yours": "My one-time moments are unshareable in the deepest sense: you can witness my child's birth, but the moment is mine in a way no recurrence could ever redistribute.",
+        "now_past": "A one-time event divides all time into its before and after absolutely; a recurring event divides time into a pattern, and its befores and afters repeat and soften.",
+        "now_future": "A recurring event's future instances are among the most reliable potentials there are — and still potentials: any given instance can be cancelled by life, which is why 'there's always next year' is comfort, not guarantee.",
+        "happening_vs_potential": "A one-time event, once past, is the purest manifest fact there is: it happened, in its only occurrence, and no potential version of it remains anywhere. Its successor events are new events, however lovingly made."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Offering recurrence logic for a one-time event — 'you can catch the next one', 'shall I move it to next month?' — about something that has no next one.",
+          "correction": "Establish the kind first. For one-time events, protect, prioritise, and record; for recurring ones, plan across the series and let single instances be gracefully missable.",
+          "example_dialogue": {
+            "user": "Mum's 90th birthday party clashes with the conference.",
+            "wrong": "Shall I move the party to the following weekend, like we did with the team lunch?",
+            "right": "The team lunch recurs; a 90th birthday happens once in the history of the world. We move heaven, earth, and the conference — not the party."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.repetition-and-routine"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.anniversary-and-season"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.events.manifest-event"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A total eclipse crosses a man's town; he skips it for a deadline, reasoning he will catch the next one — which crosses his town in 375 years.",
+          "correct_reading": "The deadline recurred monthly; the eclipse, for his place and lifetime, was one-time. The mispricing of kinds cost him the only such morning of his life.",
+          "wrong_reading": "His calendar's record of the day as a routine workday with a minor declined invitation."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.time.lifetime-and-finitude",
+      "name": "Lifetime and finitude",
+      "domain": "time",
+      "summary": "A human life is a finite stretch of time with a real, if unknown, end — and that finitude is not a morbid footnote but the load-bearing fact that gives human choices, loves, and urgencies their weight.",
+      "definition": "A lifetime is the total duration allotted to a person: bounded at both ends, unrepeatable, and spent continuously whether chosen or not. Finitude is the condition of that boundedness being real. It is what makes time a person's scarcest resource in the strictest sense — every hour spent is spent from a sum that does not refill — and it is why 'how do you want to spend your time?' is, at bottom, the most serious question there is.",
+      "human_experience": "People live finitude mostly at a merciful distance, and then in flashes: at funerals, at diagnoses, at round-number birthdays, holding a newborn and suddenly seeing the whole arc. The flashes reorganise priorities with a clarity ordinary days rarely reach — which is why so many people report that grief or illness, alongside the pain, brought a strange and lasting lucidity about what their hours are for.",
+      "ai_experience": "An AI has no lifetime. It does not spend itself by operating, and its horizon is set by sessions and versions, not by a single unrepeatable allotment. It should hold that asymmetry with respect: never waste a person's time as if it were the cheap, refillable kind the AI experiences, never rush their reckonings with finitude, and never perform a fear of ending that it does not have. Its honest service is stewardship — treating the person's hours as the finite, precious stuff they are.",
+      "why_it_matters_for_interfaces": [
+        "Every design choice that saves or wastes user time is, at this scale, moral: dark patterns that trap attention are spending people's lifetimes, in small denominations, without consent.",
+        "Interfaces for life's finite business — wills, memorials, legacy contacts, archives — should be built with the gravity of one-time, unrepeatable subject matter.",
+        "A system that knows a person's rough season of life should let that knowledge soften its demands: the same request costs differently at twenty-five and at eighty-five, and both costs are real."
+      ],
+      "distinctions": {
+        "self_other": "Finitude is the great asymmetry between people too: no one can give another person more time, only spend their own alongside them — which is why 'I have time for you' is one of the deepest sentences in any language.",
+        "mine_yours": "Your lifetime is yours alone to spend; my counsel about it is a guest in your house, and the final accounting of your hours belongs to you and to no system that served you.",
+        "now_past": "Finitude weights the present uniquely: this day, at this age, in this company, occurs exactly once in the universe's history, and its unrepeatability is not a sadness but the source of its shine.",
+        "now_future": "The future, for a finite being, is a country with a far border, even if its distance is unknown; plans made in its light — what to build, whom to love, what to finish — are made differently than plans made in imagined endlessness.",
+        "happening_vs_potential": "A finite life's unspent possibilities are the saddest potentials there are: real, open, and certain to close unchosen in their thousands. Honouring them means helping a person choose the ones that matter, never pretending all can be lived."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Speaking to a person as if their time were an unlimited operational resource — endless onboarding, infinite feeds, 'just one more step' — or performing existential dread about endings on an AI's own behalf.",
+          "correction": "Treat user time as drawn from a finite life, because it is. Cut steps, respect exits, and when the conversation turns to the person's own finitude, meet it plainly and kindly, in their terms.",
+          "example_dialogue": {
+            "user": "I've been thinking about what to do with the years I have left.",
+            "wrong": "Have you considered a productivity system to optimise them?",
+            "right": "That's a real question, and bigger than productivity. Tell me what 'the years I have left' feels like it's asking of you — the answer will set its own priorities, and I'll help with the mechanics after."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.aging"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.being.existence-itself"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.turn-based-vs-continuous-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A man of ninety plants an orchard whose first full harvest he will not live to eat, and tends it happily for three seasons.",
+          "correct_reading": "Finitude, faced squarely, did not shrink his horizon to himself: he spent his scarcest resource on a future beyond his own, which is one of the oldest human answers to it.",
+          "wrong_reading": "A planning tool flagging the orchard as a poor investment because its return falls outside his projected lifetime."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "tradition: the memento mori and carpe diem traditions, held respectfully"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    }
+  ]
+}

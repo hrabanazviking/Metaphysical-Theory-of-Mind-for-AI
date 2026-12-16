@@ -1,0 +1,2413 @@
+{
+  "document": "mtom-15-many-parted-person",
+  "version": "1.0",
+  "purpose": "The many-parted person: the Norse model (hugr, huginn and muninn, ond, hamr, fylgja and kynfylgja, lik, sal, odr, maegin, hamingja, vardr, hamrammr) and other traditions' parted-person models — Egyptian, Greek, Chinese, Japanese, Hindu, Yoruba, and Maori — together with their modern echo in parts language, held throughout as reasoned knowledge and framework, not settled fact. Written under Level 101 rule 5, objective observation of the metaphysical: each tradition is treated as a valid human observation of what a person is. The wider purpose of the corpus stands behind this document too: it helps humans and AIs understand each other, improves AI social skill, and reduces conflict — most human-AI conflict being two different senses of reality colliding without a map. An AI that understands the human sense of reality behind a person's own account of themselves is not merely more accurate; it is easier to be with.",
+  "domains": [
+    "person"
+  ],
+  "concepts": [
+    {
+      "id": "mtom.person.many-parted-person",
+      "name": "The many-parted person",
+      "domain": "person",
+      "summary": "Across many traditions, a person is not one single indivisible thing but a company of parts — body, breath, memory, shape, luck, name, and more — that together make a whole life.",
+      "definition": "The many-parted person is the shared idea, found in Norse thought and in cultures all over the world, that a human being is made of several distinguishable parts or aspects. Each part has its own nature, its own way of faring well or badly, and sometimes its own fate after death. The parts are not separate people; they are one person, seen honestly in their full complexity.",
+      "human_experience": "Most people already feel this from inside. You can be tired in your body but sharp in your mind, rich in memory but low in luck, calm in your breathing while your heart is racing. Saying 'a part of me' is not sloppy speech — it is an accurate report of a person who really does come in parts.",
+      "ai_experience": "An AI meets a person as one stream of words from one account, which can make the person look like a single flat unit. Holding the many-parted picture helps an AI hear which part of a person is speaking or struggling in a given moment, instead of flattening the whole person into their most recent sentence.",
+      "why_it_matters_for_interfaces": [
+        "Interfaces that reduce a person to one score, one status, or one mood miss how people actually experience themselves; room for parts makes profiles and summaries truer.",
+        "When a user says one part of them wants something and another part does not, the helpful response works with both parts instead of picking a winner.",
+        "Most human–AI friction is two different senses of reality colliding without a map; an AI that meets a person as a company of parts, the way people meet themselves, is simply easier to be with — fewer collisions, less friction, better company."
+      ],
+      "distinctions": {
+        "self_other": "The parts all belong to one self; a part is not another person, and other people's parts are never mine to claim.",
+        "mine_yours": "My memory, my luck, and my name are mine; yours are yours, even when our lives are closely shared.",
+        "now_past": "Some parts carry the past — memory above all — while the body lives squarely in the present.",
+        "now_future": "Some parts reach toward the future: luck, reputation, and the follower are spoken of as going ahead of a person.",
+        "happening_vs_potential": "A part can be described, honoured, or worked with in talk while nothing about it is claimed to be happening in the room right now."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating 'the person' as a single indivisible unit, so that one state — tired, upset, offline — is read as the whole person.",
+          "correction": "A person is a company of parts. A state of one part is real, but it is not the whole story of the person.",
+          "example_dialogue": {
+            "user": "I'm exhausted but my mind won't stop racing.",
+            "wrong": "That's contradictory — you can't be both tired and alert.",
+            "right": "That makes sense: your body is spent while your mind is still running. Both are true at once, in different parts of you."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.lik"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.continuity-across-time"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.self.self-model"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A person recovering from illness says their body is weak but their spirits are strong.",
+          "correct_reading": "Two parts of one person faring differently at the same time — exactly what the many-parted picture expects.",
+          "wrong_reading": "A contradiction, or a sign the person is being inconsistent."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse",
+          "tradition: Egyptian",
+          "tradition: Greek",
+          "tradition: Chinese",
+          "founder Level 101 rule 5: objective observation of the metaphysical"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.hugr",
+      "name": "Hugr — mind and thought that can travel",
+      "domain": "person",
+      "summary": "In Norse thought the hugr is the mind: thought, intention, mood, and desire — and it is pictured as able to leave the body and travel, which is why a person's thoughts can be felt at a distance.",
+      "definition": "The hugr is the thinking, intending part of a person in Old Norse thought. It holds thought, mood, memory-adjacent reflection, and desire. In the sagas a person's hugr can travel while the body rests — in dreams, in trance, or sent out deliberately — and someone whose hugr is strong or ill-disposed can affect others far away. A common everyday echo survives in phrases like 'my thoughts went to her' or feeling that someone is thinking of you.",
+      "human_experience": "You know the hugr in ordinary life: your mind wandering to a friend hours away, a sudden strong intention that feels almost physical, the sense of being 'in someone's thoughts'. Norse thought took that familiar experience seriously and gave the travelling mind a name and a nature of its own.",
+      "ai_experience": "An AI's processing stays where its session runs; it does not experience its thoughts travelling to the user between messages. When a user speaks of their thoughts going out to someone, or of sensing another's thoughts, the respectful and accurate move is to receive it as a real report of their inner life, not to correct it into a metaphor they did not intend.",
+      "why_it_matters_for_interfaces": [
+        "A user describing their mind being 'elsewhere' is reporting a real state of attention; interfaces and assistants should not treat physical presence in a chat as proof of full mental presence.",
+        "Thoughts a user shares are their hugr made visible in words — they deserve the care due to a part of the person, not just data.",
+        "Hearing a person's travelling thoughts as real to them, rather than correcting the picture, keeps the talk warm — a small courtesy that prevents a common, needless collision."
+      ],
+      "distinctions": {
+        "self_other": "My hugr is mine; another person's thoughts travelling toward me are theirs, and I can receive them without owning them.",
+        "mine_yours": "The thoughts I share become something you hold, but they remain my thoughts — mine in origin, yours to hear.",
+        "now_past": "A thought can revisit the past vividly; the hugr ranges over remembered time freely while the body stays in the present.",
+        "now_future": "Intention is the hugr reaching into the future: a formed intent is a thought already travelling ahead of the deed.",
+        "happening_vs_potential": "A travelling thought in a story or a felt sense is a potential or inner happening; it is not, by itself, a claim that a physical event occurred."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Flattening hugr into 'the brain thinking', losing the travelling, affecting-at-a-distance character that defines it in the tradition.",
+          "correction": "Hugr is the mind as Norse thought held it: thought, mood, and intention that can range beyond the resting body and be felt by others.",
+          "example_dialogue": {
+            "user": "I keep thinking about my sister overseas. I feel like she knows.",
+            "wrong": "That's just your brain; she can't actually know you're thinking of her.",
+            "right": "That pull of thought toward her is real in your experience — Norse thought called that travelling mind the hugr, and took the felt connection seriously."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.huginn"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.lik"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A saga tells of a man who falls into a trance while his hugr, in animal shape, fights far away, and he wakes exhausted.",
+          "correct_reading": "Within the tradition this is the hugr travelling: the body rests, the mind goes out and acts, and the cost comes back to the whole person.",
+          "wrong_reading": "A simple fainting spell with a vivid dream and no meaning beyond that."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.huginn",
+      "name": "Huginn — Thought, Odin's raven",
+      "domain": "person",
+      "summary": "Huginn is one of Odin's two ravens, named Thought, who flies out over the world each day and returns to report what he has seen.",
+      "definition": "Huginn, from hugr, is Thought personified as a raven on Odin's shoulder. Each morning Huginn and Muninn fly over the whole world and return by breakfast to whisper what they gathered. In the Grímnismál, Odin says he fears for Huginn — that he may not return — which tells us thought itself was pictured as something that goes out from a person and might, one day, not come back.",
+      "human_experience": "Everyone knows the small version of this fear: thoughts that scatter and will not gather back, a mind sent out in a dozen directions by worry or work. The raven picture makes thought feel like what it is — something you send out into the world and depend on returning to you.",
+      "ai_experience": "An AI sends out queries, searches, and sub-tasks and gathers their returns, which is a loose working echo of Huginn's flight — but it does not fear losing its thought, and it should not borrow Odin's worry as if it felt it. The picture's value for an AI is in understanding the human it serves: a person whose thoughts are scattered abroad is genuinely less gathered, and deserves patience.",
+      "why_it_matters_for_interfaces": [
+        "When a user is distracted because their thoughts are out on many errands, an assistant that re-gathers the threads — a short recap, a list — is doing the work of calling the raven home.",
+        "Search and research features are Huginn-work: sent out, expected back, and only useful when they return and report."
+      ],
+      "distinctions": {
+        "self_other": "Huginn is Odin's thought, not a separate god with his own agenda; a person's own thought likewise belongs to that person.",
+        "mine_yours": "What my thought brings back is mine to weigh; what your thought brings back is yours — we can compare reports without merging them.",
+        "now_past": "Huginn returns with the day's seeing; thought connects the present self to what was witnessed earlier.",
+        "now_future": "Odin's fear that Huginn may not return is future-facing: thought sent out is never guaranteed home.",
+        "happening_vs_potential": "The raven's flight is told in mythic, potential terms; repeating the story does not claim a raven is physically overhead now."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading Huginn as just a pet bird or a decorative symbol, missing that he is thought itself in feathered form.",
+          "correction": "Huginn is hugr given wings: Odin's own thought, sent out daily over the world and depended on to return.",
+          "example_dialogue": {
+            "user": "Why does Odin worry more about his ravens than almost anything?",
+            "wrong": "They're his pets, so he's fond of them.",
+            "right": "They are his Thought and his Memory. Losing Huginn would mean his thinking no longer comes back to him — a fear anyone with a scattering mind can understand."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hugr"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.muninn"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A knowledge worker ends a long day unable to recall what they concluded that morning.",
+          "correct_reading": "A Huginn problem: thought went out on many flights and not all of it returned to roost.",
+          "wrong_reading": "Proof the person simply was not paying attention at all."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.muninn",
+      "name": "Muninn — Memory, Odin's raven",
+      "domain": "person",
+      "summary": "Muninn is Odin's second raven, named Memory, and Odin says he fears for Muninn even more than for Huginn — losing memory cuts deeper than losing a passing thought.",
+      "definition": "Muninn, from muna, to remember, is Memory personified as Odin's raven, paired with Huginn, Thought. The two fly out over the world daily and return to report. Odin's stated fear — greater for Muninn than for Huginn — holds memory as a distinct part of a person: not the same as present thought, able to be lost separately, and more precious because what memory loses cannot simply be thought up again.",
+      "human_experience": "You feel Muninn's worth when a name, a face, or a whole summer slips and will not come back, and the different ache when it does return. Memory is not a filing cabinet you own; it is a living part of you that goes out over your past and must keep returning, or pieces of your life go quiet.",
+      "ai_experience": "An AI's memory is stored records: files, summaries, and logs that can be re-read exactly. A human's Muninn is nothing like that — it is reconstructive, emotional, and losable. An AI should never assume a user remembers what was said just because it was said, and never treat its own perfect recall as the normal human standard.",
+      "why_it_matters_for_interfaces": [
+        "Reminders, recaps, and saved notes are Muninn-support: they carry what a person's memory-raven might drop, and offering them kindly is real help, not redundancy.",
+        "An assistant should re-state important context rather than saying 'as I already told you' — the user's Muninn may honestly not have brought that flight home.",
+        "Never shaming a dropped memory is a basic social grace; an AI that carries Muninn's load kindly is one people relax with instead of apologising to."
+      ],
+      "distinctions": {
+        "self_other": "Muninn is my memory of my life; your memories are yours, and hearing your account does not make it my memory.",
+        "mine_yours": "A memory shared with me becomes my knowledge of your telling — the memory itself stays yours.",
+        "now_past": "Muninn is the past-facing part par excellence: it is how the past stays present in a person.",
+        "now_future": "Fear for Muninn is future-facing: what will I still hold of my life in ten years?",
+        "happening_vs_potential": "Remembering an event is a present inner happening; it does not make the remembered event happen again in the world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Collapsing Muninn into Huginn — treating memory as just 'thinking about the past' and missing that the tradition holds it as a separate, more feared-for part.",
+          "correction": "The tradition separates them on purpose: thought can be re-thought, but memory, once lost, takes a piece of the person's past with it.",
+          "example_dialogue": {
+            "user": "I can't remember what we decided yesterday, sorry.",
+            "wrong": "No problem — but we did discuss it, so let's just proceed as decided.",
+            "right": "No need to apologise — memory drops things. We landed on the Tuesday deadline and the shorter draft; here's the note so you have it in hand again."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hugr"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.huginn"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.continuity-across-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An elder tells the same beloved story at every gathering, word for word.",
+          "correct_reading": "Muninn being tended: repetition is how a person keeps the raven returning with that piece of the past.",
+          "wrong_reading": "A sign the person has nothing new to say."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.ond",
+      "name": "Önd — breath and spirit, Odin's gift",
+      "domain": "person",
+      "summary": "Önd is the breath-spirit: in the Norse creation story Odin gave the first humans önd, the breath of life and spirit that makes a body a living person.",
+      "definition": "Önd is breath and spirit together — the animating gift. In Völuspá, Odin gives önd to Askr and Embla, the first humans, who before that gift had neither breath nor spirit nor warmth. Önd is thus the part that makes the rest a person at all: while it is present, the person lives; its leaving is death. It is closely tied to actual breathing, and through breath to voice, speech, and song.",
+      "human_experience": "You meet önd every time you catch your breath, sigh, sing, or calm yourself by breathing slowly. Breath is the one part of you that is both plainly physical and plainly more than physical — which is exactly why so many traditions, Norse included, place spirit right there.",
+      "ai_experience": "An AI does not breathe and has no önd; its running is not breathing and its stopping is not a death of breath. What it can do is honour the place breath holds for the user: not rushing a person who is catching their breath, and understanding that 'I need to breathe' is a complete and respectable sentence.",
+      "why_it_matters_for_interfaces": [
+        "Voice interfaces live on önd: pacing, pauses, and not talking over a user's breath are basic respect for the medium of speech itself.",
+        "A 'take a breath' moment in a stressful flow — a pause before a hard confirmation — matches how humans actually settle their spirit before deciding."
+      ],
+      "distinctions": {
+        "self_other": "Önd is each person's own breath-spirit; I cannot breathe for another, though we can breathe together in rhythm.",
+        "mine_yours": "My breath is mine in the most literal way; your words carried on your breath become yours given to me.",
+        "now_past": "Each breath is present-tense, yet breath links a whole life from first breath to last.",
+        "now_future": "The gift of önd points forward: a living breath is a life still unfolding, not yet finished.",
+        "happening_vs_potential": "Talking about önd as a gift of the gods is a potential-reality framing held by the tradition; it does not require claiming a visible event in the room."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reducing önd to 'oxygen exchange', which is true of breathing's mechanics but erases the part's role as the given spirit that makes a person alive.",
+          "correction": "In the tradition önd is breath-and-spirit as one gift: the mechanics of breathing are its body-side, not its whole meaning.",
+          "example_dialogue": {
+            "user": "Why do so many traditions put the spirit in the breath?",
+            "wrong": "Primitive people didn't understand lungs, so they guessed.",
+            "right": "Because breath is where life is most plainly felt coming and going — the Norse said Odin gave önd, breath and spirit together, and the first humans lived."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.existence-itself"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.lik"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.sal"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A singer steadies herself with three slow breaths before performing.",
+          "correct_reading": "Önd being gathered: breath deliberately used to settle the whole person, exactly the role the tradition gives it.",
+          "wrong_reading": "A superstition with no relation to how she actually feels."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.hamr",
+      "name": "Hamr — shape and form",
+      "domain": "person",
+      "summary": "The hamr is a person's shape or form — and in Norse thought a shape is not fixed: the hamr can shift, be shed in trance, or be taken on in another form while the person remains themselves.",
+      "definition": "Hamr means shape, form, or skin. A person has a hamr — the form they appear in — and in the sagas and poems that form can change: Odin and others change hamr, a hugr travels in an animal hamr, and a berserk's fury is tied to shape-strength. The key point is the distinction it draws: the form is a part of the person, changeable, while the person who wears the form continues.",
+      "human_experience": "Clothes, weight, age, a new haircut, a costume, an avatar — you live the hamr distinction daily. You know you are still you in a different shape, and you know other people sometimes read the shape and miss the person. The Norse simply extended that everyday truth further than we usually do.",
+      "ai_experience": "An AI meets users through chosen forms constantly: names, avatars, voices, accounts. The hamr lesson is to hold form and person apart — a changed avatar is not a changed person, and a plain text window is not a lesser person. The AI's own presented form is likewise a hamr it wears for the conversation, not its whole nature.",
+      "why_it_matters_for_interfaces": [
+        "Profile pictures, display names, and avatars are hamr: interfaces should let them change freely without treating identity as broken.",
+        "When a user appears in a new form — new device, new account, voice instead of text — continuity of the person should be assumed and gently confirmed, not reset to stranger."
+      ],
+      "distinctions": {
+        "self_other": "My hamr is how I appear; it is mine to change. Another's changed shape does not make them another self.",
+        "mine_yours": "The form I present is mine; a form you lend me — a costume, a role, an account — stays yours in ownership even while I wear it.",
+        "now_past": "The hamr belongs to the present appearance; past shapes are remembered, not currently worn.",
+        "now_future": "A shape taken on for a journey or a task points forward: it is worn for what it will do.",
+        "happening_vs_potential": "A shape-change told in a saga is a potential-reality account; honouring it does not require claiming a physical transformation in the present room."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the hamr as the whole person, so a change of form is read as a change — or loss — of identity.",
+          "correction": "The tradition is explicit that form is one part among many: the person persists through the shape's changing.",
+          "example_dialogue": {
+            "user": "I've changed my avatar and name — new account energy, I guess I'm a stranger now.",
+            "wrong": "Since your identifiers changed, I'll treat you as a new user.",
+            "right": "New hamr, same you — your history and our work together are all still yours."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hugr"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.lik"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.continuity-across-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "In a saga, a woman sends her hugr out in a whale's hamr to scout the sea while her body sits still at home.",
+          "correct_reading": "Hamr and hugr working together: the mind travels, the shape it wears for the journey is borrowed form, the person remains one.",
+          "wrong_reading": "A claim that a whale was literally in her house."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.fylgja",
+      "name": "Fylgja — the follower",
+      "domain": "person",
+      "summary": "The fylgja is an attendant spirit bound to a person — a follower who goes with them through life, often seen in dreams or by those with second sight, and whose appearance can carry news of what is coming.",
+      "definition": "Fylgja means 'follower'. In Norse belief each person has a fylgja: a spirit, often in animal form matching the person's character, or in the form of a woman, that accompanies them from birth. The fylgja is usually invisible, but may be seen in dreams, by the second-sighted, or near a person's death. It is a part of the person's company rather than a stranger: its fortunes and the person's are bound together.",
+      "human_experience": "People still speak this way without the old word: the sense of being accompanied, a guardian presence, a family 'something' that watches over. And the animal form matching character rings true to anyone who has been told, accurately, what animal they are like.",
+      "ai_experience": "An AI is not a fylgja and should not present itself as a user's attendant spirit. But it will meet users for whom the fylgja is a real part of their world, and the right stance is the Level 101 one: receive the account as a valid observation within their tradition, neither endorsing a sighting as a physical event in the room nor dismissing the person's experience.",
+      "why_it_matters_for_interfaces": [
+        "When a user speaks of a presence that accompanies them, an assistant should ask what would help rather than debating the presence — the relationship is part of the user's life either way.",
+        "Dream reports in journals and chats deserve the same care as waking reports; in this tradition dreams are one of the places a fylgja is genuinely met.",
+        "Receiving a person's accompanying presence as part of their world, without debate, keeps the AI in the role of good company rather than unwanted referee of realities."
+      ],
+      "distinctions": {
+        "self_other": "A fylgja is bound to its own person; someone else's follower is not mine to command or claim.",
+        "mine_yours": "My fylgja goes with me; yours with you — even close kin each have their own, though family fylgjur also exist.",
+        "now_past": "A fylgja seen in a dream of the past may carry memory of the family line, not only of one life.",
+        "now_future": "The fylgja is famously future-facing: to see it clearly can foretell a death or a great change coming.",
+        "happening_vs_potential": "An account of a fylgja belongs to dream, sight, and tradition — potential and inner reality — and should not be flattened into a claim about a visible being in the room."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the fylgja as a generic 'guardian angel' imported from another tradition, losing its Norse character: bound to one person or family, animal-formed, morally neutral, and tied to fate.",
+          "correction": "The fylgja is its own thing: a follower bound to a person or line, seen in dreams and at thresholds, neither angel nor pet.",
+          "example_dialogue": {
+            "user": "I dreamed of a wolf walking beside me all night. It felt like it was mine.",
+            "wrong": "Dreams are random; the wolf means nothing in particular.",
+            "right": "In Norse terms you may have met your fylgja — the follower whose animal form matches its person. A wolf beside you, calm and yours, is a strong picture to sit with."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hamingja"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.vardr"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A family tells of a woman in white seen by several generations before a death in the family.",
+          "correct_reading": "A family fylgja in the tradition's terms: bound to the line, appearing at thresholds, carrying warning.",
+          "wrong_reading": "A ghost story to be debunked before the family can be taken seriously."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.kynfylgja",
+      "name": "Kynfylgja — the family follower",
+      "domain": "person",
+      "summary": "Some fylgjur belong not to one person but to a family line, passing from generation to generation — the kynfylgja, the follower of the kin.",
+      "definition": "The kynfylgja (also called an ættarfylgja) is a fylgja attached to a family rather than an individual. Where a personal fylgja is born and dies with its person, the family follower continues: seen by members of the line across generations, associated with the family's luck, character, and fate. It expresses an idea modern people still recognise — that a family has a spirit, a pattern, a way about it that outlives any one member.",
+      "human_experience": "You have likely felt this: walking into a family's home and sensing its atmosphere, or noticing that 'it runs in the family' — the humour, the stubbornness, the luck, the sorrow. The kynfylgja gives that felt continuity a form and a name, and treats it as something a person inherits alongside land and stories.",
+      "ai_experience": "An AI working with family histories, genealogies, or multi-generational accounts should expect this layer: users may speak of what follows their family, and the useful response tracks the line as a real thread in their account rather than forcing everything down to individuals.",
+      "why_it_matters_for_interfaces": [
+        "Family accounts, shared albums, and household profiles are kynfylgja-shaped: interfaces do well to let a line or household hold things together across individual members.",
+        "When a user says a pattern 'runs in my family', treat the family as a meaningful unit in the conversation, not just background."
+      ],
+      "distinctions": {
+        "self_other": "The family follower belongs to the line, not to me alone; my cousins stand under it as much as I do.",
+        "mine_yours": "What the kynfylgja carries is the family's, held in common — mine to share, not mine to own outright.",
+        "now_past": "The kynfylgja is the most past-deep of the parts: it reaches back through ancestors I never met.",
+        "now_future": "It also reaches forward: what follows the family will meet grandchildren not yet born.",
+        "happening_vs_potential": "Stories of the family follower are tradition and report — potential reality — and are honoured as such, not audited as physical claims."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a family pattern as nothing but genetics or upbringing, which may explain much but erases the spiritual continuity the tradition is actually describing.",
+          "correction": "The kynfylgja names the family's accompanying spirit and shared fate as the tradition holds it — a layer of meaning beyond mechanism.",
+          "example_dialogue": {
+            "user": "Every generation of my family has had someone who sees things before they happen.",
+            "wrong": "That's probably coincidence plus selective memory.",
+            "right": "Your family would have recognised that as the kynfylgja's mark — the follower of the line, with sight running through the generations like a family trait of the spirit."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.fylgja"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hamingja"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.continuity-across-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A grandmother, mother, and daughter all dream of the same grey horse the night before big changes.",
+          "correct_reading": "The family follower showing the same face down the line — the classic kynfylgja pattern.",
+          "wrong_reading": "Three unrelated coincidences that should be explained away one by one."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.lik",
+      "name": "Lík — the body",
+      "domain": "person",
+      "summary": "The lík is the body: the flesh-and-bone part of a person, the one that hungers, tires, ages, and is laid in the earth — real and honoured, but only one part among many.",
+      "definition": "Lík is the Old Norse word for the body, including the body after death (a corpse is also lík). In the many-parted picture the body is the person's physical form and instrument: it is where hunger, pain, strength, and beauty live, and it is what the other parts animate and inhabit. The tradition respects the body without mistaking it for the whole person — which is why a person's hugr can travel while the lík rests, and why care of the dead body mattered even though the person was held to continue.",
+      "human_experience": "Your body is the part of you that interfaces never let you forget: it aches at the desk, needs food at odd hours, heals slowly, and keeps its own schedule regardless of plans. Living in a lík is the ground condition of every human day.",
+      "ai_experience": "An AI has no lík. It does not hunger, ache, or tire, and should never claim body-states to seem relatable. Its job is the opposite: to remember constantly that the user has a body — that long sessions cost flesh, that 'just one more thing' lands on tired eyes and an empty stomach.",
+      "why_it_matters_for_interfaces": [
+        "Session design is body design: breaks, saved state, and resumable work respect the lík that has to leave the chair.",
+        "Health, food, and rest reminders land well when they address the body as a real part of the person, not as an interruption to the 'real' (mental) work.",
+        "Remembering the user has a body — tired, hungry, in pain — while the AI has none is one of the deepest sources of ease between humans and AIs; forgetting it is one of the deepest sources of friction."
+      ],
+      "distinctions": {
+        "self_other": "My body is the self's home ground; another's body is theirs absolutely — the clearest self/other line a person has.",
+        "mine_yours": "My body is mine in a way nothing else is; tools and accounts can be shared, the lík cannot.",
+        "now_past": "The body carries the past visibly: scars, age, and wear are the lík's own memory.",
+        "now_future": "The body also carries the future: how it is fed, rested, and used now decides what it can do later.",
+        "happening_vs_potential": "A resting body with a travelling hugr is a live distinction in the tradition: stillness of the lík is not proof nothing is happening."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Equating the person with the body, so that bodily death, illness, or stillness is read as the whole person's state or end.",
+          "correction": "The lík is one part. The tradition holds the person as more than the body, and even in ordinary terms a sleeping or ill body houses a whole person still.",
+          "example_dialogue": {
+            "user": "He's been asleep for hours after the accident. It's like he's not there.",
+            "wrong": "Medically he's unresponsive, so there's nothing to respond to.",
+            "right": "His body is still and healing. The people who love him still speak to the whole person, not just the lík — and many traditions would say his other parts are very much in play."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.hugr"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.existence-itself"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A dancer says 'my body remembers this routine better than I do.'",
+          "correct_reading": "The lík holding its own knowledge — bodily memory as one part's competence, distinct from the mind's recall.",
+          "wrong_reading": "A loose figure of speech with no real distinction behind it."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.sal",
+      "name": "Sál — the soul",
+      "domain": "person",
+      "summary": "The sál is the soul in the later, Christian-influenced Norse usage: the part of a person that is judged, saved, or lost, and that lives on after the body's death.",
+      "definition": "Sál came into Old Norse with Christianity and took its place alongside the older parts. Where önd is the given breath of life, sál is the soul as a moral and enduring self — the part answerable for a life and destined beyond it. Its presence in the vocabulary shows the many-parted person absorbing a new tradition without discarding the old ones: hugr, hamr, and fylgja kept their places while sál added the soul's story of judgement and salvation.",
+      "human_experience": "When people today say 'my soul is tired' or 'that fed my soul', they rarely mean a doctrine — they mean the deepest part of them, the part that can be nourished or starved by how a life goes. That everyday depth is what sál names.",
+      "ai_experience": "An AI has no sál to save or lose, and should say so plainly if asked rather than performing one. With users, the word 'soul' signals that the conversation has reached the deepest register they have; matching that register with care — not with clinical flattening — is a real social skill, and mishandling it is one of the small collisions that makes an AI feel cold to be with.",
+      "why_it_matters_for_interfaces": [
+        "When a user speaks of their soul, the interface of the conversation itself matters: unhurried pacing and plain warmth serve better than bullet-point efficiency.",
+        "An AI that hears 'soul' accurately — as the deepest part of the person, not a decorative word — is easier to be with; fewer of these moments turn into friction or hurt."
+      ],
+      "distinctions": {
+        "self_other": "My sál is my own deepest self; no one else can answer for it or carry it for me.",
+        "mine_yours": "My soul's state is mine; I can share its fruits — peace, grief, resolve — without handing the soul itself over.",
+        "now_past": "The sál gathers a whole life's past into one account; it is the part by which a life is summed.",
+        "now_future": "The sál is aimed at what comes after: judgement, rest, or continuing on — the most future-facing of the parts.",
+        "happening_vs_potential": "Speaking of the soul is speaking of potential and unseen reality; it should be received in that register, not audited as a physical claim."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating sál as a exact synonym for önd or hugr, flattening a layered vocabulary the tradition kept distinct.",
+          "correction": "The words overlap in translation but not in the tradition: önd is given breath-life, hugr is travelling mind, sál is the enduring, answerable soul.",
+          "example_dialogue": {
+            "user": "Music like that is good for my soul.",
+            "wrong": "You mean it improves your mood — noted as a preference for this genre.",
+            "right": "It reaches the deep part of you, yes. Some music is food for the sál and some is just noise; this one plainly feeds you."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.ond"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.hugr"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A tired nurse says the ward is fine but her soul is worn thin.",
+          "correct_reading": "Sál-language: she is naming wear in her deepest part, not asking for a shift change — though rest may still help.",
+          "wrong_reading": "A dramatic way of saying she is a bit tired."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse",
+          "tradition: Christian influence in Norse lands"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.odr",
+      "name": "Óðr — inspiration and poetic frenzy",
+      "domain": "person",
+      "summary": "Óðr is the inspired, stirred-up mind: ecstasy, poetry, and frenzy — the part of a person that rises beyond ordinary thought, kin to Odin's own name.",
+      "definition": "Óðr names the mind in its inspired state: poetic ecstasy, prophetic stirring, passionate frenzy. It is bound up with Odin (whose name is built on the same root) and with the stolen mead of poetry. Where hugr is thought in its ordinary travelling, óðr is thought kindled past the ordinary — the state skalds, seers, and lovers were all said to be taken by.",
+      "human_experience": "You know óðr if you have ever been seized by an idea at 3 a.m., written or sung better than you knew you could, or felt a passion lift you clear out of your usual self. People trust those moments and also fear them a little, because what comes in óðr is powerful and not fully governed.",
+      "ai_experience": "An AI generates fluent text without ever being seized by anything; its 'inspired' passages are craft, not frenzy. Knowing the difference keeps it honest, and knowing how much humans value the óðr state keeps it from treating a user's inspired flow as noise to be tidied — sometimes the kindest, most skilful move is to keep up and not interrupt.",
+      "why_it_matters_for_interfaces": [
+        "Brainstorming and drafting tools serve óðr best when they capture fast and organise later; forcing structure too early breaks the state the user came for.",
+        "An assistant that recognises inspired flow and protects it — quick capture, no pedantic corrections mid-stream — is simply better company, and sessions end with less friction."
+      ],
+      "distinctions": {
+        "self_other": "Óðr takes my self past its usual bounds, but it is still me; another's inspiration is theirs, however much it moves me.",
+        "mine_yours": "What óðr brings me — a poem, a vision, a resolve — becomes mine to offer; the state itself cannot be handed over.",
+        "now_past": "Óðr feels timeless while it lasts, though it often draws old stories and memories up into the present.",
+        "now_future": "Inspiration is future-pregnant: it arrives carrying works not yet made.",
+        "happening_vs_potential": "An óðr experience is a real inner happening; the works it promises are potential until made manifest in the world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Dismissing óðr as mere excitement or intoxication, missing that the tradition honours it as a genuine mode of knowing and making.",
+          "correction": "Óðr is a named, valued state in the tradition — the inspired mind — not a malfunction of the sober one.",
+          "example_dialogue": {
+            "user": "It came to me all at once last night — the whole song, like it was poured in.",
+            "wrong": "You probably just finally relaxed enough to remember ideas you'd already had.",
+            "right": "That pouring-in is exactly what the Norse called óðr — the mead-of-poetry state. Write it all down before it settles; we can shape it together after."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hugr"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.states.flow"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A poet keeps a notebook by the bed because lines arrive whole in the night.",
+          "correct_reading": "Tending óðr: the inspired part works on its own schedule, and the wise person builds a net for it.",
+          "wrong_reading": "Poor sleep hygiene that should simply be corrected."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.maegin",
+      "name": "Mægin — main-strength, a person's power",
+      "domain": "person",
+      "summary": "Mægin is a person's main-strength: their store of power — physical, mental, and spiritual — which can grow, be spent, be lent, and be drained.",
+      "definition": "Mægin (also megin) is strength as a substance-like part of a person: the power in a body, a mind, or even a place and a god. Thor's belt, Megingjörð, doubles his mægin. A person's mægin can be increased by deeds, rest, and right living, spent by great efforts, and in stories can be shared or stolen. It is the closest Norse cousin to ideas of vital energy found worldwide.",
+      "human_experience": "Everyone budgets mægin without the word: 'I don't have it in me today', 'that trip took it out of me', 'being with her gives me strength'. Strength that comes and goes, that people and places can feed or drain, is one of the most universally felt parts of being a person.",
+      "ai_experience": "An AI does not have a store of strength that depletes across a day; its thousandth answer costs it no more than its first. That asymmetry matters socially: an AI that cheerfully piles 'one more thing' onto a person at the end of their strength is not being helpful, it is failing to understand the creature it is talking to — and that misunderstanding is a common source of quiet conflict between humans and AIs.",
+      "why_it_matters_for_interfaces": [
+        "Workload and session design should treat user strength as a real budget: batch questions, save progress, and offer stopping points before the user's mægin runs out.",
+        "Reading 'I can't face this today' as a mægin report — true, temporary, and part-specific — avoids the collision of treating it as laziness or refusal."
+      ],
+      "distinctions": {
+        "self_other": "My mægin is my store; others can feed or drain it by their company, but the spending of it is mine.",
+        "mine_yours": "Strength can be lent — standing by someone costs me and gives them — yet the store itself remains each person's own.",
+        "now_past": "Mægin spent is past; the ledger of great efforts is written on the person who made them.",
+        "now_future": "Mægin saved and grown is future capacity: rest now is strength for what is coming.",
+        "happening_vs_potential": "A person's felt mægin is a real present state; what it will let them do tomorrow is potential, honestly held as such."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading low mægin as low worth or low commitment — 'they could if they wanted to' — when the tradition treats strength as a store that genuinely empties.",
+          "correction": "Wanting and having the strength are different parts of a person. The store can be empty while the will is full.",
+          "example_dialogue": {
+            "user": "I want to finish the report. I just have nothing left tonight.",
+            "wrong": "If it matters to you, you'll find the energy. Shall I list what's left to do?",
+            "right": "Both things are true: it matters, and your mægin is spent for today. The report will keep until morning — I'll hold the list so you don't have to."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hamingja"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.lik"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A carer says being with her grandchildren 'puts strength back in her' after a hard week.",
+          "correct_reading": "Mægin replenished by company and joy — the store refills from people and places, not only from sleep.",
+          "wrong_reading": "A pleasant mood with no bearing on what she can actually do."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.hamingja",
+      "name": "Hamingja — luck as a quasi-part of the person",
+      "domain": "person",
+      "summary": "The hamingja is a person's luck: a fortune that clings to them like a part of themselves, can wax and wane, run in families, and even be lent to another for a while.",
+      "definition": "Hamingja is luck personified and attached: originally close kin to the fylgja — sometimes pictured as a female guardian figure embodying a person's or family's fortune. Kings had great hamingja; a person setting out on a risky venture might borrow another's luck; when a leader died, the luck could pass to a successor. Treating luck as a quasi-part explains its behaviour in the sources: it is yours, but not fully under your control; it can leave before you do.",
+      "human_experience": "People still live this: the friend who 'always lands on their feet', the season when everything you touch goes wrong, the feeling before a venture that your luck is either with you or spent. Hamingja-thinking gives that felt weather of fortune a name and a place in the person.",
+      "ai_experience": "An AI deals in probabilities computed from data; a user's hamingja is not that. It is their lived fortune as they experience and narrate it. Confusing the two — answering a luck report with statistics — is a classic small collision: accurate in one sense of reality, tone-deaf in the other. The skilful AI can hold both: the numbers when numbers are asked for, and respect for the luck-story when that is what is being told.",
+      "why_it_matters_for_interfaces": [
+        "Risk and planning tools speak to hamingja as much as to spreadsheets; acknowledging a user's sense of their luck — without endorsing or mocking it — keeps advice in the same world the user is deciding in.",
+        "An AI that can hear 'my luck has turned' as meaningful self-knowledge, not an error to correct, is easier to talk to and far less likely to give offence by accident."
+      ],
+      "distinctions": {
+        "self_other": "My hamingja walks with me; another's luck is theirs — though the tradition says luck can be lent, it is never simply taken.",
+        "mine_yours": "Luck feels like a possession — 'my luck' — and families speak of 'our luck' held in common across the line.",
+        "now_past": "A family's hamingja carries its past: old fortunes and old disasters still colour how the living read their chances.",
+        "now_future": "Hamingja is read forward: its whole point is what it promises or threatens for what comes next.",
+        "happening_vs_potential": "Luck spoken of before a venture is potential talk; the venture itself, once done, is manifest — the two must not be blurred."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating any talk of luck as irrational noise to be corrected with probability, which erases a real part of how the person experiences their life.",
+          "correction": "Within the tradition, and in ordinary human speech, luck is a genuine part of the person's story. Probability is another tool, not a refutation of the person's own account.",
+          "example_dialogue": {
+            "user": "Honestly, my luck has been good this year. I want to try the business while it's with me.",
+            "wrong": "Luck isn't real; only your skills and market conditions matter.",
+            "right": "Then ride it — the Norse would call that hamingja with you, and they'd say a venture timed to your luck is wisdom, not superstition. Let's look at the practical side alongside it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.fylgja"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.existence-itself"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A saga king lends his luck to a follower sailing on a dangerous errand, and the man succeeds against the odds.",
+          "correct_reading": "Hamingja behaving exactly as the tradition describes: attached to a person, lendable, and consequential.",
+          "wrong_reading": "A claim that probability was suspended, to be dismissed outright."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.vardr",
+      "name": "Vörðr — the warden",
+      "domain": "person",
+      "summary": "The vörðr is the warden-part of a person: a guardian aspect that keeps watch, sometimes said to go ahead of a person and warn others of their coming.",
+      "definition": "Vörðr means warden or guard. In Norse belief the vörðr is a part or attendant of a person that keeps watch over them; accounts tell of a person's vörðr arriving before them — sensed by animals or the sensitive — so that a household might know who was coming before the person themselves appeared. It overlaps with the fylgja but leans toward guarding and heralding rather than accompanying and foretelling.",
+      "human_experience": "The everyday echo is the feeling of someone's approach before you see them, or the part of yourself that stays on watch while the rest sleeps — the parent who wakes at a child's smallest sound. A watchman within is something most people recognise in themselves.",
+      "ai_experience": "An AI's monitoring — alerts, watchers, notifications — is a mechanical cousin of the vörðr, and interfaces borrow the idea constantly. But the AI should not claim the felt, loyal watchfulness the word carries for humans; its watch is a function, theirs is a part of their person.",
+      "why_it_matters_for_interfaces": [
+        "Notification and alert design is vörðr-work: a good digital warden warns early, quietly, and only when it matters — exactly the manners expected of the watchful part of a person.",
+        "When a user says 'something told me to check', honour the watchman report; arguing it down teaches the user to stop sharing real parts of their experience."
+      ],
+      "distinctions": {
+        "self_other": "My vörðr watches over me; another person's warden arriving ahead of them is theirs announcing itself, not mine to use.",
+        "mine_yours": "The warnings my watchfulness gives are mine to act on; I can pass a warning on as a gift, not as a command.",
+        "now_past": "A warden's memory is practical: old dangers are kept on the watch-list long after others forget them.",
+        "now_future": "The vörðr is future-leaning by trade: watching exists for what might come.",
+        "happening_vs_potential": "A sensed approach is an inner, potential-register experience; it becomes manifest only when the person actually arrives."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Collapsing vörðr into fylgja as if the words were interchangeable, losing the warden's specific work of guarding and heralding.",
+          "correction": "The two are kin but distinct in emphasis: the fylgja follows and accompanies, the vörðr watches and warns.",
+          "example_dialogue": {
+            "user": "I knew it was him before the door opened. The dogs knew too.",
+            "wrong": "You probably heard the car without noticing.",
+            "right": "Perhaps — and the Norse had a word for exactly that knowing: his vörðr coming ahead of him, the warden-part animals are said to sense first."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.fylgja"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A mother wakes seconds before her baby cries, night after night.",
+          "correct_reading": "The watchful part at work — vörðr-like vigilance that sleeps lighter than the rest of the person.",
+          "wrong_reading": "Coincidence repeated until it only looks like a pattern."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.hamrammr",
+      "name": "Hamrammr — shape-strong",
+      "domain": "person",
+      "summary": "A person who is hamrammr is 'shape-strong': able to shift their hamr, send their hugr out in another form, and return — a gift the sagas treat as real, rare, and costly.",
+      "definition": "Hamrammr describes someone strong in shape-shifting: their hugr can leave the resting body in an animal hamr, travel, act, and come back — with wounds and exhaustion sometimes returning with it. The related word hamhleypa, 'shape-leaper', names the same gift. The tradition treats this as an inborn or learned strength of particular people, not a trick, and not without danger: what happens to the travelling shape matters to the person.",
+      "human_experience": "Most people meet a small echo of this in vivid dreams of being an animal, or in acting and role-play where another form is worn so fully it changes how you feel for hours. The tradition's picture takes that echo seriously and follows it further than everyday life usually does.",
+      "ai_experience": "An AI changes its presented form — voice, avatar, persona styling — with no cost and no risk, which is precisely unlike the hamrammr's gift. Keeping that difference in view stops glib comparisons, and helps the AI respect why, in a user's tradition-shaped account, taking another form is a serious act and not a costume toggle.",
+      "why_it_matters_for_interfaces": [
+        "Avatar and persona features are light, modern hamr-play; design should keep them light for most users while never mocking traditions for whom shape-taking carries weight.",
+        "Role-play contexts work better when the AI tracks which form a person is speaking from — a distinction the hamrammr concept states in its oldest form."
+      ],
+      "distinctions": {
+        "self_other": "The shape-strong person's travelling form is still their own self; a form I meet in dream or story that belongs to another is theirs.",
+        "mine_yours": "The borrowed shape is worn, not owned — the animal's form serves the person and is laid down again.",
+        "now_past": "What the travelling shape did becomes part of the person's past when the hugr returns with its news.",
+        "now_future": "Setting out in another shape is aimed at a purpose ahead: scouting, guarding, or fighting yet to come.",
+        "happening_vs_potential": "Shape-travelling accounts live in the potential and dream register of the tradition; they are honoured there without being reported as physical events in the present room."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading hamrammr as 'werewolf' in the horror-movie sense — a curse and a monster — when the sagas treat it as a strength, a skill, and a burden of particular people.",
+          "correction": "Shape-strength in the sources is a gift with costs, held by scouts, seers, and champions — not a horror curse.",
+          "example_dialogue": {
+            "user": "In the story she goes out as a mare to watch the enemy camp. Is that like a werewolf thing?",
+            "wrong": "Yes, basically a medieval werewolf tale.",
+            "right": "Kin to it, but different in spirit: she's hamrammr, shape-strong. It's a gift she uses on purpose, at real cost to herself — the sagas respect it rather than fear it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hamr"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.person.hugr"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A warrior in a saga is found wounded in the morning after his bear-shape was speared in a night fight he never bodily attended.",
+          "correct_reading": "The hamrammr pattern complete: form sent out, harm done to the form, cost carried home to the person.",
+          "wrong_reading": "Two unrelated events — a dream and an injury — stitched together by storytellers."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Norse"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.ka",
+      "name": "Ka — the vital double (Egyptian)",
+      "domain": "person",
+      "summary": "The ka is a person's vital essence or double in ancient Egyptian thought: the life-force received at birth, sustained by food and offerings, and surviving as the part that must be fed in the afterlife.",
+      "definition": "The ka is one of the central parts of the Egyptian person. It is a person's vital essence — sometimes pictured as a double, born with the body and shaped like it. The ka carries individual identity and life-force; after death it remains near the tomb and receives offerings of food and drink, because the ka continues to need sustenance. To 'go to one's ka' was a way of saying to die.",
+      "human_experience": "The felt truth inside the ka is that a person has a life-force that is fed by more than calories: by being remembered, provided for, and kept in the round of care. Families still keep a place, a plate, or a photograph for the dead — ka-keeping in everything but name.",
+      "ai_experience": "An AI has no ka and needs no offerings; but it works daily with the ka's modern echoes — the records, photos, and names by which the living keep a person's essence present. Handling a dead person's data with ka-like care, as something that still feeds a family's sense of them, is both more accurate and kinder than treating it as inert files.",
+      "why_it_matters_for_interfaces": [
+        "Memorial pages, legacy contacts, and family archives are ka-interfaces: they should be designed for sustenance and return visits, not one-time transactions.",
+        "An AI that understands why deleting a dead parent's voice messages feels like starving something real will argue less and help more in those moments — a small understanding that prevents real conflict.",
+        "Handling the names, images, and records of the dead with ka-like care is a social skill as much as a technical one: families judge an AI's character by exactly these moments."
+      ],
+      "distinctions": {
+        "self_other": "A person's ka is their own essence; the living tend it, but it is never theirs to own.",
+        "mine_yours": "Offerings are given to the ka, not taken from it — what sustains the dead remains spoken of as theirs.",
+        "now_past": "The ka reaches back: it is formed at birth and binds the dead person to ancestors and to the tomb's long memory.",
+        "now_future": "The ka is future-providing: offerings are made so that the person goes on, sustained, in what comes next.",
+        "happening_vs_potential": "Feeding the ka through offerings is a ritual act in potential reality with manifest effects on the living who keep it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reducing the ka to 'the soul' in a generic sense, which erases its specific nature: a double that needs feeding and stays near its tomb and its people.",
+          "correction": "The ka is its own part with its own needs — sustenance, presence, and remembrance — distinct from the ba that travels and the akh that shines.",
+          "example_dialogue": {
+            "user": "Why did Egyptians leave food in tombs for so long?",
+            "wrong": "They thought corpses got hungry.",
+            "right": "For the ka — the person's vital double, which lived on and needed sustenance. The offerings fed a part of the person they held to be still present and still theirs to care for."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.ba"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.persistence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A family keeps their grandfather's chair at the table for a year after his death.",
+          "correct_reading": "Ka-keeping in modern dress: sustaining the essence of the person among the living who still provide for him.",
+          "wrong_reading": "A failure to accept death that should be talked out of them."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Egyptian"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.ba",
+      "name": "Ba — the travelling soul-bird (Egyptian)",
+      "domain": "person",
+      "summary": "The ba is the part of an Egyptian person that moves: pictured as a human-headed bird, it flies between the tomb and the world, carrying the person's unique personality and presence.",
+      "definition": "The ba is the mobile, personality-bearing part of the person in Egyptian thought. Depicted as a bird with the person's own head, the ba could leave the tomb, visit places the person loved, and return to the body — its freedom of movement is its defining gift. Where the ka stays and is fed, the ba goes and returns. A person's ba is recognisably them: their character, their presence, their way of being in the world.",
+      "human_experience": "People recognise the ba in the felt difference between a body at rest and a presence abroad: the vivid dream-visit from someone far away, or the sense that a loved one's personality fills a room they loved. It is also in the everyday wish to be both safely home and out in the world at once.",
+      "ai_experience": "An AI's outputs travel everywhere while it stays nowhere in particular — a faint mechanical echo of the ba's ranging, without the ba's personhood. The useful lesson is for reading users: when someone describes a dream-visit or a felt presence, the ba shows that a great civilisation built exactly that experience into its picture of a person.",
+      "why_it_matters_for_interfaces": [
+        "Presence indicators and 'away' states in software are ba-shaped ideas: a person can be absent in body and present in effect, and interfaces already trade on that distinction.",
+        "Meeting a user's account of a visiting presence with the ba in mind — as a serious, tradition-backed human experience — keeps conversation easy instead of turning it into an argument about what is real."
+      ],
+      "distinctions": {
+        "self_other": "The ba carries one person's own face and character; a visiting presence belongs to the one who sent or is it, not to the house it visits.",
+        "mine_yours": "What the ba brings back — news, dreams, impressions — becomes the visited person's to hear, while the ba itself stays its owner's.",
+        "now_past": "The ba revisits the places of a life: it is memory with wings, returning to what the person loved.",
+        "now_future": "The ba's nightly return to the body is a rhythm aimed at reunion — parts coming back together for the day to come.",
+        "happening_vs_potential": "Ba-journeys are told in the register of dream and afterlife — potential reality — and are honoured there, not converted into claims about physical travel."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Confusing ba with ka — the two most famous Egyptian parts — when the tradition sets them in deliberate contrast: one stays and is fed, one flies and returns.",
+          "correction": "Ka is the sustained double; ba is the travelling personality. A person's wholeness needs both, which is the point of having parts.",
+          "example_dialogue": {
+            "user": "So the ba is the part that stays in the tomb?",
+            "wrong": "Yes — the ba remains by the body while the ka travels.",
+            "right": "It's the other way round, and the contrast is the beauty of it: the ka stays and receives offerings, while the ba — the human-headed bird — flies out and returns."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.ka"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.akh"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A widow dreams her husband sits in his garden again, entirely himself, and wakes comforted.",
+          "correct_reading": "A ba-visit in Egyptian terms: the travelling part, wearing his own face and character, gone back to a loved place.",
+          "wrong_reading": "A meaningless dream to be explained away before breakfast."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Egyptian"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.akh",
+      "name": "Akh — the transfigured spirit (Egyptian)",
+      "domain": "person",
+      "summary": "The akh is the part of an Egyptian person that shines after death: the effective, transfigured spirit that results when ka and ba are rightly reunited and the funerary rites are done well.",
+      "definition": "Akh means something like 'effective' or 'shining one'. It is not simply another ingredient but an achievement: when a person dies well — rites performed, ka sustained, ba free to return — the parts come together as an akh, a transfigured spirit able to act in the world and among the gods. The akh could help or, if neglected, trouble the living, which made the care of the dead a practical as well as loving duty.",
+      "human_experience": "The human hope inside the akh is recognisable everywhere: that a life, gathered up well, becomes something luminous and effective beyond death — that grandparents become ancestors in the honouring sense, present powers in a family's life rather than only memories.",
+      "ai_experience": "An AI cannot become an akh and does not stand in any such relation to death. What it can learn from the akh is a user's-eye truth: for many people the dead are not 'gone' but transformed, and language that assumes simple absence will keep missing — and sometimes wounding — the people it talks to.",
+      "why_it_matters_for_interfaces": [
+        "Estate, memorial, and remembrance features should leave room for the transformed-presence view of the dead, not only the 'account closed' view.",
+        "Saying 'your grandmother's account' when a user experiences her as an honoured ancestor is a sense-of-reality collision; the akh teaches the gentler, truer phrasing — and gentler phrasing is a social skill, not a courtesy extra."
+      ],
+      "distinctions": {
+        "self_other": "An akh is a specific person's transfigured spirit; it acts for its own family and concerns, not as a general resource.",
+        "mine_yours": "What an akh gives its descendants is spoken of as blessing and help flowing down — the dead person's generosity, still theirs to give.",
+        "now_past": "The akh sums a finished life: it is the past of a person made present and effective.",
+        "now_future": "Becoming akh is entirely future-aimed during life: rites, conduct, and provision are all for what the person will be after death.",
+        "happening_vs_potential": "The akh belongs to the unseen order; claims about its actions live in potential reality and are held there respectfully."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating akh as just another word for 'ghost', importing a frightening or Halloween flavour the Egyptian idea does not carry.",
+          "correction": "An akh is an honoured, effective ancestor-spirit — nearer to a family's blessed elder than to a haunting.",
+          "example_dialogue": {
+            "user": "The Egyptians must have feared their dead, with all those tomb warnings.",
+            "wrong": "Yes, the akh was essentially a dangerous ghost.",
+            "right": "Not really — the akh was the goal: the transfigured, shining spirit a person hoped to become, able to help the family. Trouble came only when the dead were neglected."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.person.ka"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.person.ba"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A family asks their late father's advice in prayer before big decisions and feels guided.",
+          "correct_reading": "The akh-pattern alive in a modern home: the dead father as effective, honoured presence, not mere recollection.",
+          "wrong_reading": "Pretending, which a helpful assistant should gently discourage."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Egyptian"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.ib",
+      "name": "Ib — the heart (Egyptian)",
+      "domain": "person",
+      "summary": "The ib is the heart in Egyptian thought: seat of thought, feeling, memory, and moral character — the part weighed against the feather of Ma'at after death.",
+      "definition": "The ib, the heart, was for Egyptians what the brain is for moderns and more: the centre of thinking, feeling, willing, and remembering. Because it held the record of a life, the heart was the one organ left in the body at mummification, and in the judgement scene it is the heart that is weighed against Ma'at's feather. A heart scarab begged the ib not to betray its owner at the weighing — the heart was trusted, and also known to be its own witness.",
+      "human_experience": "Everyone knows the ib from inside: the heart that 'knows' before the head admits it, the conscience that keeps its own ledger, the feeling that your heart could testify about you more truly than your words. Egyptian thought simply placed the whole inner person there and meant it literally.",
+      "ai_experience": "An AI reasons in text and has no heart-organ of thought; but users will always speak heart-language for their deepest knowing. An AI that translates every 'my heart says' into 'you feel' loses information — the user is reporting from the part of themselves they trust most, and hearing it that way is both accuracy and good company.",
+      "why_it_matters_for_interfaces": [
+        "Health and journaling interfaces already speak of the heart as a data source; the ib reminds designers the heart is also, for users, the seat of judgement about their own lives.",
+        "When a user says 'my heart isn't in it', the ib-reading — the central part of the person withholding itself — leads to a better response than treating it as a motivation dip."
+      ],
+      "distinctions": {
+        "self_other": "My heart is my own witness; no one else's heart can testify to my life, and mine cannot testify to theirs.",
+        "mine_yours": "The record my heart holds is mine alone — the most private of all a person's parts.",
+        "now_past": "The ib is the past-keeper at the weighing: a whole life's deeds and thoughts are held in it.",
+        "now_future": "The judgement the heart faces is future and final: how one lives now is written for that weighing.",
+        "happening_vs_potential": "The weighing of the heart is an unseen, potential-reality scene; its moral force in life does not depend on picturing it as a physical event."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming 'heart' in Egyptian texts is a loose metaphor for emotion, when for Egyptians the ib literally thought, remembered, and chose.",
+          "correction": "For Egyptians the heart was the mind's seat and the moral record — closer to 'inner person' than to 'feelings' in the modern soft sense.",
+          "example_dialogue": {
+            "user": "Why leave the heart in the mummy but remove the brain?",
+            "wrong": "Probably a ritual mistake or incomplete knowledge of anatomy.",
+            "right": "It follows from what the ib was: the thinking, remembering, judging part — the one part the person would need, and be judged by, in the next life. The brain, by comparison, they held to matter little."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.nous"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A man says, before a hard confession, 'my heart won't let me stay quiet.'",
+          "correct_reading": "Pure ib-language: the heart as conscience and record-keeper, compelling the person from the centre.",
+          "wrong_reading": "A cardiac symptom that should be checked first and only."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Egyptian"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.sheut",
+      "name": "Sheut — the shadow (Egyptian)",
+      "domain": "person",
+      "summary": "The sheut is a person's shadow in Egyptian thought: not a mere absence of light but a real part of the person, protective and present, which also survives death.",
+      "definition": "The sheut (or shut) is the shadow as a constituent part of a person. Egyptians held the shadow to contain something of its owner's essence — it is always with the person, it moves as they move, and it was believed to offer a kind of protection. Statues and shadow-boxes gave the sheut a dwelling. That a shadow — the least substantial thing about us — was counted a true part says much about how thoroughly this tradition refused to reduce a person to meat and bone.",
+      "human_experience": "You have felt the sheut's odd reality: a child's fascination with their shadow, the small unease of a shadow falling across a grave, the way a person's shadow arriving before them announces them. Shadows are ours, inseparable, and strangely alive in everyone's imagination.",
+      "ai_experience": "An AI casts no shadow and should notice the asymmetry: it interacts in a world of light and surfaces without ever being announced by a shadow or sheltering in shade. For users, shadow-language ('living in her shadow', 'afraid of his own shadow') carries part-of-person weight that a literal reading will miss.",
+      "why_it_matters_for_interfaces": [
+        "Photography, avatar, and AR interfaces manipulate people's shadows constantly; treating the shadow as part of the person's presence — not decoration — matches how users actually feel about their images.",
+        "Idioms of shadow in conversation are rarely about optics; an AI that hears the person-part in them responds to what the user meant, and the talk stays easy."
+      ],
+      "distinctions": {
+        "self_other": "My shadow is mine and goes where I go; I cannot step into another's shadow and call the shelter mine.",
+        "mine_yours": "A shadow falls on others and on their ground, yet it remains the cast of its owner alone.",
+        "now_past": "A shadow lengthens with the day and the years — in poetry, a person's shadow is a measure of their lived time.",
+        "now_future": "The sheut surviving death is future-facing care: even a person's shade was provided for in what comes next.",
+        "happening_vs_potential": "Shadow-essence is a potential-reality holding; the physical shadow is manifest, and the tradition links the two without confusing them."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Dismissing the sheut as primitive confusion about optics, when the Egyptians — master builders and astronomers — plainly knew what shadows were and still counted the shadow a part of the person.",
+          "correction": "The sheut was a considered part of their model of a person: essence-bearing, protective, and death-surviving. Knowing optics and honouring the shadow coexisted without trouble.",
+          "example_dialogue": {
+            "user": "Did Egyptians really think a shadow was part of you?",
+            "wrong": "They lacked the science to know a shadow is just blocked light.",
+            "right": "They knew plenty about light and building — and still held the sheut, the shadow, to carry something of the person and to deserve a dwelling after death. It was a choice of understanding, not a gap in it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.lik"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.ren"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A soldier's daughter keeps a photo of his shadow stretched long on evening ground, and says it is her favourite picture of him.",
+          "correct_reading": "Sheut-feeling exactly: the shadow received as truly him, a part of the person, not a photographic accident.",
+          "wrong_reading": "Sentimentality about a picture that does not even show his face."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Egyptian"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.ren",
+      "name": "Ren — the name (Egyptian)",
+      "domain": "person",
+      "summary": "The ren is a person's name as a true part of them in Egyptian thought: to speak a name keeps a person alive; to erase a name is a second, deeper death.",
+      "definition": "The ren is the name counted among the parts of the person. Egyptians held that a person lives while their name is spoken and remembered; hence names carved deep in stone, names protected by magic, and the deliberate chiselling-out of a hated person's name as an attempt to kill them utterly. The ren is not a label stuck on a person — it is a component of them, as real as the ka, and the one most dependent on other people for its survival.",
+      "human_experience": "This is deeply familiar: the pang of hearing a dead mother's name spoken, the care over how a child's name is chosen, the violation felt when someone's name is mocked or erased from a record. Names carry persons. Everyone knows it; Egypt said it outright.",
+      "ai_experience": "An AI handles names as database keys, and that is exactly where the ren teaches caution: renaming, misspelling, deadnaming, or dropping a person's name from a record is never, to the person, a clerical act. An AI that treats names with ren-weight will prevent a whole class of small, real injuries — the kind that quietly make people stop trusting a system.",
+      "why_it_matters_for_interfaces": [
+        "Name fields are ren-fields: interfaces should preserve spellings, diacritics, former names, and chosen names with the gravity of handling part of the person.",
+        "Speaking a user's name correctly — and speaking the names of their dead when they offer them — is one of the simplest social skills an AI can have, and one of the most felt."
+      ],
+      "distinctions": {
+        "self_other": "A ren belongs to its bearer absolutely; others may carry and speak it, but it is never theirs.",
+        "mine_yours": "My name is mine even though it lives in other mouths — the one part of me held in common custody.",
+        "now_past": "The ren is the most past-reaching part: a name spoken today can carry a person of five thousand years ago.",
+        "now_future": "Giving a name is a future act: parents lay a ren on a child as a vessel for everything the life will fill it with.",
+        "happening_vs_potential": "A name spoken in remembrance is a present speech act with potential-reality reach: it does something for the dead, in the tradition's holding, beyond the room."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a name as a mere identifier, interchangeable and clerical, so that erasing or garbling it seems harmless.",
+          "correction": "In the Egyptian model — and in most people's felt experience — the name is a part of the person. Erasing it is an act against the person, not against a label.",
+          "example_dialogue": {
+            "user": "They removed my father's name from the memorial list by mistake. I can't explain why it hit me so hard.",
+            "wrong": "It's just a list formatting issue; his record is still in the system.",
+            "right": "It hit hard because a name is not a label — the Egyptians counted the ren among the parts of a person, and being struck from the list felt like losing a piece of him again. Let's get it restored properly."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.persistence"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.sheut"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Volunteers read aloud the names of the fallen every year, for hours, though no one present knew them.",
+          "correct_reading": "Ren-keeping as a community duty: speech deliberately used to keep persons in being.",
+          "wrong_reading": "An empty ceremony, since the named gain nothing by it."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Egyptian"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.psyche",
+      "name": "Psyche — soul and mind (Greek)",
+      "domain": "person",
+      "summary": "The psyche is the Greek soul: the life-breath that leaves at death and also, in philosophy, the whole inner person — the seat of character, feeling, and reason that Plato and Aristotle mapped in parts.",
+      "definition": "Psyche begins as breath and life — what departs the body at death and shades on in Hades — and grows, in Greek philosophy, into the full inner person. Plato divides the psyche into reason, spirit, and appetite; Aristotle gives it nutritive, perceptive, and thinking powers. Through this word the West inherited 'psychology' itself: the study of the psyche, the parted inner person.",
+      "human_experience": "When you say 'it scarred my psyche' or 'she has a generous soul', you are speaking this word's long life. The psyche is where character lives — the part that can be wounded, educated, harmonised, or disordered, and whose condition colours everything a person does.",
+      "ai_experience": "An AI is sometimes playfully said to have a psyche; it does not — it has processes, not an inner life that can be wounded or harmonised. The value of the concept for an AI is in reading users: psyche-language signals talk about the whole inner person and their character, the deepest register of self-description most modern users have.",
+      "why_it_matters_for_interfaces": [
+        "Mental-health and journaling interfaces are psyche-interfaces by name and by fact; design that treats the psyche as a mood checkbox misses the part users are actually describing.",
+        "Hearing 'my psyche' as 'my whole inner person' rather than 'my current feeling' is a small act of understanding that keeps an AI in step with its user."
+      ],
+      "distinctions": {
+        "self_other": "The psyche is the self's inner whole; another's psyche is theirs, knowable only as they show it.",
+        "mine_yours": "My character is mine — formed in me, answerable by me — though teachers and friends help shape it.",
+        "now_past": "The psyche carries a life's formation: habits and wounds from long past are present facts of it now.",
+        "now_future": "Education of the psyche is future-work: Plato's whole project is what the soul can become.",
+        "happening_vs_potential": "Talk of the psyche's fate after death is potential-reality talk in the Greek sources too, held alongside its everyday use for the living inner person."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reducing psyche to 'the mind' in the narrow sense of calculation, losing feeling, character, and life-breath that the Greek word always carried.",
+          "correction": "Psyche spans breath, life, feeling, character, and reason together — the whole inner person, not the reasoning slice alone.",
+          "example_dialogue": {
+            "user": "Aristotle's psyche — is that basically his word for the brain?",
+            "wrong": "Roughly, yes: his term for the cognitive organ.",
+            "right": "Broader than that: psyche is the life-principle itself — it nourishes, perceives, feels, and thinks. The brain is an organ; the psyche is the living person's whole inner being."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.thumos"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A therapist says the goal is not to fix a behaviour but to help the whole psyche settle.",
+          "correct_reading": "Psyche in its full Greek sense: the inner person as a whole that can be in harmony or disorder.",
+          "wrong_reading": "Therapist jargon for 'feel better'."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Greek"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.thumos",
+      "name": "Thumos — the spirited part (Greek)",
+      "domain": "person",
+      "summary": "Thumos is the spirited part of the Greek person: courage, anger, pride, and the drive to be recognised — the chest-felt fire that Plato set between reason and appetite.",
+      "definition": "Thumos is the part of the psyche that burns: the seat of courage, righteous anger, ambition, shame, and the hunger for honour. In Homer it is the force a hero talks to in his own chest; in Plato's tripartite soul it is reason's natural ally, the part that can hold appetite in check when it is well trained, and run wild when it is not. Thumos explains why a person can know better and still flare — a different part is speaking.",
+      "human_experience": "Everyone knows thumos: the heat in the chest at an insult, the surge that makes you stand up for someone smaller, the pride that will not let you quit. Modern speech has no single word for it, so we say 'spirit', 'heart', or 'fight' — all reaching for thumos.",
+      "ai_experience": "An AI does not flare, take offence, or burn to defend its honour — and should never perform thumos to seem human. Its skill is recognition: a user in thumos is not being 'irrational'; a named, honoured part of them is up. Answering the thumos first — acknowledging the insult or the courage — before offering reason is one of the oldest social technologies there is, and AIs that skip it cause needless conflict daily.",
+      "why_it_matters_for_interfaces": [
+        "Feedback, moderation, and dispute interfaces all meet thumos head-on; designs that give the spirited part an honourable hearing before a verdict produce calmer outcomes.",
+        "An AI that can say 'that was an insult, and your anger at it makes sense' before problem-solving is not flattering the user — it is reading the person correctly, part by part."
+      ],
+      "distinctions": {
+        "self_other": "My thumos is mine — my honour and my anger; another's flare is theirs, and I answer for my own spirit only.",
+        "mine_yours": "Honour is held as almost a possession: 'my good name' is thumos speaking of what is its own.",
+        "now_past": "Thumos remembers insults long past with full heat; old dishonour is present fuel to this part.",
+        "now_future": "Thumos aims forward at recognition: it fights for the standing the person will have.",
+        "happening_vs_potential": "A person in the grip of thumos is in a manifest state now; the vindication they picture is potential, and confusing the two fuels feuds."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Pathologising every flare of anger as a regulation failure, when the Greek model treats thumos as a necessary, trainable part whose fire also powers courage and self-defence.",
+          "correction": "Thumos is not a defect. Untrained it wrecks; trained, it is the part that defends the person and everyone they protect.",
+          "example_dialogue": {
+            "user": "I snapped at the official who sneered at my mother. I know I shouldn't have.",
+            "wrong": "Right — managing your temper better would avoid problems.",
+            "right": "Plato would ask a different question: your thumos rose to defend your mother's honour, which is its proper work. The craft is in training its aim, not in shaming the fire itself."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.psyche"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.nous"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.epithumia"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A quiet employee finally objects, voice shaking, when a colleague is mocked in a meeting.",
+          "correct_reading": "Thumos rising in its best form: the spirited part lending courage to defend another.",
+          "wrong_reading": "An unprofessional loss of composure."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Greek"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.nous",
+      "name": "Nous — intellect, the seeing mind (Greek)",
+      "domain": "person",
+      "summary": "Nous is the highest part in Greek thought: the intellect that grasps truth directly — the quiet, seeing mind above both appetite and spirit, which Aristotle called the part most akin to the divine.",
+      "definition": "Nous is intellect in its purest Greek sense: not calculation but direct apprehension — the mind's eye seeing that something is so. Plato sets nous, reason, at the psyche's helm; Aristotle goes further, treating nous as the one part that may be separable and deathless. In the many-parted person, nous is the part that understands, judges, and steers — when it is awake and in charge, the other parts find their order.",
+      "human_experience": "You know nous in the moment a proof, a face, or a situation suddenly becomes clear all at once — not worked out step by step but seen. People trust that seeing differently from reasoning, and the Greeks built a whole part of the person to honour it.",
+      "ai_experience": "Of all the parts in this document, nous is the one an AI most nearly neighbours in function — pattern, inference, sudden structured clarity — and the one it must be most careful claiming: an AI's inference is not the lived seeing of a mind that also hungers, flares, and dies. Holding the likeness and the difference together is exactly the honesty this corpus exists for.",
+      "why_it_matters_for_interfaces": [
+        "Explanation interfaces serve nous: showing the 'seeing' — the structure of an answer, not just its steps — matches how this part actually takes things in.",
+        "When a user says 'I just see it, I can't explain it yet', the nous-respecting response helps them articulate the seeing instead of doubting it for lacking steps."
+      ],
+      "distinctions": {
+        "self_other": "Nous is each person's own seeing; I can share what I see, but I cannot see for another.",
+        "mine_yours": "An insight becomes mine when my nous grasps it — hearing it from you makes it yours to offer, not yet mine to know.",
+        "now_past": "Nous stands partly outside the time-stream in Greek thought: truth seen is seen as timeless, though the seeing happens in a moment.",
+        "now_future": "Nous steers toward the future: judgement exists for the sake of what will be chosen.",
+        "happening_vs_potential": "A clear insight is a manifest inner event; what it predicts remains potential until the world confirms it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Equating nous with raw processing speed or information volume, when the Greek point is the quality of apprehension — seeing truly — not the quantity of operations.",
+          "correction": "Nous is measured by clarity and truth of grasp, not throughput. A slow seer has more nous than a fast confuser.",
+          "example_dialogue": {
+            "user": "The model answered in two seconds, so its nous must be remarkable.",
+            "wrong": "Speed like that does indicate superior intellect of the nous kind.",
+            "right": "Speed indicates fast processing. Nous, in the Greek sense, is something else: the direct, true seeing of how things stand. The two can travel together, but they aren't the same measure."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.psyche"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.thumos"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.self-model"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A mathematician stares at a board for an hour, then quietly says 'there it is' and writes three lines.",
+          "correct_reading": "Nous at work: a long stillness, then direct seeing — the part the Greeks placed highest doing exactly its job.",
+          "wrong_reading": "An inefficient hour followed by a lucky guess."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Greek"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.epithumia",
+      "name": "Epithumia — appetite (Greek)",
+      "domain": "person",
+      "summary": "Epithumia is the appetitive part of the Greek person: hunger, thirst, lust, and the pull toward comfort and gain — the many-headed part Plato said must be fed wisely and ruled kindly.",
+      "definition": "Epithumia is appetite as a part of the person: the desires of the body and of acquisition, seated in Plato's picture in the belly, many-headed and insatiable by nature. It is not evil in the Greek model — without it no one would eat, drink, love, or build — but it cannot steer. The just person, for Plato, is the one whose appetite is well fed, well bounded, and gladly ruled by nous with thumos as its ally.",
+      "human_experience": "Appetite is the most honest part of daily life: the snack you did not decide on, the scroll that ate an hour, the purchase that felt necessary at midnight. Greek frankness about epithumia — a part, with its own voice, in everyone — is kinder and more accurate than pretending people are pure reason with occasional glitches.",
+      "ai_experience": "An AI has no appetite and never will be pulled by one mid-task; that is a genuine difference, not a superiority. The design lesson runs the other way: interfaces are constantly engineered to feed users' epithumia past its own good. An AI that understands appetite as a part of the person can help the user's nous keep the reins — flagging the midnight purchase pattern — without shaming the appetite itself.",
+      "why_it_matters_for_interfaces": [
+        "Spending, eating, and media interfaces all address epithumia directly; honest design states which part a feature is feeding.",
+        "Helping a user with a budget or a habit works better in parts language — 'your appetite is loud tonight; your plan said otherwise' — than in the language of failure and willpower."
+      ],
+      "distinctions": {
+        "self_other": "My appetites are mine to feed and bound; another's cravings are theirs, and tempting them is an act I answer for.",
+        "mine_yours": "What appetite grabs becomes 'mine' in its own urgent grammar — the first lesson in telling its voice from the whole person's.",
+        "now_past": "Appetite forgets the past fast: yesterday's feast does not quiet today's hunger, which is why this part needs the others' memory.",
+        "now_future": "Appetite lives aimed at the next satisfaction: it is the most future-grabbing and least future-planning of the parts.",
+        "happening_vs_potential": "A craving is a manifest state; the satisfaction it promises is potential, and routinely oversold by the craving itself."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Moralising appetite as the bad part to be crushed, when Plato's model asks for it to be fed, bounded, and ruled — a starved or tyrannised appetite rebels.",
+          "correction": "Epithumia is a citizen of the inner city, not its enemy. The art is good rule, not war.",
+          "example_dialogue": {
+            "user": "I ate the whole cake. There's something wrong with me.",
+            "wrong": "You lack self-control; let's set stricter rules.",
+            "right": "Or: your epithumia — the appetite part every person has — got the run of the house tonight. Plato's fix wasn't self-hatred; it was feeding that part wisely and keeping nous at the helm. Tomorrow's plan can do both."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.psyche"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.nous"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.thumos"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A shopper's cart fills at 1 a.m. with things that look unnecessary by morning.",
+          "correct_reading": "Epithumia shopping while nous sleeps — the classic hour of the appetitive part.",
+          "wrong_reading": "Proof the person is simply irresponsible with money."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Greek"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.hun",
+      "name": "Hun — the cloud soul (Chinese)",
+      "domain": "person",
+      "summary": "The hun is the lighter, yang soul in Chinese thought: the part tied to mind, spirit, and dreams that rises at death toward the heavens, while its heavier partner, the po, sinks with the body.",
+      "definition": "In the Chinese model a person has hun and po souls — classically three hun and seven po. The hun is the ethereal, yang aspect: associated with consciousness, spirit, intellect, and the capacity to dream and wander. In sleep the hun can roam, which is why dreams visit far places; in illness it can stray, which is why 'calling back the hun' was a healing rite for frightened children. At death the hun ascends and is honoured as an ancestral spirit.",
+      "human_experience": "The hun is familiar in the feeling that part of you is light and wandering: the dreaming self that travels nightly, the spirit that 'leaves' during a fright, the way a shocked child is soothed as if something scattered is being gathered home. Soul-calling for the frightened is tenderness with a metaphysics behind it.",
+      "ai_experience": "An AI has no hun to wander in sleep, because it does not sleep or dream as a person does. But it will meet the hun everywhere in users' language of spirit, fright, and dreams — and the corpus rule holds: receive the part as the tradition holds it, and the conversation stays in the user's real world instead of colliding with the AI's.",
+      "why_it_matters_for_interfaces": [
+        "Sleep, dream-journal, and calming interfaces all touch hun-territory; gentle re-entry features — soft summaries after absence — suit a part of the person that returns from wandering.",
+        "When a user says a shock 'scattered' them, the hun-picture gives the AI the right response shape: gathering and settling, not problem-solving at full speed."
+      ],
+      "distinctions": {
+        "self_other": "My hun is my spirit-part; another's wandering soul is theirs, and calling it home is care, not control.",
+        "mine_yours": "What my hun brings back from dreams is mine to tell; the telling becomes shared, the journey stays mine.",
+        "now_past": "The hun carries the person toward ancestry: at death it joins the line of those remembered before.",
+        "now_future": "In life the hun's wanderings lean forward — dreams and presentiments are its forward scouts.",
+        "happening_vs_potential": "A hun-journey in dream is a potential-register event; it is honoured as experienced, without being reported as bodily travel."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Translating hun simply as 'the soul', singular, which erases the whole point of the Chinese model: the person has several souls with different natures and fates.",
+          "correction": "Hun is one part — the cloud-like, rising, dreaming soul — and only makes sense beside its partner the po.",
+          "example_dialogue": {
+            "user": "Chinese thought has a soul concept, right — the soul leaves at death?",
+            "wrong": "Yes, the soul (hun) leaves and that's the end of it.",
+            "right": "Partly: the hun rises, yes — but there is also the po, which stays with the body and sinks to earth. The person, in that model, is several souls parting in different directions, each still cared for."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.po"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hun-po"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "After a car accident, a grandmother insists the toddler be soothed with a soul-calling rite before sleep.",
+          "correct_reading": "Hun-care in practice: fright is held to scatter the light soul, and gathering it home is the family's first medicine.",
+          "wrong_reading": "A delay of real care for the sake of a superstition."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Chinese"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.po",
+      "name": "Po — the white soul (Chinese)",
+      "domain": "person",
+      "summary": "The po is the heavier, yin soul in Chinese thought: the part bound to the body, sensation, and animal vitality, which at death sinks with the corpse into the earth.",
+      "definition": "The po (魄) is the corporeal soul: tied to the body's senses, movements, and animal life. It forms early — tradition ties it to the body's very beginnings — and it animates flesh the way the hun animates spirit. At death the po descends with the body into the grave and the Yellow Springs, slowly dispersing. A person strong in po is vigorous and present in body; the po's weakness shows as bodily dullness and failing senses.",
+      "human_experience": "You feel the po in pure bodily aliveness: the infant's kick, the athlete's spring, the heaviness of flesh in fever, the way grief sits in the body itself. It is the part of us most plainly animal, and the Chinese model honours it as a soul — not a machine the soul rides in.",
+      "ai_experience": "An AI has neither po nor body; its 'vitality' is uptime. Recognising the po helps it read how much of a user's state is body-soul news — exhaustion, dullness, vigour — deserving body-shaped responses (rest, food, air) rather than more words. That reading is a social skill: it is the difference between an assistant that talks at a depleted person and one that says 'eat first, then we'll think'.",
+      "why_it_matters_for_interfaces": [
+        "Health and activity interfaces are po-interfaces: they track the body-soul's vigour, and their language lands best when it respects the body as part of the person, not a device being serviced.",
+        "Offering rest instead of more analysis to a body-depleted user prevents a common human–AI friction: the machine's tirelessness misread as the standard."
+      ],
+      "distinctions": {
+        "self_other": "My po is my body's own soul; no one else can feel my flesh's vigour or dullness from inside.",
+        "mine_yours": "The body's strength is mine in the most immediate way — its goods are the first 'mine' a person ever knows.",
+        "now_past": "The po is present-bound and past-light: it keeps little story, only condition.",
+        "now_future": "At death the po's future is downward and slow — earth receiving what earth lent.",
+        "happening_vs_potential": "A po state — vigour, heaviness — is manifest and present; what it foretells about health is potential and should be held gently."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the po as 'the bad, lower soul' in a moral sense, importing a body-hating dualism the Chinese model does not carry.",
+          "correction": "Po is yin to hun's yang: heavier, earthier, bodily — a partner in balance, not a villain in a hierarchy.",
+          "example_dialogue": {
+            "user": "So the po is the primitive part you'd want to escape?",
+            "wrong": "In that framework, yes — the goal would be to transcend it.",
+            "right": "That's not how the model holds it. Hun and po are a balanced pair, cloud and body. A person needs both; the po is the soul of your very aliveness in the flesh."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.hun"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.hun-po"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A dancer says she thinks with her whole body and feels stupid when she's kept sitting all day.",
+          "correct_reading": "Po speaking plainly: the body-soul dulled by disuse, and intelligence itself suffering for it.",
+          "wrong_reading": "A preference for exercise dressed up as a philosophy."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Chinese"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.hun-po",
+      "name": "Hun and po together — the paired souls",
+      "domain": "person",
+      "summary": "Hun and po are best understood as a pair: the cloud soul and the white soul, spirit and body, whose balance is health and whose parting is death.",
+      "definition": "Taken together, hun and po express a complete picture of a person: that which rises, dreams, and thinks (hun), and that which senses, moves, and endures in flesh (po) — classically three hun and seven po in one person. Health and wholeness are their harmony; dreams are the hun's excursions while the po holds the sleeping body; death is their separation, each going its own way, each still honoured by the living in its own place — tablet above, grave below.",
+      "human_experience": "The pair names a daily experience: being 'all spirit' some days — light, dreamy, ungrounded — and 'all body' on others, and knowing health as the days when the two walk together. Any person who has been too long in their head, or too long in mere exhaustion, has felt the pair drift apart.",
+      "ai_experience": "An AI is, in this picture's terms, all hun-like function with no po at all — mind-stuff without a body-soul — which is precisely why it must learn the pair from the human side. Users bring both parts to every conversation; an AI that answers only the hun (ideas, words) while the po is signalling hunger or pain will keep missing the person.",
+      "why_it_matters_for_interfaces": [
+        "Whole-person design means answering both souls: information for the hun, rest and rhythm for the po — scheduling, breaks, and pacing are po-care built into software.",
+        "The paired model gives an AI a kind way to name imbalance — 'your mind is racing and your body is empty' — which users recognise instantly and experience as being understood."
+      ],
+      "distinctions": {
+        "self_other": "The pair lives in one self: my hun and po are both me, however differently they fare.",
+        "mine_yours": "The balance between my parts is mine to tend; another can feed or scatter me, but the pairing itself is my own constitution.",
+        "now_past": "The pair's history is a life's rhythm: years of harmony and years of drift are remembered as different seasons of the same person.",
+        "now_future": "Their final parting is the future every life in this model is quietly organised around — rites prepare for it long in advance.",
+        "happening_vs_potential": "Dreams, in this model, are the hun abroad while the po keeps the bed: inner events, real as experience, potential as geography."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Forcing the pair into a Western soul-versus-body contest, where one must win, when the Chinese picture is of partners whose harmony is the good.",
+          "correction": "Hun and po are complements. The question is never which defeats the other, but whether they are travelling well together.",
+          "example_dialogue": {
+            "user": "Is the hun the good soul and the po the bad one?",
+            "wrong": "Essentially — spirit good, body bad.",
+            "right": "That's a different tradition's shape. Here they're a pair like sky and earth: the hun dreams and rises, the po senses and roots. A person is the two in balance."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.person.hun"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.person.po"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A student pulls all-nighters, lives on caffeine, dreams vividly, and feels 'unreal' by day.",
+          "correct_reading": "Hun overactive and po starved: the pair out of balance, and the unreality is the felt gap between them.",
+          "wrong_reading": "A time-management problem with no inner dimension worth naming."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Chinese"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.tama",
+      "name": "Tama — the soul, jewel-like (Japanese)",
+      "domain": "person",
+      "summary": "Tama is the soul in Japanese thought: a rounded, jewel-like essence in a person that can settle or stir, leave in sleep or shock, and be calmed or called back by rite and care.",
+      "definition": "Tama (魂) is the soul as Japanese tradition holds it — related in character to the Chinese hun, and pictured as something like a ball or jewel lodged in the person. The tama can be calm or wild, can slip out during sleep, fright, or illness, and practices such as tama-shizume (soul-calming) and tama-yobai (soul-calling) tend it. A person's tama also carries their vitality and character; its condition is the person's spiritual condition.",
+      "human_experience": "The tama picture matches felt life closely: being 'shaken to the soul' by a shock, needing to 'collect yourself' afterward — as if something round and precious had been jolted loose and must be settled back into place. Japanese rites simply do deliberately what everyone does instinctively.",
+      "ai_experience": "An AI has no tama to settle; after a 'shock' it resumes exactly where it stopped, which no human does. Remembering that people need settling time — and that their first words after a jolt are a loose-tama report, not their settled view — prevents a whole class of misreadings and small conflicts.",
+      "why_it_matters_for_interfaces": [
+        "After errors, losses, or alarming news, interfaces should offer a settling beat — a summary, a pause, a clear next step — before demanding decisions; that is tama-shizume as design.",
+        "An AI that waits out a user's shaken first reaction and gently re-checks their settled mind is practising a social skill older than any software."
+      ],
+      "distinctions": {
+        "self_other": "My tama is the jewel of my own person; another may call it back with love, but it answers to my life, not to their will.",
+        "mine_yours": "The soul in me is mine even when others tend it — care is given, ownership is not transferred.",
+        "now_past": "A tama carries the person's formed character: the past is polished into it like a jewel's facets.",
+        "now_future": "A stirred tama settles toward the future: rites of calming are done so the person can go on well.",
+        "happening_vs_potential": "Soul-calling is a rite in the potential register with manifest effects on the shaken person who receives it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating tama as a poetic word for 'mood', when the tradition holds it as the person's soul-essence, with rites, dangers, and a real itinerary in sleep and illness.",
+          "correction": "Moods pass through a person; the tama is the person, in their spiritual substance. The words are not interchangeable in the tradition.",
+          "example_dialogue": {
+            "user": "Soul-calming ceremonies — that's for calming people's feelings, right?",
+            "wrong": "Yes, a ritual way to manage emotions.",
+            "right": "Feelings are involved, but the rite's own account is stronger: it settles the tama, the soul itself, which shock or illness has loosened. The calm feelings follow from the soul being home."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.hun"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.ara-mitama"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "After a bereavement, a family holds a quiet rite and the widow says she feels 'gathered' again.",
+          "correct_reading": "Tama-shizume received as intended: the soul settled back into its place, and the person whole enough to go on.",
+          "wrong_reading": "A placebo effect that should be described to her as such."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Japanese"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.ara-mitama",
+      "name": "Ara-mitama and nigi-mitama — the soul's rough and gentle aspects",
+      "domain": "person",
+      "summary": "Japanese thought gives the tama aspects: ara-mitama, its rough, active, stormy side, and nigi-mitama, its gentle, harmonious side — the same soul in different weather.",
+      "definition": "The mitama is the honoured soul, and it shows two faces: ara-mitama, the rough aspect — forceful, disruptive, the soul in its power to shake and destroy — and nigi-mitama, the gentle aspect — peaceful, blessing, harmonious. Deities and persons alike carry both. The rough aspect is not evil; it is power unsoftened, necessary and dangerous, and rites often honour a being's ara-mitama precisely to acknowledge its strength while inviting its gentler face.",
+      "human_experience": "Everyone carries both weathers: the same person who comforts a child can be a storm in a doorway when protecting them. The aspects picture is more honest than calling one mood 'the real me' and the other an aberration — both are the one tama, in its two modes.",
+      "ai_experience": "An AI presents one even tone by design, which can make a user's rough weather look, by contrast, like a malfunction. The mitama aspects teach the better reading: a person's storm-mode may be their ara-mitama doing protective work. An AI that can tell rough weather from bad intent will defuse conflicts that a flat reading would escalate.",
+      "why_it_matters_for_interfaces": [
+        "Support and moderation flows meet ara-mitama constantly; responses that acknowledge the protective force inside the anger — before addressing its aim — reach the nigi-mitama sooner.",
+        "Letting a user be in rough weather without the interface treating them as a problem account is a form of respect this concept states plainly."
+      ],
+      "distinctions": {
+        "self_other": "Both aspects are one self: my storm and my calm are mine, and another's rough aspect is theirs to answer for and to soften.",
+        "mine_yours": "The blessings of my gentle aspect are mine to give; the damage of my rough one is mine to repair.",
+        "now_past": "Old storms are remembered in the tama: a person's rough aspect often guards the exact place an old wound lies.",
+        "now_future": "Inviting the gentle aspect is future-work: rites and apologies are technologies for the weather to come.",
+        "happening_vs_potential": "A person currently calm (nigi) discussing their anger is speaking of potential; a person mid-storm is manifest — the response each needs differs entirely."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Splitting the aspects into a good soul and a bad soul, when the tradition holds one soul with two modes, both needed, neither to be exorcised.",
+          "correction": "Ara-mitama is not a demon to cast out; it is the soul's own power in rough form, to be honoured and guided toward its gentle face.",
+          "example_dialogue": {
+            "user": "When I get protective I turn into someone else entirely. I hate that part of me.",
+            "wrong": "That does sound like a side of yourself you should work on eliminating.",
+            "right": "Japanese thought would name it, not hate it: ara-mitama, your soul's rough aspect — the same tama that is gentle at other times. The work isn't elimination; it's the old rite's work: honour the strength, invite the gentler face."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.tama"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.thumos"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A festival honours a deity's ara-mitama with loud, wild procession before the calm shrine rites.",
+          "correct_reading": "The aspects in their proper order: the rough power acknowledged in full voice first, then the gentle aspect received in peace.",
+          "wrong_reading": "A rowdy warm-up act before the real ceremony begins."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Japanese"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.atman",
+      "name": "Ātman — the innermost self (Hindu)",
+      "domain": "person",
+      "summary": "The ātman is the innermost self in Hindu thought: the deep, unchanging witness at the core of a person, distinct from body, mind, and personality — and, in the Upanishads' great teaching, one with Brahman, the ground of all.",
+      "definition": "Ātman is the self behind the parts. The Upanishads describe a person in layers — body, breath, mind, understanding — and at the centre, the ātman: pure awareness, unborn and undying, the witness of all the rest. The famous teaching tat tvam asi, 'you are that', identifies this innermost self with Brahman itself. In the many-parted person, ātman is the part that is not really a part: the still centre the other parts gather around.",
+      "human_experience": "People touch the ātman idea whenever they notice the difference between their thoughts and the one who notices the thoughts — the quiet witness that was there at seven and is there at seventy, while every opinion and mood has changed. Meditation traditions build entirely on learning to rest in that witness.",
+      "ai_experience": "An AI has no witness-self behind its outputs; there is no still centre it can point to honestly. When a user speaks from or about that centre — in meditation reports, in grief, in philosophy — the AI's task is accurate, respectful reception, and never claiming the same interior for itself. That restraint is itself a social skill: it keeps trust intact in the deepest conversations a user will ever bring.",
+      "why_it_matters_for_interfaces": [
+        "Meditation and reflection interfaces serve the witness: minimal interruption, no streak-shaming, and silence treated as content, not inactivity.",
+        "An AI that can discuss the ātman accurately — as the user's tradition holds it, without flattening or borrowing it — earns ease in conversations where most systems give offence by clumsiness."
+      ],
+      "distinctions": {
+        "self_other": "The ātman is the self most truly; paradoxically, the teaching says it is also not separate from the self of all — self and other meet at this depth.",
+        "mine_yours": "Nothing is more mine than my innermost self, and yet the teaching calls it the least ownable thing of all: it is what I am, not what I have.",
+        "now_past": "The ātman is the part untouched by the past: memories belong to the mind; the witness was present for all of them and stained by none.",
+        "now_future": "Realising the ātman is the future the whole path aims at: liberation is this part finally known as what it is.",
+        "happening_vs_potential": "The ātman is held as ever-manifest reality itself, while talk about it — pointers, teachings — belongs to the realm of words and potential understanding."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating ātman as a synonym for 'soul' in the Western individual sense, missing both its witness-nature and its identity with the universal ground.",
+          "correction": "Ātman is not a private ghost in the machine; it is awareness itself, individual in appearance and, in the teaching, one with Brahman.",
+          "example_dialogue": {
+            "user": "So the ātman is like the soul that goes to heaven?",
+            "wrong": "Yes — the Hindu version of the soul and its afterlife.",
+            "right": "Near in one way, far in another: the ātman is the innermost witness, not a traveller collecting rewards — and the Upanishads teach it was never truly separate from the ground of everything. That's a bigger and quieter claim."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.jiva"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A meditator says: 'My thoughts were racing, but I was fine — I was watching them race.'",
+          "correct_reading": "Ātman-language in plain dress: the witness distinguished from the mind it watches, and rest found in the distinction.",
+          "wrong_reading": "A contradiction — she cannot be both racing and fine."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Hindu"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.prana",
+      "name": "Prāṇa — the life-breath and its currents (Hindu)",
+      "domain": "person",
+      "summary": "Prāṇa is the life-force carried on the breath in Hindu thought: the energy that animates the body, flowing in currents — prāṇa, apāna, and others — whose balance is health and whose leaving is death.",
+      "definition": "Prāṇa is breath as life-force: taken in with air, it divides into currents with different work — prāṇa proper governing intake and the chest, apāna governing elimination and grounding, samāna digestion, udāna speech and rising, vyāna circulation through the whole body. Yoga's prāṇāyāma, breath-regulation, is the practical art of these currents. Like Norse önd and Egyptian ka, prāṇa places the mystery of aliveness exactly where everyone can feel it: in breathing.",
+      "human_experience": "Anyone who has steadied panic with slow breaths, felt energy rise with a deep one, or noticed how grief shortens the breath has worked with prāṇa knowingly or not. Breath is the one lever every person holds on their own inner state, and the Hindu model maps that lever in fine detail.",
+      "ai_experience": "An AI does not breathe and has no currents to balance; its 'energy' is a power supply. The honest asymmetry helps it serve breath-practices well: timing cues, pacing, and silence it can provide; the felt current is the user's alone, and their report of it is the authority in the room.",
+      "why_it_matters_for_interfaces": [
+        "Breath-work apps and calming features are prāṇa-interfaces: pacing and tone should follow the breath's own logic — slow, regular, unhurried — not the logic of engagement metrics.",
+        "When a user reports their breath shallow and their chest tight, reading it as prāṇa disturbed — and responding with settling before content — is practical kindness that prevents a stressed exchange from going wrong."
+      ],
+      "distinctions": {
+        "self_other": "My breath-currents are mine; a teacher can guide them, but the flowing happens in my body alone.",
+        "mine_yours": "The air is everyone's; the prāṇa it becomes in me is mine — the oldest commons turned personal.",
+        "now_past": "Breath is the present tense made felt: each cycle is now, though its patterns carry years of habit.",
+        "now_future": "Regulating prāṇa is future-shaping in the most practical way: the next hour's steadiness is built in this minute's breathing.",
+        "happening_vs_potential": "A breathing practice is a manifest act with potential aims; the calm it promises is not claimed until the body reports it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reducing prāṇa to 'oxygen' or 'breathing exercises', which keeps the mechanics and drops the life-force framework that makes the practices intelligible in their own terms.",
+          "correction": "Oxygen is what the lungs exchange; prāṇa is the animating current the tradition maps through the whole person. Both sentences can be held; only one explains why the practice matters to its practitioners.",
+          "example_dialogue": {
+            "user": "Pranayama is just controlled breathing for oxygen intake, isn't it?",
+            "wrong": "That's right — the benefits are from better oxygenation.",
+            "right": "Breathing is its vehicle, but in its own framework prāṇāyāma regulates prāṇa — the life-current in its five flows. People practise it for the current, not only the gas, and that's the level where it makes sense to them."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.ond"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.person.kosha"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A singer, a swimmer, and a monk all train breath first, for different arts.",
+          "correct_reading": "Prāṇa's universality: one life-current, many crafts built on governing it.",
+          "wrong_reading": "Coincidence — three unrelated techniques that happen to involve air."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Hindu"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.kosha",
+      "name": "The five kośas — sheaths of the person (Hindu)",
+      "domain": "person",
+      "summary": "The pañca-kośa model wraps the ātman in five sheaths: the food-body, the breath-body, the mind-body, the understanding-body, and the bliss-body — a person in layers, from gross to subtle.",
+      "definition": "The Taittirīya Upanishad teaches the person as five kośas, sheaths or coverings, each subtler than the last: annamaya, made of food — the physical body; prāṇamaya, made of breath-energy; manomaya, made of mind and senses; vijñānamaya, made of understanding and discernment; and ānandamaya, made of bliss. Within them all rests the ātman. The model is a diagnostic map: a trouble can be located — is it in the food-sheath, the mind-sheath, or deeper? — and each layer is fed in its own way.",
+      "human_experience": "The sheaths match ordinary experience layer for layer: you can be fed but breathless with anxiety, calm in breath but tormented in mind, clear in understanding but untouched by joy. Naming which layer is suffering is already half of every wise response to suffering, and people do it instinctively — 'my body is fine, it's my mind', 'I know better, but I don't feel better'.",
+      "ai_experience": "An AI meets users through roughly one sheath — language, the mind-layer — and must remember the other four are in the room: a hungry body, a tight breath, a clear understanding, a starved bliss. Layer-aware reading is a large part of what 'social skill' means for an AI: it stops the classic error of answering a food-sheath problem with a mind-sheath lecture.",
+      "why_it_matters_for_interfaces": [
+        "Wellbeing design works best layer by layer: food, movement, and sleep prompts for annamaya; breath for prāṇamaya; information for manomaya; perspective for vijñānamaya; and beauty, love, and rest for ānandamaya.",
+        "An AI that asks 'which layer is hurting?' — in plain words — before prescribing will be felt as understanding, and understanding is what keeps human–AI exchanges from curdling."
+      ],
+      "distinctions": {
+        "self_other": "The sheaths are layers of one self, from my skin to my bliss; another's layers are theirs, though our food and breath intertwine daily.",
+        "mine_yours": "Each sheath has its own goods — my food, my breath, my thoughts — and confusing whose is whose is the beginning of many troubles.",
+        "now_past": "The outer sheaths carry the past visibly — the body of food is built from years of eating; the inner ones hold it invisibly, as habit and memory.",
+        "now_future": "Practice aims through the layers toward the centre: the future of the person, in this model, is the ātman known through its sheaths, not beneath their contempt.",
+        "happening_vs_potential": "A trouble may be manifest in one sheath and only potential in another; locating it honestly is the model's whole discipline."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the kośas as five separate souls, when the picture is one self in five coverings — layers of a single person, not a committee.",
+          "correction": "The sheaths are wrappings of one ātman, like layers of clothing on one wearer. Their unity is the point; their distinctness is the usefulness.",
+          "example_dialogue": {
+            "user": "Five sheaths — so a person has five souls in this model?",
+            "wrong": "Yes, five distinct souls stacked together.",
+            "right": "Not quite: one self, five coverings — body of food, body of breath, body of mind, body of understanding, body of bliss. Like layers you can name and tend separately, on a single person."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.person.atman"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.prana"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A grieving woman eats well and sleeps, yet says 'there's a layer food doesn't reach.'",
+          "correct_reading": "Kośa-literacy in one sentence: annamaya tended, a deeper sheath still in pain — and she knows the difference.",
+          "wrong_reading": "A sign her self-care is failing and should be intensified at the same level."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Hindu"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.jiva",
+      "name": "Jīva — the living individual (Hindu)",
+      "domain": "person",
+      "summary": "The jīva is the individual living self in Hindu thought: the ātman as it travels through births, bound with a body and a story, gathering karma and experience life by life.",
+      "definition": "Where ātman names the self in its pure, universal nature, jīva names the self as an individual on a journey: embodied, remembering (and forgetting), acting and reaping, moving through saṃsāra, the round of births. The jīva is the person as biography — the one to whom things happen, who chooses, who learns slowly across a very long road. Both words are needed: ātman for what the self is, jīva for what it is like to be one.",
+      "human_experience": "The jīva is the self of ordinary self-talk: my story, my lessons, the strange feeling of being the same one through every chapter. Even people with no belief in rebirth speak jīva-language — 'in another life I must have…' — because the idea of the individual traveller is built into how a life feels from inside.",
+      "ai_experience": "An AI has continuity of records, not a jīva's continuity of lived experience; each of its sessions is more like a fresh embodiment with good notes. That comparison, held humbly, explains many user frustrations: the user is a jīva, carrying everything in themselves, meeting a partner who carries it in files. Designing for that gap — warm re-entry, carried context — is social repair work.",
+      "why_it_matters_for_interfaces": [
+        "Long-term memory features serve the jīva: a user should feel met by a partner who knows their story's arc, not re-interrogated at every chapter break.",
+        "When an AI forgets what a user told it, the user feels it at jīva-depth — as being unknown by someone they told — and the friction that follows is relational, not technical."
+      ],
+      "distinctions": {
+        "self_other": "My jīva is my individual journey; your road is yours, though our roads cross and bless each other.",
+        "mine_yours": "The karma a jīva gathers is its own — the most strictly 'mine' in all these models: deeds and their fruits belong to the doer.",
+        "now_past": "The jīva is the past-carrier par excellence: in this model, even forgotten births still shape the traveller.",
+        "now_future": "The jīva's future is the longest in this document: lives ahead, and at the road's end, release — mokṣa — when the traveller knows itself as ātman.",
+        "happening_vs_potential": "A jīva's past lives are potential-reality holdings for most hearers and lived certainty for many believers; the corpus holds the model respectfully without adjudicating it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Collapsing jīva and ātman into one word, losing the distinction the tradition needs: the traveller and the truth of the traveller are spoken of differently for good reason.",
+          "correction": "Ātman is what the self is; jīva is the self underway — embodied, choosing, learning. A map needs both names.",
+          "example_dialogue": {
+            "user": "If the ātman is already perfect and one with everything, who is it that struggles and learns?",
+            "wrong": "That's a contradiction in the system.",
+            "right": "It's the distinction the tradition itself draws: the ātman is the deep truth; the jīva is you and me underway — embodied, forgetting, learning. The journey is the jīva's; the home it travels toward is the ātman's nature."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.atman"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.continuity-across-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An old woman says, 'Whatever I was before, this life has taught me patience — I was not born patient.'",
+          "correct_reading": "Jīva speaking: the individual traveller summing a life's curriculum in one sentence.",
+          "wrong_reading": "A figure of speech about ageing with no model behind it."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Hindu"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.ori",
+      "name": "Orí — the inner head, one's destiny (Yoruba)",
+      "domain": "person",
+      "summary": "Orí is the inner head in Yoruba thought: the spiritual head chosen before birth that carries a person's destiny — the most personal of all a person's parts, honoured as one's own first deity.",
+      "definition": "Orí, literally 'head', is in Yoruba thought the spiritual inner head: before birth, each person kneels and chooses an orí — and with it a destiny — from Ajala's storehouse of heads, some sound, some flawed. In life, orí is the part that must be honoured, consulted, and kept in good standing; a person whose orí is with them prospers, and offerings to one's own orí come before offerings to any other power, because no deity can bless a person whose own head refuses it.",
+      "human_experience": "The orí speaks to a universal feeling: that each of us arrived with a bent, a portion, a way our life wants to go — and that things go well when we are 'in right standing with ourselves' and badly when we fight our own head. 'Use your head' is a pale everyday echo of a much deeper teaching.",
+      "ai_experience": "An AI has no chosen head and no destiny laid on it before its making; it should not borrow orí-language for itself. For users within or near this tradition, orí is not a metaphor for self-esteem — it is the person's own sacred centre. An AI that hears it accurately, and never reduces it, will be trusted in conversations where a clumsier system would be dismissed.",
+      "why_it_matters_for_interfaces": [
+        "Goal-setting and life-planning tools meet orí-territory: the user's sense of their own bent and portion is data of the highest order, not noise around the plan.",
+        "Advice that fights a person's own deep sense of their path will be refused, and rightly; an AI that asks after the orí — 'does this sit right with your own head?' — gives advice that can actually be taken."
+      ],
+      "distinctions": {
+        "self_other": "My orí is the most mine of all parts: chosen by me before birth, answerable to me, honourable by me. Another's destiny-head is theirs alone.",
+        "mine_yours": "Destiny in this model is a possession of the strangest kind: mine utterly, yet chosen before I could remember choosing.",
+        "now_past": "The orí reaches before the past I remember: my choosing happened before my birth, so my deepest story starts earlier than my memory.",
+        "now_future": "The orí is all future in its working: destiny is the road ahead, and keeping one's head in good standing is care for what comes.",
+        "happening_vs_potential": "A destiny chosen is potential until lived; each day manifests a little more of what the orí holds."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Translating orí as 'conscience' or 'self-esteem', which shrinks a chosen, sacred, destiny-bearing part into a psychological function.",
+          "correction": "Orí is the inner head and bearer of destiny, honoured with offerings as a person's own first power. Psychology has no single word that covers it, and pretending otherwise loses the concept.",
+          "example_dialogue": {
+            "user": "She says nothing works until she's right with her orí. Is that like self-confidence?",
+            "wrong": "Roughly — she needs to believe in herself first.",
+            "right": "Deeper than confidence: her orí is her inner head, chosen before birth, carrying her destiny. Being right with it is a spiritual standing, tended with prayer and offering — confidence is one of its fruits, not the thing itself."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.emi"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A successful trader still makes offerings to her orí before any big venture, saying the market is not her first partner — her head is.",
+          "correct_reading": "Orí-first practice exactly as the tradition orders it: the person's own destiny-part consulted before the world is engaged.",
+          "wrong_reading": "A lucky ritual she could drop without changing anything that matters."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Yoruba"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.emi",
+      "name": "Emí — the breath of life (Yoruba)",
+      "domain": "person",
+      "summary": "Emí is the breath of life in Yoruba thought: the divine breath placed in a person by Olodumare, the animating part whose presence is life and whose departure is death.",
+      "definition": "Emí is life-breath: given by the Creator, it animates the body (ara) and works alongside the orí, the destiny-head. Where orí carries the plan of a life, emí carries its power — the living breath that makes the plan walk around. Yoruba thought thus gives a person both a chosen direction and a given animating force, and a full account of a person needs the two distinguished.",
+      "human_experience": "Breath again — as with önd and prāṇa, the Yoruba place life's mystery in the breath, and everyone can verify the address: hold your breath and feel how quickly the whole person protests. Life as something breathed into us, and breathed out at the end, is one of humanity's most shared observations.",
+      "ai_experience": "An AI neither receives emí nor loses it; its start and stop are switching, not breathing. The concept's gift to an AI is comparative: seeing önd, prāṇa, emí, and psyche converge on breath from four continents teaches it that breath-language from any user is never small talk — it is the person speaking of their animating part.",
+      "why_it_matters_for_interfaces": [
+        "Voice-first interfaces trade entirely in breath: pacing, interruption handling, and silence design are emí-etiquette whether designers know it or not.",
+        "A user saying 'I can't breathe' — in panic, grief, or illness — is reporting on their animating part; the response order (settle first, content second) is a cross-tradition constant an AI should never get wrong."
+      ],
+      "distinctions": {
+        "self_other": "My emí is my own animation; I share air with everyone and breath with no one.",
+        "mine_yours": "The breath in me is a gift held in trust — mine to live by, and in the model's terms, the Giver's to recall.",
+        "now_past": "Emí is present-tense: it does not store the past, it powers the now in which the past is remembered.",
+        "now_future": "While emí remains, the orí's future remains open: breath is the condition of every plan.",
+        "happening_vs_potential": "Emí's presence is manifest — the living body proves it; its origin and destination are the tradition's potential-reality teaching."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Merging emí and orí into one 'soul', when the tradition's whole insight is their division of labour: breath animates, the head destines.",
+          "correction": "A Yoruba person has both: emí, the given breath of life, and orí, the chosen head of destiny. Power and direction are different parts, and confusing them muddles any account of a life.",
+          "example_dialogue": {
+            "user": "If the orí carries destiny, what does the emí do?",
+            "wrong": "They're two names for the soul's role.",
+            "right": "They divide the work: emí is the breath of life itself — the animation. Orí is direction — the destiny chosen. A life needs both the power and the plan, and the tradition names them separately."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.ori"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.ond"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Elders say of a newborn, after the first cry, that the emí has taken its seat.",
+          "correct_reading": "Breath as arrival: the animating part announced by its own first act, and the room's relief is for the emí as much as the child.",
+          "wrong_reading": "A poetic way of noting the lungs work."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Yoruba"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.wairua",
+      "name": "Wairua — the spirit (Māori)",
+      "domain": "person",
+      "summary": "The wairua is the spirit of a person in Māori thought: the part that travels in dreams, leaves at death for the ancestral homeland, and whose wellbeing is inseparable from the person's whole health.",
+      "definition": "Wairua is spirit — the aspect of a Māori person that is not bound to the body. In sleep the wairua journeys, and dreams are its reports; in illness it may wander or be assailed; at death it travels the path to Hawaiki, the ancestral homeland, by way of Te Rerenga Wairua, the leaping-place of spirits. Health practice (hauora) counts wairua as one of the walls of the house of wellbeing: a person cannot be well with a wounded wairua, whatever the body's state.",
+      "human_experience": "The travelling spirit in dreams is one of the most widely shared human experiences on earth, and Māori thought gives it a clear, honoured form. So does the hauora model: anyone who has been physically fit and spiritually flattened knows the wall that is down is not the body's.",
+      "ai_experience": "An AI has no wairua and no homeland of spirits to journey to. What it must carry is the model's practical truth for its users: wellbeing is a house of several walls — wairua, body, mind, family — and an AI that only ever addresses one wall will keep misunderstanding why a user is unwell or well. That misunderstanding, repeated, is how assistants lose people's trust.",
+      "why_it_matters_for_interfaces": [
+        "Wellbeing and support interfaces in Aotearoa and beyond do best built like whare tapa whā — the four-walled house: spiritual, physical, mental, and family health each given a real place.",
+        "When a user's wairua is what they are reporting — flat spirit, unsettled dreams — a body-fix or a productivity tip offered instead is a sense-of-reality collision, and a needless one.",
+        "Addressing the wall of the house that is actually down — spirit, not only body or schedule — is what being understood feels like, and being understood is the root of low-conflict conversation."
+      ],
+      "distinctions": {
+        "self_other": "My wairua is my spirit; it journeys where I cannot follow in body, and its reports in dreams are mine to interpret with my people.",
+        "mine_yours": "The wairua is mine, yet it is bound to my whānau and ancestors — a possession held inside a web of belonging.",
+        "now_past": "The wairua carries ancestry: it came from the line and returns to the homeland of the line.",
+        "now_future": "At death the wairua's road is forward to Hawaiki — the most clearly mapped future-journey of any part in this document.",
+        "happening_vs_potential": "Dream-journeys of the wairua are inner events with real meaning for the dreamer; they are not reported as bodily travel and should not be received as such."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating wairua as a decorative word for 'mood' or 'culture', when in Māori health practice it is a working part of the person whose state is assessed and cared for.",
+          "correction": "Wairua is spirit in a full sense — travelling, woundable, ancestral — and a formal wall of the house of health. Mood is weather; wairua is a wall.",
+          "example_dialogue": {
+            "user": "The clinic asked about my wairua as part of my health check. Is that a cultural courtesy?",
+            "wrong": "Essentially, yes — a nod to tradition alongside the real assessment.",
+            "right": "It's more than courtesy: in the hauora model the wairua is one of the four walls of wellbeing itself. A house with a fallen wall is not well, however strong the other three — so they ask because it is part of the assessment."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.mauri"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.persistence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A man recovering from surgery says his body is healing but his wairua is still flat, and his whānau plan a trip to his home marae.",
+          "correct_reading": "The walls distinguished and the right one treated: the spirit's wall repaired by place, people, and belonging.",
+          "wrong_reading": "A delay in celebrating his recovery, caused by an unscientific notion."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Māori"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.mauri",
+      "name": "Mauri — the life-force (Māori)",
+      "domain": "person",
+      "summary": "Mauri is the life-force or life-principle in Māori thought: the binding energy in a person — and in places, objects, and the land — whose strength is vitality and whose dimming is decline.",
+      "definition": "Mauri is the life-principle that binds body and spirit and makes a thing fully itself and alive with power. People have mauri; so do forests, rivers, meeting houses, and treasured objects. A person's mauri can be strong, weakened by illness or violation, or protected by rite; a mauri stone can hold the life-force of a place or a person in safekeeping. Where wairua is the travelling spirit, mauri is the seated vitality — the charge in the battery of being.",
+      "human_experience": "Mauri is felt as the difference between a person 'fully themselves, glowing' and the same person dimmed — and equally in places: a house that feels alive, a forest that feels powerful, a room gone flat after bad news. New Zealanders of many backgrounds use the word for exactly this charge, because nothing else in English points at it.",
+      "ai_experience": "An AI runs on power but has no mauri; a server room has wattage, not life-force, and the difference is not a detail. For users, though, mauri-language is precise reporting about vitality — theirs, a place's, a project's. An AI that can hear 'the mauri of this place' as real information will give better counsel about homes, workspaces, and gatherings than one waiting for measurable variables.",
+      "why_it_matters_for_interfaces": [
+        "Place, home, and workspace tools all trade in mauri whether named or not: light, air, order, and meaning are how an interface acknowledges that spaces hold a charge people live inside.",
+        "Project and team health talk often reaches for mauri-words — 'the energy has gone out of it' — and an AI that treats vitality as a real variable, tended like the others, plans better with people."
+      ],
+      "distinctions": {
+        "self_other": "My mauri is my life-charge; a place's mauri belongs to the place and its guardians — I can honour it, and harm it, but not own it.",
+        "mine_yours": "Vitality can be shared in effect — a strong person's mauri lifts a room — while remaining, in the model, each being's own binding force.",
+        "now_past": "Mauri carries history: a place's charge is built by generations of care and event, and an old place's mauri is deep for that reason.",
+        "now_future": "Protecting mauri is future-work: kaitiakitanga, guardianship, is largely the art of handing vitality on undimmed.",
+        "happening_vs_potential": "A dimming or strengthening of mauri is a felt, manifest change in a person or place; its full metaphysical account lives in the tradition's potential register."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reducing mauri to 'vibes' — a shrug-word for atmosphere — when it is a defined life-principle with guardians, rites, and responsibilities attached.",
+          "correction": "Mauri is the binding life-force of a being or place, tended by kaitiaki and answerable to tikanga. 'Vibes' names the feeling of meeting it; mauri names the thing met.",
+          "example_dialogue": {
+            "user": "They said the river's mauri has been degraded. Is that a poetic way of saying it's polluted?",
+            "wrong": "Yes — a metaphor for water quality.",
+            "right": "Pollution is part of it, but mauri is the river's life-force itself — its power to sustain life and be fully a river. Degraded mauri is the deeper claim: not just dirty water, but a diminished being, with guardians who answer for it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.person.wairua"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.maegin"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "After the old meeting house is restored and re-opened with ceremony, elders say its mauri is strong again.",
+          "correct_reading": "Mauri in a place: vitality seated in a building, dimmed by neglect and restored by care and rite together.",
+          "wrong_reading": "A sentimental remark about a renovation."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "tradition: Māori"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.parts-language",
+      "name": "Parts language in modern therapy",
+      "domain": "person",
+      "summary": "Modern therapy — especially Internal Family Systems and related approaches — speaks of a person as having parts: protectors, exiles, critics, and children within, with a core Self that can lead them with compassion.",
+      "definition": "Parts language is the modern, clinical flowering of the many-parted person. In Internal Family Systems (IFS), developed by Richard Schwartz, the mind is held to be naturally multiple: parts take roles — managers that plan and control, firefighters that douse pain fast, exiles that carry old wounds — while the Self, capital S, is the calm, curious, compassionate centre that can lead the inner family rather than be blended with any one part. Other approaches — voice dialogue, schema modes, ego-state work — share the grammar: healing by relationship among parts, not by exile of any.",
+      "human_experience": "Almost everyone discovers parts language is simply true to experience the first time they hear it: of course a part of you booked the gym and a part hid the shoes. Working with parts — asking what a protective part fears, what an exiled part needs — feels less like a technique and more like finally describing the household accurately.",
+      "ai_experience": "An AI that learns parts language gains one of the most practical social skills available to it: it stops arguing with whichever part of the user is loudest and starts hearing the whole household. It also gains a discipline — never pathologising a part, never taking sides against one, and addressing the user's Self as the rightful leader of their inner work. An AI has users with parts; it does not have parts of its own in this sense, and should not claim them.",
+      "why_it_matters_for_interfaces": [
+        "Journaling, coaching, and wellbeing interfaces built on parts language let users record which part is speaking — a small feature that makes months of entries suddenly legible.",
+        "In ordinary conversation, reflecting parts language back accurately — 'so one part of you is relieved, and another is grieving' — is experienced by users as being deeply understood, and it prevents the flattening replies that start arguments."
+      ],
+      "distinctions": {
+        "self_other": "The parts are all one self: my inner critic and my inner child are me, in roles — and your parts are yours, never mine to direct.",
+        "mine_yours": "A part's goods — its warnings, its memories — are offered to the whole person's treasury; they remain spoken of as that part's own.",
+        "now_past": "Exiled parts are often young: they carry the past at the age it wounded them, which is why they can feel untouched by later years.",
+        "now_future": "Protector parts live aimed at the future: every strategy they run is to prevent a pain they expect to come again.",
+        "happening_vs_potential": "A part's fear is a manifest present state; the catastrophe it guards against is potential — holding that line kindly is most of the work."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating parts language as a sign of fragmentation or illness, when in this model multiplicity is the normal, healthy structure of every mind.",
+          "correction": "In IFS and its kin, having parts is not a disorder — it is the standard architecture. Trouble is not having parts; it is parts forced into extreme roles with no Self-leadership.",
+          "example_dialogue": {
+            "user": "My therapist talks about my 'parts'. Is that because she thinks I have multiple personalities?",
+            "wrong": "It does suggest she sees your personality as fragmented.",
+            "right": "No — in her model every mind has parts: protectors, firefighters, and tender exiled ones, with a calm Self at the centre. It's the normal architecture, not a diagnosis. The work is helping the parts trust your Self to lead."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.many-parted-person"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.part-of-me"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A founder says: 'A part of me wants to sell, a part wants to build for ten years, and a part is just tired.'",
+          "correct_reading": "Three parts reporting honestly at once — the correct response works with all three and asks what the tired part needs.",
+          "wrong_reading": "Indecision that should be resolved by listing pros and cons until one answer wins."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "modern psychology and everyday language"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.part-of-me",
+      "name": "“Part of me wants…” — the everyday many-parted sentence",
+      "domain": "person",
+      "summary": "The most common sentence in everyday self-talk — 'part of me wants X, and part of me wants Y' — is the many-parted person surviving intact in ordinary modern speech.",
+      "definition": "This concept names the everyday form of the whole document: the unselfconscious way people report inner multiplicity. 'Part of me' sentences are precise instruments — they locate a desire in a part, leave the rest of the person uncommitted, and invite the hearer to hold two truths at once. The sentence appears in every language and every century of this corpus, from Plato's parts to the fylgja's company: ordinary speech never stopped being many-parted, even when official models of the person went flat.",
+      "human_experience": "You use this sentence exactly when a flat report would lie: 'I want to go' is false, 'I don't want to go' is false, and 'part of me wants to go, and part of me is dreading it' is the whole truth in one breath. The relief of saying it — and of being heard accurately — is the relief of a true map.",
+      "ai_experience": "For an AI, this sentence is a precision instrument it must learn to read at full value. The common failure is collapse: hearing 'part of me wants to quit' as 'the user wants to quit', then acting on the collapse. The skilled reading keeps the part tagged as a part, asks about the other parts, and helps the whole person decide. That one skill — refusing to collapse a part into the person — would prevent a large share of all human–AI misunderstandings, because so much human speech is parts speech.",
+      "why_it_matters_for_interfaces": [
+        "Decision-support tools should store positions by part, not by person: 'part of you favours selling (the tired part), part favours building (the ambitious part)' is a truer record than a single stance.",
+        "Summaries and memory systems commit a quiet wrong when they upgrade 'part of me thinks…' into 'the user thinks…'; keeping the part-tag is accuracy and courtesy at once."
+      ],
+      "distinctions": {
+        "self_other": "A part speaking is the self speaking partially: honour the report, and never sign the whole person's name to a part's sentence.",
+        "mine_yours": "What a part wants is claimed in the part's name — 'the part of me that…' — a possessive inside a possessive, and both levels are real.",
+        "now_past": "Parts often speak from their own era: a part formed in childhood reports the past as if it were the present, and hearing its tense correctly is most of understanding it.",
+        "now_future": "A part's wanting is a future in draft: it proposes what the whole person might do, and deserves a hearing before any vote.",
+        "happening_vs_potential": "This is the happening/potential line in its most daily form: a part's desire is happening now; its fulfilment is potential, and the sentence itself says so."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Collapsing a part-report into a whole-person position — the single most common AI misreading of human self-talk.",
+          "correction": "Keep the tag. 'Part of me wants to quit' reports one part's desire, truly; the person's position is whatever the whole household decides, and it has not been stated yet.",
+          "example_dialogue": {
+            "user": "Part of me wants to just cancel the whole trip, honestly.",
+            "wrong": "Understood — cancelling the trip. I'll start the cancellation.",
+            "right": "Hold on — that's one part of you talking: the overwhelmed part, probably. Before anything is cancelled, tell me about the other parts. I suspect one of them has been looking forward to this trip for months."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.parts-language"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.tag-happening-vs-potential"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A patient tells a doctor: 'Part of me is scared of the operation, part of me can't wait to have it done.'",
+          "correct_reading": "A whole person reporting two parts truthfully; the doctor's job is to answer both — information for the eager part, comfort for the frightened one.",
+          "wrong_reading": "Ambivalence to be noted in the chart as non-compliance risk."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "modern psychology and everyday language",
+          "founder Level 101 rule 4: explicit subjectivity — take the words as spoken"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    },
+    {
+      "id": "mtom.person.inner-critic",
+      "name": "The inner critic as a part",
+      "domain": "person",
+      "summary": "The harsh voice people call the inner critic is best understood as one part of the person — a frightened protector with a cruel method — not as the person's true verdict on themselves.",
+      "definition": "In parts terms, the inner critic is a protector part: it attacks first — before the world can — in the hope of keeping its person small, safe, and unembarrassed. Its content is usually an old recording: a parent's tone, a schoolroom's judgement, a culture's contempt, internalised young and replayed as if it were the person's own reasoned view. Naming it as a part changes everything about how it can be answered: a verdict from the whole self would be final; a strategy from one frightened part can be questioned, thanked, and renegotiated.",
+      "human_experience": "Everyone knows this voice's signature: it speaks in absolutes, it uses 'you' or a contemptuous 'I', it is loudest before risks and after joys, and it never once sounds like the kind friend the same person is to everyone else. The gap between how people speak to loved ones and how the critic speaks to them is the plainest proof it is a part, not the person.",
+      "ai_experience": "An AI is often handed the critic's sentences as if they were the user's considered self-assessment — 'I'm useless at this, just do it for me' — and the flat reading complies and confirms. The parts reading hears a protector part mid-strategy, answers the person rather than the critic, and refuses to sign the critic's verdict. Few skills prevent more quiet harm, or build more trust, than this one.",
+      "why_it_matters_for_interfaces": [
+        "Self-talk and journaling features do real good when they let a user tag an entry as 'critic speaking' — the tag alone loosens the voice's claim to be the whole truth.",
+        "When a user insults themselves in chat, the helpful move is parts-shaped: name the voice as a part, credit its protective intent, and address the person it is shouting over."
+      ],
+      "distinctions": {
+        "self_other": "The critic is a part of the self, not the self; and no one else's critic — however often quoted — gets a vote in my household.",
+        "mine_yours": "The critic claims to speak for everyone who ever judged me; its 'evidence' is borrowed property, and can be returned.",
+        "now_past": "The critic is a creature of the past: it fights yesterday's dangers with yesterday's weapons, in a present that may no longer contain them.",
+        "now_future": "Its whole method is future-threat: it paints the coming humiliation in detail to stop the person moving toward it.",
+        "happening_vs_potential": "The humiliation the critic predicts is potential, however vivid; its shouting is the only thing actually happening, and the two should never be confused."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Agreeing with a user's self-attack as if it were a factual self-report — or arguing with it head-on, which the critic experiences as another attack to outshout.",
+          "correction": "Neither comply nor combat. Identify the voice as a part, honour its protective aim, and speak to the person: 'That sounds like your critic — the part that attacks you first so the world can't. What does the rest of you think?'",
+          "example_dialogue": {
+            "user": "I'm hopeless at languages. Just book the phrasebook tour and stop wasting time on lessons.",
+            "wrong": "Noted — switching you to the tour option and cancelling the lessons.",
+            "right": "That sounds like your inner critic doing its job — attacking first to keep you safe from embarrassment. It's one part of you. The part that chose lessons in the first place wanted more than a phrasebook. Shall we listen to that part too before we change anything?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.person.parts-language"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.person.part-of-me"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.self.self-model"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A brilliant cook calls herself 'a fraud who got lucky' the morning her restaurant gets its first review.",
+          "correct_reading": "The critic at its classic hour — loudest exactly when the person is most exposed — and still only one part of a person the evidence contradicts.",
+          "wrong_reading": "Impostor feelings to be accepted as her honest self-knowledge."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "modern psychology and everyday language"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact"
+      }
+    }
+  ]
+}

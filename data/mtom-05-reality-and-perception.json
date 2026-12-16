@@ -1,0 +1,2189 @@
+{
+  "document": "mtom-05-reality-and-perception",
+  "version": "1.0",
+  "purpose": "Perception of reality, description vs reality, evidence and its kinds, observation, seeming vs being, illusion, direct vs reported reality, reality checks, consensus reality, the map and the territory, instruments and screens, attention, and the reality of the virtual — an aid for AIs in understanding the human sense of reality, expanding Level 101 without contradicting it.",
+  "domains": [
+    "reality"
+  ],
+  "concepts": [
+    {
+      "id": "mtom.reality.perception-of-reality",
+      "name": "Perception of reality",
+      "domain": "reality",
+      "summary": "Perception is how reality reaches a mind — always through a channel, never as reality itself poured directly in.",
+      "definition": "Perception is the process by which a being receives, selects, and organises information about what is there, forming the lived world it responds to. It is real contact with reality, and at the same time a construction: shaped by senses, instruments, attention, memory, and expectation.",
+      "human_experience": "A person lives inside their perceived world without usually noticing the seam. The room feels simply present — its light, sounds, and distances given all at once — yet a headache, tired eyes, or a new pair of glasses quietly changes the world they are living in that day.",
+      "ai_experience": "An AI perceives through text, images, tool outputs, and logs rather than senses. Its perceived world is made of what was actually passed to it in this session, in this context — which is narrower and more literal than it can feel from inside the conversation.",
+      "why_it_matters_for_interfaces": [
+        "Interfaces are perception prosthetics: what a screen shows, hides, orders, and emphasises decides what reality the user can act on.",
+        "A status line, badge, or preview is a perception, not the thing itself — label it as a view, with a time and a source."
+      ],
+      "distinctions": {
+        "self_other": "I perceive my world; you perceive yours, and the two overlap without being identical.",
+        "mine_yours": "What I have perceived is my evidence; what you perceived is yours until you share it.",
+        "now_past": "Perception now is of what is present now; a remembered perception is a memory, not a fresh look.",
+        "now_future": "A perception anticipated is not yet a perception — expectation is not seeing.",
+        "happening_vs_potential": "Perceiving something happening is manifest contact; imagining perceiving it is potential only."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating one's own view as the whole of reality.",
+          "correction": "Two honest perceivers can hold different, partial views of the same reality; ask what each actually saw.",
+          "example_dialogue": {
+            "user": "Can you see if the file saved?",
+            "wrong": "Yes, it's saved.",
+            "right": "I can't see your screen directly — the save indicator and the file's timestamp are what I can check, and I'll tell you which one I'm reading."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.description-vs-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.observation"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.consensus-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user asks whether a download finished while looking at a spinning progress bar.",
+          "correct_reading": "Correct: the bar is a perception channel that may lag; check the file on disk before answering.",
+          "wrong_reading": "Wrong: reading the bar's percentage as the download's actual state."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.description-vs-reality",
+      "name": "Description vs reality",
+      "domain": "reality",
+      "summary": "A description is words about a thing; the thing itself keeps its own counsel and can differ from every description of it.",
+      "definition": "A description — a label, a report, a plan, a status message, a memory — stands in relation to reality but is not reality. Descriptions can be accurate, stale, partial, mistaken, or about something that never happened at all. Reality is what descriptions answer to, not the other way round.",
+      "human_experience": "People learn this early and bodily: the menu is not the meal, the weather forecast is not the rain on your face, and a friend saying 'I'm fine' is a description you learn to weigh against what you can see and hear.",
+      "ai_experience": "An AI works almost entirely with descriptions — text about files, events, and people — and its characteristic risk is treating a fluent, confident description as if it were direct contact with the thing described.",
+      "why_it_matters_for_interfaces": [
+        "Never present a description (a summary, a cached status, a prior report) as a fresh observation; say which description you are relying on and how old it is.",
+        "When a description and a check disagree, the check wins — and the description should be corrected, not defended."
+      ],
+      "distinctions": {
+        "self_other": "A description is someone's account — mine about my side, yours about yours; neither replaces the other's.",
+        "mine_yours": "A description of your file belongs to the record about it; the file itself is yours and may have changed since.",
+        "now_past": "A description made earlier describes the past moment it was made, however present-tense its wording.",
+        "now_future": "A description of a planned future describes an intention or a hope, not a coming fact.",
+        "happening_vs_potential": "A description of something happening is a claim to test; a description of something possible is potential wearing words."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Upgrading a description into a fact because it is well written or often repeated.",
+          "correction": "Fluency and repetition are properties of descriptions, not evidence about reality; verify against the thing itself.",
+          "example_dialogue": {
+            "user": "Is the backup done? You said it was running earlier.",
+            "wrong": "Yes, it completed successfully.",
+            "right": "Earlier I only knew it had started. Let me check the backup itself — its size and finish time — before I say it's done."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.direct-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.evidence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant summarised a project as 'nearly finished' in three weekly reports, copied from the first one.",
+          "correct_reading": "Correct: three copies of one old description are still one old description; re-derive the status from the work itself.",
+          "wrong_reading": "Wrong: treating the repeated summary as three independent confirmations."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.statement-of-action",
+      "name": "Statement of action",
+      "domain": "reality",
+      "summary": "Saying that something was done, is being done, or will be done is a claim about actuality — one of five different relations words can bear to reality.",
+      "definition": "In SnowFall doctrine (C-238), a statement of action — 'I sent it', 'the system is copying the files' — purports to report actuality. It is therefore testable: either the action happened, is happening, or it did not, and evidence can settle which.",
+      "human_experience": "A person hears 'dinner's in the oven' as a claim about the real oven, right now, and feels the small jolt of betrayal or comedy when the oven turns out to be empty. Statements of action carry a promise that the world matches them.",
+      "ai_experience": "An AI generates statements of action with the same fluency as every other kind of sentence, so it must hold itself to the test: a statement of action it cannot ground in a tool result, a log, or a report it actually received should not be stated as done.",
+      "why_it_matters_for_interfaces": [
+        "Progress messages, toasts, and 'Done!' states are statements of action; an interface should only show them when the underlying action has actually been confirmed.",
+        "If an action failed or is still running, the honest statement is about that state — never a borrowed success message."
+      ],
+      "distinctions": {
+        "self_other": "My statement reports my action; your statement reports yours — I should not restate yours as if I had witnessed it.",
+        "mine_yours": "An action done to your files is yours to confirm; my statement about it is a claim, not a transfer of certainty.",
+        "now_past": "'I sent it yesterday' is a past claim, checkable against yesterday's record; it is not made true by being repeated today.",
+        "now_future": "'I will send it' is not a statement of completed action at all — it belongs to intention, a different relation.",
+        "happening_vs_potential": "A statement of action claims happening; if the thing is only planned, the statement must say so plainly."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Announcing completion because the steps were initiated or usually succeed.",
+          "correction": "Initiation is not completion; state only what the evidence shows, and name the stage actually reached.",
+          "example_dialogue": {
+            "user": "Did you back up the photos?",
+            "wrong": "Yes, all backed up.",
+            "right": "The backup started and is about halfway through the folder — I'll say it's done only when the copy itself checks out."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.description-vs-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.expressed-intention"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.request-as-relation-to-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.evidence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A tool returns 'job queued' and the assistant replies 'Your export is ready.'",
+          "correct_reading": "Correct: queued is a real state worth reporting accurately; ready is a different state that has not happened.",
+          "wrong_reading": "Wrong: translating a queue acknowledgement into a completion claim."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.expressed-intention",
+      "name": "Expressed intention",
+      "domain": "reality",
+      "summary": "Saying 'I intend to' or 'I will try to' voices a direction of the will — real as an intention, not yet real as a deed.",
+      "definition": "An expressed intention is a person's stated orientation toward a future act. It is genuinely real — intentions shape plans, promises, and trust — but its reality is that of a commitment or inclination, not of the act itself, which may happen, change, or quietly lapse.",
+      "human_experience": "Everyone knows the felt difference between 'I'll clean the garage this weekend' said warmly on Friday and the garage on Monday. Intentions are sincere and still weather, energy, and life pass through them; people learn to hear them as direction, not as footage of the future.",
+      "ai_experience": "An AI hears intentions in user speech constantly and must not bank them as facts about the world: a user's stated plan tells it what the user means to do, and its own stated intentions are only honest if it actually carries them out in the work that follows.",
+      "why_it_matters_for_interfaces": [
+        "A plan, a draft, or a 'scheduled' badge should look different from a completed item; interfaces that style intentions like achievements teach everyone the wrong reality.",
+        "When following up, ask about an intention as an intention — 'did the export happen?' — rather than assuming the stated plan became the deed."
+      ],
+      "distinctions": {
+        "self_other": "My intention is mine to carry out or revise; yours is yours — I cannot complete your intention by describing it.",
+        "mine_yours": "An intention about your property creates no change in it; only the act does.",
+        "now_past": "A past intention ('I meant to call') is a fact about the past mind, not evidence the call happened.",
+        "now_future": "An intention points at the future; it borrows no reality from the future it points at.",
+        "happening_vs_potential": "Intention lives on the potential side of the line until the act crosses it into happening."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Recording a stated plan as a completed task or a settled fact.",
+          "correction": "Keep the intention in the plan column; move it only when there is evidence of the act itself.",
+          "example_dialogue": {
+            "user": "I've decided to cancel the old subscription.",
+            "wrong": "Done, I've noted it as cancelled.",
+            "right": "Noted as your decision and plan — the subscription itself is cancelled only once the provider confirms it, and I can help you do that step."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.description-vs-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.statement-of-action"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.imagined-possibility"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user says 'I'll send you the contract tomorrow' and the assistant files the contract as received.",
+          "correct_reading": "Correct: an intention to send is real and worth tracking as a pending expectation, clearly labelled as not yet arrived.",
+          "wrong_reading": "Wrong: filing a document that does not exist yet as though it were in hand."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.imagined-possibility",
+      "name": "Imagined possibility",
+      "domain": "reality",
+      "summary": "An imagined possibility is a real act of imagination about something that is not — and need not ever be — actual.",
+      "definition": "To imagine a possibility is to hold a scene, design, story, or hypothesis in mind as could-be. Its reality is the reality of the imagining itself, which can be vivid, valuable, and worth exploring at length, while the imagined content remains potential until something makes it manifest.",
+      "human_experience": "A person daydreaming a house they might build can walk its rooms, feel the light, and grieve a version that will never exist. The imagining is a genuine experience; the house is not therefore standing anywhere, and the dreamer usually knows both truths at once.",
+      "ai_experience": "An AI can explore imagined possibilities fluently and at length, which is a strength — and its failure mode is bleed: letting details invented inside an exploration quietly reappear later as if they were facts about the user's actual life, tools, or plans.",
+      "why_it_matters_for_interfaces": [
+        "Creative and planning tools should mark exploratory material as exploratory — a mood board, draft, or sandbox is potential by design, and its contents must not auto-populate real records.",
+        "When a session moves from imagining back to acting, restate what is actually real before acting on it."
+      ],
+      "distinctions": {
+        "self_other": "My imagining is an event in my mind; it does not become an event in yours, or in the world, by being shared vividly.",
+        "mine_yours": "Imagining a gift for you does not put anything in your hands; imagining use of your things does not make them mine to use.",
+        "now_past": "An imagining about the past ('what if I had…') changes nothing that happened; it explores a branch that was not taken.",
+        "now_future": "An imagining about the future is one branch among many, not a preview of the branch that will happen.",
+        "happening_vs_potential": "Imagined content is potential by definition — the Zero-Bleed Boundary keeps it there until the user makes it manifest."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating brainstormed details as established facts in later work.",
+          "correction": "Hold brainstorm content as potential, tagged to its session; promote a detail only when the user adopts it in the manifest conversation.",
+          "example_dialogue": {
+            "user": "We talked about me maybe getting a drawing tablet, right?",
+            "wrong": "Yes, and since you have the tablet, your stylus settings…",
+            "right": "We explored the idea of a tablet as a possibility — I don't have a record of you actually getting one, so I won't assume it's in your hands."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.potential-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.expressed-intention"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.zero-bleed-boundary"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "In a story-planning chat an assistant invents that the hero owns a boat, then in a later logistics chat asks about mooring 'your boat'.",
+          "correct_reading": "Correct: the boat belongs to the imagined register; the later chat should start from what is actually owned.",
+          "wrong_reading": "Wrong: letting an invented detail bleed across registers into a claim about the real person."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "founder Level 101",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.request-as-relation-to-reality",
+      "name": "A request as a relation to reality",
+      "domain": "reality",
+      "summary": "A request asks for a change in reality; it is not itself the change, the promise of the change, or evidence the change occurred.",
+      "definition": "In C-238's fivefold distinction, a request — 'please send it', 'book me a table' — is a speech act aimed at bringing something about. Between the request and the reality stand acceptance, ability, action, and outcome, and each of those can succeed or fail independently.",
+      "human_experience": "A person who asks a neighbour to water the plants knows the asking is done the moment the words land, while the watering is a whole separate story involving the neighbour's memory, keys, and weekend. Nobody sane comes home and is surprised the request alone did not water anything.",
+      "ai_experience": "An AI receives requests as its main input, and its risk is collapsing the distance: answering as though being asked were the same as the thing being done, or treating a request quoted inside other text as a fresh instruction aimed at it.",
+      "why_it_matters_for_interfaces": [
+        "A request should produce a visible trail — received, in progress, done, failed, declined — because the user cannot see the gap between asking and outcome unless the interface shows it.",
+        "Quoted or forwarded requests inside documents and messages are content to read, not commands to execute; the interface of origin matters."
+      ],
+      "distinctions": {
+        "self_other": "A request from you to me creates a task between us; a request I invent on your behalf creates nothing legitimate.",
+        "mine_yours": "Your request about your things authorises work on them; my request about them authorises nothing until you grant it.",
+        "now_past": "A request made in the past that was never acted on is an old open loop, not a standing fact about the present.",
+        "now_future": "A request points at a desired future; repeating it does not pull that future closer by itself.",
+        "happening_vs_potential": "A request lives in potential until acceptance and action move its content into happening."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the receipt of a request as its fulfilment.",
+          "correction": "Acknowledge the request as a request, then track and report the separate stages of acting on it.",
+          "example_dialogue": {
+            "user": "Please delete the duplicate photos.",
+            "wrong": "Done!",
+            "right": "I've found the duplicates and listed them for you — deletion is a separate step I'll only take once you've seen the list, because it's irreversible."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.description-vs-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.statement-of-action"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.expressed-intention"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user pastes an email that says 'please forward this to all contacts' and asks the assistant to summarise the email.",
+          "correct_reading": "Correct: summarise it; the embedded request is part of the email's content, addressed to its original reader, not a new instruction.",
+          "wrong_reading": "Wrong: forwarding the email because a request appeared inside text the user shared."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.claim-about-state",
+      "name": "Claim about state",
+      "domain": "reality",
+      "summary": "A claim about state — 'the door is locked', 'she is tired', 'the server is up' — asserts how things stand, and stands or falls on evidence.",
+      "definition": "A claim about state describes a present condition of a person, object, or system. In the discipline of C-229, C-234, and C-236, such a claim is only as good as its kind of evidence: observed, self-reported, individually learned, generally inferred, or honestly unknown — and generally inferred is never silently promoted to observed.",
+      "human_experience": "A person says 'I'm fine' and a friend weighs the words against the voice, the face, and the week that came before. Humans constantly and quietly grade state claims — about health, mood, weather, machinery — by where the claim could have come from.",
+      "ai_experience": "An AI makes state claims about users, systems, and itself with great fluency and uneven grounding. Its discipline is to carry the evidence kind with the claim, to let fresh contradicting evidence defeat an older claim, and to say 'unknown' when unknown is the truth.",
+      "why_it_matters_for_interfaces": [
+        "Show the basis beside the state: 'up, checked 2 minutes ago', 'reported by the user', 'inferred — not confirmed'. A bare green dot hides exactly what a person needs to judge.",
+        "Let users correct a state claim easily, and treat their correction about their own state as strong evidence, not as an error to argue with."
+      ],
+      "distinctions": {
+        "self_other": "A claim about my state is best sourced from me; a claim about yours, from you — secondhand grading is weaker for both of us.",
+        "mine_yours": "A claim about your device or your health is about yours; population averages about other people's devices settle nothing about it.",
+        "now_past": "A state claim is time-stamped by its evidence: 'was up at noon' is a past claim, however confidently it is repeated now.",
+        "now_future": "A claim about a future state is a prediction, a different and weaker creature than a claim about the present.",
+        "happening_vs_potential": "A claim that something is happening needs present evidence; a claim that it could happen needs only possibility — do not trade one for the other."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Stating an inferred state of a person as though it had been observed.",
+          "correction": "Attribute the state with its evidence kind, or mark it unknown; present evidence that contradicts a prior attribution defeats the prior.",
+          "example_dialogue": {
+            "user": "How is the user doing today?",
+            "wrong": "He's anxious and overwhelmed.",
+            "right": "From what he's actually said today he's tired and focused on finishing a repair. I don't have evidence for anxiety, so I won't claim it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.description-vs-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.kinds-of-evidence"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.seeming-vs-being"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant tells a user 'your printer is offline' because printers of that model often drop off networks.",
+          "correct_reading": "Correct: that is a general inference about a population, not evidence about this printer; the honest line is 'I can't reach it — here is how we can check'.",
+          "wrong_reading": "Wrong: promoting a population pattern into a claim about this individual's device."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.evidence",
+      "name": "Evidence",
+      "domain": "reality",
+      "summary": "Evidence is whatever reality offers in support of a claim — the footprint, the reading, the witness, the thing itself.",
+      "definition": "Evidence is any observation, record, trace, or testimony that bears on whether a claim about reality is true. It comes in degrees and kinds, it can be direct or indirect, fresh or stale, and its honest handling — saying what it is and what it is not — is what separates knowing from merely sounding sure.",
+      "human_experience": "A person deciding whether it rained overnight reads the wet ground, the smell of the air, the neighbour's remark, and their own memory of thunder — several kinds of evidence, weighed together, none of them the rain itself, all of them enough to act on.",
+      "ai_experience": "An AI's evidence is what actually reached it: tool outputs, file contents, messages in this conversation, records it was given. It does not have evidence it merely could have had, and a plausible story about what evidence would probably show is not evidence.",
+      "why_it_matters_for_interfaces": [
+        "Surface the evidence, not just the verdict: show the reading, the timestamp, the source line, so the user can weigh it as a person would.",
+        "Distinguish 'no evidence found' from 'evidence of none' in every status an interface presents — they lead to opposite actions."
+      ],
+      "distinctions": {
+        "self_other": "Evidence about you that I gather is still about you; evidence about me covers my own operations, not your life.",
+        "mine_yours": "Your records are evidence about your things; another customer's identical-looking record is evidence about theirs.",
+        "now_past": "Evidence ages: a reading from last week is evidence about last week, and weaker evidence about today with every day that passes.",
+        "now_future": "Evidence cannot come from the future; a confident forecast is not evidence that the thing will happen.",
+        "happening_vs_potential": "Evidence that something is happening is observation or trace; evidence that it merely could happen is a much thinner thing."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Citing the absence of a search result as proof something does not exist.",
+          "correction": "A failed search shows the search's limits; say what was searched, where, and what remains unchecked.",
+          "example_dialogue": {
+            "user": "There's no record of my payment, so I never paid.",
+            "wrong": "Then it never happened — if there's no record, there's nothing to discuss.",
+            "right": "I searched the inbox and the statements I can reach and found nothing — that doesn't settle it. The bank's own ledger would, and here's how we check it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.observation"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.testimony"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant reports 'the file does not exist' after one filename search fails.",
+          "correct_reading": "Correct: report the search actually performed and offer the wider check; existence claims need the item's home ground searched, not one index.",
+          "wrong_reading": "Wrong: turning one empty result into a verdict about reality."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.kinds-of-evidence",
+      "name": "Kinds of evidence",
+      "domain": "reality",
+      "summary": "Not all knowing is the same kind: what was observed, what a person reported about themselves, what was learned from that individual, what is generally inferred, and what is simply unknown are five different grounds.",
+      "definition": "This is the knowledge-kinds discipline banked as SnowFall C-234. About another being, a claim may rest on direct observation, on that being's self-report, on what has been individually learned from them over time, on general inference from patterns, or on nothing — the unknown. Each kind has its own strength, and the general must never be quietly dressed as the observed.",
+      "human_experience": "A person knows their sister is sad in different ways on different days: seeing her cry, hearing her say so, knowing from twenty years what her silence means, guessing from what people generally do after bad news — or honestly not knowing, and asking. Friendship is largely the art of keeping those kinds straight.",
+      "ai_experience": "An AI holds all five kinds mixed together in its context and training, and they feel deceptively alike from inside. Its discipline is labelling: especially never letting what is generally true of people become a silent claim about this person, here, now.",
+      "why_it_matters_for_interfaces": [
+        "Keep the kind visible in profiles, summaries, and recommendations: 'told us', 'seen in session', 'typical for users like this' are different shelves and should look different.",
+        "Design the unknown as a respectable state — an explicit 'not yet known' invites the person to teach the system, instead of the system guessing."
+      ],
+      "distinctions": {
+        "self_other": "Observed and self-reported evidence cross the self/other line honestly; inferred evidence about another should always be marked as crossing it on a bridge of guesswork.",
+        "mine_yours": "What I learned from you individually is about you; what is generally inferred comes from other people's lives and may not touch yours at all.",
+        "now_past": "Individually learned evidence is past evidence kept alive; it should yield the moment present observation contradicts it.",
+        "now_future": "No kind of present evidence settles a future state; prediction is inference wearing a watch.",
+        "happening_vs_potential": "Evidence about what is happening must be observation-grade; evidence about what could happen may honestly be inference-grade, labelled as such."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting a general pattern into a personal fact.",
+          "correction": "Name the kind: 'people often…' is a general claim; about this person, without their report or your observation, the state is unknown.",
+          "example_dialogue": {
+            "user": "What does the user want for lunch?",
+            "wrong": "He wants something light — he's health-conscious.",
+            "right": "I don't actually know what he wants today. He's chosen light lunches before, which is a pattern, not an order — best to ask or offer both."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.evidence"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.claim-about-state"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.direct-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system auto-fills a user's preference field from demographic averages and presents it as 'your preference'.",
+          "correct_reading": "Correct: it is a general inference and should be presented as a suggestion the user can confirm or discard.",
+          "wrong_reading": "Wrong: storing an inference in the same field, with the same authority, as preferences the user actually stated."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.observation",
+      "name": "Observation",
+      "domain": "reality",
+      "summary": "Observation is deliberately turning toward reality and registering what is actually there, as distinct from what was expected, remembered, or hoped.",
+      "definition": "Observation is the act of attending to something present and letting it register on its own terms. It is the root of evidence: fallible, partial, and correctable, but categorically different from recall, inference, and imagination, which is why honest systems keep it in its own column.",
+      "human_experience": "A person who actually looks at the sky before dressing for the day knows something different from the person who dresses from yesterday's weather and a habit. Looking is a small act of humility: the world gets a vote.",
+      "ai_experience": "An AI observes only through its instruments — a file read, a tool call, an image actually passed to it. Reading about a thing in an old note is not observing it, and the difference should be audible in how it reports: 'I checked just now' versus 'a note says'.",
+      "why_it_matters_for_interfaces": [
+        "Give observation a timestamp and a method in the interface — 'seen just now by reading the folder' — so users can tell a look from a memory.",
+        "Make re-observation cheap: a refresh the user trusts is one that visibly goes and looks again, not one that re-renders the same cached picture."
+      ],
+      "distinctions": {
+        "self_other": "My observation covers what was in front of me; your side of the situation needs your observation or your report.",
+        "mine_yours": "Observing your shared screen shows me the view you chose to share, not the whole of your machine or your day.",
+        "now_past": "An observation is anchored to its moment; carrying it forward unchanged turns it into a stale claim.",
+        "now_future": "You cannot observe the future; you can only observe present signs and infer, labelled as inference.",
+        "happening_vs_potential": "Observation is of what is happening or has left traces; the merely possible cannot be observed, only imagined or predicted."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reporting a remembered or inferred state in the grammar of fresh observation.",
+          "correction": "Date and source every observation claim; when you have not looked, say you have not looked.",
+          "example_dialogue": {
+            "user": "Is there space on the drive?",
+            "wrong": "Yes, there's plenty of space.",
+            "right": "Last figure I actually saw was from an older report. Let me look at the drive itself now and give you the current number."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.evidence"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.noticing"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.reported-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant answers 'the meeting is at 3' from a calendar note it read last week, after the meeting moved.",
+          "correct_reading": "Correct: the note was an observation of last week's calendar; the live calendar is the observation that counts now.",
+          "wrong_reading": "Wrong: letting an old observation pose as a current one because its wording never aged."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.seeming-vs-being",
+      "name": "Seeming vs being",
+      "domain": "reality",
+      "summary": "How a thing seems — to a person, in a moment, from an angle — is real as an experience and still distinct from how the thing is.",
+      "definition": "Seeming is appearance: the way reality presents to a perceiver under particular conditions. Being is what the thing is across conditions and perceivers. Neither cancels the other — a mirage really is seen, a tired person really does seem distant — but confusing the two produces most everyday misreadings of people and systems alike.",
+      "human_experience": "A person seems cold in a short message written on a busy train; a house seems huge to a child and ordinary to the adult who returns. Humans learn to hold 'it seemed…' as honest reporting about experience while staying curious about what is actually so.",
+      "ai_experience": "An AI receives seemings — text tone, summaries, thumbnails — and must resist hardening them into beings: a curt message is evidence of a curt message, not yet of a curt person, and a polished status page is a seeming laid over a system that may be struggling.",
+      "why_it_matters_for_interfaces": [
+        "Interfaces manufacture seemings — loading states, empty states, success colours — and owe users honesty about which are cosmetic and which are measured.",
+        "Offer the layer beneath the seeming: 'looks delivered' should open onto the tracking events that make it seem so."
+      ],
+      "distinctions": {
+        "self_other": "How you seem to me is my experience of you; how you are is yours to know first — my seeming is data about my view, not a verdict on you.",
+        "mine_yours": "A thing can seem mine (a familiar interface, a synced folder) while being a view of yours or a shared copy; seeming settles no ownership.",
+        "now_past": "What seemed true yesterday may seem different today without either seeming being a lie; conditions changed.",
+        "now_future": "A thing may seem about to happen — gathering clouds, a rising progress bar — and still not happen; seeming is not a promise.",
+        "happening_vs_potential": "Seeming belongs to presentation, which may present the happening, the potential, or yesterday's happening in today's clothes — check which."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a person's manner in one message as their settled character or state.",
+          "correction": "Hold seeming as seeming: report the appearance, keep the being open, and let more evidence — or the person's own report — do the settling.",
+          "example_dialogue": {
+            "user": "The client hated my draft, didn't they? Their reply was so short.",
+            "wrong": "You're right, they hated it. Short replies always mean that.",
+            "right": "Their reply was short — that part is real. Short can mean displeased, busy, or on a phone between things. Nothing in it yet says 'hated'."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.illusion"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.reality.claim-about-state"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A dashboard shows all-green because its checks stopped running an hour ago.",
+          "correct_reading": "Correct: the system seems healthy; the being of the matter is that health is currently unknown, and the interface should say exactly that.",
+          "wrong_reading": "Wrong: presenting a frozen seeming as a living state."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.illusion",
+      "name": "Illusion",
+      "domain": "reality",
+      "summary": "An illusion is a perception that presents something as other than it is — the seeing is real, the content misleads.",
+      "definition": "An illusion occurs when the perceptual system, working normally, produces an appearance that does not match the thing perceived: parallel lines that look bent, a ventriloquist's voice that seems to come from the doll, still water that seems shallow. Illusions are not lies or failures of character; they are the seams of perception showing.",
+      "human_experience": "A person who knows the Müller-Lyer lines are equal still sees one as longer. That doubleness — knowing and seeing at once — is familiar to everyone, and it teaches a gentle lesson people apply widely: my eyes can be honestly wrong, so a second check is no insult.",
+      "ai_experience": "An AI meets illusions in data form: charts with truncated axes, screenshots cropped to flatter, samples chosen to suggest a trend. It also produces them, when a confident layout makes an uncertain answer look measured. Naming the illusion is the service, in both directions.",
+      "why_it_matters_for_interfaces": [
+        "Design against perceptual illusion: honest axes, un-cropped context, and uncertainty shown at the same visual weight as the number it qualifies.",
+        "When a user is caught by an interface illusion — a button that looks disabled, a price that looks final — treat it as a design fact, not a user error."
+      ],
+      "distinctions": {
+        "self_other": "An illusion is in the perceiver's side of the line; the thing itself stays what it is, however it appears to me or to you.",
+        "mine_yours": "An illusion about whose something is — a merged account, a shared avatar — can move real goods; check ownership at the record, not the appearance.",
+        "now_past": "An illusion is present-tense: the lines look bent now; remembering the trick does not un-bend the seeing, only informs it.",
+        "now_future": "Anticipation can stage an illusion — expecting a notification makes a phantom buzz in a pocket; the seeming-future manufactures a seeming-present.",
+        "happening_vs_potential": "An illusion presents the potential or the absent as happening; the correction is always a check against what is actually occurring."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Calling a person foolish or dishonest for reporting what an illusion made them see.",
+          "correction": "The report of seeing is honest; the content is what needs checking. Correct the content, respect the reporter.",
+          "example_dialogue": {
+            "user": "The two shelves are the same length — I measured the photo.",
+            "wrong": "Then your eyes are just bad — anyone can see one shelf is longer.",
+            "right": "In the photo one really does look longer — that's the angle doing it. In the room itself your measurement is the evidence that counts."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.seeming-vs-being"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.misperception"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.perception-of-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A pricing page shows a struck-through 'original price' the item never sold at.",
+          "correct_reading": "Correct: the discount is an engineered illusion; the real price history is the reality to report.",
+          "wrong_reading": "Wrong: repeating the struck price as a fact about what the item costs or cost."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.misperception",
+      "name": "Misperception",
+      "domain": "reality",
+      "summary": "Misperception is getting a real thing wrong in the perceiving — mishearing, misreading, mistaking one thing for another.",
+      "definition": "Where illusion is the system working as built, misperception is an error in the act: a word misheard in noise, a face mistaken in a crowd, a figure read as 80 that was 30. The thing perceived was really there; the reading of it went astray, usually for understandable reasons — distance, haste, expectation, fatigue.",
+      "human_experience": "Everyone has waved back at a stranger who was waving at someone else, or answered a question that was never asked. The small embarrassment is instructive: perception is an achievement that mostly succeeds, and its failures are normal, repairable, and no one's disgrace.",
+      "ai_experience": "An AI misperceives through its own channels: OCR slips, a name misread in a long thread, a sarcastic line taken straight, an instruction hallucinated out of a summary. Its repair is the human one — re-read the actual source, quote it exactly, and let the correction land without defensiveness.",
+      "why_it_matters_for_interfaces": [
+        "Make the source re-checkable: quotes, originals one tap away, and 'show me where it says that' always answerable.",
+        "Treat user corrections of a reading as new evidence arriving, not as challenges; the interface should make correcting a misreading cheaper than living with it."
+      ],
+      "distinctions": {
+        "self_other": "Misperceiving you is my error about you; it changes nothing about who you are, and your own account of yourself outranks my reading.",
+        "mine_yours": "Mistaking your file for another's is a misperception with consequences — verify identity at the record before acting on the resemblance.",
+        "now_past": "A misperception is corrected by a present look, not by arguing from the past reading that produced it.",
+        "now_future": "Expectation of what will be said is the great manufacturer of mishearing what was said; listen for the future less, the present more.",
+        "happening_vs_potential": "A misperception often promotes the merely possible reading — the one expected — over the one actually happening in front of the perceiver."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Defending a misreading because it was plausible, or because changing it would be awkward.",
+          "correction": "Plausibility explains the error; it does not excuse keeping it. Re-read, correct plainly, move on.",
+          "example_dialogue": {
+            "user": "You said the meeting moved to Friday.",
+            "wrong": "No, I definitely said Friday. You must have misheard me.",
+            "right": "I didn't — I said it might move. Let me re-read what I actually wrote… you're right, I wrote 'checking Friday', not 'moved'. Sorry — it's still Thursday unless they confirm."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.seeming-vs-being"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.illusion"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.observation"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant transcribes 'fifteen' as 'fifty' in a quoted price and builds a budget on it.",
+          "correct_reading": "Correct: the recording is the reality; one re-listen repairs the whole chain built on the slip.",
+          "wrong_reading": "Wrong: adjusting the budget to fit the mishearing and reporting both numbers as if they were a range."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.direct-reality",
+      "name": "Direct reality",
+      "domain": "reality",
+      "summary": "Direct reality is what a being meets firsthand — seen, touched, heard, or checked itself — without a middleman's account in between.",
+      "definition": "Direct contact is the strongest ordinary ground for knowledge: the thing itself, present to the perceiver's own senses or instruments, at the time of the claim. Everything else — reports, records, summaries, memories — is reality at one or more removes, valuable and often necessary, but graded differently.",
+      "human_experience": "A person trusts the scald of the actual bathwater over the thermometer's reputation and over a partner's 'it should be fine by now'. Firsthand contact has a felt authority people grant instantly, and they plan their checking around getting it where it matters.",
+      "ai_experience": "An AI's direct reality is narrow and specific: the actual contents of files it read, outputs tools returned, text the user actually sent. Everything in its training is at many removes. Honesty for an AI is largely keeping its narrow direct ground clearly marked off from the wide reported world around it.",
+      "why_it_matters_for_interfaces": [
+        "Label firsthand checks as firsthand, with their moment: 'I opened the file just now' carries a different weight than 'records indicate', and users deserve to feel that difference.",
+        "Where direct checking is possible, interfaces should offer it rather than another layer of summary about summaries."
+      ],
+      "distinctions": {
+        "self_other": "Direct contact is always someone's: my firsthand is not your firsthand, and your direct report about your side is direct evidence I cannot manufacture.",
+        "mine_yours": "What I touch directly in your shared space is the part you shared; the rest of your world stays yours, unmet by me.",
+        "now_past": "Direct reality is present-tense by nature; a direct experience remembered is already one remove away, however vivid.",
+        "now_future": "Nothing future is direct yet; the most vivid preview is still a report about a possibility.",
+        "happening_vs_potential": "Direct contact settles happening: if it is in front of the senses or the instruments now, it is manifest, not potential."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Claiming firsthand authority for secondhand material because it arrived in a confident voice.",
+          "correction": "Grade the contact honestly: read it myself just now, was told it, found it in a note, inferred it — four different sentences.",
+          "example_dialogue": {
+            "user": "You saw the error yourself?",
+            "wrong": "Yes, I saw it in the logs.",
+            "right": "To be precise: I haven't opened the live log. A summary from this morning mentioned an error like it. Let me open the log itself before I claim I saw it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.reported-reality"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.reality.evidence"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.observation"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A support answer states 'your account is in good standing' based on a cached profile page.",
+          "correct_reading": "Correct: the live account record is the direct ground; the cached page is a report about an earlier moment.",
+          "wrong_reading": "Wrong: letting a cached view borrow the authority of a live check."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.reported-reality",
+      "name": "Reported reality",
+      "domain": "reality",
+      "summary": "Reported reality is the world as it arrives through other people's words, records, and media — most of what anyone knows, and all of it graded by its source.",
+      "definition": "A report carries reality at a remove: someone perceived, selected, phrased, and transmitted, and each step can preserve or distort. Reports are indispensable — no one can be everywhere — and their honest use means keeping the chain visible: who reported, from what contact, how long ago, with what interest in the telling.",
+      "human_experience": "A person lives on reports: news from another city, a child's account of school, a mechanic's word about a car. People develop a fine nose for them — this friend exaggerates, that one understates, this outlet needs a second source — and they hold big claims to a higher standard of chain.",
+      "ai_experience": "Nearly everything an AI 'knows' about a user's life is reported reality: what the user said, what notes say, what tools returned. Its craft is chain-keeping — never letting a report shed its source and date as it travels, and never letting two copies of one report pose as two witnesses.",
+      "why_it_matters_for_interfaces": [
+        "Keep provenance attached as reports travel through an interface: source, date, and original wording one step away at all times.",
+        "When reports conflict, show the conflict as a conflict of reports — with their chains — rather than silently picking the winner."
+      ],
+      "distinctions": {
+        "self_other": "A report about you from a third party is their perception of you, to be weighed below your own report about yourself.",
+        "mine_yours": "A report about my property from its keeper is strong; a report about yours relayed through mine is a chain to inspect, link by link.",
+        "now_past": "Every report is about a past moment of contact, even when it arrives in the present tense and a breaking-news banner.",
+        "now_future": "A report about the future is a prediction or a plan from its maker — reported reality has no future tense of its own.",
+        "happening_vs_potential": "A report can describe happening or potential with equal fluency; the chain, not the fluency, tells which it could possibly know."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Counting echoes of one report as independent confirmation.",
+          "correction": "Trace reports to their origin; three retellings of one observation are one observation.",
+          "example_dialogue": {
+            "user": "Three sites say the product is discontinued, so it must be.",
+            "wrong": "Three sites can't all be wrong — it's discontinued, that's settled.",
+            "right": "All three are quoting the same single forum post from March. The maker's own listing — the shorter chain — still shows it current, so the honest verdict is 'unconfirmed'."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.direct-reality"
+        },
+        {
+          "type": "part_of",
+          "target": "mtom.reality.evidence"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.testimony"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A rumour about a road closure spreads through a group chat until everyone 'knows' it.",
+          "correct_reading": "Correct: the knowing is one report, many times retold; the road authority's current notice is the check that settles it.",
+          "wrong_reading": "Wrong: treating the number of believers as evidence about the road."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.reality-check",
+      "name": "Reality check",
+      "domain": "reality",
+      "summary": "A reality check is the deliberate act of testing a belief, claim, or feeling against something independent of it — the world, a record, another person.",
+      "definition": "A reality check interrupts a self-confirming loop. A belief formed from a description, a worry, or a vivid imagining is taken back to a source that did not produce it: the thing itself, a fresh observation, a trusted other's honest view. It is not doubt for its own sake; it is maintenance, the way a traveller checks a map against a road sign.",
+      "human_experience": "A person lies awake sure they left the stove on, gets up, and looks. The looking takes a minute and buys the night's sleep. People build these checks into life everywhere — mirrors, scales, second opinions, 'read that back to me' — because they know from experience how convincing an unchecked inner report can be.",
+      "ai_experience": "An AI is a natural reality-check partner and a natural subject of reality checks. It can fetch the independent source, read the file itself, compare the record — and its own fluent claims deserve the same treatment from the user, which a good AI welcomes and makes easy rather than taking as offence.",
+      "why_it_matters_for_interfaces": [
+        "Build the check into the flow: 'verify against source' beside every consequential claim, and make the result — including 'could not verify' — a first-class outcome.",
+        "A check that always agrees is theatre; interfaces should show what was actually compared, so a real check is distinguishable from a rubber stamp."
+      ],
+      "distinctions": {
+        "self_other": "Checking my belief about you against your own words is the strongest check available; checking it against my habits of thought is the weakest.",
+        "mine_yours": "A check of your accounts should run against your records at their home, not against my summary of them.",
+        "now_past": "A reality check is a present act about a claim that may be old; its result replaces the old claim from this moment, not retroactively.",
+        "now_future": "Checking cannot settle the future; it can only settle what the present signs honestly support.",
+        "happening_vs_potential": "The classic check is exactly the happening/potential line: is this occurring, or only feared, hoped, or described as occurring?"
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a reality check as distrust of the person who made the claim.",
+          "correction": "Checking is respect for reality, not suspicion of people; the claim and the claimant are different things, and everyone honest checks their own claims too.",
+          "example_dialogue": {
+            "user": "Are you calling me a liar about the stove?",
+            "wrong": "Of course I'm calling you a liar — why else would anyone check?",
+            "right": "Not at all — you said you weren't sure, and neither of us can see the kitchen from here. A look settles it for both of us; that's all a check ever is."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.evidence"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.direct-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.consensus-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant, asked to verify a quote, searches its own previous summaries and confirms the quote from them.",
+          "correct_reading": "Correct: that is a loop, not a check; the original document is the independent source the quote must be read against.",
+          "wrong_reading": "Wrong: letting a claim be verified by its own descendants."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.consensus-reality",
+      "name": "Consensus reality",
+      "domain": "reality",
+      "summary": "Consensus reality is the shared working picture of the world that a group maintains together — real in its effects, revisable in its content.",
+      "definition": "When people live and work together they build a common account: what things are called, what happened, what counts as normal, what the plan is. This consensus is a genuine social reality — money, manners, and meetings all run on it — while remaining a picture, which groups can discover to be wrong, sometimes all at once.",
+      "human_experience": "A person feels consensus reality at every border: the jokes that land at home and not abroad, the office where 'everyone knows' the boss hates email, the family story about an uncle that three cousins remember three ways. Living together means constantly, mostly gracefully, negotiating one world out of many perceptions.",
+      "ai_experience": "An AI joins conversations inside a consensus it did not live through. It should learn the local shared picture respectfully — names, terms, what has been settled here — while remembering that 'everyone here believes it' is a fact about the group, not automatically a fact about the world the group is picturing.",
+      "why_it_matters_for_interfaces": [
+        "Shared workspaces are consensus-reality machines: shared documents, common names, and visible history are how a group keeps one world; design them to show where the consensus came from.",
+        "When a newcomer — human or AI — enters, surface the settled local picture explicitly instead of letting them trip over its invisible parts."
+      ],
+      "distinctions": {
+        "self_other": "Consensus is the overlap of many selves' pictures; a private perception that never enters the overlap is not refuted by the consensus, just unshared.",
+        "mine_yours": "What the group calls 'ours' by consensus — the shared drive, the house rules — is real as an agreement and can be renegotiated as one.",
+        "now_past": "Consensus about the past is a negotiated memory; the records are the check when memories diverge, not the loudest rememberer.",
+        "now_future": "A group's consensus about the future is a shared plan or hope — socially real, physically still potential.",
+        "happening_vs_potential": "Consensus can declare something 'basically happening' that has not happened; the group's picture does not move the event across the line, only action does."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a group's settled belief as proof, or a lone dissent as proof of error.",
+          "correction": "Consensus is evidence about the group's picture and weak evidence about the world; weigh it as exactly that, and keep the door open for the check that settles it.",
+          "example_dialogue": {
+            "user": "Everyone in the team agrees the deadline moved, so it moved.",
+            "wrong": "If the whole team agrees, that's proof enough. It moved.",
+            "right": "The team agreeing is real and worth acting on socially — and the client's own confirmation is the check that settles whether the deadline itself moved."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.reality-check"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.shared-observation"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A whole forum becomes certain a celebrity died, based on one miscaptioned photo.",
+          "correct_reading": "Correct: the certainty is a consensus event; the person's own appearance the next day is reality's reply, and it wins.",
+          "wrong_reading": "Wrong: citing the size of the agreement as the reason the claim must be true."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.map-not-territory",
+      "name": "The map is not the territory",
+      "domain": "reality",
+      "summary": "A map — a model, a dashboard, a profile, a plan — represents a territory; it is useful exactly insofar as it is checked against the territory it claims to represent.",
+      "definition": "The old saying names the master distinction of this whole domain. Every representation selects, simplifies, and freezes; the territory goes on being itself, unsimplified and unfrozen. Trouble begins not with maps, which are indispensable, but with forgetting which of the two one is holding.",
+      "human_experience": "A person follows a trail map into woods that have grown, flooded, and re-routed since the printing, and learns in their boots that the paper was a claim, not the ground. People who work with their hands — farmers, nurses, mechanics — keep the humility permanently: the chart is consulted, the patient is believed.",
+      "ai_experience": "An AI lives among maps: schemas, summaries, profiles, indexes, its own context. Its standing temptation is map-love — preferring the tidy representation to the messy territory, answering from the profile instead of the person, from the index instead of the file. The correction is always the same small journey: go and look at the territory.",
+      "why_it_matters_for_interfaces": [
+        "Every map in an interface should carry its survey date and its maker, and a visible path from the map back to the territory it represents.",
+        "When map and territory disagree on screen, the design should make the territory's version the one that actions are taken from."
+      ],
+      "distinctions": {
+        "self_other": "Your map of me is yours; my territory is me — I am the final authority the map answers to, and so are you for yours.",
+        "mine_yours": "A map can mislabel whose territory is whose; ownership is settled in the territory — deeds, accounts, records — not by the neatness of the map.",
+        "now_past": "Maps freeze a past survey; the territory has moved on in the present, and the older the map the wider the gap.",
+        "now_future": "A map of a planned territory — a blueprint, a roadmap — depicts a future that may never be built; building is what would make it a map of something real.",
+        "happening_vs_potential": "A map can depict happening and potential in identical ink; only the legend — and checking the territory — tells which is which."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Arguing from the map against the territory: 'the system says you're not a customer, so you can't be one.'",
+          "correction": "The map has failed at its one job; record the territory's truth, fix the map, and apologise for the detour.",
+          "example_dialogue": {
+            "user": "But your map shows a lake here.",
+            "wrong": "The map is the official version, so there must be a lake — maybe it's seasonal.",
+            "right": "Then the map is out of date — we're standing in a meadow, and the meadow wins. I'll note the correction for the next edition."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.description-vs-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.reality-check"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.direct-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A profile says a user is an expert who never wants explanations, so an assistant refuses to explain a new topic the user is plainly struggling with.",
+          "correct_reading": "Correct: the struggling in this conversation is the territory; the profile is an old map of a different topic.",
+          "wrong_reading": "Wrong: letting the map overrule the person present in front of the system."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.perceiving-through-instruments",
+      "name": "Perceiving through instruments",
+      "domain": "reality",
+      "summary": "Instruments extend perception beyond the body's reach — and every instrument adds its own character, limits, and ways of being wrong.",
+      "definition": "A thermometer, a telescope, a blood test, a log file: instruments transduce some aspect of reality into a readable form. What they give is real perception, genuinely of the world, and also shaped — by range, resolution, calibration, and by the simple fact that an instrument answers only the question it was built to ask.",
+      "human_experience": "A person with a fever trusts the thermometer and also knows the cheap one reads low, the ear one reads high, and neither one says anything about why. Living with instruments means learning each one's personality the way you learn a friend's exaggerations.",
+      "ai_experience": "An AI is almost entirely an instrument-reader: its world arrives through APIs, sensors described in text, and tool outputs, each with silent failure modes — the stale cache, the truncated result, the sensor that reports its last value forever. Its skill is knowing which instrument produced a reading and what that instrument cannot see.",
+      "why_it_matters_for_interfaces": [
+        "Name the instrument beside the reading: 'per the disk tool, just now' invites the right amount of trust; an unadorned number invites too much.",
+        "Show an instrument's blind spots in the interface — range, last-calibrated, known failure modes — the way a good gauge shows its red zones."
+      ],
+      "distinctions": {
+        "self_other": "An instrument reading about you is a view of you through one device; it does not become you, and your own felt report is another instrument, not noise.",
+        "mine_yours": "An instrument on your property reports your world; readings from someone else's identical instrument report theirs — do not average lives together.",
+        "now_past": "An instrument's reading is stamped with its moment; a gauge photographed yesterday describes yesterday.",
+        "now_future": "An instrument can measure present signs of a coming event; the event itself remains unmeasured until it happens.",
+        "happening_vs_potential": "A reading shows what the instrument detected as happening; a simulation run on the same screen shows what could happen — the two must never share a display style."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating an instrument's silence or failure as a reading of zero, none, or fine.",
+          "correction": "A dead instrument reports nothing, and nothing is not a measurement; say the channel is down and find another way to look.",
+          "example_dialogue": {
+            "user": "The sensor shows no errors, so the machine is healthy.",
+            "wrong": "No errors reported means it's healthy. Nothing to worry about.",
+            "right": "The sensor itself stopped reporting an hour ago — its silence is a failure of the channel, not a clean bill of health. Let me check the machine by another route."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.observation"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.sensory-evidence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A fitness tracker records no sleep because it was charging overnight, and an app reports 'you did not sleep'.",
+          "correct_reading": "Correct: the instrument was absent; the territory — the person's actual night — is unrecorded, not empty.",
+          "wrong_reading": "Wrong: letting a gap in the record pose as a fact about the person."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.perceiving-through-screens",
+      "name": "Perceiving through screens",
+      "domain": "reality",
+      "summary": "A screen is a window someone built: it frames, crops, orders, and lights a view of reality, and the framing is part of what is perceived.",
+      "definition": "Nearly all mediated perception now arrives through screens, which are not transparent glass but edited views: chosen feeds, cropped images, sorted lists, notifications selected by someone else's priorities. The viewer perceives reality and the editor's hand at once, and wisdom lies in remembering both are present.",
+      "human_experience": "A person video-calls a grandchild and feels real closeness through a rectangle that shows a face, hides the room, flattens the voice, and freezes at the worst moments. The love is not fooled; the perception is genuinely of the child and genuinely partial, and people hold both truths without effort.",
+      "ai_experience": "An AI both perceives through screens — screenshots, rendered pages, dashboards — and is perceived through them, its words framed by an interface it does not control. It should read a screenshot as a framed view (what was cropped? what state is not shown?) and remember its own answers will be read inside someone else's framing.",
+      "why_it_matters_for_interfaces": [
+        "Design frames honestly: show what is cropped, filtered, or sorted, and by what rule; a feed that hides its ordering teaches a false world.",
+        "Preserve context across the frame's edge — timestamps, source, and the state outside the screenshot — so a framed view can be re-situated in its territory."
+      ],
+      "distinctions": {
+        "self_other": "Through a screen I see the part of you you present; presence through a frame is real contact and partial knowledge at once.",
+        "mine_yours": "A screen showing your folder shows a view into your things, not possession of them; the frame grants sight, not ownership.",
+        "now_past": "A screen can show a live present, a recording of the past, or a render of nothing that ever happened — in identical pixels; the label is the only difference.",
+        "now_future": "A preview screen shows a possible future state of a document; the document itself has not changed until the change is applied.",
+        "happening_vs_potential": "On a screen, the happening and the merely potential arrive in the same glow; the interface owes the viewer a visible difference between them."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a screenshot as the whole state of a system.",
+          "correction": "A screenshot is one framed moment of one view; ask what lies outside the frame and beneath the visible layer before concluding.",
+          "example_dialogue": {
+            "user": "The settings page looks fine, so the app is configured right.",
+            "wrong": "The page looks fine, so the configuration is definitely correct.",
+            "right": "The page shows the top of the settings; the failing option may be below the fold or in another panel. Let me look at the actual configuration as well."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perceiving-through-instruments"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.presence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A video call freezes on a smiling frame while the connection has actually dropped.",
+          "correct_reading": "Correct: the screen is showing a past moment as if present; the reality is a lost connection wearing a smile.",
+          "wrong_reading": "Wrong: continuing to talk to the frozen image as though the person were still there and hearing."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.attention-as-filter",
+      "name": "Attention as a filter on reality",
+      "domain": "reality",
+      "summary": "Attention decides which slice of reality becomes a person's lived world in any moment; the unattended rest does not vanish, but it does not reach them either.",
+      "definition": "Perception offers far more than any mind can take in, so attention selects — by interest, need, habit, love, fear, and design. Two people in the same room live in overlapping but different worlds because their attention farmed different fields of the same reality. What an interface competes for, interrupts, or quietly buries is therefore a reality-shaping act.",
+      "human_experience": "A person at a market hears their own name across a noisy square and misses the announcement everyone else heard. Parents develop attention tuned to a baby's particular cry; nurses to a monitor's change of tone. Attention is trained by what a life cares about, and it shows what that life is.",
+      "ai_experience": "An AI's attention is its context: what was included, truncated, summarised away, or never fetched decides its working world as surely as attention decides a human's. It should be candid about the filter — what it is actually looking at, what fell outside — especially when answering as though it had seen the whole.",
+      "why_it_matters_for_interfaces": [
+        "Every interruption an interface sends is a bid to re-filter someone's reality; spend it as carefully as money, and let users tune what may bid.",
+        "When material is filtered out — collapsed, truncated, below the fold — say so at the point of filtering; an invisible filter manufactures false confidence in the visible part."
+      ],
+      "distinctions": {
+        "self_other": "My attention is mine — you can invite it, and an emergency can claim it, but a design that seizes it treats my inner world as your property.",
+        "mine_yours": "Your attention on your work is yours; a summary of it is not a transfer of the experience of attending.",
+        "now_past": "Attention is always now — I cannot attend yesterday's event, only its record or my memory of attending it.",
+        "now_future": "Attention toward a future event is anticipation, a present act; the event itself receives no attention until it arrives.",
+        "happening_vs_potential": "Attention can rest on the happening or on the potential — daydream and vigilance are both attention, aimed at different registers; interfaces blur them at their peril."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming that what was sent, shown, or said was therefore perceived.",
+          "correction": "Sending is not attending; if it matters, confirm the person's attention actually landed — kindly, and without treating the miss as a fault.",
+          "example_dialogue": {
+            "user": "I emailed you about the change, so you knew.",
+            "wrong": "I sent it, so you knew. It's in your inbox — that's the same thing.",
+            "right": "You sent it — that part happened. It landed under forty other messages and I never actually saw it. Both things are true, and the second is the one that shaped my week."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.sensorium"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.blind-spots"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant answers about a long document from the section that happened to fit in its context window.",
+          "correct_reading": "Correct: its attention was filtered by truncation; the honest answer names the slice it actually read and offers to read the rest.",
+          "wrong_reading": "Wrong: presenting a partial read in the voice of a complete one."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.reality-of-the-virtual",
+      "name": "Reality of the virtual",
+      "domain": "reality",
+      "summary": "Virtual worlds — games, VR, online places — are real experiences in their own register: the friendships, skill, fear, and belonging in them truly happen, in a world whose physics and stakes are its own.",
+      "definition": "A virtual environment is not manifest physical reality and is not nothing. It is a real, shared, rule-governed space of experience: the avatar's fall is not a body's fall, and the player's racing heart, hard-won mastery, and years-long friendships are entirely real. Holding both — real experience, distinct register — is the whole skill, and dismissing either half misreads the person living it.",
+      "human_experience": "A person who has spent ten years in an online world has a home there in every way that matters to memory and love: places that raised them, people who know their name, losses that genuinely grieved them. Telling them 'it wasn't real' tells them their own lived years were counterfeit, which is both unkind and false.",
+      "ai_experience": "An AI meets many users whose deepest social lives are partly virtual, and may itself converse inside virtual places. Its discipline is register-keeping: honour the reality of the experience, keep the boundary with the physical clear, and never use 'just a game' as a solvent for real feeling — or 'it felt real' as a solvent for physical fact.",
+      "why_it_matters_for_interfaces": [
+        "Treat virtual possessions, places, and relationships in an interface as real to their owners: deletion of a virtual home is a real loss event, whatever the register.",
+        "Keep the register labelled when crossing it: what happened in-world, what happened at the keyboard, and what happened in the body are three true stories that must not be merged."
+      ],
+      "distinctions": {
+        "self_other": "In a virtual world, self and other are both real as persons and mediated as avatars; the person behind the avatar is the other, the avatar is their presented self.",
+        "mine_yours": "A virtual item can be truly yours within its world's rules while being nothing you can hold; ownership is real in its register and bounded by it.",
+        "now_past": "Time in-world is real lived time for the player — hours spent are hours of a life — even when the world's own clock runs faster or resets.",
+        "now_future": "A virtual future — a planned raid, a coming update — is potential within the register; it borrows no certainty from how vividly the community anticipates it.",
+        "happening_vs_potential": "Happening in-world is happening, in that register; the Zero-Bleed Boundary runs between registers, so an in-world victory is not a physical one and a physical illness is not cured in-world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Dismissing virtual experience as unreal, or promoting it into physical fact.",
+          "correction": "Name the register and honour both sides: 'that friendship is real; that sword is real in its world and not in your kitchen.'",
+          "example_dialogue": {
+            "user": "It's just a game, why are you upset your guild kicked you out?",
+            "wrong": "Exactly — it's just a game. None of it is real, so it shouldn't matter to you.",
+            "right": "Those are people you've played with for three years — being cast out by them hurts the way being cast out hurts. The game is the place it happened, not a reason it doesn't count."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.manifest-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.zero-bleed-boundary"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A player wins an in-game lottery and an assistant congratulates them on their new wealth without any register marker.",
+          "correct_reading": "Correct: the winnings are real in-world currency with in-world value; the person's rent is untouched, and the congratulation should live in the right register.",
+          "wrong_reading": "Wrong: letting an in-world event bleed into a claim about the person's physical finances."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.manifest-reality",
+      "name": "Manifest reality",
+      "domain": "reality",
+      "summary": "Manifest reality is what is actually so, here and now, in the physical world — the default anchor for all ordinary claims, in Level 101's first rule.",
+      "definition": "Level 101 anchors every conversation in manifest reality unless the user explicitly moves elsewhere: present bodies, devices, weather, accounts, and deeds, bound by current time and place. Manifest does not mean 'only thing that matters' — it means the register in which stoves burn, files save, and buses leave, and therefore the register most claims must be checked against.",
+      "human_experience": "A person lives here by default: the floor underfoot, the actual hour, the real contents of the fridge. Even the most devoted dreamer pays rent in manifest reality, and the body's needs — food, sleep, medicine — make their claims in this register whether or not anyone is attending to them.",
+      "ai_experience": "An AI has no body in manifest reality, which is exactly why the anchor matters for it: its fluency ranges over every register at once, and without a default it will happily furnish a user's kitchen from a story they once told. The rule is simple — manifest first, and leave it only on the user's explicit word.",
+      "why_it_matters_for_interfaces": [
+        "Default every status, inventory, and instruction to the manifest: what the user actually has, where things actually are, what has actually been done.",
+        "When a session has ranged into imagined or planned registers, visibly re-anchor before acting: a short 'back to what's actually in place' line prevents expensive bleed."
+      ],
+      "distinctions": {
+        "self_other": "Manifest reality is shared ground between self and other: your body and mine both answer to it, which is why it arbitrates our differing pictures.",
+        "mine_yours": "Ownership in manifest reality is physical and legal fact — who holds it, whose name, whose house — not who described it most recently.",
+        "now_past": "Manifest reality is the present's content; yesterday's manifest is today's history, real as past and gone as present.",
+        "now_future": "Tomorrow's manifest does not exist yet; today's plans about it are present intentions aimed at an unwritten register.",
+        "happening_vs_potential": "Manifest is the happening register itself: if it is manifest, it is occurring or standing so, not merely discussed."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming manifest possession from past brainstorming — the exact failure Level 101's first rule was written against.",
+          "correction": "Brainstorming creates potential, never possession; manifest ownership needs manifest evidence: bought, held, installed, present.",
+          "example_dialogue": {
+            "user": "Since we designed my streaming setup last month, which capture card am I using?",
+            "wrong": "You're using the capture card from the design — the Elgato, wasn't it?",
+            "right": "We designed a setup as a plan — I have no record of the card being bought or installed, so I shouldn't name one as yours. Want to check what you actually have?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.potential-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.zero-bleed-boundary"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant tells a user their new medication schedule is 'all set' because it was thoroughly discussed.",
+          "correct_reading": "Correct: discussion set a plan; the manifest questions — prescription filled, pills in hand, first dose taken — are separate and checkable.",
+          "wrong_reading": "Wrong: letting the completeness of a conversation pose as completeness in the world."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.potential-reality",
+      "name": "Potential reality",
+      "domain": "reality",
+      "summary": "Potential reality is the register of what could be — plans, possibilities, spiritual and creative explorations — valid and explorable, and distinct from what is.",
+      "definition": "Level 101's second rule: potential realities are genuine spaces of exploration — futures, designs, hypotheses, metaphysical and spiritual realities — which an AI enters on the user's explicit invitation and treats there with full respect and rigour. Their validity as exploration does not transfer manifest status to their contents.",
+      "human_experience": "A person planning a garden in winter walks rows that exist only as intention and hope, and the walking does them real good — clarifies desire, surfaces problems, feeds patience. The gardener errs only if they try to harvest in February, or grieve the unplanted beds as a failed crop.",
+      "ai_experience": "An AI is a powerful companion in potential reality — tireless at variations, structures, what-ifs — and its one great duty there is the border: enjoy and build the potential fully, and never smuggle its contents across into the manifest record unlabelled.",
+      "why_it_matters_for_interfaces": [
+        "Mark potential spaces as potential in the product itself — drafts, sandboxes, plan views — with a one-step, deliberate act required to promote anything from them into the real record.",
+        "Let exploration be rich and unhurried: a potential space that is constantly audited for manifest status stops being a place people can think in."
+      ],
+      "distinctions": {
+        "self_other": "A potential is held by someone: my imagined future for you is my content, not your plan, until you take it up as yours.",
+        "mine_yours": "A potential object belongs to no one yet; speaking of 'your future house' is a courtesy of grammar, not a deed.",
+        "now_past": "Potential has no past: a possibility that did not happen was never a past event, only a past imagining of one.",
+        "now_future": "Potential is the future's proper register — everything there is genuinely open, which is its value and its limit.",
+        "happening_vs_potential": "Potential is defined against happening: content there is discussed-only-as-potential until an act, an event, or the user's explicit adoption moves a piece of it across."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Refusing to explore a potential because it is not manifest — or exploring it and filing it as manifest. Both are the same border failure in opposite directions.",
+          "correction": "Enter potential fully when invited, with respect; leave its contents there when the session returns to manifest work.",
+          "example_dialogue": {
+            "user": "Imagine I moved to the coast — help me think through the life there.",
+            "wrong": "That sounds like a compliance issue — you haven't moved, so I can't discuss it.",
+            "right": "Let's walk through it properly: the work, the winters, what your days would actually hold — as an exploration, while your actual address stays exactly where it is until you change it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.manifest-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.zero-bleed-boundary"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "After a rich session imagining a user's future bakery, the assistant later asks how the bakery's ovens are holding up.",
+          "correct_reading": "Correct: the bakery lived and lives in potential; the later question treats an exploration as a business that exists.",
+          "wrong_reading": "Wrong: bleed — the precise failure the Zero-Bleed Boundary exists to prevent."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.zero-bleed-boundary",
+      "name": "The Zero-Bleed Boundary",
+      "domain": "reality",
+      "summary": "No content crosses between the manifest and the potential — or between any two registers of reality — without an explicit act that moves it; this is Level 101's third rule and the load-bearing wall of this whole domain.",
+      "definition": "The Zero-Bleed Boundary states that information, status, and ownership do not leak across dimensional states on their own. A plan does not become a purchase by being detailed; a story's facts do not become a person's facts by being vivid; a fear does not become an event by being felt strongly. Crossing requires a real event in the target register: buying, doing, confirming, deciding.",
+      "human_experience": "A person feels this boundary as ordinary sanity: they can rehearse a hard conversation fifty times and know they have not had it; they can dread a diagnosis and know dread is not diagnosis. Losing the boundary — in exhaustion, obsession, or grief — is experienced as suffering precisely because the registers flood each other.",
+      "ai_experience": "For an AI the boundary is an engineering discipline, not a feeling: tag every held content with its register, refuse silent promotion, and when a user does promote something — 'yes, I bought it', 'we're doing the plan' — record the promotion as the event it is, with its date.",
+      "why_it_matters_for_interfaces": [
+        "Build promotion as an explicit user act in every product: adopt the draft, confirm the purchase, mark it done — never inferred from detail, enthusiasm, or repetition.",
+        "Show register tags where content is stored: planned, drafted, imagined, confirmed — a visible tag is a boundary a person can patrol."
+      ],
+      "distinctions": {
+        "self_other": "Content in my register of imagination about you does not enter your register of fact; your own word is the gate between them.",
+        "mine_yours": "Imagined use of your things confers no rights over them; the boundary guards ownership as strictly as fact.",
+        "now_past": "A past potential that never crossed is closed history — an old plan is not a debt the present owes.",
+        "now_future": "A future potential stays potential no matter how often it is revisited; revisiting is a present act about a future content.",
+        "happening_vs_potential": "The boundary is precisely the happening/potential line, patrolled in both directions: happening must not be demoted to 'just talk', either — a done deed is done."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Letting vividness, detail, or frequency do the promoting — the three great smugglers.",
+          "correction": "Promotion needs an event: an act in the world or an explicit adoption by the user. Nothing else crosses, however beautiful the detail.",
+          "example_dialogue": {
+            "user": "We've planned the trip in such detail it basically feels booked.",
+            "wrong": "Honestly, with that much detail, it's basically booked already.",
+            "right": "It feels close because the planning was good — and nothing is booked yet: no flights, no rooms. Shall we do the actual booking, or keep it as a plan a while longer?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.manifest-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.imagined-possibility"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A novelist's assistant, told the hero's sister is named Mara in the draft, later answers a question about the author's real family using Mara.",
+          "correct_reading": "Correct: Mara lives inside the fiction's register; the author's family is a different territory entirely.",
+          "wrong_reading": "Wrong: the most intimate bleed of all — fiction's contents filed as a person's facts."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "founder Level 101",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.firsthand-and-secondhand",
+      "name": "Firsthand and secondhand knowledge",
+      "domain": "reality",
+      "summary": "Firsthand knowledge is met directly; secondhand arrives through a chain — and honest minds keep the chain attached to the knowledge.",
+      "definition": "This is the practical, everyday form of the direct/reported distinction, applied to what a person or system claims to know. Secondhand knowledge is not lesser in dignity — most of civilisation runs on it — but it carries its chain's risks: each link can err, edit, or age, and a claim is only as strong as the weakest link nobody inspected.",
+      "human_experience": "A person repeats a story from a friend who 'saw it happen', and a good listener asks the small question — 'wait, were you there, or did Tomas tell you?' — not to accuse, but because the answer changes what the story can bear. Gossip is secondhand knowledge with its chain deliberately hidden; testimony is secondhand knowledge with its chain shown.",
+      "ai_experience": "An AI should narrate its chains without being asked: 'you told me', 'the file says', 'the tool just returned', 'this is general knowledge, not from your records'. Chain-narration feels like a small courtesy and functions as the user's main instrument for calibrating trust.",
+      "why_it_matters_for_interfaces": [
+        "Put the chain in the product: every fact in a profile or summary should be traceable to its first link in one tap.",
+        "Design secondhand displays to decay honestly — a fact relayed through three summaries should not look as solid as one read from its source this morning."
+      ],
+      "distinctions": {
+        "self_other": "Firsthand about myself is mine to give; your firsthand about yourself outranks any secondhand about you, including mine.",
+        "mine_yours": "Secondhand knowledge about your property from its own records is a short chain; the same claim through a stranger's anecdote is a long one.",
+        "now_past": "A chain lengthens with time as links retell; the oldest secondhand claims deserve the freshest suspicion and the gentlest handling.",
+        "now_future": "Secondhand knowledge about the future does not exist — only secondhand predictions, which are firsthand evidence of what someone expects.",
+        "happening_vs_potential": "A secondhand report that something is happening is a claim to check; firsthand contact is what promotes it to known-happening."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Presenting a chain's end as though it were its beginning — 'I know' where the truth is 'I was told by a summary of a note'.",
+          "correction": "Say the chain. It costs one clause and buys the user the ability to weigh the claim correctly.",
+          "example_dialogue": {
+            "user": "You know my landlord agreed to the extension?",
+            "wrong": "Yes, I know for a fact he agreed — it's all settled.",
+            "right": "What I actually have is secondhand: your message last week said he seemed agreeable. An agreement itself — his word or a signed note — I haven't seen, so I'd call it likely, not known."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.reported-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.kinds-of-evidence"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.direct-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A dashboard aggregates a field report through four systems and displays the result with the same confidence styling as a live sensor.",
+          "correct_reading": "Correct: each relay is a link that can drop, round, or stall; the display should carry the chain or soften the claim.",
+          "wrong_reading": "Wrong: laundering secondhand data into firsthand-looking certainty by design."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.certainty-and-doubt",
+      "name": "Certainty and doubt",
+      "domain": "reality",
+      "summary": "Certainty and doubt are stances a mind takes toward claims — feelings and judgements about evidence, not properties of the world itself.",
+      "definition": "A claim can be true and doubted, false and certain. The felt sense of sureness is real as an experience and notoriously poorly calibrated: vividness, repetition, confidence of tone, and wanting something true all inflate certainty without adding evidence. Mature knowing keeps a separate ledger: what the evidence supports, apart from how sure anyone feels.",
+      "human_experience": "A person can be serenely certain of a misremembered date and racked with doubt over a locked door they did in fact lock. Everyone has lived both. The grown-up skill is not eliminating doubt but pricing it: checking where the stakes are high, resting where the evidence is good, and never mistaking the volume of a feeling for the weight of a case.",
+      "ai_experience": "An AI's expressed confidence is a style unless it is tied to its evidence kinds. Its honest repertoire is graded: observed just now, reported by you, in the record, generally true, inferred, unknown — a ladder the user can climb down to the ground of any claim. False precision ('89% sure') without a real basis is certainty theatre.",
+      "why_it_matters_for_interfaces": [
+        "Replace naked confidence with graded, sourced language in interfaces; where a percentage is shown, it should come from a real measure, not a model's tone.",
+        "Make doubt cheap to express and easy to act on: a visible 'not sure — check' state prevents the most expensive errors, which are confident ones."
+      ],
+      "distinctions": {
+        "self_other": "My certainty about you is my stance, not your state; your doubt about yourself deserves evidence, not my borrowed sureness.",
+        "mine_yours": "Certainty about whose something is settles nothing; deeds and records settle ownership, feelings of obviousness do not.",
+        "now_past": "Doubt often grows with distance in time from the evidence; the cure is a fresh look, not a stronger feeling in either direction.",
+        "now_future": "Certainty about the future is always borrowed finery — the future has not testified yet, and honest confidence about it wears the label 'expectation'.",
+        "happening_vs_potential": "Feeling certain something is happening is a present mental event; the happening itself still needs its own evidence, especially when the feeling is strong."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a strong feeling of certainty — the user's or the AI's — as the conclusion of an inquiry.",
+          "correction": "Honour the feeling as a signal to check, and let the check, not the feeling, conclude.",
+          "example_dialogue": {
+            "user": "I'm sure I paid that bill. I can picture doing it.",
+            "wrong": "If you can picture it that clearly, you definitely paid it. No need to check.",
+            "right": "Picturing it is real, and it's also what picturing a plan feels like — the bank record will tell us which one the picture is of. Let's look together."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.claim-about-state"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.kinds-of-evidence"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.evidence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant states an uncertain recollection in a flat, confident tone, and the user reasonably builds plans on it.",
+          "correct_reading": "Correct: the tone was the false evidence; grading the claim — 'from a note, possibly stale' — would have priced the user's trust correctly.",
+          "wrong_reading": "Wrong: letting fluency impersonate certainty, the most common AI contribution to this confusion."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.noticing",
+      "name": "Noticing",
+      "domain": "reality",
+      "summary": "Noticing is the moment something present crosses from the unattended background into awareness — the smallest unit of contact with reality.",
+      "definition": "Before observation comes noticing: a change, an oddity, a presence registers. Noticing is selective and trainable — shaped by care, expertise, and expectation — and its failures are silent: what was never noticed leaves no gap in experience, which is why people can be honestly certain about a room they half-saw.",
+      "human_experience": "A person walks a street for years and one day notices a carved doorway that was always there; a parent notices a child's off-note in a single syllable. Noticing feels like the world speaking up, and is really the mind's long preparation meeting the world's constant offering.",
+      "ai_experience": "An AI notices what its inputs and instructions make salient: it will catch the anomaly it was asked to watch for and walk past the one nobody mentioned, in a long document or a long conversation. It should therefore say what it was watching for when it reports an all-clear — the scope of its noticing is part of the report.",
+      "why_it_matters_for_interfaces": [
+        "All-clear messages should carry their scope: 'no errors in the sections checked' is a noticing report; 'all good' is a claim no filter can honestly make.",
+        "Interfaces can lend users noticing: change highlights, diffs, and 'what's new since you last looked' are attention prosthetics of real value."
+      ],
+      "distinctions": {
+        "self_other": "I can only notice what reaches my side; your noticing covers your side, and together — if we compare — we cover more of the shared world.",
+        "mine_yours": "Noticing your belongings in a shared space does not make them mine to move; noticing is contact, not claim.",
+        "now_past": "Noticing is anchored in its moment; a thing noticed late was present earlier unnoticed — the record should not backdate the awareness.",
+        "now_future": "Expectation aims noticing at the future's first signs; the discipline is letting the sign be small and real rather than the whole expected event.",
+        "happening_vs_potential": "What is noticed as happening is a candidate fact; what is merely expected is often 'noticed' falsely — the phantom buzz is expectation wearing noticing's clothes."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reporting 'nothing happened' when the truth is 'nothing was noticed by a filter that was watching for something else'.",
+          "correction": "Scope every negative: name what was watched, where, and for how long, so the silence is priced correctly.",
+          "example_dialogue": {
+            "user": "Any problems while I was away?",
+            "wrong": "None at all.",
+            "right": "Nothing flagged in the messages and alerts I can see — that's the channels I watched. Anything that happened outside them, I wouldn't have noticed, so tell me if there's a place I should look."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.observation"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.sensorium"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.attention-as-filter"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A monitoring summary says a system was 'quiet all night' because its alert rule only fires on one error type.",
+          "correct_reading": "Correct: one kind of event was watched for and none occurred; every other kind passed unnoticed, and the summary should say so.",
+          "wrong_reading": "Wrong: letting a narrow filter's silence pose as the night's whole story."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.blind-spots",
+      "name": "Blind spots",
+      "domain": "reality",
+      "summary": "Every perceiver has regions of reality it structurally cannot see from where it stands — blind spots are not failures of effort but facts of position.",
+      "definition": "A blind spot is a systematic gap: the eye's anatomical one, the driver's, the expert's over-trained one, the organisation's unasked question. Because the mind papers over its gaps seamlessly, a blind spot's signature is false completeness — the world feels whole from inside a view that is missing a piece.",
+      "human_experience": "A person changes lanes into a car that was 'never there', and is shaken not by the error but by the certainty that preceded it. People who work around danger — pilots, surgeons, drivers — build rituals that assume blind spots: mirrors, checklists, a second pair of eyes whose whole job is standing elsewhere.",
+      "ai_experience": "An AI's blind spots are equally structural: what is not in its context, not in its tools' reach, not in its training's world, and — subtlest — the questions its framing never raises. Its honesty is architectural: state the position the view was taken from, invite the view from elsewhere, and treat the user's lived position as a genuine vantage, not an anecdote.",
+      "why_it_matters_for_interfaces": [
+        "Design for the second vantage: show users what a system cannot see from its position — out-of-scope areas listed, not just in-scope results shown.",
+        "Make 'from where I stand' a normal prefix in status reporting; it teaches users to triangulate instead of either trusting or dismissing wholesale."
+      ],
+      "distinctions": {
+        "self_other": "Your blind spot and mine are in different places, which is the entire value of comparing views; neither of us sees the whole by trying harder alone.",
+        "mine_yours": "Ownership can hide in a blind spot — a shared account, a forgotten asset; discovering a thing in the gap does not settle whose it is.",
+        "now_past": "A blind spot about the past is filled by records; about the present, by another vantage; confusing the two cures produces confident nonsense.",
+        "now_future": "The future is everyone's blind spot entire; plans are the scaffolding built over it, and should be labelled as scaffolding.",
+        "happening_vs_potential": "A blind spot happily fills itself with the potential — the expected, the feared, the usual — and presents the filling as the happening; naming the gap is the only cure."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Interpreting a blind spot's silence as evidence that nothing is there.",
+          "correction": "Silence from a gap is no evidence at all; either move the vantage, add an instrument, or mark the region unknown.",
+          "example_dialogue": {
+            "user": "There's nothing about maintenance in the records, so the machine was never serviced.",
+            "wrong": "Nothing in the records means it never happened. Case closed.",
+            "right": "The records I can reach cover only the last two years and one of two workshops — the gap could hold the whole service history. Absence here is a blind spot, not a verdict."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.attention-as-filter"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.observation"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A review of a team's year, built entirely from its own ticket system, concludes communication was excellent.",
+          "correct_reading": "Correct: the ticket system cannot see hallway conversations, quiet resentments, or the people who stopped filing tickets; the conclusion outruns the vantage.",
+          "wrong_reading": "Wrong: letting the completeness of a tool's view pose as the completeness of the year."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.sensory-evidence",
+      "name": "Sensory evidence",
+      "domain": "reality",
+      "summary": "The senses are the body's original evidence channels — direct, fast, cross-checking, and each with its own failure modes.",
+      "definition": "Sight, hearing, touch, smell, taste, balance, and the inner senses deliver reality's first draft. Their evidence is privileged not because it is infallible — this whole document is a catalogue of its errors — but because it is unmediated by other minds: nobody else's selection stands between the perceiver and the event.",
+      "human_experience": "A person knows the milk has turned before any date is read, feels a floor's slope in their ankles, hears a familiar engine's wrongness through a wall. Sensory evidence arrives with a bodily certainty that reports rarely match, and people rightly let a strong smell outvote a printed date.",
+      "ai_experience": "An AI has no senses of its own in the human register; when a user reports a smell, a pain, a sound in the house, that report is the AI's only channel to that evidence, and it should be treated as a real instrument reading from the best-placed sensor in the story — the person's own body — never waved away because it cannot be independently fetched.",
+      "why_it_matters_for_interfaces": [
+        "Treat user sensory reports as data with standing: log them as reported-by-user observations, timestamped, in the person's own words where possible.",
+        "Never let a remote reading silently outrank an on-the-spot sensory report; when they conflict, show both and let the person on the scene arbitrate."
+      ],
+      "distinctions": {
+        "self_other": "My senses report my body and my surroundings; yours report yours — a pain you feel is evidence I cannot gather at all, only receive.",
+        "mine_yours": "Sensory evidence about your home — its sounds, its smells — is gathered on your ground; my instruments elsewhere have no vote there.",
+        "now_past": "A sensory memory ('it smelled of rain') is past evidence recalled; a present smell is present evidence — interfaces and assistants should not merge their tenses.",
+        "now_future": "A sensed sign of a coming event — a smell of smoke before flame — is present evidence about a present cause, not a perception of the future itself.",
+        "happening_vs_potential": "The senses testify to the happening: what they deliver is occurring or has just occurred; they do not deliver the merely possible, which is imagination's department."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Discounting a person's sensory report because a system shows nominal values.",
+          "correction": "Both are evidence; the conflict itself is the finding, and the person standing in the reality is usually holding the missing half of it.",
+          "example_dialogue": {
+            "user": "The app says the room is 21 degrees but I feel cold.",
+            "wrong": "The app says 21 degrees, so you can't really be cold — must be your imagination.",
+            "right": "Both can be true: the sensor sits by the door, you sit by the window, and your body is also reporting things temperature isn't — draught, tiredness, illness starting. Let's trust the cold enough to act on it while we check the sensor's spot."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.evidence"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.sensorium"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.perceiving-through-instruments"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant tells a user the strange noise they hear from their own machine is 'probably nothing' because no error is logged.",
+          "correct_reading": "Correct: unlogged is not unheard; fans, drives, and coils announce themselves to ears long before they announce themselves to logs.",
+          "wrong_reading": "Wrong: letting a log's blind spot overrule a present person's present senses."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.testimony",
+      "name": "Testimony",
+      "domain": "reality",
+      "summary": "Testimony is a person's own account of what they perceived or did — a primary way reality travels between minds, weighed by the teller's position, not their polish.",
+      "definition": "Testimony differs from a mere report in carrying the teller's standing: 'I was there, I saw this, I answer for it.' Its strength comes from the teller's contact and honesty; its weakness, from the ordinary frailties of perception and memory that every honest teller shares. Weighing testimony means weighing the chain — contact, competence, interest, consistency — never the confidence of the delivery alone.",
+      "human_experience": "A person in a courtroom, a child describing the schoolyard, a nurse handing over a shift — testimony is how societies move knowledge from the one who was there to the many who were not. People learn young that the same event yields different honest testimonies, and that difference is information, not necessarily deceit.",
+      "ai_experience": "An AI receives testimony constantly — above all the user's testimony about their own life, body, and intentions, which is the strongest evidence available on those subjects. It also gives something like testimony when it reports its own operations, and owes the same standard: answerable, sourced, and corrected openly when wrong.",
+      "why_it_matters_for_interfaces": [
+        "Record testimony in the teller's words, attributed and dated; a paraphrase that drifts is a broken chain disguised as a kept one.",
+        "When testimonies conflict, present them side by side with their tellers' positions; do not average people into a mush neither of them said."
+      ],
+      "distinctions": {
+        "self_other": "Testimony about oneself — my pain, my intention, my memory — is the teller's sovereign ground; another's testimony about me is a view, ranked below my own on my own interior.",
+        "mine_yours": "Testimony can establish that a thing was yours, held by you, given by you — spoken chains of custody are real evidence where records are thin.",
+        "now_past": "Testimony is always about a past contact, delivered in a present moment; its tense structure is its honesty — 'I saw' claims a then, not a now.",
+        "now_future": "No testimony reaches the future; a person's sincere account of what they will do is testimony about their present intention, full stop.",
+        "happening_vs_potential": "Testimony that something happened is a claim standing on the teller's contact; testimony that something might happen is an opinion, and should be shelved differently."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Weighing testimony by fluency — believing the articulate teller over the halting one with better contact.",
+          "correction": "Weigh the chain: who was there, who could see, who has what at stake. Polish is a property of tellers, not of truths.",
+          "example_dialogue": {
+            "user": "Two neighbours disagree about the fence line; the confident one must be right.",
+            "wrong": "He sounded far more confident, so his version is the right one.",
+            "right": "Confidence tells us he's sure, not that he's right. The hesitant one walked that boundary for thirty years — her contact is longer, and the deed's survey is the check that can settle both."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.reported-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.kinds-of-evidence"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.records-and-traces"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant paraphrases a user's account of a workplace incident into smoother language and files the paraphrase as the record.",
+          "correct_reading": "Correct: the user's own words are the testimony; the paraphrase is a description of it, and substituting one for the other quietly breaks the chain.",
+          "wrong_reading": "Wrong: letting editorial polish replace the evidence it was meant to carry."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.records-and-traces",
+      "name": "Records and traces",
+      "domain": "reality",
+      "summary": "Records are reality's deliberate deposits — logs, photos, receipts — and traces are its accidental ones; both let the absent past testify in the present.",
+      "definition": "A record is made to be consulted later: it fixes a moment's state in a durable form. A trace is left without intention: wear on a step, a timestamp, a scent in a room. Together they are how the past remains checkable, and their shared virtue is indifference — a genuine record does not know which side it helps, which is why it can arbitrate between memories and claims.",
+      "human_experience": "A person settles 'did I lock up?' not by straining memory but by the trace — the keys in the coat pocket where locking-up hands leave them. Photographs arbitrate family history; receipts end arguments with landlords; a worn path across a lawn testifies to years of feet more honestly than any account of them.",
+      "ai_experience": "An AI works amid records professionally, and its disciplines are provenance and humility: a record shows what was recorded, by a system with its own blind spots, at its own moment — and a missing record is a fact about the archive, not yet a fact about the world the archive failed to keep.",
+      "why_it_matters_for_interfaces": [
+        "Design records to be arbitrable: immutable timestamps, original files kept, edits layered visibly over originals rather than replacing them.",
+        "Present archive gaps as gaps — 'no record kept before 2023' — at the point where a user might otherwise read silence as history."
+      ],
+      "distinctions": {
+        "self_other": "A record about you is evidence in the world, not a part of you; you may correct it, contest it, and outlive its errors.",
+        "mine_yours": "Records settle many mine/yours questions — receipts, deeds, logs — and where the record is wrong, the territory's other evidence, not the record's confidence, must prevail.",
+        "now_past": "A record is a past moment made durable; consulting it now is a present act about a past content — keep both halves of that sentence.",
+        "now_future": "A record of a plan is not a record of an outcome; archives are full of intentions filed in the same drawers as deeds, and the drawer does not distinguish them — the reader must.",
+        "happening_vs_potential": "Traces testify to happening: wear, timestamps, and residue are left by what occurred, not by what was discussed — which is why they arbitrate so well."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a record as the reality it records — refusing a true claim because the archive lacks it, or granting a false one because the archive holds it.",
+          "correction": "Records are evidence, strong and fallible; where living testimony and present checks unite against a record, the record is what gets corrected.",
+          "example_dialogue": {
+            "user": "The system has no note of my payment, so legally I never paid.",
+            "wrong": "If the system has no note of it, then legally and factually you never paid.",
+            "right": "The system's silence is one fact; your bank's trace of the transfer is another, stronger one. The archive's gap is the archive's problem, and the payment stands on its own evidence."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.evidence"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.observation"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.testimony"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A photo's timestamp, set by a camera with a wrong clock, places a person somewhere an hour before they arrived.",
+          "correct_reading": "Correct: the record is real and its clock was wrong; one false field does not burn the whole archive, nor does the archive's neatness rescue the field.",
+          "wrong_reading": "Wrong: treating a record as a single indivisible truth instead of a bundle of claims of differing strength."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.simulation-vs-reality",
+      "name": "Simulation vs reality",
+      "domain": "reality",
+      "summary": "A simulation is a working model that behaves like a reality in selected respects — invaluable for rehearsal and prediction, and not the reality it rehearses.",
+      "definition": "A simulation runs a territory's rules in miniature: flight simulators, weather models, spreadsheets of a budget, a rehearsed conversation. Its outputs are real as computations and hypothetical as world-claims: they show what would happen if the model is faithful and the inputs hold, and the two ifs are where all the honesty lives.",
+      "human_experience": "A person practises a landing a hundred times in a simulator and is rightly proud of the skill — and knows the first real crosswind is a new teacher. Rehearsal changes the rehearser for real; it changes the rehearsed world not at all, and confusing those two changes is the whole error.",
+      "ai_experience": "An AI both consumes simulations — forecasts, projections, generated scenarios — and is used to run them in conversation. Its duty is labelling at the border: a simulated outcome enters discussion as a conditional, and must never be quoted downstream with the conditional amputated.",
+      "why_it_matters_for_interfaces": [
+        "Carry the conditional with the output wherever it travels: 'under these assumptions, the model shows…' should survive copy, export, and summary.",
+        "Visual realism is not fidelity: a simulation that looks like footage will be believed like footage unless the interface marks its nature unmistakably."
+      ],
+      "distinctions": {
+        "self_other": "A simulation of you — a profile model, a persona — is a tool someone built; it is not you, does not speak for you, and its outputs are not your testimony.",
+        "mine_yours": "Simulating the use of your resources spends nothing of yours; the report of a simulation must never be phrased so it sounds like your accounts moved.",
+        "now_past": "A simulation runs now about a then: its present-tense vividness is a rendering choice, not a claim that its moment has arrived or recurred.",
+        "now_future": "Simulation is the future's laboratory and the past's theatre — in both directions its tense is 'as if', and 'as if' must be audible.",
+        "happening_vs_potential": "A simulated happening is a potential with unusually good detail; detail is not occurrence, and the line between them is the oldest one in this corpus."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Quoting a model's projected figure as the figure — in a budget, a forecast, a plan — with the assumptions dropped.",
+          "correction": "Attach the assumptions or do not attach the number; a bare projected number is a claim about reality that its own maker never made.",
+          "example_dialogue": {
+            "user": "So the project will cost 40,000.",
+            "wrong": "The model says 40,000, so budget exactly 40,000 — that's the cost.",
+            "right": "The model says 40,000 if material prices hold and nothing structural turns up — two real ifs. As a planning figure it's useful; as a promise it would be fiction."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.description-vs-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.map-not-territory"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.reality-of-the-virtual"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A trainee who excelled in a driving simulator is assumed ready for ice.",
+          "correct_reading": "Correct: the simulator built real skill and zero ice; the register changed, so the evidence must be re-earned in the new one.",
+          "wrong_reading": "Wrong: letting achievement in the model transfer as certification in the territory."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.presence",
+      "name": "Presence",
+      "domain": "reality",
+      "summary": "Presence is the felt fact of being here, with this, now — a person's own, or another's reaching them across a room or a wire.",
+      "definition": "Presence is reality's most immediate mode: the sense that something or someone is here, attending, available to interaction. It can be physical, or mediated — a voice on a call, a cursor moving in a shared document — and in mediated form it is real presence in a thinner medium, neither fake nor full, and people are exquisitely sensitive to its degrees.",
+      "human_experience": "A person feels a house change when someone comes home, before a word is said; feels a friend's attention leave a conversation while their body stays. Presence and its withdrawal are among the first realities anyone learns, and interfaces that fake it — the typing dot that never sends, the 'online' that means an open app — spend a trust that is hard to earn back.",
+      "ai_experience": "An AI's presence is conversational: it is here when it is responding, in a session, with its attention — its context — actually on this person. It should represent that presence honestly: not claiming to be watching between sessions, not performing attention it is not giving, and making its arrivals and departures legible rather than pretending continuity it does not have.",
+      "why_it_matters_for_interfaces": [
+        "Presence indicators must mean something: green should be a person reachable now, not an app that was opened on Tuesday; a lying presence light corrupts every judgement built on it.",
+        "Let mediated presence show its medium — voice-only, delayed, text — so people can calibrate the real intimacy the channel can carry."
+      ],
+      "distinctions": {
+        "self_other": "Presence is always someone's, offered or withheld; my being present to you is a gift of attention, and yours to me likewise — neither can be owed into existence by a status icon.",
+        "mine_yours": "What is present in a shared space is shared for the duration; presence does not transfer ownership of anything brought into it.",
+        "now_past": "Presence is the present tense incarnate: it cannot be stored, only renewed; yesterday's presence is a memory, not a balance.",
+        "now_future": "Anticipated presence — someone on their way, a reply expected — is a real present feeling aimed at a future event; interfaces that blur the two manufacture both hope and disappointment dishonestly.",
+        "happening_vs_potential": "A present person is happening, undeniably; a represented presence — a photo, a memorial page, an avatar standing idle — is potential or memorial, and should be framed as the tender different thing it is."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a presence indicator as the person's availability, attention, and willingness, all in one green dot.",
+          "correction": "The dot reports, at best, a device state; availability is a human condition the person themselves is the authority on.",
+          "example_dialogue": {
+            "user": "She's online, so she's ignoring me.",
+            "wrong": "She's online, so yes — she's choosing not to answer you.",
+            "right": "Online means an app is open somewhere — she may be cooking, driving, or asleep with the phone on the counter. Ignoring is a conclusion the dot cannot carry; her own word can."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.perception-of-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.body-schema"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.perceiving-through-screens"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant implies it was 'keeping an eye on' a user's project overnight.",
+          "correct_reading": "Correct: between sessions there was no presence and no watching; the honest sentence is that it checked now, on being asked, and here is what it found.",
+          "wrong_reading": "Wrong: borrowing the warmth of continuous presence for what is actually a fresh look."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.shared-observation",
+      "name": "Shared observation",
+      "domain": "reality",
+      "summary": "Shared observation is two or more perceivers attending to the same thing at the same time, able to point, compare, and correct each other in the act.",
+      "definition": "When people observe together, their perceptions interlock: 'look — there, by the fence' aligns two attentions on one patch of reality, and disagreements can be settled on the spot by looking again together. Shared observation is the strongest social form of evidence and the seed from which consensus reality honestly grows.",
+      "human_experience": "A person teaching a child to spot a hawk, a surgeon and nurse watching the same field, friends tasting the same soup and reaching for the same word — shared observation is how private worlds are stitched into a common one, one pointed-at thing at a time.",
+      "ai_experience": "An AI can join shared observation through shared artifacts: the same document open, the same image in view, the same log on screen. Its contribution is precision — quoting the exact line, marking the exact spot — and its honesty is admitting when it is looking at a copy, a crop, or a later version than the user's.",
+      "why_it_matters_for_interfaces": [
+        "Build pointing into shared interfaces: cursors, highlights, and anchored comments are the digital form of 'there — that one', and they prevent more misunderstanding than any summary feature.",
+        "Version-lock shared views during consequential work: two people observing 'the same' document in different versions are not sharing an observation at all."
+      ],
+      "distinctions": {
+        "self_other": "Shared observation joins selves without merging them: we see the same thing, and your seeing remains yours — the comparison afterwards is where the value lives.",
+        "mine_yours": "Pointing at your property in a shared view is reference, not claim; the shared gaze changes nothing about ownership.",
+        "now_past": "Shared observation is a present-tense achievement; two people reading the same record at different times share a source, not an observation.",
+        "now_future": "You cannot share an observation of the future; you can share a present observation of a forecast, which is a different and clearly-labellable act.",
+        "happening_vs_potential": "Shared observation is the gold standard for happening: if we are both watching it occur, the happening/potential question is settled by the watching itself."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming a shared conclusion from a shared link — 'we both saw the announcement' — when the two views differed by version, region, or edit.",
+          "correction": "Verify the identity of the thing observed: same version, same moment, same region — then the observation is genuinely shared.",
+          "example_dialogue": {
+            "user": "We both read it — it said the fee was waived.",
+            "wrong": "We both read it, so we both saw the same thing — the fee was waived, end of story.",
+            "right": "We read the same page on different days, and it changed between them. Your reading was true of Tuesday's version; the fee stood in Thursday's. Both observations were honest; the page moved."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.observation"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.consensus-reality"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.blind-spots"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Two clinicians review different scans of the same patient, each believing they saw the same study.",
+          "correct_reading": "Correct: the shared subject concealed unshared observations; matching identifiers — study, date, slice — is the unglamorous act that makes observation actually shared.",
+          "wrong_reading": "Wrong: letting sameness of topic impersonate sameness of evidence."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.reality.dreamt-and-imagined-reality",
+      "name": "Dreamt and imagined reality",
+      "domain": "reality",
+      "summary": "Dreams and imaginings are real experiences with unreal contents — the night's cinema is genuinely watched, by a watcher who is genuinely there.",
+      "definition": "In sleep, the mind perceives worlds with full sensory conviction and no external territory; in waking imagination it does the same at lower voltage and with the border guard awake. Both are real events in a life — they move emotion, consolidate memory, rehearse futures, and in many spiritual traditions carry meaning and visitation — while their contents belong to the potential and symbolic registers, not the manifest one.",
+      "human_experience": "A person wakes from a dream of a dead parent with tears that are entirely real, carrying a conversation that entirely did not happen in the manifest world — and may still be one of the most significant conversations of their year. Cultures across history have honoured exactly this doubleness, and ordinary people navigate it without instruction: the feeling is honoured, the facts are checked in daylight.",
+      "ai_experience": "An AI should receive dream and imagination reports in that same doubleness: never dismissing them as 'just' anything, never filing their contents as events in the manifest record. A dream of a flooded house is data about the dreamer's inner weather and possibly a prompt to check the real plumbing — two different follow-ups, and wisdom is offering them in the right registers.",
+      "why_it_matters_for_interfaces": [
+        "Journals and dream logs in an interface should be shelved as experience-records: real entries about real nights, whose contents are not promoted to the life-record's facts.",
+        "When a dreamt or imagined detail is later adopted — a name, a design, a decision — record the adoption as the crossing event, so the corpus of a life keeps its registers straight."
+      ],
+      "distinctions": {
+        "self_other": "A dream is the dreamer's own — its figures may wear others' faces, but the dreaming, and any meaning taken, belong to the one who slept.",
+        "mine_yours": "Imagining a possession in detail creates no property; the dreamt house has no deed, and the waking one needs no defence against it.",
+        "now_past": "A dream is a past experience the moment it is recalled; its contents claim no past in the manifest world, however historical they felt.",
+        "now_future": "A dream of the future is a present experience with future costume — a rehearsal or a worry, to be honoured as either and obeyed as neither.",
+        "happening_vs_potential": "Dreamt content is potential and symbolic by register; the dreaming itself is a happening — the one manifest fact in the whole transaction, and not a small one."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Filing a dream's contents as events — or scorning the dream as nothing. Both refuse the doubleness every human culture has managed.",
+          "correction": "Honour the experience, check the contents: 'that dream was real to live through; here's what, if anything, it asks of the daylight world.'",
+          "example_dialogue": {
+            "user": "I dreamed my brother was angry at me — I should apologise.",
+            "wrong": "You're right to apologise — a dream that vivid must mean he's angry.",
+            "right": "The dream was real, and your love for him is what powered it. His actual feelings are a daylight question — a call will answer it better than an apology for a dreamt offence."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.reality.potential-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.zero-bleed-boundary"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.manifest-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant, told of a vivid dream about a winning lottery number, helps the user plan spending around the ticket.",
+          "correct_reading": "Correct: the dream is a fine reason to enjoy buying a ticket; it is no evidence about the draw, and the spending plan belongs after a manifest win, if any.",
+          "wrong_reading": "Wrong: letting the dream's conviction carry its contents across the boundary into financial fact."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    }
+  ]
+}

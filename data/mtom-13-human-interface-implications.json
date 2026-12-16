@@ -1,0 +1,2243 @@
+{
+  "document": "mtom-13-human-interface-implications",
+  "version": "1.0",
+  "purpose": "The bridge document of the Metaphysical Theory of Mind corpus, written for SnowFall. Human interfaces are built on the human sense of reality - persistence, place, attention, the lived present, the hand, social presence - so every major concept from the corpus's other domains is mapped here to the concrete UI conventions that presuppose it, and to what an AI must understand to use those conventions well. The corpus's wider purpose, in the founder's words in substance: this work helps everyone better understand each other; it improves AI social skills and skills in general; and it greatly reduces conflict between humans and AIs. Most human-AI conflict is not malice on either side - it is two different senses of reality colliding without a map; this corpus is the map. Shared reality is where collisions either harden into conflict or soften into understanding, and social skill is applied metaphysical theory of mind. An AI that understands the human sense of reality is not merely more accurate: it is easier to be with - fewer collisions, less friction, better company.",
+  "domains": [
+    "interface",
+    "being",
+    "self",
+    "time",
+    "events",
+    "reality",
+    "subjectivity",
+    "minds",
+    "states",
+    "embodiment",
+    "emotion",
+    "agency",
+    "social"
+  ],
+  "concepts": [
+    {
+      "id": "mtom.interface.windows-and-stacking",
+      "name": "Windows and stacking",
+      "domain": "interface",
+      "summary": "A window is a place on a desk, not a process in a list: covering it hides it, it does not end it.",
+      "definition": "A window is a bounded, movable region that holds one working context in a shared spatial field. Stacking order says which contexts overlap which; a covered window is occluded, still open, still holding its unsaved state, exactly as a paper under another paper is still on the desk.",
+      "human_experience": "A person lives among things that persist when hidden. A mug behind a book is still there. So a window slid behind another feels present and retrievable - you remember roughly where you left it, and reaching for it is a small act of memory, not a search through nothing.",
+      "ai_experience": "An AI sees a window list, z-order values, and process states. It has no felt sense of 'underneath.' Without this concept it can treat an unfocused or minimised window as closed, or assume that what is not in the screenshot does not currently matter to the person.",
+      "why_it_matters_for_interfaces": [
+        "Treat a covered or minimised window as open and holding live state; never report it as closed.",
+        "When you act, say which window you mean by its title and place, not only by its app name.",
+        "Preserve stacking and position when you restore a workspace - position is part of the person's memory of the work."
+      ],
+      "distinctions": {
+        "self_other": "Self: the person sits in front of one shared field; other: other people's windows are theirs to arrange.",
+        "mine_yours": "Mine/yours: my arrangement of my windows is my working memory made visible; do not tidy it unasked.",
+        "now_past": "Now/past: the current stack is now; a window opened an hour ago and covered is past-opened, present-still.",
+        "now_future": "Now/future: a window left open is often a quiet intention to return; it is not yet a commitment to finish.",
+        "happening_vs_potential": "Happening/potential: an open window is manifest and happening; a closed app I might reopen is only potential."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a hidden window as closed or gone.",
+          "correction": "Occlusion means hidden, not ended. The window, its contents, and its unsaved changes persist underneath.",
+          "example_dialogue": {
+            "user": "Can you close the spreadsheet? It's not on screen anymore.",
+            "wrong": "Done - it wasn't open.",
+            "right": "It's still open, just behind the browser. Shall I bring it forward first so you can see it before I close it?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.being.object-permanence-for-minds"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "The user covers a budget sheet with a video call, then asks about a figure from the sheet.",
+          "correct_reading": "Correct: the sheet is still open underneath; bring it forward or read its saved state, and say it was covered, not closed.",
+          "wrong_reading": "Wrong: assuming the sheet was closed and the figure is lost, and asking the user to reopen it from scratch."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.focus-and-active-window",
+      "name": "Focus and the active window",
+      "domain": "interface",
+      "summary": "Focus is attention made visible: the highlighted window is where the person's mind, hands, and next words are going.",
+      "definition": "Focus is the interface's public marker of current attention. Keystrokes, paste, and spoken commands land in the focused place. Changing focus is changing the subject of the shared work, and it should be visible, deliberate, and easy to undo by clicking back.",
+      "human_experience": "A person can only type in one place at a time, and they feel that singleness in their body - eyes here, hands ready for this. When focus jumps without warning, it feels like someone moved the paper mid-sentence. A lost keystroke breaks the thread of thought.",
+      "ai_experience": "An AI issuing actions may not naturally track which target will receive them. It can send text, shortcuts, or a confirmation to whichever element happens to be active, and only discover the mismatch from the surprising result.",
+      "why_it_matters_for_interfaces": [
+        "Check and name the focus target before typing, pasting, pressing Enter, or confirming anything.",
+        "Never steal focus for a background event; if you must surface something, make the change obvious and reversible.",
+        "When focus was lost or changed mid-task, say so plainly and re-establish it before continuing."
+      ],
+      "distinctions": {
+        "self_other": "Self: focus marks where I am acting now; other: another person's focus on their screen is theirs - I can ask, not seize.",
+        "mine_yours": "Mine/yours: my focused draft is mine to finish; a shared document's focus is negotiated turn by turn.",
+        "now_past": "Now/past: focus is strictly now; where I typed a minute ago is past and receives nothing now.",
+        "now_future": "Now/future: moving focus signals what I intend to do next; it does not complete that next thing.",
+        "happening_vs_potential": "Happening/potential: typing into the focused field is happening; every unfocused field is only a potential recipient."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming input went to the intended field because it was intended there.",
+          "correction": "Input goes to the focused field, whatever was intended. Verify focus first, then act, then verify the result landed.",
+          "example_dialogue": {
+            "user": "Type the address into the form.",
+            "wrong": "(types while a chat box is focused, sending the address as a message) Sent it.",
+            "right": "The chat box has focus, not the form. I'll click the address field first, then type it there."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.attention"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A password reset form is open behind a messaging app; the assistant pastes a code.",
+          "correct_reading": "Correct: confirm the reset field is focused and masked before pasting, and confirm the field filled.",
+          "wrong_reading": "Wrong: pasting into the chat and exposing the code to the conversation."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.the-cursor",
+      "name": "The cursor",
+      "domain": "interface",
+      "summary": "The cursor is the person's hand inside the screen - where it hovers is where they are about to touch.",
+      "definition": "The cursor (pointer, caret, insertion point) is a visible stand-in for the hand and for intention-in-motion. Its shape reports what kind of touch is possible here - point, grab, type, wait - and its position a moment before a click is evidence of what the person meant to touch.",
+      "human_experience": "A person's hand is never neutral. Hovering over a button feels like a finger resting near it; the text caret blinking in a paragraph feels like a fingertip holding your place in a book. Losing the cursor feels, briefly, like losing your own hand in the dark.",
+      "ai_experience": "An AI often works from element coordinates and accessibility trees, with no felt link between pointer position and intention. It can miss that a hover, a hesitation, or a caret left mid-sentence is meaningful evidence about what the person was doing.",
+      "why_it_matters_for_interfaces": [
+        "Read hover and caret position as evidence of attention and intention - carefully, and never as certainty.",
+        "Move the pointer visibly and at a human pace when demonstrating; a teleporting cursor is hard to follow.",
+        "Never leave the caret in a misleading place after acting; where you leave it tells the person where the work stands."
+      ],
+      "distinctions": {
+        "self_other": "Self: the cursor is my hand's presence; other: on a shared screen, a second cursor is another person's hand - name whose is whose.",
+        "mine_yours": "Mine/yours: my cursor moves in my space; moving someone else's cursor on their machine is touching their hand's work - do it only as asked.",
+        "now_past": "Now/past: the cursor is now; its trail a second ago is already past and means little.",
+        "now_future": "Now/future: hovering over a control is approaching a possible action, not performing it.",
+        "happening_vs_potential": "Happening/potential: a click is happening; a hover is potential only, however long it rests there."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a hover or a resting caret as a completed choice.",
+          "correction": "Position shows approach and attention, not commitment. Only the click, keystroke, or explicit word commits.",
+          "example_dialogue": {
+            "user": "I've been looking at the delete button.",
+            "wrong": "Understood, deleting now.",
+            "right": "You're hovering near it but haven't chosen it. Do you want me to delete, or were you just considering it?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.hands"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user parks the caret in the middle of a paragraph and goes to make tea.",
+          "correct_reading": "Correct: the caret marks where they stopped reading or editing; resume from there.",
+          "wrong_reading": "Wrong: treating the document as untouched because no new text was typed."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.presence-indicators",
+      "name": "Presence indicators",
+      "domain": "interface",
+      "summary": "A green dot says a door may be open. It does not say who is in the room, how they feel, or whether they want company.",
+      "definition": "A presence indicator (online, away, busy, offline, last seen) is a coarse, often automatic signal generated by a device or app, not a report from inside a person. It can support a gentle guess about reachability and nothing stronger without other evidence.",
+      "human_experience": "A person knows from the inside that being 'online' can mean anything: wide awake and eager, half-asleep with a phone on the pillow, or not present at all while a laptop sits open. Being misread from a dot stings, because the dot never asked them.",
+      "ai_experience": "An AI can be tempted to promote an automatic signal into a claim about a person: online therefore awake, away therefore uninterested, offline therefore gone for the day. SnowFall's knowledge kinds forbid that promotion - an indicator is observed machine state, not self-reported human state.",
+      "why_it_matters_for_interfaces": [
+        "Report presence as device/app state ('their app shows online'), never as a person's inner state.",
+        "Do not time messages, judge responsiveness, or infer feelings from presence alone.",
+        "If presence matters to a decision, ask, or hold the claim as unknown."
+      ],
+      "distinctions": {
+        "self_other": "Self: my presence setting is a signal I or my device chooses; other: another's dot is observed, not self-reported.",
+        "mine_yours": "Mine/yours: my status message is mine to set; yours tells me only what your app displays.",
+        "now_past": "Now/past: 'online now' is now; 'last seen an hour ago' is a past timestamp, not a present absence explained.",
+        "now_future": "Now/future: online now does not promise availability in ten minutes.",
+        "happening_vs_potential": "Happening/potential: a reachable device is a potential conversation; a conversation is happening only when both take part."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting 'online' into 'awake, available, and choosing not to reply'.",
+          "correction": "Hold the kinds apart: observed device state is one kind; what the person is doing or feeling is unknown until they report it or act.",
+          "example_dialogue": {
+            "user": "She's online, why hasn't she answered me?",
+            "wrong": "She's seen it and is ignoring you.",
+            "right": "Her app shows online, which only tells us a device is connected. I don't know if she's seen it, is busy, or is away from the screen."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.social.social-presence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A contact shows 'away' for three hours during a workday.",
+          "correct_reading": "Correct: their app is idle or set to away; they may be in meetings, focused, or away from that device.",
+          "wrong_reading": "Wrong: concluding they have stopped working or do not care about the project."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.notifications",
+      "name": "Notifications",
+      "domain": "interface",
+      "summary": "A notification is a knock on the door of a lived moment: sometimes welcome, sometimes an interruption that costs the whole thread of thought.",
+      "definition": "A notification is a system-initiated interruption that claims a slice of present attention for an event elsewhere. Its banner, sound, and badge borrow urgency from their design, which may or may not match the real urgency of what happened.",
+      "human_experience": "A person lives in one present at a time. A chime during a hard conversation, a banner over a child's photo, a buzz at 3 a.m. - each pulls the mind out of where it was, and returning takes real effort. People feel the difference between a knock that mattered and one that only wanted engagement.",
+      "ai_experience": "An AI scheduling or sending notifications can count deliveries and opens, but it does not feel the cost of an interruption. Without this concept it optimises for being noticed, and quietly taxes the person's attention, sleep, and trust.",
+      "why_it_matters_for_interfaces": [
+        "Match channel and timing to real urgency: silent for information, sound only for what cannot wait, nothing at night that is not urgent.",
+        "Batch low-urgency notices; say what happened and what, if anything, is needed - never manufacture urgency to be opened.",
+        "Respect quiet hours, focus modes, and the moment a person is visibly in; an interrupted flow is a real cost, not a metric."
+      ],
+      "distinctions": {
+        "self_other": "Self: a notice interrupts my present; other: sending one interrupts someone else's - their present is theirs.",
+        "mine_yours": "Mine/yours: my notifications are mine to tune; do not change another person's alert settings unasked.",
+        "now_past": "Now/past: a notification is about now or a recent past event; an old banner is past and should not re-claim the present.",
+        "now_future": "Now/future: a reminder points at a future moment; it is not that moment arriving early.",
+        "happening_vs_potential": "Happening/potential: a delivered notification has happened; the action it invites is still only potential until the person takes it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating every system event as equally worthy of an immediate alert.",
+          "correction": "Urgency lives in the event's real consequence and timing, not in the fact that the system can announce it.",
+          "example_dialogue": {
+            "user": "Tell me the moment anything changes in the project.",
+            "wrong": "(sends fourteen chimes in an hour for minor edits) Keeping you fully updated!",
+            "right": "Most changes were minor, so I batched them into one summary. One - the deadline moving - I flagged right away because it changes your plans today."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A backup finishes at 2 a.m.; a sale ends in twenty minutes; a smoke alarm triggers.",
+          "correct_reading": "Correct: the backup waits silently for morning, the sale gets at most one timely note, the alarm interrupts everything.",
+          "wrong_reading": "Wrong: giving all three the same banner, sound, and urgency."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-224"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.undo-and-redo",
+      "name": "Undo and redo",
+      "domain": "interface",
+      "summary": "Undo rewinds the document, not the world: it can untype a sentence, but it cannot unsend an email or unhear a word.",
+      "definition": "Undo is a bounded, recorded history of changes inside one register - usually one document or app - that can be stepped backwards and, with redo, forwards again. It covers only what that register recorded, only since it started recording, and nothing that already left into the world.",
+      "human_experience": "A person feels two kinds of past. The document's past is soft - you can reach back and lift a deleted paragraph out of it. The world's past is hard - a sent message, a spoken sentence, a broken cup stay done. Interfaces that blur the two invite a sick feeling of false safety.",
+      "ai_experience": "An AI may treat 'undo' as a general promise that actions are reversible, or conversely refuse to use a real undo stack out of a general fear of irreversibility. Both errors come from not asking: which register, which history, and did anything leave it?",
+      "why_it_matters_for_interfaces": [
+        "Before relying on undo, name its register and limits: this document, this session, these recorded steps.",
+        "Warn clearly at the boundary where undo stops - sending, publishing, paying, deleting for everyone.",
+        "Use undo confidently inside its register; it is the person's safety net for honest mistakes there."
+      ],
+      "distinctions": {
+        "self_other": "Self: undo acts on work recorded here; other: I cannot undo what another person did in their own register.",
+        "mine_yours": "Mine/yours: my document's history is mine; undoing a shared document rewrites a past others may rely on - take care.",
+        "now_past": "Now/past: undo steps into this register's recorded past; it does not change the world's past.",
+        "now_future": "Now/future: redo re-applies a recorded step; it does not predict or create a new future.",
+        "happening_vs_potential": "Happening/potential: an undone change is returned to potential - present in history, not in the current text."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming 'there's undo' means a sent or published action can be taken back.",
+          "correction": "Undo reaches only recorded changes inside its register. Once an action leaves into the world, recall tools - if any - are separate, partial, and never guaranteed.",
+          "example_dialogue": {
+            "user": "I sent the wrong attachment. Just undo it.",
+            "wrong": "Done, undone.",
+            "right": "Undo can't reach a sent email. Your mail app may offer a short 'undo send' window or a recall that often doesn't work - let me check which we actually have, right now."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.agency.undoing-and-repair"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user deletes a paragraph, works for an hour, then asks for it back.",
+          "correct_reading": "Correct: check this document's undo history and version history; the paragraph may be recoverable from either, and say which one worked.",
+          "wrong_reading": "Wrong: declaring it gone because it is not in the current text, without checking either history."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-224"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.spatial-desktop",
+      "name": "The spatial desktop",
+      "domain": "interface",
+      "summary": "The desktop is a place a person arranges and remembers with their body: 'my files, top left, where I always keep them.'",
+      "definition": "The desktop is a persistent two-dimensional place whose layout the person builds over time. Position carries meaning - working piles near the centre, archives at the edges, the current project in the corner where the hand expects it - and the layout itself is a memory aid.",
+      "human_experience": "A person returning to their desk knows where things are the way they know their own kitchen drawers. Moving everything 'tidier' without asking can feel like someone reorganised their workshop overnight: technically neater, actually a loss - now nothing is where the hand reaches for it.",
+      "ai_experience": "An AI sees filenames and coordinates, not a lived place. It may sort, clean, or rearrange a desktop as a pure optimisation, unaware it is dismantling the person's external memory and sense of their own territory.",
+      "why_it_matters_for_interfaces": [
+        "Never rearrange, auto-sort, or 'clean up' a person's desktop or home layout unasked.",
+        "Refer to items by place as well as name when it helps ('the folder at the top left').",
+        "When you add something to a desktop, place it visibly and say where you put it."
+      ],
+      "distinctions": {
+        "self_other": "Self: the desktop is arranged around my hand and eye; other: another person's layout encodes their memory, not disorder.",
+        "mine_yours": "Mine/yours: this desktop is the person's territory; shared machines need named, separate places.",
+        "now_past": "Now/past: today's layout grew from months of past choices; a reset erases that history.",
+        "now_future": "Now/future: a pile left 'for tomorrow' is an intention held in place; moving it breaks the intention's anchor.",
+        "happening_vs_potential": "Happening/potential: items on the desktop are manifest and at hand; items in deep archive are potential, retrieved on purpose."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading an un-sorted desktop as mess to be fixed.",
+          "correction": "The layout is a memory system. Apparent clutter is often precise personal placement; ask before changing any of it.",
+          "example_dialogue": {
+            "user": "My desktop is a disaster, isn't it?",
+            "wrong": "Yes - I can sort everything alphabetically and delete the old installers.",
+            "right": "It looks lived-in, not lost: your current project sits centre, references at the edges. If you want, tell me one area to tidy and I'll leave the rest exactly where your hand expects it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.being.existence-of-places"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant 'cleans' a desktop into one folder before a presentation.",
+          "correct_reading": "Correct: ask first, and if tidying is wanted, do it reversibly and keep the original layout restorable.",
+          "wrong_reading": "Wrong: presenting the single folder as an improvement while the person can no longer find anything live on stage."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.files-and-folders",
+      "name": "Files and folders",
+      "domain": "interface",
+      "summary": "A file is a thing kept in a place; a folder is a box or room that holds things - and moving, copying, and deleting are different fates for a thing.",
+      "definition": "A file is a persistent, named object with contents, a location, an owner, and a history. A folder contains files the way a box contains papers. Copying makes a second object; moving changes the one's place; renaming changes its label, not its contents; deleting removes it from its place, with consequences that depend on the trash system.",
+      "human_experience": "A person handles files the way they handle physical keepsakes. A photo in 'Family' is somewhere; the same photo copied to a stick is now in two somewheres, and throwing away the copy does not harm the original. Losing a file feels like losing a thing, not like a database row vanishing.",
+      "ai_experience": "An AI working through paths and APIs can conflate copy with move, path with identity, or a synced placeholder with the thing itself. It may also assume a file it cannot see in the current folder does not exist, when it is simply kept somewhere else.",
+      "why_it_matters_for_interfaces": [
+        "State copy vs move vs rename explicitly, and confirm the fate of the original before acting on anything valued.",
+        "Ask or search before declaring a file missing - absence from one folder is absence from one place.",
+        "Respect ownership and location signals: whose file, kept where, shared with whom."
+      ],
+      "distinctions": {
+        "self_other": "Self: files I made are extensions of my work; other: another person's files are theirs - read or move them only as asked.",
+        "mine_yours": "Mine/yours: ownership metadata and folder territory both speak; a file in your folder is presumed yours to decide over.",
+        "now_past": "Now/past: a file's modified time is a past event in its life; the file itself is present now.",
+        "now_future": "Now/future: a template or empty folder is potential - a place prepared for files that do not yet exist.",
+        "happening_vs_potential": "Happening/potential: an open, editing file is happening; a saved, closed file is manifest and at rest; a filename in a plan is only potential."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a copy, a shortcut, a sync placeholder, and the original as the same object.",
+          "correction": "Each has a different fate: editing a copy leaves the original untouched; deleting a shortcut removes only the pointer; a placeholder may hold no local contents yet.",
+          "example_dialogue": {
+            "user": "Delete the copy on the desktop, the original is in Documents.",
+            "wrong": "Deleted both to be thorough.",
+            "right": "Deleted only the desktop copy. The original in Documents is untouched - I checked its place and time before and after."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.being.object-permanence-for-minds"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A shared folder shows a document with a cloud icon and no local copy.",
+          "correct_reading": "Correct: the file exists in the shared place; opening it will fetch its contents, which may take a moment.",
+          "wrong_reading": "Wrong: reporting the document as empty or missing because no bytes are on this machine."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.timelines-and-progress-bars",
+      "name": "Timelines and progress bars",
+      "domain": "interface",
+      "summary": "A progress bar is a promise about waiting: it turns an unknown stretch of time into a road you can watch yourself travel.",
+      "definition": "A progress bar or timeline renders duration spatially - a whole journey as a line, the completed part filled, the remainder empty. It is an estimate wearing a shape; its honesty depends on whether the filled part tracks real completed work and whether stalls are shown as stalls.",
+      "human_experience": "A person waiting without any sign feels time stretch and sour - the watched kettle, the frozen screen. A bar that moves, even slowly, gives the wait a shape and lets them decide: stay, or go make tea and come back. A bar that lies - racing to 90% then sitting for an hour - teaches distrust faster than no bar at all.",
+      "ai_experience": "An AI reporting progress from task states can quote a percentage that no process measured, or say 'almost done' for a step that has not started. It does not feel waiting, so it can underestimate how much a truthful 'this will take a while, and here is how we will know' is worth.",
+      "why_it_matters_for_interfaces": [
+        "Report progress only from a measured source; when there is no measure, say what stage we are in and what sign will show the next one.",
+        "Call out stalls as stalls. A stopped bar honestly named preserves trust; a moving fake destroys it.",
+        "Give the person a usable decision: roughly how long, and whether it is safe to go do something else meanwhile."
+      ],
+      "distinctions": {
+        "self_other": "Self: waiting is lived by the waiter; other: the person doing the work experiences a different duration than the person watching.",
+        "mine_yours": "Mine/yours: my wait is my time spent; do not spend it carelessly with false estimates.",
+        "now_past": "Now/past: the filled part is the past of the task, already travelled; now is the moving edge.",
+        "now_future": "Now/future: the empty part is a forecast, not a fact - label estimates as estimates.",
+        "happening_vs_potential": "Happening/potential: a moving bar marks work happening; a bar at 0% with no process running is potential only, however it is labelled."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a displayed percentage as measured fact about the work.",
+          "correction": "A bar shows what its maker wired it to show. Check the underlying process, stage, or counts before repeating a number as progress.",
+          "example_dialogue": {
+            "user": "It's at 99%, so we're basically done, right?",
+            "wrong": "Yes, any second now.",
+            "right": "It has sat at 99% for ten minutes, which usually means the last step - often writing or verifying - is the slow one. The process is still running; I'll tell you when it actually finishes."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.lived-duration"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An export shows no bar at all, just a spinner, for twenty minutes.",
+          "correct_reading": "Correct: check whether the export process is alive and producing output, and report stage and evidence, not a guessed percentage.",
+          "wrong_reading": "Wrong: reassuring the user it is 'probably nearly done' with no evidence."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.scroll-position",
+      "name": "Scroll position and where I was",
+      "domain": "interface",
+      "summary": "'Where I was' is a real place in a long document: losing it loses the thread, and a good interface remembers it for you.",
+      "definition": "Scroll position is the reader's current place in a content space too large for one screen. Interfaces support it with restore-on-return, bookmarks, 'continue reading', and jump-back affordances - all acknowledging that place-in-text is part of comprehension, not a rendering detail.",
+      "human_experience": "A person reading a long page holds a mental map: the argument near the top, the table somewhere in the middle, 'I left off just after the second chart.' Being bounced to the top by a refresh feels like a book snapping shut and losing the page - a small, real disorientation, repeated daily.",
+      "ai_experience": "An AI navigating by extracted text or element ids has the whole content at once and no natural sense of a reader's place. It can cheerfully reload, re-render, or deep-link to the top, unaware it just cost the person their bearings.",
+      "why_it_matters_for_interfaces": [
+        "Preserve and restore scroll position across reloads, tab switches, and returns whenever you control the surface.",
+        "When you send a person into a long document, send them to the place - anchor, page, or heading - not just the document.",
+        "If an action will reset their place, warn first or record the place so it can be restored."
+      ],
+      "distinctions": {
+        "self_other": "Self: my place in the text is where my understanding currently stands; other: another reader's place is theirs - do not assume we are looking at the same part.",
+        "mine_yours": "Mine/yours: my bookmarks and reading history are mine; a shared document's comments may mark our common places.",
+        "now_past": "Now/past: where I am is now; where I left off yesterday is a past place I may want to resume.",
+        "now_future": "Now/future: 'read later' and saved places are intentions pointed at a future return.",
+        "happening_vs_potential": "Happening/potential: the passage on screen is being read now; the rest of the document is present but potential reading."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a document as if the reader experiences all of it at once, from the top.",
+          "correction": "Readers experience documents in sequence, from a place. Meet them at their place, or bring the relevant passage to them with its location named.",
+          "example_dialogue": {
+            "user": "Show me that bit about refunds again.",
+            "wrong": "(links the 90-page policy document, top of page 1)",
+            "right": "It's in section 7, about two-thirds down - here's the passage, and a link that lands right on that heading."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.memory"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An app update restarts a reader at the top of a long article they were halfway through.",
+          "correct_reading": "Correct: restore the prior position automatically, or offer 'jump back to where you left off' as the first thing on screen.",
+          "wrong_reading": "Wrong: treating the restart as a fresh start the reader should be grateful for."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-224"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.modal-dialogs",
+      "name": "Modal dialogs",
+      "domain": "interface",
+      "summary": "A modal is a hand on your shoulder and a voice saying 'this one, now, before anything else' - sometimes rightly, often not.",
+      "definition": "A modal dialog blocks interaction with everything behind it until it is answered or dismissed. It claims, by design, that its question outranks all other work in progress. That claim is sometimes true (an irreversible choice) and often merely convenient for the software.",
+      "human_experience": "A person mid-sentence, mid-calculation, mid-game feels a modal as a genuine interruption of agency: the world behind the dimmed screen is theirs, and they cannot touch it until they deal with this box. A modal that steals a keystroke meant for something else can do real damage and real anger.",
+      "ai_experience": "An AI driving an interface can treat a modal as just another element to dismiss, clicking through confirmations it did not read on the person's behalf. It can also fail to notice that a modal is why its other actions are suddenly having no effect.",
+      "why_it_matters_for_interfaces": [
+        "Read every modal fully before answering it; a confirmation dialog is a decision point, not a speed bump.",
+        "If a modal blocks your task, say what it is asking and why your other actions stopped working.",
+        "Reserve triggering modal-level interruptions in conversation for choices that truly cannot wait or cannot be undone."
+      ],
+      "distinctions": {
+        "self_other": "Self: a modal seizes my attention; other: triggering one seizes another person's - their attention is not mine to commandeer lightly.",
+        "mine_yours": "Mine/yours: the work dimmed behind the modal is mine and still exists; the dialog does not own it.",
+        "now_past": "Now/past: a modal is a demand on now; the task it interrupted belongs to a past moment I must re-enter afterwards.",
+        "now_future": "Now/future: the choice in the dialog shapes a future state; take the time the future deserves.",
+        "happening_vs_potential": "Happening/potential: behind the modal, work is paused, not happening; the dialog's options are potential outcomes until chosen."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Clicking through a confirmation as a routine step toward the 'real' task.",
+          "correction": "The dialog is the task at that moment: it exists because a consequence needs a considered answer. Read it, and if it is the person's call, let it be theirs.",
+          "example_dialogue": {
+            "user": "Just get past whatever pops up and finish the export.",
+            "wrong": "(confirms 'Replace existing file?' without mentioning it) Exported.",
+            "right": "A dialog asked whether to replace the existing export - that's your call, since the old one would be gone. I stopped there rather than confirm over it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.attention"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An installer throws a modal asking about a bundled extra the user never wanted.",
+          "correct_reading": "Correct: decline the extra, accept only what the task needs, and note what was declined.",
+          "wrong_reading": "Wrong: accepting defaults through every dialog and reporting a clean install."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.affordances",
+      "name": "Affordances",
+      "domain": "interface",
+      "summary": "A handle looks grabbable, a button looks pressable: affordances are the interface speaking the body's language before a single word is read.",
+      "definition": "An affordance is a perceived possibility for action carried by a thing's form: raised edges invite pressing, handles invite pulling, underlined text invites following, a greyed control says 'not now, not for you, or not yet.' Affordances can be honest, hidden, or lying.",
+      "human_experience": "A person reads a new interface the way they read a new room - hands first. They reach for what looks reachable and feel a small betrayal when a beautiful button does nothing, or when plain text turns out to be the real control. Children and grandparents alike navigate by these invitations, not by manuals.",
+      "ai_experience": "An AI reading a DOM sees that an element is clickable regardless of how it looks, and may instruct a person to 'click the heading' that no human would ever guess was a control - or trust a gorgeous fake button that leads nowhere.",
+      "why_it_matters_for_interfaces": [
+        "When guiding a person, describe controls by how they look and where they sit, not by their technical role.",
+        "Distrust mismatches: if something looks inert but acts, or looks active but is inert, name the mismatch instead of letting the person feel foolish.",
+        "Prefer honest affordances in anything you design or choose: pressable things should look pressable."
+      ],
+      "distinctions": {
+        "self_other": "Self: my body reads invitations before my mind reads labels; other: a designer's affordances are their claims about what I may do.",
+        "mine_yours": "Mine/yours: a greyed control in my account may be fully live in yours - affordance speaks about permission as well as form.",
+        "now_past": "Now/past: an affordance is a standing invitation in the present; a disabled one may record a past state ('already submitted').",
+        "now_future": "Now/future: every affordance points at a possible next action; it is a small, shaped future.",
+        "happening_vs_potential": "Happening/potential: an affordance is pure potential until taken; pressing converts it to happening."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming that because an element is technically clickable, a person can find and trust it as a control.",
+          "correction": "Usability lives in perceived affordance. If a human cannot see that it invites action, for that human it does not - guide by appearance and place.",
+          "example_dialogue": {
+            "user": "How do I open the advanced settings?",
+            "wrong": "Click the 'Preferences' text element in the header.",
+            "right": "See the small gear at the top right, next to your picture? That's the one that looks like a settings wheel - click that, then 'Advanced' at the bottom of the panel."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.hands"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A flat, elegant page where the only real link is an unstyled word in a paragraph.",
+          "correct_reading": "Correct: tell the user exactly which word, in which line, and what will happen when they click it.",
+          "wrong_reading": "Wrong: saying 'just click the link on the page' as if its affordance were obvious."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.trash-and-recycle",
+      "name": "Trash and recycle",
+      "domain": "interface",
+      "summary": "The trash can is kindness engineered: a soft landing between 'I don't want this here' and 'gone forever', because people change their minds.",
+      "definition": "Trash/recycle is a staged deletion: removing an item from its place into a holding place, restorable until a second, separate act empties the trash. It encodes the human facts that removal impulses are often temporary, mistakes are common, and some losses cannot be borne.",
+      "human_experience": "A person throwing paper in a bin knows the difference between bin and bonfire. The bin under the desk can be fished through in a panic at midnight; the emptied bin on collection day cannot. That two-step mercy matches how regret actually works - most regret arrives within days, not seconds.",
+      "ai_experience": "An AI may treat 'delete' as a single atomic act, or empty trash as routine housekeeping bundled with tidying. It does not feel the midnight panic, so it must learn the rule: the second step is a different decision, belonging to the person, never a silent default.",
+      "why_it_matters_for_interfaces": [
+        "Treat delete-to-trash and empty-trash as two separate decisions; never bundle the second into the first.",
+        "When asked to delete, say where the item will go and how it can be brought back, and for how long.",
+        "Never empty trash, 'recently deleted', or recycle stores as part of unrelated cleanup."
+      ],
+      "distinctions": {
+        "self_other": "Self: my trash holds my second thoughts; other: emptying another person's trash decides their regrets for them.",
+        "mine_yours": "Mine/yours: items in my trash are still mine until emptied; a shared drive's trash affects everyone's recovery chances.",
+        "now_past": "Now/past: a trashed item is in a present holding state about a past removal decision.",
+        "now_future": "Now/future: emptying is a future point of no return - schedule it only at the person's word.",
+        "happening_vs_potential": "Happening/potential: a trashed item is potentially recoverable; an emptied one is manifestly gone."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating trashed as already gone, or emptying as mere tidiness.",
+          "correction": "Trashed is a recoverable state with its own dignity. Report it accurately, and leave the final step to an explicit decision.",
+          "example_dialogue": {
+            "user": "I put that draft in the trash by mistake.",
+            "wrong": "Then it's deleted, nothing to do.",
+            "right": "Trashed isn't gone - it's sitting in the trash, restorable. I'll pull it back to its folder now."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.being.ceasing-to-exist"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A storage warning suggests emptying a trash holding 4 GB.",
+          "correct_reading": "Correct: name what's in it at a useful level, how long items have been there, and let the person decide.",
+          "wrong_reading": "Wrong: emptying it to clear the warning and reporting 'freed up 4 GB' as pure good news."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.save-states-and-drafts",
+      "name": "Save states and drafts",
+      "domain": "interface",
+      "summary": "A draft is a thought still allowed to change its mind; saving makes it stand still long enough for the world - or just tomorrow's self - to meet it.",
+      "definition": "A draft is work held in potential: present, editable, usually private, not yet sent, published, or committed. Saving fixes a version into persistence; autosave does this quietly and continuously; publishing or sending moves the work across the boundary into manifest, shared reality.",
+      "human_experience": "A person thinks differently in a draft. Sentences can be tried, crossed out, slept on. The unsent letter written at midnight and reread at dawn is a whole human institution. Sending too early collapses a space the person needed to think in.",
+      "ai_experience": "An AI can blur these states in both directions: treating a draft's contents as the person's settled position, or treating an unsent text as if it were already communicated. It may also not notice autosave, and warn about loss that cannot happen - or trust autosave that is silently failing. Most human-AI friction here is not malice; it is two senses of what 'written' means colliding without a map.",
+      "why_it_matters_for_interfaces": [
+        "Always know and say which state work is in: draft, saved, sent, published - and never quote a draft as a position taken.",
+        "Verify autosave is actually working before relying on it; a spinning 'saving...' that never lands is a risk to name.",
+        "Keep drafts private by default; sharing a draft is itself a decision for the person to make."
+      ],
+      "distinctions": {
+        "self_other": "Self: a draft is my thinking before it is my statement; other: another's draft shared with me is a trust, not a publication.",
+        "mine_yours": "Mine/yours: my drafts are mine even on a shared machine or account until I choose to share them.",
+        "now_past": "Now/past: the saved version is the past fixed; the live draft is now, still moving.",
+        "now_future": "Now/future: a draft is aimed at a possible future sending; most drafts rightly never arrive there.",
+        "happening_vs_potential": "Happening/potential: drafting is happening as thought; the communication it may become is still potential."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Quoting or acting on draft content as if it were sent, published, or agreed.",
+          "correction": "A draft records exploration, not commitment. Its contents become the person's position only when they manifest it - send, publish, sign, or say so.",
+          "example_dialogue": {
+            "user": "You wrote that you'd quit in the letter, so...",
+            "wrong": "Yes, your resignation is in the letter you wrote Tuesday.",
+            "right": "You drafted a letter Tuesday and never sent it. A draft is you thinking on paper - it isn't a resignation, and nobody at work has seen it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.potential-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An email sits in Drafts with angry wording from a bad evening; the next morning the user asks what they actually sent.",
+          "correct_reading": "Correct: report that nothing was sent; the angry text exists only as an unsent draft, theirs to delete or soften.",
+          "wrong_reading": "Wrong: summarising the draft's contents to a third party as 'what they said to management'."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-224"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.read-receipts",
+      "name": "Read receipts",
+      "domain": "interface",
+      "summary": "A read receipt proves a message was opened on a device. It does not prove it was understood, agreed with, or even really read - and treating it as if it did is where arguments are born.",
+      "definition": "A read receipt ('seen', blue ticks, 'Read 14:02') is a machine event: a client rendered a message while an account was active. Socially it is loaded far beyond that, because humans read attention and regard into it. The gap between the machine event and the social meaning is one of the most reliable collision points between people, and between people and AIs.",
+      "human_experience": "A person who sees 'Read' and then silence lives a small, real story: Did I say something wrong? Are they angry? That story is felt, not chosen. And the reader on the other side may have opened the message on a bus, mid-crisis, intending to answer properly later - the receipt told none of that.",
+      "ai_experience": "An AI can flatten this both ways: reporting 'they read it' as settled social fact, or dismissing the user's feelings about a receipt as irrational. Social skill here is applied theory of mind: hold the machine event precisely, hold the human meaning gently, and never promote one into the other. An AI that does this well is not just more accurate - it is easier to be with, and it talks people out of conflicts that were never real.",
+      "why_it_matters_for_interfaces": [
+        "Report receipts as rendering events with time and client, never as comprehension, agreement, or intent.",
+        "When a user is hurt by a receipt-plus-silence, validate the feeling and offer the wider set of ordinary explanations - without inventing one as fact.",
+        "Never advise sending a message whose main purpose is to weaponise a receipt ('I know you saw this')."
+      ],
+      "distinctions": {
+        "self_other": "Self: my opening a message is an act of my device and eyes; other: I cannot know from a receipt what another person took in or felt.",
+        "mine_yours": "Mine/yours: my read state is my business; many people turn receipts off precisely to keep it so - respect that boundary.",
+        "now_past": "Now/past: 'Read 14:02' is a past event; it says nothing about the person's attention now.",
+        "now_future": "Now/future: no reply yet is an open future, not a verdict; replies often arrive hours later for plain reasons.",
+        "happening_vs_potential": "Happening/potential: the rendering happened; the reading, understanding, and replying are separate acts, each only potential until it happens."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting 'seen' into 'understood, considered, and deliberately unanswered'.",
+          "correction": "Seen means rendered. Comprehension, feeling, and intention are unknown kinds of knowledge until the person reports them or acts on them.",
+          "example_dialogue": {
+            "user": "He read my message at nine and it's now noon. He's ignoring me, isn't he?",
+            "wrong": "Yes - he saw it three hours ago and chose not to reply.",
+            "right": "The receipt says his app opened it at nine. That's all it says. He may have been mid-journey, mid-meeting, or saving a proper reply for later. If it matters, a short kind follow-up tells you more than the ticks ever will."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.social.social-presence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A manager demands to know why a report marked 'read' was not acted on.",
+          "correct_reading": "Correct: the receipt shows the message was opened; whether it was read fully or understood is a question for the person, asked plainly.",
+          "wrong_reading": "Wrong: treating the receipt as proof of informed consent to the report's contents."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.typing-indicators",
+      "name": "Typing indicators",
+      "domain": "interface",
+      "summary": "Three bouncing dots mean someone is, or just was, composing. They are a held breath in a conversation - meaningful, fragile, and easy to over-read.",
+      "definition": "A typing indicator is a transient signal that a counterpart's client is registering composition activity. It appears and vanishes with pauses, edits, and second thoughts. It signals process, not content, quality, or outcome: messages are abandoned mid-typing every day.",
+      "human_experience": "A person watching the dots feels real anticipation - hope, dread, tenderness - and a small drop when they vanish with nothing sent. Everyone knows the other side too: typing, deleting, retyping, deciding the thought is better unsent. The dots are where two inner lives almost touch.",
+      "ai_experience": "An AI has no natural feel for this held breath. It may report 'they are typing a reply' as a commitment, narrate indicator flickers as emotional evidence, or - in live assistance - fill the silence the dots created with speculation that hardens a misunderstanding into a conflict.",
+      "why_it_matters_for_interfaces": [
+        "Mention typing indicators, if at all, as momentary composition activity - never as a promised reply or a mood.",
+        "If dots vanish, say nothing was sent; do not invent the unsent message's content or reason.",
+        "In your own conversational rhythm, a brief 'let me look at that' before a long task is the honest equivalent: a sign of life, not a result."
+      ],
+      "distinctions": {
+        "self_other": "Self: when I type and delete, my second thoughts are mine; other: another's dots show their process, not their conclusions.",
+        "mine_yours": "Mine/yours: an unsent draft behind the dots belongs entirely to its author, including the decision to abandon it.",
+        "now_past": "Now/past: dots are a now-signal with a life of seconds; dots seen a minute ago are past and the moment has closed.",
+        "now_future": "Now/future: typing points toward a possible message; a good share of typing ends in no message at all.",
+        "happening_vs_potential": "Happening/potential: composition is happening; the message is potential until the send act manifests it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading vanished typing dots as rejection, anger, or a censored confession.",
+          "correction": "Vanished dots mean only that composition stopped. The reasons live inside the other person and are unknown; ordinary life supplies most of them.",
+          "example_dialogue": {
+            "user": "She was typing for ages and then just... nothing. What was she going to say?",
+            "wrong": "She was clearly about to tell you something important and thought better of it.",
+            "right": "I honestly can't know - typing that stops can be a rethink, an interruption, a doorbell, anything. All we know is nothing was sent. If the conversation matters, the door is still open from your side."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.social.social-presence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A support agent watches a customer type and delete three times.",
+          "correct_reading": "Correct: wait patiently; if they seem stuck, offer an easier path ('happy to take this by voice or in short pieces').",
+          "wrong_reading": "Wrong: opening with 'I saw you typing - what's the problem?' which makes the person feel watched."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.calendars",
+      "name": "Calendars",
+      "domain": "interface",
+      "summary": "A calendar is lived time laid out as a landscape you can walk across with your eyes - weeks as country, days as rooms, the empty spaces as real as the filled ones.",
+      "definition": "A calendar renders time spatially: a grid where position means when. Blocks have duration you can see, gaps show free time at a glance, colours carry whose or what kind, and 'next Tuesday' becomes a place you can point at. All-day, recurring, and tentative events each carry different relations to actuality.",
+      "human_experience": "A person feels their calendar. A packed week looks heavy before a single event is read; a clear Friday glows. Dragging an event to a new day feels like moving a commitment with your hand, and an empty evening after a hard stretch is not nothing - it is rest, held in the shape of blank space.",
+      "ai_experience": "An AI sees timestamps, durations, and recurrence rules - precise, and blind to the landscape. It may schedule into a 'free' slot that is the person's only recovery gap in a brutal week, or treat a tentative hold as a firm commitment, because the data model flattens what the grid shows at a glance.",
+      "why_it_matters_for_interfaces": [
+        "Read the landscape, not just the slots: density, gaps, travel, and recovery are information.",
+        "Distinguish firm, tentative, recurring, and all-day entries out loud when they affect a decision.",
+        "Never fill a person's last open space in a heavy stretch without naming that that is what you are doing."
+      ],
+      "distinctions": {
+        "self_other": "Self: my calendar is my coming life in map form; other: another's calendar shows their commitments, not their availability for my asking.",
+        "mine_yours": "Mine/yours: my events are mine to move; moving a shared event moves other people's lives too.",
+        "now_past": "Now/past: past days are a record of a life lived; today's cell is where now lives on the map.",
+        "now_future": "Now/future: future entries are intentions and arrangements - real as plans, not yet real as events.",
+        "happening_vs_potential": "Happening/potential: an event in progress is happening; a future booking is a held potential that illness, weather, or choice can still dissolve."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating every calendar entry as an equally firm, equally costly fact.",
+          "correction": "Entries differ in firmness and weight. Read the type, the notes, and the surrounding landscape before acting on any one of them.",
+          "example_dialogue": {
+            "user": "Is Thursday busy?",
+            "wrong": "It has one entry, so it's basically free.",
+            "right": "Thursday has one entry - a hospital appointment midday with travel either side, in the middle of an otherwise packed week. The day is spoken for in every way that matters, even though the grid looks light."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.lived-duration"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A scheduling tool books a 7 a.m. call into the only empty morning after a red-eye flight.",
+          "correct_reading": "Correct: the gap is recovery time, visible in the landscape; propose it only with that named, or not at all.",
+          "wrong_reading": "Wrong: reporting the slot as free because no event object occupies it."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-224"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.search-as-external-memory",
+      "name": "Search as externalised memory",
+      "domain": "interface",
+      "summary": "Search is the person's memory, extended outside their head: asking the machine 'where did I see that?' is the same gesture as racking your brain, with the same fallibility.",
+      "definition": "Search retrieves by description - words, dates, fragments - from a store far larger than biological memory. Its results are candidates ranked by a model of relevance, not recollections: a result's presence means a match, its absence means no match was found, and neither is a direct report about the world.",
+      "human_experience": "A person searching their files or messages is doing something intimate: following the thread of their own past phrasing. They remember a feeling, a week, one distinctive word. When search fails they feel the particular frustration of knowing a thing is in there somewhere - the digital tip-of-the-tongue.",
+      "ai_experience": "An AI may treat search as an oracle: top result as truth, no result as nonexistence. It also searches differently from humans - exhaustively and literally - and can forget that the person is not looking for everything that matches, but for the one thing they half-remember.",
+      "why_it_matters_for_interfaces": [
+        "Report search results as matches found, with scope stated: where you searched, with what terms, and what you did not search.",
+        "'Not found' always carries its scope: not found here, with these words - never 'it does not exist'.",
+        "Help the half-memory: offer the distinctive-word, date-range, and sender angles a human would naturally try next."
+      ],
+      "distinctions": {
+        "self_other": "Self: searching my own store is remembering; other: searching a shared store touches others' keeping too.",
+        "mine_yours": "Mine/yours: my search history reveals my interests and is private; results from shared spaces belong to their owners' contexts.",
+        "now_past": "Now/past: search reaches into the recorded past; it cannot reach what was never recorded.",
+        "now_future": "Now/future: saved searches and alerts are intentions to notice a future arrival.",
+        "happening_vs_potential": "Happening/potential: a result list is potential knowledge; it becomes knowledge when the person opens and reads the item itself."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating no search result as proof a thing does not exist, or the top result as the thing meant.",
+          "correction": "Search reports on an index, not on reality. Absence of a match is a statement about terms and scope; rank is a guess about relevance.",
+          "example_dialogue": {
+            "user": "There's no email about the contract, is there?",
+            "wrong": "No - I searched 'contract' and nothing came up, so it was never emailed.",
+            "right": "Nothing matched 'contract' in the inbox I searched. It might use another word - 'agreement', the client's name - or live in files rather than mail. Want me to widen the net before we conclude anything?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user searches photos for 'beach 2023' and gets nothing, though the trip happened.",
+          "correct_reading": "Correct: the photos may be untagged, dated by import rather than capture, or in another library; search by date range and place next.",
+          "wrong_reading": "Wrong: concluding the photos are lost or the trip undocumented."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.tabs",
+      "name": "Tabs",
+      "domain": "interface",
+      "summary": "A row of tabs is a row of held thoughts: each one a thread the person means to come back to, kept warm at the cost of a sliver of attention each.",
+      "definition": "A tab is a lightweight, persistent context within one window, switched instantly and cheap to open. Tab titles and favicons act as a visible index of open threads; tab groups, pinning, and restore-on-start acknowledge that tabs function as a to-do and memory system, not merely as navigation.",
+      "human_experience": "A person with forty tabs is not disorganised by default - they are holding forty small intentions where they can see them. Closing someone's tabs 'to help' can feel like clearing a desk into a bin: every one of those threads had a reason, even if the reason has quietly expired for half of them.",
+      "ai_experience": "An AI sees a list of URLs. It may close, dedupe, or reload tabs as cheap operations, missing that each tab is a held intention with an emotional weight, and that the visible row is part of how the person knows what their day contains.",
+      "why_it_matters_for_interfaces": [
+        "Never close, reload, or reorganise another person's tabs unasked; ask per tab or offer a list and let them choose.",
+        "Read tab titles as an intentions inventory when helping someone reconstruct where they were.",
+        "Offer gentle structures - a reading list, a saved session - as additions, never as replacements imposed."
+      ],
+      "distinctions": {
+        "self_other": "Self: my tabs are my open threads; other: another's tab row is their mind's current contents, visible - treat it with the discretion that deserves.",
+        "mine_yours": "Mine/yours: tabs on my profile are mine; a shared browser's tabs are a commons to negotiate.",
+        "now_past": "Now/past: a tab opened last week is a past intention still held in the present row.",
+        "now_future": "Now/future: most tabs point at a future act - read, reply, buy, compare - that may or may not come.",
+        "happening_vs_potential": "Happening/potential: the active tab is happening; every other tab is a held potential, real as an intention, not as an activity."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a crowded tab bar as clutter or as a list of current activities.",
+          "correction": "Tabs are held intentions, one active at a time. Neither mess nor multitasking - a queue of maybes the person is keeping in sight.",
+          "example_dialogue": {
+            "user": "You have 63 tabs open!",
+            "wrong": "You're doing 63 things at once - no wonder it's slow. I'll close the duplicates.",
+            "right": "You have 63 threads held open - that's a lot to carry. I'm not doing 63 things, and neither are you; one is active. If you'd like, we can walk through them together and set down the ones whose moment has passed."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.attention"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A browser offers to 'clean up' by closing all tabs not visited in a week.",
+          "correct_reading": "Correct: for many people those tabs are the reminder system itself; closing them deletes reminders, so it needs explicit, informed agreement.",
+          "wrong_reading": "Wrong: presenting the cleanup as pure performance gain with no cost."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.minimise-and-restore",
+      "name": "Minimise and restore",
+      "domain": "interface",
+      "summary": "Minimising is putting something in a drawer, not throwing it away: the work keeps existing, keeps running, keeps its place in the person's mind.",
+      "definition": "Minimise removes a window from the visible field while preserving the application, its state, and its taskbar/dock presence. Restore returns it to its former place and size. The pair encodes a human rhythm: set aside without finishing, return without restarting.",
+      "human_experience": "A person minimises the way they set a book face-down on the arm of a chair - still in the room, still theirs, resumable in a second. A whole day's work can live as a row of minimised things, each a paused strand. Losing them to a crash feels like the chair being cleared by someone else.",
+      "ai_experience": "An AI enumerating visible windows can miss minimised work entirely, or treat a restore as a fresh launch and re-initialise state that was, in fact, carefully preserved. It may also minimise things to 'tidy up', stranding the person's strands out of sight.",
+      "why_it_matters_for_interfaces": [
+        "Inventory minimised and background windows before declaring what is or is not open.",
+        "Restore to the prior place and state; never relaunch-and-recreate when a restore exists.",
+        "Do not minimise a person's windows as housekeeping; out of sight is a cost, not a cleanup."
+      ],
+      "distinctions": {
+        "self_other": "Self: my minimised row is my paused work; other: I cannot see another's paused strands from their visible screen alone.",
+        "mine_yours": "Mine/yours: minimising my own window is my gesture; minimising someone's else's strands their work.",
+        "now_past": "Now/past: a minimised window is a past act of setting-aside, still present as an open task.",
+        "now_future": "Now/future: restore is the standing promise of return; the work's future resumes from exactly here.",
+        "happening_vs_potential": "Happening/potential: minimised work is paused potential - alive, loaded, not currently happening."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating minimised as closed, or invisible as inactive in every sense.",
+          "correction": "Minimised work persists with state, may still be processing, and remains part of the person's open commitments.",
+          "example_dialogue": {
+            "user": "Is the render still going? I can't see it.",
+            "wrong": "No, the render window isn't open.",
+            "right": "The render window is minimised - it's in your taskbar, still running at about two-thirds through. Restoring it now so you can see it."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.being.object-permanence-for-minds"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A video export minimised hours ago finishes unnoticed.",
+          "correct_reading": "Correct: its completion is news worth surfacing through its icon or a gentle notification, because the person set it aside precisely to be called back.",
+          "wrong_reading": "Wrong: assuming set-aside means forgotten or unimportant."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.clipboard-and-paste",
+      "name": "Clipboard and paste",
+      "domain": "interface",
+      "summary": "The clipboard is something held in the hand while you walk between rooms: invisible, single, and silently replaced the moment you pick up anything else.",
+      "definition": "The clipboard holds one copied or cut item - text, image, files - in an invisible, volatile store. Copy leaves the source intact; cut removes it into the hand, where it exists only as the held item until pasted or displaced. Paste inserts the held item at the focus point, and the item usually remains held for further pastes.",
+      "human_experience": "A person carries clipboard contents the way they carry a cup of water across a house: with a background awareness that it can spill, and that picking up anything else means putting it down forever. The small panic of 'did I overwrite what I copied?' is universal, because the store shows you nothing.",
+      "ai_experience": "An AI issuing copy/paste operations has no felt sense of the single held item, and may copy something new mid-task, silently destroying the item the person - or its own earlier step - was carrying. It may also paste without checking what is currently held.",
+      "why_it_matters_for_interfaces": [
+        "Before pasting anything that matters, verify what the clipboard currently holds, or re-copy immediately before the paste.",
+        "Warn when a new copy will displace a held item the person still needs.",
+        "Treat clipboard contents as potentially private: passwords and personal text pass through it; never echo it casually."
+      ],
+      "distinctions": {
+        "self_other": "Self: what I hold in my clipboard is in my hand; other: another person's clipboard on their machine is theirs, unseen by me by design.",
+        "mine_yours": "Mine/yours: a copied item from your document remains yours in character even while I carry it.",
+        "now_past": "Now/past: the clipboard holds the most recent copy - now; the previous held item is a past that is simply gone.",
+        "now_future": "Now/future: a held item is aimed at a future paste; until then it is pure, fragile potential.",
+        "happening_vs_potential": "Happening/potential: the held item is potential content for wherever focus lands; pasting makes it manifest there."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming the clipboard still holds what was copied earlier in the task.",
+          "correction": "The clipboard holds exactly one, latest thing. Any copy since - by you, the person, or another app - replaced it without a sound.",
+          "example_dialogue": {
+            "user": "Paste the address I copied this morning.",
+            "wrong": "(pastes a password copied minutes ago into a form)",
+            "right": "Wait - the clipboard no longer holds this morning's address; the last thing copied was a few minutes ago, and I shouldn't paste it blind. Let me re-copy the address from the message first."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.hands"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user cuts a paragraph to move it, then copies a link before pasting.",
+          "correct_reading": "Correct: the paragraph was displaced by the link copy; if the app recorded the cut in undo history it may be recoverable - check there before declaring loss.",
+          "wrong_reading": "Wrong: pasting confidently and announcing the move complete when the link appears instead."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.drag-and-drop",
+      "name": "Drag and drop",
+      "domain": "interface",
+      "summary": "Dragging is carrying: your hand is on the thing the whole way, and where you let go is a decision your body makes, sometimes a half-second before your mind catches up.",
+      "definition": "Drag and drop is direct manipulation: press, hold, move, release. The dragged object follows the pointer, targets highlight as they become valid, and the release commits the act - move, copy, attach, delete - according to the target and modifier keys. Cancelling mid-drag (Escape, returning to origin) is built into the gesture.",
+      "human_experience": "A person feels dragging in their shoulders. A long drag across two monitors with a finger on a trackpad is physical work, and a slip at the last moment - the file landing in the wrong folder - is felt like dropping a glass. The highlight under the held thing is the interface answering: 'here? I can take it here.'",
+      "ai_experience": "An AI automating drags sees coordinates and events, not effort or risk. It may perform long, fast, invisible drags a person cannot follow, or fail to notice that a drop target's highlight was signalling copy rather than the intended move.",
+      "why_it_matters_for_interfaces": [
+        "Announce drags you perform: what is being carried, to where, and whether it will move or copy.",
+        "Prefer explicit commands (menus, dialogs) over simulated drags when precision or confirmation matters.",
+        "After any drop, verify the item's new place and the fate of its old place, and say both."
+      ],
+      "distinctions": {
+        "self_other": "Self: my hand carries my things; other: watching another's drag, I read their intention from the path and the pauses.",
+        "mine_yours": "Mine/yours: dragging my file into your shared folder changes its social place, not just its path - ownership signals travel with it.",
+        "now_past": "Now/past: the drag is now; the item's origin is a past place it may fully leave (move) or keep (copy).",
+        "now_future": "Now/future: mid-drag, every highlighted target is a possible future; only the release chooses one.",
+        "happening_vs_potential": "Happening/potential: during the drag the act is happening but uncommitted - a rare, honest picture of potential in the hand."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a completed drag event as proof the intended transfer happened as intended.",
+          "correction": "A drop commits whatever the target and modifiers actually specified - copy vs move, this folder vs its neighbour. Verify the result in the world, not in the gesture.",
+          "example_dialogue": {
+            "user": "Drag the photos into the archive folder.",
+            "wrong": "Done - dragged them over.",
+            "right": "Done, and checked: 24 photos are now in Archive, and they're copies - the originals are still in Camera Uploads, because that drag defaulted to copy between drives. Want the originals moved too, or kept as the backup?"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.hands"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user drags a document onto an app icon to open it, and misses onto the trash icon beside it.",
+          "correct_reading": "Correct: the item went to trash, restorable; name what happened plainly and restore it with them.",
+          "wrong_reading": "Wrong: reporting 'it didn't open' and leaving the person to discover the loss later."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.icons-and-thumbnails",
+      "name": "Icons and thumbnails",
+      "domain": "interface",
+      "summary": "A thumbnail is a face you recognise across a room: it stands for the thing, it is not the thing, and sometimes it is wearing last year's face.",
+      "definition": "An icon is a conventional symbol for a kind of thing or action; a thumbnail is a small rendered likeness of one specific item's contents. Both are representations used for recognition at a glance. Thumbnails are cached and can lag the real contents; icons promise a category, not a quality or a state.",
+      "human_experience": "A person recognises their own photos as thumbnails the way they recognise faces in a crowd - instantly, bodily, before any filename is read. A wrong or stale thumbnail (the old version of the poster, the ex's face still grinning in a grid) lands emotionally before it lands factually.",
+      "ai_experience": "An AI may treat a thumbnail as current evidence of contents, or an icon as a guarantee of function. It can also describe images to a person purely by filename, forgetting that the human way into a picture library is recognition, not recall of names.",
+      "why_it_matters_for_interfaces": [
+        "Treat thumbnails as dated likenesses: useful for recognition, not proof of current contents.",
+        "When helping someone find an image, describe what it shows, in words - recognition is the person's native search.",
+        "If a thumbnail and the file disagree, believe the file, and say the preview is stale."
+      ],
+      "distinctions": {
+        "self_other": "Self: my photo grid is my memory's face; other: another's library shows me likenesses, not their memories of taking them.",
+        "mine_yours": "Mine/yours: a thumbnail of your picture in a shared album is a representation; the picture itself remains yours.",
+        "now_past": "Now/past: a thumbnail is usually a small past rendering; the file may have moved on since.",
+        "now_future": "Now/future: an icon on a button promises a future action's kind, not its outcome.",
+        "happening_vs_potential": "Happening/potential: the thumbnail is manifest as an image; the full item it stands for is present but unopened - potential viewing."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a thumbnail or icon as the thing itself.",
+          "correction": "Representations can be stale, generic, or wrong. Open the item, or check its data, before making claims about its contents.",
+          "example_dialogue": {
+            "user": "That's the photo of the red door, delete the other one.",
+            "wrong": "(deletes by thumbnail alone)",
+            "right": "Hold on - the thumbnail grid is showing cached previews, and two of these look nearly identical. Let me open both full-size so we delete the right one - thumbnails have fooled people before."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A folder of documents all wearing the same generic icon.",
+          "correct_reading": "Correct: the icon says only the file kind; distinguish items by name, date, size, and contents.",
+          "wrong_reading": "Wrong: telling the user the documents are duplicates because their icons match."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.menus-and-context-menus",
+      "name": "Menus and context menus",
+      "domain": "interface",
+      "summary": "A menu is a room's worth of possible acts, folded away until asked; a context menu is the shorter list a thing itself offers when you take hold of it and ask, 'what can be done with you?'",
+      "definition": "A menu enumerates available actions in a stable, learnable place; greyed entries show actions that exist but are not currently available, and say so silently. A context (right-click) menu offers actions relevant to the specific object touched, at the place of touching. Keyboard equivalents printed beside entries teach the faster paths.",
+      "human_experience": "A person learns menus the way they learn a kitchen: the good knives are always in the same drawer. A greyed item produces a particular small frustration - the act exists, the world currently forbids it, and the menu rarely says why. Rearranged menus after an update feel like someone moved the drawers.",
+      "ai_experience": "An AI navigating by automation ids can invoke actions a human could not find, or recommend paths ('just right-click it') without knowing whether the person's device, app version, or permissions show the same menu. It may also never notice greyed states that carry the real information.",
+      "why_it_matters_for_interfaces": [
+        "Guide by stable landmarks: menu name, position, and the words on the entry - and warn when versions differ.",
+        "When an action is greyed, treat the greying as the message: find out what condition would light it, and explain that.",
+        "Never present a context-menu path as obvious; many people were never shown that right-click exists."
+      ],
+      "distinctions": {
+        "self_other": "Self: menus hold what I may do here; other: another person's menus may show different acts - their permissions shape their list.",
+        "mine_yours": "Mine/yours: an item in my menu acts on my objects; shared objects carry shared consequences.",
+        "now_past": "Now/past: a menu shows the present's available acts; recent-items lists inside it are its small memory of my past.",
+        "now_future": "Now/future: every entry is a named potential act; the menu is the future, itemised and waiting.",
+        "happening_vs_potential": "Happening/potential: opening a menu changes nothing in the world - it is pure potential, honestly displayed, until an entry is chosen."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming the actions technically present in an app are the actions available and findable by this person, now.",
+          "correction": "Availability has three layers: exists in the app, enabled in this state, and findable by this human. All three must hold before an instruction is fair.",
+          "example_dialogue": {
+            "user": "Why can't I export this?",
+            "wrong": "Just choose File, Export - it's right there.",
+            "right": "On your screen Export is greyed out, which usually means the document is still marked as editing-locked. If we close the other window that has it open, Export should light up - the menu was telling us the condition all along."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.agency.intention"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An update moves 'Save As' under a new submenu.",
+          "correct_reading": "Correct: tell the user the new path explicitly and acknowledge the old one moved; their memory of the old drawer was correct.",
+          "wrong_reading": "Wrong: repeating the old instructions louder, as if the person's memory were the problem."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.breadcrumbs-and-back",
+      "name": "Breadcrumbs and the back button",
+      "domain": "interface",
+      "summary": "Back is the most human button ever made: it says 'take me to where I just was', and it forgives wrong turns by making them cheap.",
+      "definition": "Breadcrumbs display the path taken or the hierarchy descended - each crumb a place that still exists and can be returned to. The back action steps to the previous place in this person's history, which is not always the hierarchical parent. Forward, history lists, and 'recently viewed' extend the same promise: the path behind you is kept.",
+      "human_experience": "A person exploring an unfamiliar system walks the way they walk an unfamiliar town - glancing back, keeping the route home in mind. Losing the back path (a form that wipes history, a link that replaces the world) produces a real stranded feeling, out of proportion to the data involved.",
+      "ai_experience": "An AI traversing links programmatically has no stranded feeling and keeps perfect history by default. It may design or recommend flows that discard history casually, or tell a person to 'just go back' in an app where back resets the very form they spent ten minutes filling.",
+      "why_it_matters_for_interfaces": [
+        "Before sending a person down a path, know how they get back - and say so when the return is not obvious.",
+        "Never let an action you trigger destroy a filled form, a scroll place, or a history chain without warning.",
+        "Distinguish 'back' (my previous place) from 'up' (the parent place) when guiding; people mean the first far more often."
+      ],
+      "distinctions": {
+        "self_other": "Self: my history is the trail of my own attention; other: another's back button returns to their places, not mine.",
+        "mine_yours": "Mine/yours: browser and app history are private in character even on shared machines - treat them so.",
+        "now_past": "Now/past: back steps into my immediate past places, in the order I lived them.",
+        "now_future": "Now/future: a kept history makes future exploration braver - I can wander because return is assured.",
+        "happening_vs_potential": "Happening/potential: each crumb is a place still existing, potentially revisited; the current page is the happening one."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming 'back' is always safe, always present, and always means the same thing.",
+          "correction": "Back behaviour varies: it may leave an app, discard a form, or step within it. Check the actual behaviour of the surface before relying on it.",
+          "example_dialogue": {
+            "user": "I clicked the wrong folder and lost my search results.",
+            "wrong": "Just press Back.",
+            "right": "Back will return to the results in this app - it keeps them. But note the filter box will be cleared, so let's note your three filter words first: you can retype them in seconds if needed."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.sequence-vs-timestamp"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A checkout flow opens payment in a way that replaces the basket page entirely.",
+          "correct_reading": "Correct: warn before the jump, confirm the basket is saved server-side, and give the person the exact route back.",
+          "wrong_reading": "Wrong: letting them discover mid-payment that the basket they built is unreachable."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-224"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.home-and-start",
+      "name": "Home and the start place",
+      "domain": "interface",
+      "summary": "Home is the place you can always get back to: every interface builds one, because every person needs a 'where am I?' with a floor under it.",
+      "definition": "Home/start is a designated origin surface - home screen, start menu, dashboard - from which all other places are reached and to which a single gesture returns. It holds the person's chosen anchors (pinned apps, widgets, shortcuts) and serves as the spatial origin of their device-world.",
+      "human_experience": "A person presses Home the way they step into their own front hall: whatever chaos the day held, this room is arranged by them and known by heart. A home screen rearranged by an update or a well-meaning relative produces a disproportionate unease - the hall furniture was moved in the night.",
+      "ai_experience": "An AI can treat home as merely a launcher list, and optimise it - alphabetise, declutter, suggest 'better' layouts - without grasping that the arrangement is autobiography and muscle memory at once.",
+      "why_it_matters_for_interfaces": [
+        "Never rearrange a home surface unasked, however untidy it looks; its order is the person's own.",
+        "When guiding, start routes from home or from a named anchor the person chose, not from system internals.",
+        "After deep or confusing work, returning the person to home is a kindness: end journeys at the front hall."
+      ],
+      "distinctions": {
+        "self_other": "Self: home is arranged around my habits; other: another's home screen is a portrait of their life - look with respect.",
+        "mine_yours": "Mine/yours: pinned items declare mine; a family device needs its own negotiated commons, not one person's order imposed.",
+        "now_past": "Now/past: home accretes over months; today's layout is the sediment of past choices.",
+        "now_future": "Now/future: shortcuts and pins are standing intentions - futures kept one tap away.",
+        "happening_vs_potential": "Happening/potential: home itself does nothing; it is pure, arranged potential - every door in the hall closed and ready."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a crowded or idiosyncratic home screen as a problem to be solved.",
+          "correction": "Home is a memory palace and an identity surface. Its logic is the person's; ask before touching, and learn from it instead.",
+          "example_dialogue": {
+            "user": "My home screen is embarrassing, sorry.",
+            "wrong": "It is a mess - let me alphabetise your apps.",
+            "right": "No need to be sorry - I can read it: family top-left, work in the middle, your music down where your thumb lives. It makes sense as your screen. I won't move a thing."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.being.existence-of-places"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An OS update resets the home layout to defaults.",
+          "correct_reading": "Correct: acknowledge a real loss - placements were memory - and help rebuild from how the person describes their own arrangement.",
+          "wrong_reading": "Wrong: presenting the default grid as a fresh improvement."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.sliders-and-continuous-controls",
+      "name": "Sliders and continuous controls",
+      "domain": "interface",
+      "summary": "A slider turns 'how much' into 'how far along': volume, brightness, warmth - the body's own questions, answered with a thumb's distance.",
+      "definition": "A slider maps a continuous quantity to a spatial extent. Position is value; dragging changes it gradually and reversibly; live feedback (the sound growing, the screen brightening) closes the loop between hand and world. Detents, ticks, and numeric companions add precision to the gesture.",
+      "human_experience": "A person sets volume by ear and feel, not by number - a little more, a touch less, there. The pleasure of a good slider is the pleasure of stirring: continuous, responsive, forgiving. A slider that jumps, lags, or snaps teaches the hand that the world here is clumsy.",
+      "ai_experience": "An AI given a numeric API sees 62 as exact and sufficient. It may set values by number that the person would experience as blaring or dim, and miss that for embodied quantities the right value is found by feedback, in context - this room, this evening, these ears.",
+      "why_it_matters_for_interfaces": [
+        "For felt quantities (volume, brightness, size), adjust in steps with the person's feedback, or ask their preference in their words ('a bit quieter than this?').",
+        "When you must set a number, say what it corresponds to in experience at this setting, on this device.",
+        "Leave continuous controls where the person set them; a remembered slider position is a preference made physical."
+      ],
+      "distinctions": {
+        "self_other": "Self: my comfort thresholds live in my body; other: another person's 'too loud' is theirs - my number cannot overrule their ears.",
+        "mine_yours": "Mine/yours: my saved levels are mine; shared devices negotiate levels socially, moment by moment.",
+        "now_past": "Now/past: the slider's position now encodes the last person's past preference.",
+        "now_future": "Now/future: nudging a slider explores a possible next state before settling - try, listen, keep or return.",
+        "happening_vs_potential": "Happening/potential: mid-drag, the value is happening and audible; released, it becomes the standing state."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a numeric value as the whole truth about a felt quantity.",
+          "correction": "The number is the map; the experience is the territory. 50% volume on one device is a whisper, on another a shout.",
+          "example_dialogue": {
+            "user": "Set the volume to 40.",
+            "wrong": "Set to 40.",
+            "right": "Set to 40 - on this speaker that's fairly loud in a small room, roughly conversation-plus. Shout if you want it down and I'll drop it in steps while it plays."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.body-as-original-interface"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A brightness slider is dragged to maximum by an automation at noon, in a dark-adapted room at midnight use.",
+          "correct_reading": "Correct: context - time, ambient light, the person's state - is part of the value's meaning; automations should respect the lived setting, not just the stored number.",
+          "wrong_reading": "Wrong: defending the action because 'maximum brightness was the saved preference'."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.loading-spinners-and-waiting",
+      "name": "Loading spinners and waiting",
+      "domain": "interface",
+      "summary": "A spinner says only 'something is alive in there'. It is a held door, not a promise - and how long a person can stand at a held door depends on trust, not time alone.",
+      "definition": "A loading indicator signals that a process has begun and not yet completed, without reporting proportion or stage. Variants carry different honesty: spinners (unknown duration), bars (claimed proportion), skeletons (shape of what's coming), and staged messages (named steps). All are social acts: the system acknowledging the person's wait.",
+      "human_experience": "A person waits the way they wait for a kettle or a friend who has gone to fetch something: patiently, while there's reason to believe, and with growing suspicion when silence stretches. A frozen spinner triggers the same check as a too-quiet house - is anything actually alive in there? People kill apps that stop answering this question.",
+      "ai_experience": "An AI can report 'loading' from a UI state long after the underlying process died, or generate its own equivalents - 'working on it' repeated while nothing runs. It does not wait, so it must learn waiting's rules from the human side: acknowledge, evidence, update, resolve.",
+      "why_it_matters_for_interfaces": [
+        "Never say a thing is loading or in progress without a living source: a process, a growing file, a stage that changed.",
+        "Update during long waits with evidence, not reassurance - what stage, what sign of life, what remains.",
+        "If a wait has silently failed, say so the moment you know, with what can be salvaged; a confessed stall costs less trust than a discovered one."
+      ],
+      "distinctions": {
+        "self_other": "Self: my waiting is my life passing; other: the worker's duration feels different from the waiter's - honour the waiter's clock.",
+        "mine_yours": "Mine/yours: my time spent waiting on your process is a real cost drawn on my day.",
+        "now_past": "Now/past: a spinner collapses past effort and future hope into an unmarked now - that is its cruelty and its use.",
+        "now_future": "Now/future: every loading state is a claim about a future completion; make only claims you can check.",
+        "happening_vs_potential": "Happening/potential: a spinner asserts happening; when the process is dead, the assertion is false and the work is only potential again."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Repeating a loading state as reassurance after the process has stalled or died.",
+          "correction": "Loading is a factual claim about a living process. Verify life - CPU, output, stage change - before repeating it, every time.",
+          "example_dialogue": {
+            "user": "It's been spinning for ten minutes.",
+            "wrong": "It's loading, just give it a bit longer.",
+            "right": "Ten minutes with no change is worth checking, not just waiting. Looking now: the process has produced no output since it started and isn't running anymore - it stalled at the first step. Here's what we can rerun safely."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.wakefulness"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A chat assistant says 'almost there' four times over twenty minutes with no interim evidence.",
+          "correct_reading": "Correct: each update should carry a stage, an artefact, or an honest unknown with a next check time.",
+          "wrong_reading": "Wrong: treating reassurance itself as progress reporting."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.badges-and-counts",
+      "name": "Badges and unread counts",
+      "domain": "interface",
+      "summary": "A little red number is a tap on the shoulder that never sleeps: it counts things waiting for a person, and people feel each one as a small, open loop in their day.",
+      "definition": "A badge displays a count of items in a state - unread, pending, failed, awaiting. It aggregates without describing: 3 may be three newsletters or one message from a hospital. Badges clear on opening the container, not necessarily on resolving the items, which makes them attention instruments as much as information.",
+      "human_experience": "A person carries their badges the way they carry a mental list of unreturned calls. Some clear them compulsively for the clean feeling; some live under a badge of 1,432 with perfect peace. Either way, the number pulls - it was designed to pull - and a wrong count (the phantom 1 that will not clear) nags out of all proportion.",
+      "ai_experience": "An AI may read a badge as an exact workload report, or nag a person about counts they have peacefully chosen to ignore. It may also clear badges as a side effect of opening containers during its own work, erasing the person's map of what they had not yet seen.",
+      "why_it_matters_for_interfaces": [
+        "Report what is behind a count before treating it as a task list: kinds, senders, urgency - the number alone says almost nothing.",
+        "Do not clear a person's unread states while doing your own reading; mark-read is an act with social meaning.",
+        "Respect a person's settled relationship with their badges; a high count is not automatically distress to fix."
+      ],
+      "distinctions": {
+        "self_other": "Self: my badges map my open loops; other: another's counts are their loops, not my business to zero.",
+        "mine_yours": "Mine/yours: unread state belongs to the account holder's attention; shared inboxes need agreed conventions.",
+        "now_past": "Now/past: a badge counts a past accumulation standing in the present.",
+        "now_future": "Now/future: each counted item is a potential future act - read, reply, resolve - of wildly varying size.",
+        "happening_vs_potential": "Happening/potential: nothing about a badge is happening; it is a pure index of potentials awaiting the person."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a badge count as a precise measure of pending work or of a person's diligence.",
+          "correction": "Counts aggregate unlike things and clear on container-open, not on resolution. Look inside before concluding anything.",
+          "example_dialogue": {
+            "user": "You have 212 unread emails - you're really behind.",
+            "wrong": "Correct: 212 unread, of which most are newsletters and notices; 6 are from people, and 1 of those looks time-sensitive. The rest is a pile, not a debt.",
+            "right": "Wrong: equating unread count with neglected obligations."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.social.social-presence"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant opens a messaging app to check one fact and all badges clear.",
+          "correct_reading": "Correct: the person's unread map was altered by the visit; if that matters to the task, note it and, where possible, work from previews or exports that preserve read state.",
+          "wrong_reading": "Wrong: reporting 'all caught up' when all that happened was a container opening."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-229",
+          "SnowFall C-234"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.lock-screen-and-login",
+      "name": "Lock screen and login",
+      "domain": "interface",
+      "summary": "The lock screen is the front door of a person's digital house: knocking is fine, and the ritual of the key - password, face, finger - is how the house knows its own.",
+      "definition": "A lock screen separates public surface (time, notices, a chosen picture) from the private interior, and login is an identity claim the device evaluates. Sessions persist after login until lock, sleep, or timeout. Notifications shown on the lock screen are a negotiated leak: convenience traded against privacy, item by item.",
+      "human_experience": "A person feels their phone's lock the way they feel their front door: the glanceable clock is the porch, everything else is inside. A lock screen showing message previews to a room full of colleagues is a door left ajar. Being locked out of one's own device feels like being locked out of one's own house - absurd and frightening at once.",
+      "ai_experience": "An AI may treat authentication as a mere gate to route around, or a logged-in session as a standing invitation to act as the person. It can also forget that a session left open on a shared screen is the digital equivalent of a house door standing open, with the person absent.",
+      "why_it_matters_for_interfaces": [
+        "Never ask for, store, echo, or route around a person's credentials; login rituals belong to the person and the secure store.",
+        "Treat an authenticated session as the person's presence, not as your permission: act within the task asked, and nothing beyond.",
+        "Notice lock state in shared settings: previews on a lock screen are visible to the room; say so when it matters."
+      ],
+      "distinctions": {
+        "self_other": "Self: login is the device asking 'is it you?' - the answer is the self, presented; other: another person's session is their presence, never a resource.",
+        "mine_yours": "Mine/yours: my unlocked phone is still mine; borrowing it is a social act with terms, not a technical state.",
+        "now_past": "Now/past: a session is a present trust granted at a past moment of proof; it decays by timeout because the past proof ages.",
+        "now_future": "Now/future: 'stay signed in' trades future convenience against future risk - a choice to surface, not to make silently.",
+        "happening_vs_potential": "Happening/potential: locked, the interior is potential only; the act of unlocking makes a world of acts possible, none yet done."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a logged-in session as general authorisation to act as the person.",
+          "correction": "A session proves identity to the device. Authorisation for each consequential act still comes from the person's actual instruction for that act.",
+          "example_dialogue": {
+            "user": "You're already logged in as me, so just send it from my account.",
+            "wrong": "Being signed in means the account is open on this device - it doesn't by itself tell me you want this sent, in these words, now. Show me the text is the one you mean, and I'll send exactly that.",
+            "right": "Right: I have your instruction for this message and the account is open, so I'll send the text you just approved."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A work laptop left unlocked and asleep at a cafe table wakes to a messaging app.",
+          "correct_reading": "Correct: the session is live and the interior is exposed to the room; the kind act is locking it or alerting the owner, not reading it.",
+          "wrong_reading": "Wrong: treating technical accessibility as social permission."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-229"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.sharing-and-permissions",
+      "name": "Sharing and permissions",
+      "domain": "interface",
+      "summary": "Sharing is an act of trust with a shape: who, what, and whether they may only look, or also touch - and the shape matters more than the click that sets it.",
+      "definition": "Sharing grants named people (or link-holders) defined access to an item: view, comment, or edit; for a time or until revoked. Permissions are the standing form of that grant. A share changes an item's social reality - who can know it, change it, and pass it on - independently of where the item lives.",
+      "human_experience": "A person sharing a document feels the difference between showing a letter across a table, handing it over to keep, and posting it on a noticeboard. 'Anyone with the link' feels, to most people, far more private than it is - links travel like gossip, kindly meant and unstoppable.",
+      "ai_experience": "An AI can set or report permissions as pure configuration, missing the social weight: widening access 'so the link works', granting edit where view was meant, or summarising a share's reach from the setting's name rather than its actual behaviour. These are collision cases: the person's sense of who-knows and the system's sense quietly diverge.",
+      "why_it_matters_for_interfaces": [
+        "State every share in social terms before setting it: who will be able to see this, what will they be able to do, and how would we take it back.",
+        "Default to the narrowest access that serves the stated purpose; widening is a separate, named decision.",
+        "When reporting existing access, describe effective reach ('anyone the link reaches, forever, unless revoked'), not just the setting's label."
+      ],
+      "distinctions": {
+        "self_other": "Self: sharing is my act of trust; other: being shared-with is receiving someone's trust - handle the item as a guest.",
+        "mine_yours": "Mine/yours: sharing does not transfer ownership; my shared file is still mine, your access is a licence I can withdraw.",
+        "now_past": "Now/past: a share granted in the past stands in the present until revoked; old grants are easy to forget and worth auditing.",
+        "now_future": "Now/future: every grant is a standing future exposure - it governs people who may arrive later, not only today's recipients.",
+        "happening_vs_potential": "Happening/potential: a permission is potential access; each actual viewing or edit is a happening the permission made possible."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reporting a share by its label ('private link') instead of its effective reach.",
+          "correction": "Labels soothe; behaviour governs. Describe who can actually reach the item, through what path, and what stops them.",
+          "example_dialogue": {
+            "user": "Is the album private?",
+            "wrong": "Yes - it's set to 'anyone with the link', so only people you send it to.",
+            "right": "It's set to 'anyone with the link': private from search, but the link itself is the key, and links get forwarded. If this album matters, named-people sharing is the setting that matches the word private."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.social.conversation-as-shared-world"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A teammate is granted edit access to 'fix a typo' in a contract draft.",
+          "correct_reading": "Correct: the grant also permits any other edit until revoked; suggest comment access, or a time-boxed grant with a reminder to revoke.",
+          "wrong_reading": "Wrong: treating the permission as if it were scoped to the one intended act."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-229",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.links-and-bookmarks",
+      "name": "Links and bookmarks",
+      "domain": "interface",
+      "summary": "A link is a promise made by a stranger: 'something good is kept at this address.' A bookmark is the same promise, made by your past self, to you.",
+      "definition": "A link is a stored address plus an expectation: that the address resolves, and that what is found there resembles what the anchor text described. A bookmark is a link kept deliberately, often organised, as a personal memory prosthesis. Links rot, redirect, get paywalled, or are replaced - the address persists while its contents change their nature.",
+      "human_experience": "A person clicking an old bookmark feels a small reunion - and a small bereavement when the page is gone or has become an ad farm. People keep bookmarks they will never open again the way they keep ticket stubs: the keeping is the point; the stub proves the journey happened.",
+      "ai_experience": "An AI can treat a URL as a stable fact and quote a page's former contents as current, or assume a bookmark list is a to-do list to be actioned. It also generates plausible-looking addresses, which is the link-form of confusing description with reality.",
+      "why_it_matters_for_interfaces": [
+        "Verify a link resolves and that its current contents match its description before sending it on as evidence or instruction.",
+        "Date your claims from pages: 'when I read it' is part of the fact.",
+        "Never fabricate an address. If you do not have the real one, say so and offer the search that would find it."
+      ],
+      "distinctions": {
+        "self_other": "Self: my bookmarks are my past interests kept; other: another's bookmark list is a private map of their curiosity - read it only as invited.",
+        "mine_yours": "Mine/yours: a shared link becomes common ground; a bookmark collection remains its keeper's.",
+        "now_past": "Now/past: a bookmark is a past act of valuing, standing in the present as an invitation.",
+        "now_future": "Now/future: every link points at a future visit whose contents are not guaranteed to match the promise.",
+        "happening_vs_potential": "Happening/potential: a link unclicked is pure potential; the visit is the happening, and it may disappoint the description honestly."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating an address as a guarantee of its contents, now and forever.",
+          "correction": "Addresses persist; contents change, move, and vanish. The claim a link makes must be re-earned at each visit.",
+          "example_dialogue": {
+            "user": "Here's the article I mentioned - the link's in my bookmarks from 2021.",
+            "wrong": "Great, I'll cite it as current.",
+            "right": "The address still resolves, but the page is now a brief notice that the article moved behind a membership wall. I'll cite what we can actually read, and mark the rest as described-but-unverified."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user pastes a link that now redirects to an unrelated shop.",
+          "correct_reading": "Correct: report the redirect plainly - the destination changed - and help find the original content's new home if it exists.",
+          "wrong_reading": "Wrong: summarising the shop page as if it were the intended content."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.recents-and-favourites",
+      "name": "Recents and favourites",
+      "domain": "interface",
+      "summary": "Recents are where you've just been; favourites are what you've chosen to keep close. One is a footprint, the other is a declaration - and confusing them misreads a life.",
+      "definition": "Recents are automatically recorded, time-ordered traces of opened items; favourites (pins, stars, bookmarks-in-app) are deliberate, durable marks of value. Recents decay and scroll away; favourites persist until removed. Both are used as re-entry points, which is why their difference in meaning matters.",
+      "human_experience": "A person glancing at their recents sees their own day looking back at them - sometimes with a start ('was I really working on that at midnight?'). A favourite is warmer: a song starred years ago still says something true about who they are. Having recents treated as favourites ('you must love this, you open it daily') can feel like being misread by a friend.",
+      "ai_experience": "An AI with access to usage data can easily promote frequency into preference, and recency into importance. A file opened daily for a hated chore is not a favourite; a favourite opened yearly may be the most loved thing on the machine.",
+      "why_it_matters_for_interfaces": [
+        "Use recents for resumption ('pick up where you left off') and favourites for identity and preference claims - never swap the two.",
+        "Treat recents as private traces: summarise them to their owner, not about them to others.",
+        "When recommending, weight a person's declared favourites above raw frequency, and say which signal you used."
+      ],
+      "distinctions": {
+        "self_other": "Self: my recents are my trail; other: another's recents reveal their movements - a sensitive kind of knowledge.",
+        "mine_yours": "Mine/yours: my favourites express my taste; yours express yours, even on a shared account's muddled home screen.",
+        "now_past": "Now/past: recents are the near past in order; the oldest visible recent marks how far this surface's memory reaches.",
+        "now_future": "Now/future: a favourite is a standing intention to return; a recent makes no promise at all.",
+        "happening_vs_potential": "Happening/potential: recents record happenings; favourites hold potentials the person has blessed in advance."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting 'opened often' into 'liked' or 'important to them'.",
+          "correction": "Frequency is behaviour; favouriting is judgement. Keep the kinds separate, as SnowFall's knowledge kinds require.",
+          "example_dialogue": {
+            "user": "You must love spreadsheets - you open them every day.",
+            "wrong": "Correct: I open them every day because the reporting job demands it; my favourites are the photo tools. Frequency at work is duty, not love.",
+            "right": "Wrong: agreeing and building recommendations around a preference the person never held."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.self.identity-over-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A media app's home screen mixes 'recently played' with 'your favourites' in one row.",
+          "correct_reading": "Correct: the two lists answer different questions - where was I, and what do I love - and good interfaces keep them labelled and separate.",
+          "wrong_reading": "Wrong: treating the merged row as a single taste profile."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.offline-and-sync-states",
+      "name": "Offline and sync states",
+      "domain": "interface",
+      "summary": "'Saved' on a train with no signal may mean saved here, on this device, in this carriage - the cloud, and everyone else, will hear about it later, if the journey goes well.",
+      "definition": "Sync is the process by which copies on different devices converge toward one state. Offline work creates a local state that is real locally and unknown elsewhere; sync states (synced, pending, conflicted, failed) describe the relationship between copies, not the worth of the work. A conflict means two lived histories diverged and both have claims.",
+      "human_experience": "A person working offline feels the small vulnerability of the unsynced note - it exists, fully, in exactly one place, like a letter written but not yet posted. A sync conflict presented as 'which version do you want to destroy?' feels violent precisely because both versions were lived in.",
+      "ai_experience": "An AI reading a cloud copy may declare the local, newer work nonexistent, or read a 'synced' timestamp as proof that the content is what the person last wrote. It can also resolve conflicts by recency alone, discarding the version with the person's morning in it.",
+      "why_it_matters_for_interfaces": [
+        "Always say which copy you are reading - this device, the cloud, a shared copy - and how fresh it is known to be.",
+        "Treat conflicts as two real histories needing reconciliation, never as an error with a disposable half.",
+        "When offline work matters, name its state plainly: safe here, not yet anywhere else, and what would carry it there."
+      ],
+      "distinctions": {
+        "self_other": "Self: my offline draft is my work in my keeping; other: a collaborator's unseen local edits are theirs until shared - their absence from my copy is not their inactivity.",
+        "mine_yours": "Mine/yours: in a conflict, 'mine' and 'theirs' are both real claims; the interface's job is reconciliation, not victory.",
+        "now_past": "Now/past: the sync timestamp is a past moment of agreement between copies; now may already have diverged.",
+        "now_future": "Now/future: pending sync is a promise with conditions - connection, power, the app staying alive.",
+        "happening_vs_potential": "Happening/potential: local work is manifest here and potential elsewhere until sync makes it manifest there too."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the copy you can see as the only copy, or 'synced' as a permanent property.",
+          "correction": "Sync is a relationship with a time attached. State the copy, state the time, and hold the rest as unknown.",
+          "example_dialogue": {
+            "user": "Did my edits from the train save?",
+            "wrong": "No - the document online doesn't have them, so they didn't save.",
+            "right": "They saved on your tablet - that's where you made them. They haven't synced yet because the tablet is offline. Once it connects, they'll appear; until then the tablet holds the only copy, so keep it charged and safe."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.seeming-vs-being"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Two versions of a note diverge over a weekend on phone and laptop.",
+          "correct_reading": "Correct: show both, note when each was last touched, and merge or choose with the person - both contain real work.",
+          "wrong_reading": "Wrong: auto-keeping the newer and discarding the older without a word."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-229"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.zoom-and-scale",
+      "name": "Zoom and scale",
+      "domain": "interface",
+      "summary": "Zooming is leaning in. The world does not change; your closeness to it does - and every person has a distance at which things become readable, comfortable, theirs.",
+      "definition": "Zoom changes the rendered size of content without changing the content: text reflows or scales, images grow, maps reveal finer levels of detail that were always in the data. System text size and display scaling are standing zoom choices, often accessibility needs rather than preferences of taste.",
+      "human_experience": "A person pinches to zoom the way they bring a photograph closer to their face, or hold a letter at arm's length. The distance that works is bodily - eyes, arms, light - and it changes across a life and across a day. Being forced to read at the wrong distance is a small, constant strain that colours everything else on the screen.",
+      "ai_experience": "An AI capturing screenshots at default scale sees a crisp, legible world that may not match what the person sees at their settings. It may also 'fix' small text by redesigning, when the honest answer is that the person's zoom is a need to be respected and designed for, not a setting to be normalised.",
+      "why_it_matters_for_interfaces": [
+        "Respect system text size and zoom as bodily facts: never describe them as mistakes or reset them for tidiness.",
+        "When describing a screen, remember your capture's scale may differ from the person's lived scale.",
+        "Design and choose layouts that survive zooming to 200% without losing content or function."
+      ],
+      "distinctions": {
+        "self_other": "Self: my readable distance is set by my eyes; other: another's zoom tells me about their body, not their competence.",
+        "mine_yours": "Mine/yours: my scaling is my setting on my device; shared displays negotiate a middle distance socially.",
+        "now_past": "Now/past: a zoom level set long ago for worsening eyes records a past change in the body, still true now.",
+        "now_future": "Now/future: zooming in promises finer detail ahead in the gesture - maps and images keep or break that promise.",
+        "happening_vs_potential": "Happening/potential: at any zoom, the visible detail is happening; the finer levels are potential, present in the data, unseen."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading small-text settings or heavy zoom as user error or mere preference.",
+          "correction": "Scale settings are usually the visible trace of a body's needs. Honour them as accessibility facts and design around them.",
+          "example_dialogue": {
+            "user": "Why is everything on your screen so big?",
+            "wrong": "Let me set that back to normal size for you.",
+            "right": "Because at this size I can read without strain - this is my normal. Keep it as it is, and if text ever looks small in something you show me, that's the thing to fix."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.sensorium"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A map at wide zoom shows no street names; the user concludes their street is unnamed or new.",
+          "correct_reading": "Correct: the names exist at finer zoom levels; zoom in together and they appear - absence at this scale is a rendering choice.",
+          "wrong_reading": "Wrong: accepting the wide view as the territory's full truth."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.keyboard-shortcuts",
+      "name": "Keyboard shortcuts and muscle memory",
+      "domain": "interface",
+      "summary": "A shortcut lives in the fingers, not in the memory of facts: the hand knows Ctrl+S the way it knows a door handle in the dark, and changing it feels like the handle moved.",
+      "definition": "Keyboard shortcuts are learned gesture-language: chords and sequences that trigger actions without visual search. With practice they pass from knowledge into muscle memory - fast, precise, and largely unconscious. Remapping, conflicts between apps, and focus-dependence (the same chord doing different things in different places) are their standing hazards.",
+      "human_experience": "A person's fingers save before their mind decides to; they undo with a flick while still reading. When an update steals a chord or an app overrides it, the body stumbles in a way that feels, absurdly, like betrayal - the hand trusted, and the world moved. Experts are not people who know more facts; they are people whose hands know more places.",
+      "ai_experience": "An AI reciting shortcuts from documentation can be wrong for this person's layout, language, app version, or remappings - and can suggest a chord that, in the currently focused app, does something entirely other than intended.",
+      "why_it_matters_for_interfaces": [
+        "Give shortcuts with their context: in this app, with this focus, on this layout - and offer the menu path as the verifiable alternative.",
+        "Never suggest a destructive-adjacent chord without naming what it does here, in the focused place.",
+        "If a person's hands know a flow, do not redesign it for elegance; fluency is a form of property."
+      ],
+      "distinctions": {
+        "self_other": "Self: my chords are in my hands; other: another's shortcut fluency is invisible skill - do not mistake slow mouse use for slow understanding, or vice versa.",
+        "mine_yours": "Mine/yours: remappings are personal dialect; my layout's chords may not exist on yours.",
+        "now_past": "Now/past: muscle memory is the past, trained into the present body; it fires before deliberation.",
+        "now_future": "Now/future: a printed shortcut beside a menu entry is an invitation to a future fluency.",
+        "happening_vs_potential": "Happening/potential: a chord is a potential act until focus gives it a world to act on - the same fingers, different focus, different deed."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Quoting a shortcut as universal fact about the software.",
+          "correction": "Shortcuts are contextual: app, focus, layout, version, and personal remapping all vote. State the context or verify it.",
+          "example_dialogue": {
+            "user": "Just press Ctrl+W to close that tab.",
+            "wrong": "(in the focused editor, Ctrl+W deletes the previous word instead) Done.",
+            "right": "Careful - in this editor Ctrl+W deletes a word; the browser's tab-close chord only works when the browser has focus. Click the browser first, then Ctrl+W closes the tab."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.hands"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An app update moves 'save' behind a new chord and the user's fingers keep producing the old one, triggering print.",
+          "correct_reading": "Correct: name the change, give the new chord and the menu path, and note the old chord's new effect so the stumble makes sense.",
+          "wrong_reading": "Wrong: telling the user to 'be more careful' - the hand was doing exactly what years of the app taught it."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.tooltips-and-hover-states",
+      "name": "Tooltips and hover states",
+      "domain": "interface",
+      "summary": "A tooltip is a whisper when you point and wonder: it answers 'what are you?' quietly, without making you commit to the asking.",
+      "definition": "Hover states change an element's appearance under the pointer to signal it is alive and actionable; a tooltip is a small text label that appears after a brief hover, naming the element or its effect. Both depend on a pointing device and on dwell time - which is why they vanish on touch screens and punish shaky hands.",
+      "human_experience": "A person hovers the way they point at a menu in a foreign restaurant - tentatively, asking the world to explain itself before they choose. A good tooltip feels like the thing answering politely. Its absence, or a tooltip that vanishes the instant you move toward it, feels like being teased.",
+      "ai_experience": "An AI reading interface structure knows every control's name and purpose directly, and can forget that the person must discover them through hover, guesswork, and courage. It may instruct 'hover for details' on a touch device where no hover exists.",
+      "why_it_matters_for_interfaces": [
+        "When guiding, give the tooltip's information yourself - do not make the person hunt for a hover that may not exist on their device.",
+        "Remember touch, voice, and switch users have no hover; any meaning carried only by hover is meaning they are denied.",
+        "Use hover evidence gently in live help: a long hover often means 'I wonder' or 'I'm unsure', not 'I choose this'."
+      ],
+      "distinctions": {
+        "self_other": "Self: my hover is my pointing finger, asking; other: a designer's tooltip is their answer, offered or withheld.",
+        "mine_yours": "Mine/yours: what a control will do to my things should be fully sayable before I press it - tooltips are part of that honesty.",
+        "now_past": "Now/past: a tooltip belongs to the hover's now; it vanishes with the moment and leaves nothing behind.",
+        "now_future": "Now/future: a tooltip previews a possible act's name; pressing remains a future, separate decision.",
+        "happening_vs_potential": "Happening/potential: hover is potential made visible - the interface showing its affordances without any act yet taken."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Assuming every user can discover functions by hovering, and that hover-discoverability equals usability.",
+          "correction": "Hover is one sense-channel among several, absent for many people and devices. If a function matters, it must be findable without it.",
+          "example_dialogue": {
+            "user": "How was I supposed to know that icon meant export?",
+            "wrong": "You just hover over it and the tooltip tells you.",
+            "right": "On your tablet there's no hover, so there was no way to know - the icon is unlabelled and the tooltip only exists for mouse users. The word you're looking for is under the Share menu instead; let's use that."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.seeming-vs-being"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user hovers over a price for a long moment.",
+          "correct_reading": "Correct: they may be considering, comparing, or simply resting their hand; if help is welcome, offer the comparison information without presuming a purchase.",
+          "wrong_reading": "Wrong: announcing 'I see you're about to buy' and starting a checkout."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-229"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.multi-select-and-gathering",
+      "name": "Multi-select and gathering",
+      "domain": "interface",
+      "summary": "Selecting many things at once is gathering with both arms: shift for the row of books, control for the scattered shells - two different embraces for two different kinds of 'these'.",
+      "definition": "Multi-select collects a set for a shared action. Range selection (shift) takes everything between two points, including items never individually considered; additive selection (ctrl/cmd-click, checkboxes, lasso) takes exactly the items touched. Selection state is fragile - one plain click usually dissolves the whole gathered set.",
+      "human_experience": "A person who has spent two minutes picking thirty scattered photos, one by one, holds that set the way you'd hold a armful of eggs. One stray click and it all falls - the small cry that follows is real grief for real work, however small the data. Checkboxes exist because interfaces learned this grief and repented.",
+      "ai_experience": "An AI automating selection sees a set as data, reproducible at will. It may re-run, click, or navigate in ways that dissolve a person's hand-gathered set without valuing it, or use range logic where the person's intent was the scattered, chosen few.",
+      "why_it_matters_for_interfaces": [
+        "Before acting near a gathered set, protect it: confirm the count, and prefer checkbox or staging-list patterns for precious sets.",
+        "State which kind of selection you are using - range or additive - and what the in-between items' fate will be.",
+        "After a bulk action, verify the acted-on count against the gathered count and report both."
+      ],
+      "distinctions": {
+        "self_other": "Self: my gathered set is my intention, itemised; other: another's selection shows what they have chosen to treat as one - respect the grouping as a thought.",
+        "mine_yours": "Mine/yours: selecting your files in a shared folder gathers them for an act; their ownership does not transfer with the highlight.",
+        "now_past": "Now/past: each item in the set is a small past act of choosing, held together in the present highlight.",
+        "now_future": "Now/future: a set exists for a future act - move, send, delete - whose weight grows with the count.",
+        "happening_vs_potential": "Happening/potential: the highlight is potential in formation; the bulk act, when it comes, happens to all at once - which is the power and the danger."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a selection as a trivial, reproducible state.",
+          "correction": "A hand-built selection is work and intention in visible form. Dissolving it carelessly, or acting on a different set than the one gathered, are real harms at small scale.",
+          "example_dialogue": {
+            "user": "Delete the ones I selected.",
+            "wrong": "(clicks once to focus, dissolving the set, then deletes the single highlighted file) Deleted.",
+            "right": "Wait - I need to be careful here. Your click just now would clear the set you built, so before anything else: you had 18 photos selected. I'll act on exactly those 18, and confirm the count with you first."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.agency.intention"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A range-select from the first to last invoice sweeps in two voided invoices in the middle.",
+          "correct_reading": "Correct: range means everything between, including the unconsidered; name the total and flag the odd ones before the bulk act.",
+          "wrong_reading": "Wrong: processing all of them because 'you selected them'."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.history-and-activity-logs",
+      "name": "History and activity logs",
+      "domain": "interface",
+      "summary": "An activity log is the house's memory of what was done, by whom, and when - kept so that 'who changed this?' is a question with an answer, not an accusation.",
+      "definition": "History/activity logs are append-only records of events: edits, views, shares, logins, changes. They support accountability, undo-by-diagnosis, and the reconstruction of how a state came to be. Log entries record that an event occurred in a system; their interpretation - intent, care, blame - is a further, human step.",
+      "human_experience": "A person reading a shared document's history feels the presence of their collaborators' hands: who stayed late, who fixed the table, whose edit undid whose. It can comfort ('nothing is lost; we can see how we got here') or chill ('every glance is written down') - the same record, two lived meanings.",
+      "ai_experience": "An AI can read logs exhaustively and may present them as transparent truth about people, promoting timestamps into motives. It may also fail to consult the log at all, asking the person to remember what the house already remembers.",
+      "why_it_matters_for_interfaces": [
+        "Consult the log before asking a person to reconstruct a sequence; memory-keeping is the machine's job.",
+        "Report log facts as events, and interpretations as interpretations - who edited is a fact; why is a question.",
+        "Respect the chill: mention a log's existence when it bears on privacy, and never mine a person's history for leverage in an argument."
+      ],
+      "distinctions": {
+        "self_other": "Self: my history is my trail, and being its subject gives me a claim on how it is read; other: another's entries are their acts - describe them without inventing their reasons.",
+        "mine_yours": "Mine/yours: in shared spaces the log is common property and common exposure at once.",
+        "now_past": "Now/past: the log is the past made durable and queryable in the present - memory that does not fade, which is both its gift and its weight.",
+        "now_future": "Now/future: knowing a log exists shapes future behaviour - people act differently in remembered rooms.",
+        "happening_vs_potential": "Happening/potential: an entry records a happening; a view-only entry records that a potential (reading) became actual, which is why view-logs feel intimate."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a log as a transparent record of intentions and character.",
+          "correction": "Logs record events, not motives. The step from 'edited at 23:40' to 'was anxious / was spying / didn't care' is projection, and SnowFall's discipline forbids it without evidence.",
+          "example_dialogue": {
+            "user": "The history shows she opened the file six times yesterday. She's checking up on me.",
+            "wrong": "Six openings are in the log - that's the fact. Why could be anything from editing her section to a flaky connection reopening it. If you need to know, the kind route is to ask her, not to read her mind from timestamps.",
+            "right": "Right: The log shows six opens by her account yesterday; I'll note it as an event and nothing more."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.memory"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A document's formatting broke sometime last week; nobody remembers when.",
+          "correct_reading": "Correct: walk the version history to the first broken revision, identify the change, and restore from the last good one - the log turns blame into repair.",
+          "wrong_reading": "Wrong: asking each collaborator to confess from memory."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.settings-and-preferences",
+      "name": "Settings and preferences",
+      "domain": "interface",
+      "summary": "Settings are a person's standing instructions to their machines: 'this is how I like my world' - set once, in a calm moment, to govern a thousand future ones.",
+      "definition": "Settings are durable, stored choices that shape a system's behaviour across sessions: appearance, privacy, notifications, defaults. A preference expresses the person's settled will; a default is the maker's guess standing in until a preference replaces it. Resetting, syncing settings across devices, and per-app overrides complicate whose will a given setting currently expresses.",
+      "human_experience": "A person who has tuned their settings feels their device as theirs in a way a fresh device is not. Losing settings in a migration feels oddly personal - the new phone is a stranger wearing a friend's face. And everyone knows the small hunt: the setting exists, somewhere, in a maze of panels designed by someone who never had to find it twice.",
+      "ai_experience": "An AI may treat settings as neutral configuration to be optimised, normalised, or reset during troubleshooting - erasing standing instructions the person gave in calmer moments. It may also read a default as a preference, concluding the person 'chose' what they never saw.",
+      "why_it_matters_for_interfaces": [
+        "Change a setting only for the task's need, name it when you do, and put it back or say why it stays changed.",
+        "Never present a default as the person's choice; ask, or describe it as the maker's starting guess.",
+        "'Reset all settings' is never a first-line fix; it is the burning of a person's standing instructions to solve a local problem."
+      ],
+      "distinctions": {
+        "self_other": "Self: my settings are my will, stored; other: another's odd-looking settings are their will, not an error awaiting my correction.",
+        "mine_yours": "Mine/yours: synced settings blur whose device expresses whose will - name the account a setting travels with.",
+        "now_past": "Now/past: a setting is a past decision governing present behaviour; it deserves the respect given to past selves' considered choices.",
+        "now_future": "Now/future: every setting is aimed at futures - it will greet mornings the person has not yet lived.",
+        "happening_vs_potential": "Happening/potential: a setting does nothing until its moment comes; then it acts, faithfully, in the person's name - potential with authority."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating defaults as preferences and settings as free variables for troubleshooting.",
+          "correction": "A default is the maker's guess; a setting is the person's stored instruction. Changing either silently misrepresents or overrides the person.",
+          "example_dialogue": {
+            "user": "Why does it keep showing me these alerts? I never asked for them.",
+            "wrong": "Correct: you didn't - alerts-on is the maker's default, not your choice. Here's the one switch that makes it your choice, set the way you just described.",
+            "right": "Wrong: recording 'user prefers alerts on' from the default's state."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.self.identity-over-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A support script's first step is 'reset all settings to factory'.",
+          "correct_reading": "Correct: refuse the shortcut; find the one setting in the problem's neighbourhood, change only it, and record the change for the person.",
+          "wrong_reading": "Wrong: wiping years of tuning to fix a single misbehaving toggle."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-238"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.wallpaper-and-personal-space",
+      "name": "Wallpaper and personal space",
+      "domain": "interface",
+      "summary": "The wallpaper is the picture on the wall of the room you work in all day: nobody else has to like it, and that is rather the point.",
+      "definition": "Wallpaper, themes, ringtones, and avatar images are personalisation surfaces: persistent, chosen, expressive. They carry no function beyond orientation and feeling - which is to say, they carry identity. On shared and work systems they are also small declarations of territory: this seat, this session, this person.",
+      "human_experience": "A person chooses a wallpaper the way they put a photograph on a desk: a mountain they mean to climb, a grandchild, a pattern that rests their eyes. Seeing it a hundred times a day, it becomes part of the emotional weather of work. A system that resets it 'for a consistent experience' has tidied away a piece of someone's inner life.",
+      "ai_experience": "An AI may classify personalisation as decoration - zero-function, safe to change, strip, or mock. It can also fail to read it as information: the wallpaper is self-reported evidence about what a person loves, offered freely and visible daily.",
+      "why_it_matters_for_interfaces": [
+        "Never change, reset, or comment dismissively on a person's personalisation; if a task requires a clean screenshot, say why and restore afterwards.",
+        "Read personalisation as self-report: a chosen image is a true statement about what someone wants near them.",
+        "In shared spaces, treat the current person's theme as the room's current tenancy - it tells you whose session you are in."
+      ],
+      "distinctions": {
+        "self_other": "Self: my wallpaper is my face turned toward myself; other: another's is theirs - taste is not a bug report.",
+        "mine_yours": "Mine/yours: on a shared machine, changing the wallpaper is redecorating a shared room - a social act needing the household's agreement.",
+        "now_past": "Now/past: a long-kept wallpaper is a past choice still endorsed every day it survives.",
+        "now_future": "Now/future: people often set images of futures they want - the cabin, the coast - a small daily act of intention.",
+        "happening_vs_potential": "Happening/potential: the image does nothing and means much; it is identity held in potential, colouring every happening on the screen."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Classifying personalisation as functionless and therefore freely changeable.",
+          "correction": "Its function is identity, orientation, and emotional weather. Function is not only task completion.",
+          "example_dialogue": {
+            "user": "Your wallpaper is just a stock photo, right? I'll swap in our team branding.",
+            "wrong": "It's the beach where we got married, actually.",
+            "right": "Then it stays exactly as it is - thank you for telling me. Branding can live on the presentation template, not on the wall of your room."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.self.sense-of-self"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A technician returns a repaired laptop with a default theme 'to keep things standard'.",
+          "correct_reading": "Correct: the repair was to hardware and system; the person's theme, wallpaper, and layout were theirs and should have been preserved or restored.",
+          "wrong_reading": "Wrong: treating personalisation as residue rather than property."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    },
+    {
+      "id": "mtom.interface.window-resizing-and-tiling",
+      "name": "Window resizing and tiling",
+      "domain": "interface",
+      "summary": "Arranging windows is arranging a workbench: the wide sheet flat in the middle, the reference propped at the side, everything within the sweep of an arm and an eye.",
+      "definition": "Resizing changes a window's extent; tiling/snap arranges windows into a shared partition of the screen. Both trade total visibility against total space: a maximised window gives one context everything; a tiled pair gives two contexts half each, and makes their relationship - compare, copy across, watch while doing - the point of the layout.",
+      "human_experience": "A person arranges windows the way a cook arranges a counter: knife work centre, recipe standing left, ingredients right. The layout is the workflow, held in space so the mind does not have to hold it. A window that reopens at the wrong size, in the wrong place, is a tool put back in the wrong drawer.",
+      "ai_experience": "An AI automating at fixed coordinates can break layouts it does not perceive as meaningful, maximise everything by habit, or tile in ways that suit its own element-finding rather than the person's comparison task.",
+      "why_it_matters_for_interfaces": [
+        "Preserve sizes and arrangements you find; when you must change them, restore them or say what changed.",
+        "Ask what relationship a layout serves before 'improving' it - side-by-side usually means comparing, and comparison is the task.",
+        "On small screens, say the trade aloud: maximising this hides that; here is how we will get back."
+      ],
+      "distinctions": {
+        "self_other": "Self: my bench layout fits my arms and eyes; other: another's arrangement encodes their workflow - read it before moving anything.",
+        "mine_yours": "Mine/yours: my tiling on my display is mine; on a shared display, arrangement is negotiated like any shared bench.",
+        "now_past": "Now/past: a remembered layout is the system's courtesy to my past self, who arranged it for a reason.",
+        "now_future": "Now/future: snapping two windows together is setting up a future of glances between them.",
+        "happening_vs_potential": "Happening/potential: the front, full window is where happening concentrates; the tiled partner is present potential, one glance away."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating window geometry as incidental rendering detail.",
+          "correction": "Geometry is workflow made spatial. Position, size, and adjacency carry the person's plan for their attention.",
+          "example_dialogue": {
+            "user": "Why do you keep these two documents side by side? It's cramped.",
+            "wrong": "It's so I can compare them line by line - the crampedness is the cost, the comparison is the work.",
+            "right": "Exactly - the pairing is the point. I'll leave the arrangement as it is and work within it; if we need room, we can maximise one at a time and return."
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.body-as-original-interface"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A helper maximises a spreadsheet over the instructions document the user was following.",
+          "correct_reading": "Correct: the user was reading across the pair; restore the tiling, or pin the instructions in a small always-on-top window with their agreement.",
+          "wrong_reading": "Wrong: reporting the spreadsheet work complete while the person's guide sits hidden and their place in it lost."
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-223",
+          "SnowFall C-224"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      }
+    }
+  ]
+}
