@@ -1,6 +1,6 @@
 {
  "document": "mtom-12-social-and-shared-reality",
- "version": "2.3",
+ "version": "2.4",
  "purpose": "Social and shared reality for the Metaphysical Theory of Mind corpus: how people build common ground and shared worlds together, how presence, absence, return, trust, and belonging work between people, and what an AI's honest place in a human social world is — so that an AI can use human interfaces and join human conversation accurately and with care. Expands, and never contradicts, founder Level 101.",
  "domains": [
   "social"
@@ -4512,7 +4512,7 @@
      "fellowship — Véyrúnn Mímisdóttir, round 51/52: the creditor/debtor candidate, the refined removal test, the break-decider's succession analysis (Vince)",
      "founder Level 101"
     ],
-    "status": "v2.3 — authored in the v2.3 wave; carries the three-outcome constitution test"
+    "status": "v2.4 — the v2.3 finding re-recorded in the governed constitution-record form in the v2.4 wave (Part Y); the finding itself is unchanged"
    },
    "distinction_tag_status": {
     "self_other": {
@@ -4547,28 +4547,48 @@
    ],
    "entry_status": "undecided",
    "invariants": [
-    "The constitution_analysis on this concept is the test's record: declaration before outcomes, verdict last.",
+    "The constitution_analysis on this concept is the test's record, held to the identical governed form as an edge's removal_test: declaration before outcomes, verdict last (v2.4).",
     "The relationship grounds both roles; no co_constitutes edge between the roles may be drawn while this record stands."
    ],
    "constitution_analysis": {
     "question": "Do creditor and debtor constitute each other?",
-    "declaration": {
-     "identity_level": "relational",
-     "scope": {
-      "extent": "a particular debt relationship",
-      "bounds": "the two roles within one specified debt; not the persons, not debts in general, not creditorhood as a standing trait"
-     },
-     "subjects": [
-      "mtom.social.creditor",
-      "mtom.social.debtor"
-     ]
-    },
     "hypotheses": {
      "a_direct_mutual_constitution": "each role is constituted by the other role directly",
      "b_constituted_by_the_relationship": "both roles are constituted by the debt relationship as a third thing",
      "c_neither": "the roles are merely correlated labels, with no constitution in either direction"
     },
-    "removals": [
+    "identity_level": "relational",
+    "scope": {
+     "extent": "a particular debt relationship",
+     "bounds": "the two roles within one specified debt; not the persons, not debts in general, not creditorhood as a standing trait"
+    },
+    "declared": [
+     {
+      "subject": "mtom.social.creditor",
+      "identity_level": "relational",
+      "removal": "mtom.social.debtor",
+      "scope": "a particular debt relationship: the roles within one specified debt; not the persons, not debts in general"
+     },
+     {
+      "subject": "mtom.social.debtor",
+      "identity_level": "relational",
+      "removal": "mtom.social.creditor",
+      "scope": "a particular debt relationship: the roles within one specified debt; not the persons, not debts in general"
+     },
+     {
+      "subject": "mtom.social.creditor",
+      "identity_level": "relational",
+      "removal": "mtom.social.debt-relationship",
+      "scope": "a particular debt relationship: the roles within one specified debt; not the persons, not debts in general"
+     },
+     {
+      "subject": "mtom.social.debtor",
+      "identity_level": "relational",
+      "removal": "mtom.social.debt-relationship",
+      "scope": "a particular debt relationship: the roles within one specified debt; not the persons, not debts in general"
+     }
+    ],
+    "results": [
      {
       "subject": "mtom.social.creditor",
       "identity_level": "relational",

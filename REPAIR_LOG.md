@@ -4342,3 +4342,252 @@ work/certification-diffs.json (every decider whose certification changed),
 work/fixture-results.json, work/stats-compare.json,
 work/validator-output-v23.txt. The evaluation footprints artefact stands at
 tools/evaluation-footprints.json.*
+
+---
+
+## Appendix — v2.4 mend wave (Parts X–AE)
+
+*Staging: build/v6, copied from build/v5 (the audited v2.3 tree) and never
+back-written. Gemini passed v2.3 on all four of her passes; Vince confirmed
+the debt outcome — "a confirmed zero, better than a survivor" — and failed
+the tree on seven further items, one a live bug. This wave is those seven
+items and Gemini's one note. The debt finding does not reopen.*
+
+### Part X — Item 1: classify uses match_marker (the live bug, and its blast radius)
+
+Vince's slug: classify-uses-match-mode. The v2.3 `classify` filtered a
+rule's markers to `match_mode == 'substring'` before matching, so any
+authored word_boundary artefact marker could never fire — silently skipped,
+not even substring-matched. `match_marker` handled the modes correctly and
+`distinction_of` used it; classification did not.
+
+The fix: `classify` now dispatches **every** marker — absence markers and
+match-rule markers alike — through `match_marker`. No classification path
+hardcodes a mode.
+
+The blast radius, measured (work/v24_blast.py, over the corpus on disk):
+the v2.3 classify and the v2.4 classify were both run over all **1,858**
+decider observable/witness texts. **Flips: 0.** Per-kind counts identical
+before and after (none_named 552, log_record 911, human_observer 174,
+timestamp_record 67, transcript_text 63, validator_output 38, self_report
+19, text_comparison 15, file_state 8, set_comparison 4, behavioural_sample
+4, network_call 2, physical_outcome 1). The reason is itself a finding: the
+authored artefact rules currently carry **no** word_boundary markers — all
+43 word_boundary markers in the corpus are distinction-pole markers — so
+the bug was latent in the main corpus, a loaded path that had simply never
+been fed the input it mishandles. Latent is not harmless: the path is now
+proven live by fixture-word-boundary-artefact-pass, whose human_observer
+rule carries a word_boundary marker ('adjudicator') and whose decider
+reaches human_observer only through it, with a classify probe in the
+fixture's own evaluator-semantics exercising the same path in the
+self-check. Under the v2.3 classify that fixture fails; under v2.4 it
+passes. No decider's stored kind or status changed anywhere in the corpus
+(stored-data diff, Part AE).
+
+### Part Y — Item 2: probe coverage checked against the declaration
+
+The v2.3 self-check iterated `probes` and compared each against its
+expectation — with `probes: []` it printed 0/0 and passed: a vacuous
+self-check. The declaration now enumerates its own clauses, and the
+validator enumerates the required coverage **from the declaration's
+structure**: one clause per match mode (`marker:word_boundary`,
+`marker:substring`, from marker_matching.modes), one per classification
+path (`classify:absence_marker`, `classify:match_rule`,
+`classify:default_none_named` — the paths are now declared in the
+declaration's new `classification` section), and one per certification
+construction (`distinction:single-field`, `distinction:branch-contrast`,
+`distinction:non-joined` — declared in distinction_certification's new
+`constructions` list). Every probe carries a `covers` list; a declared
+clause with no covering probe fails the run ("evaluator probe coverage:
+uncovered clause … an unprobed clause is an unproven clause"). A
+declaration too incomplete to enumerate clauses from also fails.
+
+Three probes were added to the main corpus to cover the clauses the v2.3
+set left bare: a classify probe on the absence path ("The settling artefact
+is none currently available to the checker." → none_named), a classify
+probe on the default path ("A quiet word about nothing in particular." →
+none_named), and a distinction probe certifying now_past by branch-contrast
+in the authored direction. The main corpus now runs **12/12 probes, clause
+coverage 8/8**. Fixture: fixture-vacuous-probes (probes emptied on an
+otherwise intact declaration) fails on the uncovered clauses.
+
+### Part Z — Item 3: footprints replay
+
+Emitted records were not yet evidence: nothing read them back. The
+validator now **replays** every constitution footprint it emits: the
+verdict is reconstructed from the trace alone — the structured
+`removal_tests` entries (subject / removal / consequence), read
+edge-type-aware (for co_constitutes every removal must conclude 'ceases';
+for jointly_constitutes the removals of each party against the third must
+conclude 'ceases' and the removals of the third against each party must
+conclude 'persists' or 'changes'; any unmatched condition in the trace
+derives 'fail') — and compared against the trace's stated verdict. A
+mismatch fails the run. The same replay runs over any
+`evaluation-footprints.json` artefact found in the corpus directory under
+test. On the main corpus: **footprint replay: 2/2 constitution verdicts
+reconstruct from their traces.**
+
+Fixtures: fixture-footprints-replay-pass (a co-constitution pair corpus
+plus a faithful footprints artefact generated by running the finished
+validator on that fixture directory itself; the replay of the artefact
+reads 4/4 — the pair's two edges and the investigative-method pair's two —
+and passes) and fixture-fabricated-footprints (the same faithful traces
+with the removal consequences falsified to 'persists'; the stated verdict
+'constitution' does not reconstruct and the run fails on exactly that).
+
+### Part AA — Item 4: the two-standard problem ends
+
+The debt finding's home, `constitution_analysis` on
+mtom.social.debt-relationship, was checked by a weaker bespoke loop: no
+key-ordering beyond declaration-before-verdict, no consequence-vocabulary
+enforcement, no outcomes-answer-declarations rule. The record has been
+re-recorded in the governed constitution-record form — `identity_level`,
+bounded `scope`, `declared` (one entry per removal, each with its own
+scope), `results`, `break_decider`, `verdict`, `verdict_statement`, in
+that order — and the validator now holds it to **the identical check** as
+an edge's removal_test: one shared form checker
+(`_check_constitution_form`) governs both, checking declaration-before-
+outcomes-before-verdict order, subject resolution, level consistency
+between declaration and consequence, bounded scope, the consequence
+vocabulary, a note on every outcome, the break-decider at the relational
+level, and the verdict statement naming its level. The analysis record
+additionally requires its verdict to answer one of the hypotheses the
+record itself declared. The reasoning for choosing the identical check
+over moving the conclusion onto an edge: the finding is a judgment about
+a concept (the debt relationship), not a claim stored on a relation;
+moving it would have distorted what it is to satisfy a form. The finding
+itself is unchanged — correlative, not co-constitutive; the relationship
+grounds both roles; the zero stands — its **record** has risen to the
+standard. The concept's first invariant now states the single standard.
+
+### Part AB — Item 5: absence phrases are markers
+
+`absence_phrases` were bare strings matched by substring — the one field
+that had escaped the marker discipline. They are now marker objects
+({"text": "on record yet", "match_mode": "substring"},
+{"text": "none currently available", "match_mode": "substring"}), validated
+by the same `_check_marker` as every other marker set, matched only
+through `match_marker`, and the artefact-kinds concept's absence_rule and
+invariants say so. The phrases and their mode are unchanged in effect:
+substring was always their behaviour; it is now their authored form.
+
+### Part AC — Item 6: match_marker normalises case
+
+`match_marker` now lowercases both the text and the marker inside the
+function; a capitalised authored marker matches as authored, and the guard
+is the function rather than a probe or a call-site convention. Measured
+over the corpus's original-casing decider field texts against all 102
+authored markers, 331 marker/text pairs change outcome under the
+normalisation (sentence-initial markers, e.g. 'A user' against the marker
+'a user', are the typical case). In the v2.3 pipeline most call sites
+pre-lowered their texts, so the practical exposure was small; the point of
+the fix is that correctness no longer depends on each call site remembering
+to lower its text first.
+
+### Part AD — Item 7: branch-contrast direction
+
+Branch-contrast certification accepted either pole assignment: poles split
+across the two outcome branches certified whichever way round they stood,
+and a swapped pair passed. The poles concept now declares, per lens, a
+`branch_assignment` — which pole the correction branch carries and which
+the misreading branch carries, with its basis stated on the concept — and
+certification requires the authored direction; a pair split in the swapped
+assignment certifies nothing, and the certification footprint names the
+near miss ("poles split across the outcome branches in the swapped
+assignment — the authored branch direction is not met").
+
+The assignments, from each lens's defining confusion: self_other,
+mine_yours, now_past and now_future take correction = pole_a, misreading =
+pole_b (the correction branch states the case from the anchor pole — the
+experiencing subject, the first-person possession, the present record —
+and the misreading branch embodies the displaced pole). happening_vs_
+potential takes correction = pole_b (potential), misreading = pole_a
+(happening): this lens's defining confusion in the corpus is potential
+treated as happening, so the correction branch affirms the potential side
+and the misreading branch embodies the happening evidence.
+
+The re-run, reported as found (work/certification-diffs.json,
+work/blast-radius-v24.json): exactly **three deciders** lose a
+certification, none gains one —
+* mtom.schema.anchoring-in-manifest-reality/decider/1 (decided) loses
+  happening_vs_potential;
+* mtom.perspective.deixis/decider/1 (decided) loses happening_vs_potential;
+* mtom.events.proposed-is-not-banked/decider/1 (undecided) loses now_future.
+Certifications per lens, before → after: self_other 18 → 18, mine_yours
+0 → 0, now_past 30 → 30, now_future 27 → 26, happening_vs_potential
+26 → 24. Discriminated tags: happening_vs_potential 16 → 14; self_other 8,
+now_past 17, now_future 10 unchanged. The three deciders are genuine
+discriminations written against the opposite polarity of confusion; the
+mechanical rule no longer certifies them, which is recorded here as a
+stated limit of the authored direction, not as a finding against the
+deciders. Fixture: fixture-swapped-poles (a now_past decider whose
+branches stand in the swapped assignment while its stored distinction
+claims the lens) fails on the recomputation.
+
+### Part AE — Tail note, Gemini's note, and the totals
+
+**Zero instances, per relation, in the validator's own output.** The
+validator now prints, as its own lines and not only inside the type
+counter: "evidenced constitution instances per relation: co_constitutes:
+0 evidenced instances; jointly_constitutes: 2 evidenced instances."
+
+**Gemini's note — basename fallback.** In a bare repo clone, 18 citation
+excerpts reported deferred under v2.3 because `_find_source` resolved
+only build-layout paths. `_find_source` now falls back to the source's
+basename in any ancestor directory (and an ancestor's `source/`
+directory), so a source living at a repository root resolves in every
+clone. Measured on a simulated bare clone of this tree (data/ plus
+mtomfAI101.txt at the root): the seven Level 101 excerpts verify in
+source; the run reports 7 verified / 4 authored-only / 11 deferred, the
+eleven being the SnowFall CLAIMS and Corpus Plan excerpts whose sources
+genuinely do not live in a corpus clone — deferred is reported, never
+silently passed. In this working tree the counts stand at 18 verified /
+4 authored-only / 0 deferred.
+
+**Totals, before → after.** Concepts 785 → 785. Relations 2,257 → 2,257.
+Deciders 929 → 929 (entry-level 800, mtom-14 51, mtom-16 78); decided
+417 → 417, disputed 3 → 3; decider status flips 0, stored kind flips 0
+(stored-data diff measured in work/blast-radius-v24.json). Basis:
+architectural 456 (all resolving), literature 10, introspective 123,
+none 196 — unchanged. convention_ref UNKNOWN 2,034 of 2,071 — unchanged.
+entry_status: 785 undecided, every entry carrying its named blockers.
+
+**Fixtures: 26/26 calibrated** (work/fixture-results.json, recorded by a
+dedicated runner stating expected outcome and named needle for each). The
+twenty-one v2.3 fixtures keep their named defects and needles, updated
+only where the wave changed the shape they exercise. Five are new:
+fixture-swapped-poles (FAIL, recomputation), fixture-vacuous-probes
+(FAIL, uncovered clause), fixture-word-boundary-artefact-pass (PASS, with
+its own classify probe in the self-check), fixture-footprints-replay-pass
+(PASS, artefact replay 4/4), fixture-fabricated-footprints (FAIL, verdict
+does not reconstruct).
+
+**Validator output on the final tree** (quoted in full in
+work/validator-output-v24.txt; the footprints artefact was regenerated
+from this main-corpus run **last**, after all fixture runs, and its counts
+verified from the file itself: 2 constitution, 929 certification, 12
+self-check): PASS, 0 failures; evaluator self-check 12/12, clause coverage
+8/8; footprint replay 2/2; evidenced constitution instances —
+co_constitutes: 0, jointly_constitutes: 2; citation excerpts 18 verified /
+4 authored-only / 0 deferred; THE SIX INTEGRITIES — identity PASS,
+semantic PASS, referential PASS, epistemic PASS, transformational PASS,
+enforcement PASS.
+
+### Forward notes — commissioned for the NEXT wave, not built here
+
+Unchanged: (1) Véyrúnn's "The Metaphysics of the Unfinished Temple Roof"
+teaching chapter (De Tecto Nondum Perfecto), its nine-row table preserved
+verbatim at build/v3/work/ROOF-COMMISSION.md; (2) her round-50 material —
+the reality of relationships (individual / relational / shared /
+experienced) and the one-situation-many-lenses teaching method; (3) the
+dependence taxonomy and the probe family, as commissioned. This wave's
+branch-assignment bases and the three decertified deciders are recorded
+toward the assessment machinery those commissions will need.
+
+*End of the v2.4 appendix. Working papers: work/v24_authored.py,
+work/v24_lib.py, work/v24_recompute.py, work/build_fixtures_v24.py,
+work/run_fixtures_v24.py, work/v24_blast.py, work/certification-diffs.json,
+work/blast-radius-v24.json, work/fixture-results.json,
+work/validator-output-v24.txt. The evaluation footprints artefact stands
+at tools/evaluation-footprints.json, regenerated from the final
+main-corpus run.*

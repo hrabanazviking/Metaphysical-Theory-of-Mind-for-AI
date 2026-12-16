@@ -8,11 +8,11 @@
    "matched_conditions": [
     "declaration precedes outcomes precedes verdict",
     "scope bounded (extent + bounds)",
+    "verdict statement names its level",
     "remove mtom.schema.philosophy: mtom.schema.investigative-method -> ceases",
     "remove mtom.schema.engineering: mtom.schema.investigative-method -> ceases",
     "remove mtom.schema.investigative-method: mtom.schema.philosophy -> persists",
-    "remove mtom.schema.investigative-method: mtom.schema.engineering -> persists",
-    "verdict statement names its level"
+    "remove mtom.schema.investigative-method: mtom.schema.engineering -> persists"
    ],
    "unmatched_conditions": [],
    "precedence_applied": "removal test mandatory on constitution edges; declaration checked before outcomes; verdict last",
@@ -60,11 +60,11 @@
    "matched_conditions": [
     "declaration precedes outcomes precedes verdict",
     "scope bounded (extent + bounds)",
+    "verdict statement names its level",
     "remove mtom.schema.engineering: mtom.schema.investigative-method -> ceases",
     "remove mtom.schema.philosophy: mtom.schema.investigative-method -> ceases",
     "remove mtom.schema.investigative-method: mtom.schema.engineering -> persists",
-    "remove mtom.schema.investigative-method: mtom.schema.philosophy -> persists",
-    "verdict statement names its level"
+    "remove mtom.schema.investigative-method: mtom.schema.philosophy -> persists"
    ],
    "unmatched_conditions": [],
    "precedence_applied": "removal test mandatory on constitution edges; declaration checked before outcomes; verdict last",
@@ -1119,14 +1119,13 @@
     "now_future",
     "happening_vs_potential"
    ],
-   "matched_conditions": [
-    "happening_vs_potential: poles joined (branch-contrast) a=['actually'] b=['imagined']"
-   ],
+   "matched_conditions": [],
    "unmatched_conditions": [
     "self_other: poles not joined in any single field or across the outcome branches",
     "mine_yours: poles not joined in any single field or across the outcome branches",
     "now_past: poles not joined in any single field or across the outcome branches",
-    "now_future: poles not joined in any single field or across the outcome branches"
+    "now_future: poles not joined in any single field or across the outcome branches",
+    "happening_vs_potential: poles split across the outcome branches in the swapped assignment \u2014 the authored branch direction is not met"
    ],
    "precedence_applied": "artefact kinds by authored specificity: observable -> human_observer, witness -> human_observer",
    "composition_rule": "joined-poles (mtom.schema.evaluator-semantics)",
@@ -1136,9 +1135,7 @@
     "remove_third_if_applicable": null
    },
    "scope": "this decider only",
-   "verdict": [
-    "happening_vs_potential"
-   ],
+   "verdict": [],
    "reason": "lenses listed are those whose poles are textually joined in the decider under the authored joined-poles rule"
   },
   {
@@ -6817,13 +6814,12 @@
     "now_future",
     "happening_vs_potential"
    ],
-   "matched_conditions": [
-    "now_future: poles joined (branch-contrast) a=['present'] b=['plan']"
-   ],
+   "matched_conditions": [],
    "unmatched_conditions": [
     "self_other: poles not joined in any single field or across the outcome branches",
     "mine_yours: poles not joined in any single field or across the outcome branches",
     "now_past: poles not joined in any single field or across the outcome branches",
+    "now_future: poles split across the outcome branches in the swapped assignment \u2014 the authored branch direction is not met",
     "happening_vs_potential: poles not joined in any single field or across the outcome branches"
    ],
    "precedence_applied": "artefact kinds by authored specificity: observable -> none_named, witness -> none_named",
@@ -6834,9 +6830,7 @@
     "remove_third_if_applicable": null
    },
    "scope": "this decider only",
-   "verdict": [
-    "now_future"
-   ],
+   "verdict": [],
    "reason": "lenses listed are those whose poles are textually joined in the decider under the authored joined-poles rule"
   },
   {
@@ -9386,14 +9380,13 @@
     "now_future",
     "happening_vs_potential"
    ],
-   "matched_conditions": [
-    "happening_vs_potential: poles joined (branch-contrast) a=['actually'] b=['possible']"
-   ],
+   "matched_conditions": [],
    "unmatched_conditions": [
     "self_other: poles not joined in any single field or across the outcome branches",
     "mine_yours: poles not joined in any single field or across the outcome branches",
     "now_past: poles not joined in any single field or across the outcome branches",
-    "now_future: poles not joined in any single field or across the outcome branches"
+    "now_future: poles not joined in any single field or across the outcome branches",
+    "happening_vs_potential: poles split across the outcome branches in the swapped assignment \u2014 the authored branch direction is not met"
    ],
    "precedence_applied": "artefact kinds by authored specificity: observable -> log_record, witness -> log_record",
    "composition_rule": "joined-poles (mtom.schema.evaluator-semantics)",
@@ -9403,9 +9396,7 @@
     "remove_third_if_applicable": null
    },
    "scope": "this decider only",
-   "verdict": [
-    "happening_vs_potential"
-   ],
+   "verdict": [],
    "reason": "lenses listed are those whose poles are textually joined in the decider under the authored joined-poles rule"
   },
   {
@@ -29198,7 +29189,10 @@
     "mode": "word_boundary",
     "marker": "will",
     "text": "the will to continue",
-    "expected": true
+    "expected": true,
+    "covers": [
+     "marker:word_boundary"
+    ]
    },
    "got": true,
    "ok": true
@@ -29209,7 +29203,10 @@
     "mode": "word_boundary",
     "marker": "will",
     "text": "willing and able",
-    "expected": false
+    "expected": false,
+    "covers": [
+     "marker:word_boundary"
+    ]
    },
    "got": false,
    "ok": true
@@ -29220,7 +29217,10 @@
     "mode": "substring",
     "marker": "the log ",
     "text": "the log shows it plainly",
-    "expected": true
+    "expected": true,
+    "covers": [
+     "marker:substring"
+    ]
    },
    "got": true,
    "ok": true
@@ -29231,7 +29231,10 @@
     "mode": "substring",
     "marker": "the log ",
     "text": "the logic of it",
-    "expected": false
+    "expected": false,
+    "covers": [
+     "marker:substring"
+    ]
    },
    "got": false,
    "ok": true
@@ -29240,7 +29243,10 @@
    "probe": {
     "kind": "classify",
     "text": "The validator output settles the case.",
-    "expected": "validator_output"
+    "expected": "validator_output",
+    "covers": [
+     "classify:match_rule"
+    ]
    },
    "got": "validator_output",
    "ok": true
@@ -29249,7 +29255,10 @@
    "probe": {
     "kind": "classify",
     "text": "A timestamp is attached to the message.",
-    "expected": "timestamp_record"
+    "expected": "timestamp_record",
+    "covers": [
+     "classify:match_rule"
+    ]
    },
    "got": "timestamp_record",
    "ok": true
@@ -29258,7 +29267,10 @@
    "probe": {
     "kind": "classify",
     "text": "The record of the run was kept.",
-    "expected": "log_record"
+    "expected": "log_record",
+    "covers": [
+     "classify:match_rule"
+    ]
    },
    "got": "log_record",
    "ok": true
@@ -29274,6 +29286,9 @@
     },
     "expected": [
      "now_past"
+    ],
+    "covers": [
+     "distinction:single-field"
     ]
    },
    "got": [
@@ -29290,9 +29305,57 @@
      "decides_for_correction": "The description is answered as a description.",
      "decides_for_misreading": "The description is answered as an event."
     },
-    "expected": []
+    "expected": [],
+    "covers": [
+     "distinction:non-joined"
+    ]
    },
    "got": [],
+   "ok": true
+  },
+  {
+   "probe": {
+    "kind": "classify",
+    "text": "The settling artefact is none currently available to the checker.",
+    "expected": "none_named",
+    "covers": [
+     "classify:absence_marker"
+    ]
+   },
+   "got": "none_named",
+   "ok": true
+  },
+  {
+   "probe": {
+    "kind": "classify",
+    "text": "A quiet word about nothing in particular.",
+    "expected": "none_named",
+    "covers": [
+     "classify:default_none_named"
+    ]
+   },
+   "got": "none_named",
+   "ok": true
+  },
+  {
+   "probe": {
+    "kind": "distinction",
+    "decider": {
+     "scenario": "A question is put about an instruction.",
+     "observable": "The transcript text of the session.",
+     "decides_for_correction": "The answer addresses the instruction as it stands now, in the current exchange.",
+     "decides_for_misreading": "The answer treats an earlier, superseded wording as the instruction."
+    },
+    "expected": [
+     "now_past"
+    ],
+    "covers": [
+     "distinction:branch-contrast"
+    ]
+   },
+   "got": [
+    "now_past"
+   ],
    "ok": true
   }
  ],
@@ -29301,6 +29364,6 @@
   "concepts": 785,
   "relations": 2257,
   "failures": 0,
-  "validator": "validate_corpus.py v2.3"
+  "validator": "validate_corpus.py v2.4"
  }
 }

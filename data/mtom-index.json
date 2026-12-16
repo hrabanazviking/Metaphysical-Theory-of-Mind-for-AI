@@ -1,6 +1,6 @@
 {
  "document": "mtom-index",
- "version": "2.3",
+ "version": "2.4",
  "purpose": "Machine-readable index of the Metaphysical Theory of Mind for AI corpus, version 2.3 (evaluator semantics authored and self-checked; the removal test refined — level declared before removal, both-directions ternary, break-decider for relational claims; absence reasons carry counts; citations carry verbatim supporting excerpts; evaluation footprints emitted by the validator). Entry status is recomputed by the validator from per-field evidence; see REPAIR_LOG Parts A-W.",
  "generated_from": [
   "mtom-00-schema-and-ontology.json",
@@ -2043,7 +2043,8 @@
     "tag:self_other:tag_only",
     "tag:mine_yours:tag_only",
     "tag:now_past:tag_only",
-    "tag:now_future:tag_only"
+    "tag:now_future:tag_only",
+    "tag:happening_vs_potential:tag_only"
    ],
    "ai_difference_basis": "architectural",
    "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
@@ -2061,13 +2062,7 @@
      "status": "tag_only"
     },
     "happening_vs_potential": {
-     "status": "discriminated",
-     "discriminator": {
-      "kind": "decider",
-      "where": "common_confusions[0].decider",
-      "decider_id": "mtom.schema.anchoring-in-manifest-reality/decider/1",
-      "case": "A user asks why 'their software' is crashing after a week spent designing an app idea, and the assistant's first move is observed."
-     }
+     "status": "tag_only"
     }
    },
    "interface_convention_refs": [
@@ -16513,7 +16508,8 @@
     "tag:self_other:tag_only",
     "tag:mine_yours:tag_only",
     "tag:now_past:tag_only",
-    "tag:now_future:tag_only"
+    "tag:now_future:tag_only",
+    "tag:happening_vs_potential:tag_only"
    ],
    "ai_difference_basis": "architectural",
    "ai_difference_citation": "mtom.citation.level-101-rule-4",
@@ -16531,13 +16527,7 @@
      "status": "tag_only"
     },
     "happening_vs_potential": {
-     "status": "discriminated",
-     "discriminator": {
-      "kind": "decider",
-      "where": "common_confusions[0].decider",
-      "decider_id": "mtom.perspective.deixis/decider/1",
-      "case": "A user says 'fix this like you did the other one' and the conversation holds two live candidates (a document fix last week, a spreadsheet fix today); the assistant names both and asks."
-     }
+     "status": "tag_only"
     }
    },
    "interface_convention_refs": [

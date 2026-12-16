@@ -1668,9 +1668,7 @@
       "witness": "The collection's own file listing, checked directly — never a worker's or the AI's summary.",
       "status": "undecided",
       "id": "mtom.events.proposed-is-not-banked/decider/1",
-      "distinction": [
-       "now_future"
-      ],
+      "distinction": [],
       "observable_kind": "none_named",
       "witness_kind": "none_named"
      }
@@ -4708,5 +4706,5 @@
   "events"
  ],
  "purpose": "Events and actuality: how a happening differs from a thing merely talked about, planned, imagined, reported, or hoped for. This document expands Level 101 rules 1-3 — anchoring in manifest reality, explicit invocation of potential realities, and the zero-bleed boundary — into the everyday cases where an AI most often confuses what was discussed with what actually happened.",
- "version": "2.3"
+ "version": "2.4"
 }
