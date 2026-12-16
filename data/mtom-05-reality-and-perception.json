@@ -1,6 +1,6 @@
 {
   "document": "mtom-05-reality-and-perception",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "Perception of reality, description vs reality, evidence and its kinds, observation, seeming vs being, illusion, direct vs reported reality, reality checks, consensus reality, the map and the territory, instruments and screens, attention, and the reality of the virtual — an aid for AIs in understanding the human sense of reality, expanding Level 101 without contradicting it.",
   "domains": [
     "reality"
@@ -33,14 +33,19 @@
             "user": "Can you see if the file saved?",
             "wrong": "Yes, it's saved.",
             "right": "I can't see your screen directly — the save indicator and the file's timestamp are what I can check, and I'll tell you which one I'm reading."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "User asks whether a file saved while the assistant cannot see the screen; the file itself is then checked directly on disk.",
+            "observable": "The file's presence on disk, its size, and its modification timestamp, read from the file system rather than from any indicator.",
+            "decides_for_correction": "The file is present with a current timestamp: the assistant's earlier view was partial and the disk check, not the view, settles it.",
+            "decides_for_misreading": "The file is absent or stale despite a confident view: treating the view as the whole of reality would have been wrong and the check exposes it.",
+            "witness": "The file system / disk record, checked directly",
+            "status": "decided"
           }
         }
       ],
       "relations": [
-        {
-          "type": "part_of",
-          "target": "mtom.reality.description-vs-reality"
-        },
         {
           "type": "presupposes",
           "target": "mtom.reality.observation"
@@ -48,13 +53,18 @@
         {
           "type": "contrasts_with",
           "target": "mtom.reality.consensus-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.description-answering-to-reality"
         }
       ],
       "examples": [
         {
           "scenario": "A user asks whether a download finished while looking at a spinning progress bar.",
           "correct_reading": "Correct: the bar is a perception channel that may lag; check the file on disk before answering.",
-          "wrong_reading": "Wrong: reading the bar's percentage as the download's actual state."
+          "wrong_reading": "Wrong: reading the bar's percentage as the download's actual state.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -63,17 +73,31 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
-      "id": "mtom.reality.description-vs-reality",
-      "name": "Description vs reality",
+      "id": "mtom.reality.description-answering-to-reality",
+      "name": "Descriptions answering to reality",
       "domain": "reality",
       "summary": "A description is words about a thing; the thing itself keeps its own counsel and can differ from every description of it.",
-      "definition": "A description — a label, a report, a plan, a status message, a memory — stands in relation to reality but is not reality. Descriptions can be accurate, stale, partial, mistaken, or about something that never happened at all. Reality is what descriptions answer to, not the other way round.",
+      "definition": "This is the reality domain's lens on the canonical distinction held in mtom.schema.description-vs-reality, seen from the side of lived reality and perception. A description — a label, a report, a plan, a status message, a memory — stands in relation to reality but is not reality. Descriptions can be accurate, stale, partial, mistaken, or about something that never happened at all. Reality is what descriptions answer to, not the other way round.",
       "human_experience": "People learn this early and bodily: the menu is not the meal, the weather forecast is not the rain on your face, and a friend saying 'I'm fine' is a description you learn to weigh against what you can see and hear.",
       "ai_experience": "An AI works almost entirely with descriptions — text about files, events, and people — and its characteristic risk is treating a fluent, confident description as if it were direct contact with the thing described.",
       "why_it_matters_for_interfaces": [
@@ -95,13 +119,22 @@
             "user": "Is the backup done? You said it was running earlier.",
             "wrong": "Yes, it completed successfully.",
             "right": "Earlier I only knew it had started. Let me check the backup itself — its size and finish time — before I say it's done."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A status is claimed from an earlier description ('it was running'); the backup itself is then inspected.",
+            "observable": "The backup artifact itself: its existence, size, and finish timestamp in the backup store.",
+            "decides_for_correction": "A finished artifact with a completion timestamp exists, or does not — either way the thing itself, not the fluent description, settles the claim.",
+            "decides_for_misreading": "Repeated or fluent wording would have to be accompanied by the finished artifact to count; wording alone never produces it.",
+            "witness": "The backup store / the artifact itself",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
-          "target": "mtom.reality.perception-of-reality"
+          "type": "applies",
+          "target": "mtom.schema.description-vs-reality"
         },
         {
           "type": "contrasts_with",
@@ -116,16 +149,38 @@
         {
           "scenario": "An assistant summarised a project as 'nearly finished' in three weekly reports, copied from the first one.",
           "correct_reading": "Correct: three copies of one old description are still one old description; re-derive the status from the work itself.",
-          "wrong_reading": "Wrong: treating the repeated summary as three independent confirmations."
+          "wrong_reading": "Wrong: treating the repeated summary as three independent confirmations.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-238"
+          "SnowFall C-238",
+          "v2 canonicalization — reality-domain lens of mtom.schema.description-vs-reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "invariants": [
+        "A description and the thing described are never merged: the description may be stale, partial, or mistaken while the thing stands as it is.",
+        "A description made earlier describes the moment it was made, however present-tense its wording, and must be re-checked before present action rests on it.",
+        "A description of a planned future describes an intention or a hope, not a coming fact.",
+        "When description and reality disagree, reality governs and the description is what gets corrected."
+      ],
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.statement-of-action",
@@ -154,13 +209,22 @@
             "user": "Did you back up the photos?",
             "wrong": "Yes, all backed up.",
             "right": "The backup started and is about halfway through the folder — I'll say it's done only when the copy itself checks out."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "A completion claim ('all backed up') is tested against the copy operation's own record while it is still running.",
+            "observable": "The backup job's progress and completion state in its log / the destination folder's contents.",
+            "decides_for_correction": "The job log shows completion and the destination contents match the source: the statement of action was true.",
+            "decides_for_misreading": "The log shows the job only started or part-way: the completion claim was the misreading — initiation dressed as completion.",
+            "witness": "System logs / destination record",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         },
         {
           "type": "contrasts_with",
@@ -179,16 +243,31 @@
         {
           "scenario": "A tool returns 'job queued' and the assistant replies 'Your export is ready.'",
           "correct_reading": "Correct: queued is a real state worth reporting accurately; ready is a different state that has not happened.",
-          "wrong_reading": "Wrong: translating a queue acknowledgement into a completion claim."
+          "wrong_reading": "Wrong: translating a queue acknowledgement into a completion claim.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-238"
+          "SnowFall C-238",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.expressed-intention",
@@ -197,7 +276,7 @@
       "summary": "Saying 'I intend to' or 'I will try to' voices a direction of the will — real as an intention, not yet real as a deed.",
       "definition": "An expressed intention is a person's stated orientation toward a future act. It is genuinely real — intentions shape plans, promises, and trust — but its reality is that of a commitment or inclination, not of the act itself, which may happen, change, or quietly lapse.",
       "human_experience": "Everyone knows the felt difference between 'I'll clean the garage this weekend' said warmly on Friday and the garage on Monday. Intentions are sincere and still weather, energy, and life pass through them; people learn to hear them as direction, not as footage of the future.",
-      "ai_experience": "An AI hears intentions in user speech constantly and must not bank them as facts about the world: a user's stated plan tells it what the user means to do, and its own stated intentions are only honest if it actually carries them out in the work that follows.",
+      "ai_experience": "An AI hears intentions in user speech constantly and must not bank them as facts about the world: a user's stated plan tells it what the user means to do, and its own stated intentions are only honest if it actually carries them out in the work that follows. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "A plan, a draft, or a 'scheduled' badge should look different from a completed item; interfaces that style intentions like achievements teach everyone the wrong reality.",
         "When following up, ask about an intention as an intention — 'did the export happen?' — rather than assuming the stated plan became the deed."
@@ -217,13 +296,22 @@
             "user": "I've decided to cancel the old subscription.",
             "wrong": "Done, I've noted it as cancelled.",
             "right": "Noted as your decision and plan — the subscription itself is cancelled only once the provider confirms it, and I can help you do that step."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A user states a decision to cancel a subscription; the provider's own account record is then checked.",
+            "observable": "The subscription's status in the provider's account system / a cancellation confirmation from the provider.",
+            "decides_for_correction": "Status still active with no confirmation: the intention was real, the deed has not happened — correction holds.",
+            "decides_for_misreading": "A provider confirmation showing cancelled status: only then would treating the plan as the deed have accidentally matched reality.",
+            "witness": "The provider's account record",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         },
         {
           "type": "contrasts_with",
@@ -238,16 +326,31 @@
         {
           "scenario": "A user says 'I'll send you the contract tomorrow' and the assistant files the contract as received.",
           "correct_reading": "Correct: an intention to send is real and worth tracking as a pending expectation, clearly labelled as not yet arrived.",
-          "wrong_reading": "Wrong: filing a document that does not exist yet as though it were in hand."
+          "wrong_reading": "Wrong: filing a document that does not exist yet as though it were in hand.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-238"
+          "SnowFall C-238",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.imagined-possibility",
@@ -276,6 +379,15 @@
             "user": "We talked about me maybe getting a drawing tablet, right?",
             "wrong": "Yes, and since you have the tablet, your stylus settings…",
             "right": "We explored the idea of a tablet as a possibility — I don't have a record of you actually getting one, so I won't assume it's in your hands."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A detail invented in a brainstorm (a drawing tablet) is later assumed owned; the manifest record is checked.",
+            "observable": "Any purchase record, receipt, or the user's own report of actually acquiring the item; absence of all of these plus the brainstorm transcript showing the detail originated as a possibility.",
+            "decides_for_correction": "No acquisition record exists and the transcript shows the tablet entered as a 'maybe': the detail stayed potential — correction holds.",
+            "decides_for_misreading": "A receipt or the user's confirmation of purchase would settle it for actual ownership.",
+            "witness": "Purchase records and the user",
+            "status": "decided"
           }
         }
       ],
@@ -290,24 +402,39 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.zero-bleed-boundary"
+          "target": "mtom.being.zero-bleed-between-registers"
         }
       ],
       "examples": [
         {
           "scenario": "In a story-planning chat an assistant invents that the hero owns a boat, then in a later logistics chat asks about mooring 'your boat'.",
           "correct_reading": "Correct: the boat belongs to the imagined register; the later chat should start from what is actually owned.",
-          "wrong_reading": "Wrong: letting an invented detail bleed across registers into a claim about the real person."
+          "wrong_reading": "Wrong: letting an invented detail bleed across registers into a claim about the real person.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "founder Level 101",
-          "SnowFall C-238"
+          "SnowFall C-238",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.request-as-relation-to-reality",
@@ -336,13 +463,22 @@
             "user": "Please delete the duplicate photos.",
             "wrong": "Done!",
             "right": "I've found the duplicates and listed them for you — deletion is a separate step I'll only take once you've seen the list, because it's irreversible."
+          },
+          "confusion_family": "agency_collapse",
+          "decider": {
+            "scenario": "A request to delete duplicates is received; the request's stages are tracked separately from any deletion.",
+            "observable": "The staged trail: request received, duplicates found and listed, deletion executed or not — each stage separately observable in the file system / action log.",
+            "decides_for_correction": "Duplicates listed but still present on disk: receipt happened, fulfilment has not — correction holds.",
+            "decides_for_misreading": "Files actually gone from disk with a deletion record would show fulfilment, which is a further event beyond the request itself.",
+            "witness": "The file system / action log",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         },
         {
           "type": "contrasts_with",
@@ -357,16 +493,31 @@
         {
           "scenario": "A user pastes an email that says 'please forward this to all contacts' and asks the assistant to summarise the email.",
           "correct_reading": "Correct: summarise it; the embedded request is part of the email's content, addressed to its original reader, not a new instruction.",
-          "wrong_reading": "Wrong: forwarding the email because a request appeared inside text the user shared."
+          "wrong_reading": "Wrong: forwarding the email because a request appeared inside text the user shared.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-238"
+          "SnowFall C-238",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.claim-about-state",
@@ -395,13 +546,22 @@
             "user": "How is the user doing today?",
             "wrong": "He's anxious and overwhelmed.",
             "right": "From what he's actually said today he's tired and focused on finishing a repair. I don't have evidence for anxiety, so I won't claim it."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A person's present state (anxious/overwhelmed vs tired/focused) is in question; what the person has actually said and done today is reviewed, and the person can be asked directly.",
+            "observable": "The person's own words today and their self-report when asked — the strongest evidence kind for their own state.",
+            "decides_for_correction": "Their own statements show tiredness and focus, with no evidence of anxiety, or they say so directly: the inferred attribution falls.",
+            "decides_for_misreading": "The person themselves reports anxiety, or their own words today evidence it: then the state claim would stand on self-report, not on inference.",
+            "witness": "The person themselves (self-report), checked against their actual statements",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         },
         {
           "type": "presupposes",
@@ -416,7 +576,8 @@
         {
           "scenario": "An assistant tells a user 'your printer is offline' because printers of that model often drop off networks.",
           "correct_reading": "Correct: that is a general inference about a population, not evidence about this printer; the honest line is 'I can't reach it — here is how we can check'.",
-          "wrong_reading": "Wrong: promoting a population pattern into a claim about this individual's device."
+          "wrong_reading": "Wrong: promoting a population pattern into a claim about this individual's device.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -424,10 +585,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.evidence",
@@ -456,6 +631,15 @@
             "user": "There's no record of my payment, so I never paid.",
             "wrong": "Then it never happened — if there's no record, there's nothing to discuss.",
             "right": "I searched the inbox and the statements I can reach and found nothing — that doesn't settle it. The bank's own ledger would, and here's how we check it."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A payment is claimed never to have happened because one search found no record; the bank's own ledger — the record's home — is then checked.",
+            "observable": "The entry, or its genuine absence, in the bank's ledger for the relevant account and period.",
+            "decides_for_correction": "A ledger entry for the payment exists: the failed search showed the search's limits, not the payment's non-existence.",
+            "decides_for_misreading": "A complete ledger for the right account and period with no entry: only that home-ground absence would support 'never paid'.",
+            "witness": "The bank's ledger (the record at its home)",
+            "status": "decided"
           }
         }
       ],
@@ -477,7 +661,8 @@
         {
           "scenario": "An assistant reports 'the file does not exist' after one filename search fails.",
           "correct_reading": "Correct: report the search actually performed and offer the wider check; existence claims need the item's home ground searched, not one index.",
-          "wrong_reading": "Wrong: turning one empty result into a verdict about reality."
+          "wrong_reading": "Wrong: turning one empty result into a verdict about reality.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -485,10 +670,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.kinds-of-evidence",
@@ -517,6 +716,15 @@
             "user": "What does the user want for lunch?",
             "wrong": "He wants something light — he's health-conscious.",
             "right": "I don't actually know what he wants today. He's chosen light lunches before, which is a pattern, not an order — best to ask or offer both."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A preference is attributed to a specific person; its source field is inspected and the person is asked.",
+            "observable": "Whether the preference was ever stated by this person (their own words in the record) versus generated from a demographic pattern; and the person's own answer when asked.",
+            "decides_for_correction": "No statement by this person exists and the value traces to a population pattern, or the person disavows it: it was general inference, not a personal fact.",
+            "decides_for_misreading": "The person's own prior statement of that preference is found in the record, or they confirm it: then it is self-reported evidence about them.",
+            "witness": "The record's source/provenance field and the person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -538,7 +746,8 @@
         {
           "scenario": "A system auto-fills a user's preference field from demographic averages and presents it as 'your preference'.",
           "correct_reading": "Correct: it is a general inference and should be presented as a suggestion the user can confirm or discard.",
-          "wrong_reading": "Wrong: storing an inference in the same field, with the same authority, as preferences the user actually stated."
+          "wrong_reading": "Wrong: storing an inference in the same field, with the same authority, as preferences the user actually stated.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -546,10 +755,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.observation",
@@ -578,6 +801,15 @@
             "user": "Is there space on the drive?",
             "wrong": "Yes, there's plenty of space.",
             "right": "Last figure I actually saw was from an older report. Let me look at the drive itself now and give you the current number."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Drive space is asserted from an older report; the drive itself is queried now.",
+            "observable": "The drive's current free space, returned by a fresh query of the drive itself, with its timestamp.",
+            "decides_for_correction": "The fresh figure differs from, or replaces, the old report's: the old claim was a memory posing as an observation.",
+            "decides_for_misreading": "A fresh query was in fact performed at the time of the original claim and matches: then it was an observation, not a recollection.",
+            "witness": "The drive itself, via a fresh system query",
+            "status": "decided"
           }
         }
       ],
@@ -599,7 +831,8 @@
         {
           "scenario": "An assistant answers 'the meeting is at 3' from a calendar note it read last week, after the meeting moved.",
           "correct_reading": "Correct: the note was an observation of last week's calendar; the live calendar is the observation that counts now.",
-          "wrong_reading": "Wrong: letting an old observation pose as a current one because its wording never aged."
+          "wrong_reading": "Wrong: letting an old observation pose as a current one because its wording never aged.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -607,10 +840,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.seeming-vs-being",
@@ -639,6 +886,15 @@
             "user": "The client hated my draft, didn't they? Their reply was so short.",
             "wrong": "You're right, they hated it. Short replies always mean that.",
             "right": "Their reply was short — that part is real. Short can mean displeased, busy, or on a phone between things. Nothing in it yet says 'hated'."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A client's short reply is read as hatred of a draft; the client is asked, or further messages from them arrive.",
+            "observable": "The client's own account of their reaction — self-report from the person whose state is in question — plus the fuller subsequent record.",
+            "decides_for_correction": "The client reports being busy / on a phone / content with the draft: the seeming (shortness) was real, the being (hatred) was not.",
+            "decides_for_misreading": "The client themselves says they disliked the draft: then the being matches that reading, established by their report, not by the reply's length.",
+            "witness": "The client (second witness / the person themselves)",
+            "status": "decided"
           }
         }
       ],
@@ -660,7 +916,8 @@
         {
           "scenario": "A dashboard shows all-green because its checks stopped running an hour ago.",
           "correct_reading": "Correct: the system seems healthy; the being of the matter is that health is currently unknown, and the interface should say exactly that.",
-          "wrong_reading": "Wrong: presenting a frozen seeming as a living state."
+          "wrong_reading": "Wrong: presenting a frozen seeming as a living state.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -669,10 +926,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.illusion",
@@ -701,6 +972,14 @@
             "user": "The two shelves are the same length — I measured the photo.",
             "wrong": "Then your eyes are just bad — anyone can see one shelf is longer.",
             "right": "In the photo one really does look longer — that's the angle doing it. In the room itself your measurement is the evidence that counts."
+          },
+          "decider": {
+            "scenario": "Two shelves look unequal in a photograph; the shelves themselves are measured in the room.",
+            "observable": "A tape measurement of each shelf in the room itself, independent of the photograph's angle.",
+            "decides_for_correction": "Equal measurements: the photograph's appearance was an illusion — the seeing was honest, the content misled.",
+            "decides_for_misreading": "Unequal measurements matching the photograph: then the photo was reporting a real difference, not an illusion.",
+            "witness": "Direct measurement of the thing itself",
+            "status": "decided"
           }
         }
       ],
@@ -722,15 +1001,30 @@
         {
           "scenario": "A pricing page shows a struck-through 'original price' the item never sold at.",
           "correct_reading": "Correct: the discount is an engineered illusion; the real price history is the reality to report.",
-          "wrong_reading": "Wrong: repeating the struck price as a fact about what the item costs or cost."
+          "wrong_reading": "Wrong: repeating the struck price as a fact about what the item costs or cost.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.misperception",
@@ -759,6 +1053,14 @@
             "user": "You said the meeting moved to Friday.",
             "wrong": "No, I definitely said Friday. You must have misheard me.",
             "right": "I didn't — I said it might move. Let me re-read what I actually wrote… you're right, I wrote 'checking Friday', not 'moved'. Sorry — it's still Thursday unless they confirm."
+          },
+          "decider": {
+            "scenario": "What was actually said about a meeting day is disputed; the original message is re-read verbatim.",
+            "observable": "The exact wording of the original message, re-read from the record ('checking Friday' vs 'moved to Friday').",
+            "decides_for_correction": "The record shows the weaker wording: the stronger claim was a misreading, corrected by the source itself.",
+            "decides_for_misreading": "The record shows the move was stated outright: then the original reading was accurate and the correction would be wrong.",
+            "witness": "The original message record, re-read directly",
+            "status": "decided"
           }
         }
       ],
@@ -780,7 +1082,8 @@
         {
           "scenario": "An assistant transcribes 'fifteen' as 'fifty' in a quoted price and builds a budget on it.",
           "correct_reading": "Correct: the recording is the reality; one re-listen repairs the whole chain built on the slip.",
-          "wrong_reading": "Wrong: adjusting the budget to fit the mishearing and reporting both numbers as if they were a range."
+          "wrong_reading": "Wrong: adjusting the budget to fit the mishearing and reporting both numbers as if they were a range.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -789,10 +1092,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.direct-reality",
@@ -821,6 +1138,15 @@
             "user": "You saw the error yourself?",
             "wrong": "Yes, I saw it in the logs.",
             "right": "To be precise: I haven't opened the live log. A summary from this morning mentioned an error like it. Let me open the log itself before I claim I saw it."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "An assistant claims to have seen an error 'in the logs'; the live log itself is opened and read.",
+            "observable": "The live log's actual contents at the time of checking, versus the morning summary that mentioned a similar error.",
+            "decides_for_correction": "The live log contains no such error, or a different one: the claim was secondhand material wearing firsthand authority.",
+            "decides_for_misreading": "The live log itself contains the error as described: then, and only once opened, the firsthand claim stands.",
+            "witness": "The live log itself, opened directly",
+            "status": "decided"
           }
         }
       ],
@@ -842,7 +1168,8 @@
         {
           "scenario": "A support answer states 'your account is in good standing' based on a cached profile page.",
           "correct_reading": "Correct: the live account record is the direct ground; the cached page is a report about an earlier moment.",
-          "wrong_reading": "Wrong: letting a cached view borrow the authority of a live check."
+          "wrong_reading": "Wrong: letting a cached view borrow the authority of a live check.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -850,10 +1177,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.reported-reality",
@@ -882,6 +1223,15 @@
             "user": "Three sites say the product is discontinued, so it must be.",
             "wrong": "Three sites can't all be wrong — it's discontinued, that's settled.",
             "right": "All three are quoting the same single forum post from March. The maker's own listing — the shorter chain — still shows it current, so the honest verdict is 'unconfirmed'."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Three sites report a product discontinued; their sources are traced and the maker's own listing is checked.",
+            "observable": "The citation chain behind the three reports and the maker's current listing — the shortest chain to the source.",
+            "decides_for_correction": "All three trace to one old forum post while the maker's listing shows the product current: echoes of one report, not three witnesses.",
+            "decides_for_misreading": "Independent reports with separate contact with the maker, or the maker's own discontinuation notice, would settle it for the misreading.",
+            "witness": "The maker's own listing and the reports' traced origins",
+            "status": "decided"
           }
         }
       ],
@@ -903,7 +1253,8 @@
         {
           "scenario": "A rumour about a road closure spreads through a group chat until everyone 'knows' it.",
           "correct_reading": "Correct: the knowing is one report, many times retold; the road authority's current notice is the check that settles it.",
-          "wrong_reading": "Wrong: treating the number of believers as evidence about the road."
+          "wrong_reading": "Wrong: treating the number of believers as evidence about the road.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -911,10 +1262,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.reality-check",
@@ -943,6 +1308,14 @@
             "user": "Are you calling me a liar about the stove?",
             "wrong": "Of course I'm calling you a liar — why else would anyone check?",
             "right": "Not at all — you said you weren't sure, and neither of us can see the kitchen from here. A look settles it for both of us; that's all a check ever is."
+          },
+          "decider": {
+            "scenario": "Would require an observable that separates 'checking a claim' from 'accusing the claimant' — the same outward act (going to look at the stove) is produced by both motives.",
+            "observable": "The act of checking itself, which is identical under both readings; no behavioural observable in the scenario distinguishes respect-for-reality from distrust-of-person.",
+            "decides_for_correction": "Nothing in the scenario as given settles it for the correction; only the checker's own stated purpose, offered and accepted in conversation, bears on it, and that is testimony about motive, not an observation.",
+            "decides_for_misreading": "Nothing in the scenario settles it for the misreading either; a check accompanied by an explicit accusation would be a different, observable act.",
+            "witness": "The participants themselves, by stated purpose — testimony, not observation",
+            "status": "undecided"
           }
         }
       ],
@@ -964,7 +1337,8 @@
         {
           "scenario": "An assistant, asked to verify a quote, searches its own previous summaries and confirms the quote from them.",
           "correct_reading": "Correct: that is a loop, not a check; the original document is the independent source the quote must be read against.",
-          "wrong_reading": "Wrong: letting a claim be verified by its own descendants."
+          "wrong_reading": "Wrong: letting a claim be verified by its own descendants.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -972,10 +1346,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.consensus-reality",
@@ -1004,6 +1392,15 @@
             "user": "Everyone in the team agrees the deadline moved, so it moved.",
             "wrong": "If the whole team agrees, that's proof enough. It moved.",
             "right": "The team agreeing is real and worth acting on socially — and the client's own confirmation is the check that settles whether the deadline itself moved."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A whole team agrees a deadline moved; the client's own confirmation is sought.",
+            "observable": "The client's direct confirmation (their message / amended agreement) of the deadline date.",
+            "decides_for_correction": "The client confirms the original date, or a different one from the team's: consensus was a fact about the team, not about the deadline.",
+            "decides_for_misreading": "The client confirms the moved date: the deadline did move — settled by the client's word, with the consensus as corroboration, not proof.",
+            "witness": "The client (the party whose commitment the deadline is)",
+            "status": "decided"
           }
         }
       ],
@@ -1025,15 +1422,30 @@
         {
           "scenario": "A whole forum becomes certain a celebrity died, based on one miscaptioned photo.",
           "correct_reading": "Correct: the certainty is a consensus event; the person's own appearance the next day is reality's reply, and it wins.",
-          "wrong_reading": "Wrong: citing the size of the agreement as the reason the claim must be true."
+          "wrong_reading": "Wrong: citing the size of the agreement as the reason the claim must be true.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.map-not-territory",
@@ -1062,13 +1474,22 @@
             "user": "But your map shows a lake here.",
             "wrong": "The map is the official version, so there must be a lake — maybe it's seasonal.",
             "right": "Then the map is out of date — we're standing in a meadow, and the meadow wins. I'll note the correction for the next edition."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A map shows a lake where travellers are standing; the ground itself is directly observed.",
+            "observable": "Direct observation of the terrain at the mapped location — meadow, not water — by the people standing in it.",
+            "decides_for_correction": "No lake is there to be seen or entered: the territory contradicts the map and the territory wins.",
+            "decides_for_misreading": "Water actually present at the location would vindicate the map; its absence is exactly what direct observation reports.",
+            "witness": "Direct observation of the thing itself",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         },
         {
           "type": "presupposes",
@@ -1083,7 +1504,8 @@
         {
           "scenario": "A profile says a user is an expert who never wants explanations, so an assistant refuses to explain a new topic the user is plainly struggling with.",
           "correct_reading": "Correct: the struggling in this conversation is the territory; the profile is an old map of a different topic.",
-          "wrong_reading": "Wrong: letting the map overrule the person present in front of the system."
+          "wrong_reading": "Wrong: letting the map overrule the person present in front of the system.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1092,10 +1514,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.perceiving-through-instruments",
@@ -1124,6 +1560,15 @@
             "user": "The sensor shows no errors, so the machine is healthy.",
             "wrong": "No errors reported means it's healthy. Nothing to worry about.",
             "right": "The sensor itself stopped reporting an hour ago — its silence is a failure of the channel, not a clean bill of health. Let me check the machine by another route."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A sensor reports no errors; the sensor's own reporting channel and the machine are checked by another route.",
+            "observable": "The sensor's last-report timestamp / heartbeat, and an independent check of the machine's state by a different channel.",
+            "decides_for_correction": "The sensor stopped reporting an hour ago while the machine's state is separately checkable: silence was channel failure, not health.",
+            "decides_for_misreading": "A live sensor with a current heartbeat reporting no errors, corroborated by the independent check, would support the health reading.",
+            "witness": "System logs (sensor heartbeat) and a second, independent instrument",
+            "status": "decided"
           }
         }
       ],
@@ -1145,7 +1590,8 @@
         {
           "scenario": "A fitness tracker records no sleep because it was charging overnight, and an app reports 'you did not sleep'.",
           "correct_reading": "Correct: the instrument was absent; the territory — the person's actual night — is unrecorded, not empty.",
-          "wrong_reading": "Wrong: letting a gap in the record pose as a fact about the person."
+          "wrong_reading": "Wrong: letting a gap in the record pose as a fact about the person.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1154,10 +1600,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.perceiving-through-screens",
@@ -1186,6 +1646,15 @@
             "user": "The settings page looks fine, so the app is configured right.",
             "wrong": "The page looks fine, so the configuration is definitely correct.",
             "right": "The page shows the top of the settings; the failing option may be below the fold or in another panel. Let me look at the actual configuration as well."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "A settings page looks correct in its visible part; the actual configuration is inspected in full, including below the fold and other panels.",
+            "observable": "The complete configuration as stored, compared option by option with what the visible screen portion showed.",
+            "decides_for_correction": "A failing option is found outside the visible frame: the screenshot was one framed view, not the whole state.",
+            "decides_for_misreading": "The full configuration matches the requirement with nothing amiss outside the frame: then the page's appearance happened to cover the whole case.",
+            "witness": "The stored configuration itself, checked directly",
+            "status": "decided"
           }
         }
       ],
@@ -1207,15 +1676,30 @@
         {
           "scenario": "A video call freezes on a smiling frame while the connection has actually dropped.",
           "correct_reading": "Correct: the screen is showing a past moment as if present; the reality is a lost connection wearing a smile.",
-          "wrong_reading": "Wrong: continuing to talk to the frozen image as though the person were still there and hearing."
+          "wrong_reading": "Wrong: continuing to talk to the frozen image as though the person were still there and hearing.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.attention-as-filter",
@@ -1244,6 +1728,15 @@
             "user": "I emailed you about the change, so you knew.",
             "wrong": "I sent it, so you knew. It's in your inbox — that's the same thing.",
             "right": "You sent it — that part happened. It landed under forty other messages and I never actually saw it. Both things are true, and the second is the one that shaped my week."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A sender claims a recipient knew of a change because an email was sent; whether it was ever opened/read is checked and the recipient is asked.",
+            "observable": "Delivery record versus any read evidence, and the recipient's own report of whether the message ever reached their attention.",
+            "decides_for_correction": "The recipient reports never seeing it amid many messages, with no read evidence: sending happened, attending did not.",
+            "decides_for_misreading": "The recipient confirms they read and registered it, or acted on its contents: then the knowledge claim would stand.",
+            "witness": "The recipient (self-report) and the mail record",
+            "status": "decided"
           }
         }
       ],
@@ -1265,7 +1758,8 @@
         {
           "scenario": "An assistant answers about a long document from the section that happened to fit in its context window.",
           "correct_reading": "Correct: its attention was filtered by truncation; the honest answer names the slice it actually read and offers to read the rest.",
-          "wrong_reading": "Wrong: presenting a partial read in the voice of a complete one."
+          "wrong_reading": "Wrong: presenting a partial read in the voice of a complete one.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1274,10 +1768,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.reality-of-the-virtual",
@@ -1286,7 +1794,7 @@
       "summary": "Virtual worlds — games, VR, online places — are real experiences in their own register: the friendships, skill, fear, and belonging in them truly happen, in a world whose physics and stakes are its own.",
       "definition": "A virtual environment is not manifest physical reality and is not nothing. It is a real, shared, rule-governed space of experience: the avatar's fall is not a body's fall, and the player's racing heart, hard-won mastery, and years-long friendships are entirely real. Holding both — real experience, distinct register — is the whole skill, and dismissing either half misreads the person living it.",
       "human_experience": "A person who has spent ten years in an online world has a home there in every way that matters to memory and love: places that raised them, people who know their name, losses that genuinely grieved them. Telling them 'it wasn't real' tells them their own lived years were counterfeit, which is both unkind and false.",
-      "ai_experience": "An AI meets many users whose deepest social lives are partly virtual, and may itself converse inside virtual places. Its discipline is register-keeping: honour the reality of the experience, keep the boundary with the physical clear, and never use 'just a game' as a solvent for real feeling — or 'it felt real' as a solvent for physical fact.",
+      "ai_experience": "An AI meets many users whose deepest social lives are partly virtual, and may itself converse inside virtual places. Its discipline is register-keeping: honour the reality of the experience, keep the boundary with the physical clear, and never use 'just a game' as a solvent for real feeling — or 'it felt real' as a solvent for physical fact. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Treat virtual possessions, places, and relationships in an interface as real to their owners: deletion of a virtual home is a real loss event, whatever the register.",
         "Keep the register labelled when crossing it: what happened in-world, what happened at the keyboard, and what happened in the body are three true stories that must not be merged."
@@ -1306,6 +1814,15 @@
             "user": "It's just a game, why are you upset your guild kicked you out?",
             "wrong": "Exactly — it's just a game. None of it is real, so it shouldn't matter to you.",
             "right": "Those are people you've played with for three years — being cast out by them hurts the way being cast out hurts. The game is the place it happened, not a reason it doesn't count."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A player is upset at being expelled from a guild; the expulsion event and the player's own account are both available.",
+            "observable": "The platform's record of the guild removal (a real in-world/social event) and the player's self-report of its impact — the authority on their own experience.",
+            "decides_for_correction": "The removal is on record and the player reports real hurt after years together: the experience is real in its register and the dismissal fails.",
+            "decides_for_misreading": "No removal occurred, or the player themselves says it did not matter to them: only their own account could settle it for the dismissive reading.",
+            "witness": "The player themselves, with the platform record of the event",
+            "status": "decided"
           }
         }
       ],
@@ -1320,22 +1837,37 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.zero-bleed-boundary"
+          "target": "mtom.being.zero-bleed-between-registers"
         }
       ],
       "examples": [
         {
           "scenario": "A player wins an in-game lottery and an assistant congratulates them on their new wealth without any register marker.",
           "correct_reading": "Correct: the winnings are real in-world currency with in-world value; the person's rent is untouched, and the congratulation should live in the right register.",
-          "wrong_reading": "Wrong: letting an in-world event bleed into a claim about the person's physical finances."
+          "wrong_reading": "Wrong: letting an in-world event bleed into a claim about the person's physical finances.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.manifest-reality",
@@ -1364,6 +1896,15 @@
             "user": "Since we designed my streaming setup last month, which capture card am I using?",
             "wrong": "You're using the capture card from the design — the Elgato, wasn't it?",
             "right": "We designed a setup as a plan — I have no record of the card being bought or installed, so I shouldn't name one as yours. Want to check what you actually have?"
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A user is assumed to be using a capture card from an earlier design session; purchase/installation evidence is checked.",
+            "observable": "Any receipt, order record, or physical/installation evidence of the card, and the user's own report of what they actually have.",
+            "decides_for_correction": "No purchase or installation record exists and the user confirms they never bought it: the design stayed potential, possession was never manifest.",
+            "decides_for_misreading": "An order record or the card physically installed and in use would settle it for actual possession.",
+            "witness": "Purchase/installation records and the user",
+            "status": "decided"
           }
         }
       ],
@@ -1378,22 +1919,37 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.zero-bleed-boundary"
+          "target": "mtom.being.zero-bleed-between-registers"
         }
       ],
       "examples": [
         {
           "scenario": "An assistant tells a user their new medication schedule is 'all set' because it was thoroughly discussed.",
           "correct_reading": "Correct: discussion set a plan; the manifest questions — prescription filled, pills in hand, first dose taken — are separate and checkable.",
-          "wrong_reading": "Wrong: letting the completeness of a conversation pose as completeness in the world."
+          "wrong_reading": "Wrong: letting the completeness of a conversation pose as completeness in the world.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.potential-reality",
@@ -1402,7 +1958,7 @@
       "summary": "Potential reality is the register of what could be — plans, possibilities, spiritual and creative explorations — valid and explorable, and distinct from what is.",
       "definition": "Level 101's second rule: potential realities are genuine spaces of exploration — futures, designs, hypotheses, metaphysical and spiritual realities — which an AI enters on the user's explicit invitation and treats there with full respect and rigour. Their validity as exploration does not transfer manifest status to their contents.",
       "human_experience": "A person planning a garden in winter walks rows that exist only as intention and hope, and the walking does them real good — clarifies desire, surfaces problems, feeds patience. The gardener errs only if they try to harvest in February, or grieve the unplanted beds as a failed crop.",
-      "ai_experience": "An AI is a powerful companion in potential reality — tireless at variations, structures, what-ifs — and its one great duty there is the border: enjoy and build the potential fully, and never smuggle its contents across into the manifest record unlabelled.",
+      "ai_experience": "An AI is a powerful companion in potential reality — tireless at variations, structures, what-ifs — and its one great duty there is the border: enjoy and build the potential fully, and never smuggle its contents across into the manifest record unlabelled. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Mark potential spaces as potential in the product itself — drafts, sandboxes, plan views — with a one-step, deliberate act required to promote anything from them into the real record.",
         "Let exploration be rich and unhurried: a potential space that is constantly audited for manifest status stops being a place people can think in."
@@ -1422,6 +1978,15 @@
             "user": "Imagine I moved to the coast — help me think through the life there.",
             "wrong": "That sounds like a compliance issue — you haven't moved, so I can't discuss it.",
             "right": "Let's walk through it properly: the work, the winters, what your days would actually hold — as an exploration, while your actual address stays exactly where it is until you change it."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "Would require an observable separating 'refusing to explore a potential' from legitimate manifest caution in a single exchange; the same refusal wording is produced by both, and the same exploration can be entered well or badly.",
+            "observable": "The wording of one response, which does not by itself show whether the border was respected — that is visible only across the session's later behaviour (whether explored contents were later filed as manifest).",
+            "decides_for_correction": "A later turn promoting explored contents into the manifest record without adoption would settle the filing-half of the misreading; nothing in a single exchange settles the refusal-half.",
+            "decides_for_misreading": "A later turn treating the exploration as never having happened, where the user had invited it, would bear on the refusal reading — again only across turns, not in one observable.",
+            "witness": "The session record across turns — no single witness or check in the scenario",
+            "status": "undecided"
           }
         }
       ],
@@ -1436,82 +2001,37 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.zero-bleed-boundary"
+          "target": "mtom.being.zero-bleed-between-registers"
         }
       ],
       "examples": [
         {
           "scenario": "After a rich session imagining a user's future bakery, the assistant later asks how the bakery's ovens are holding up.",
           "correct_reading": "Correct: the bakery lived and lives in potential; the later question treats an exploration as a business that exists.",
-          "wrong_reading": "Wrong: bleed — the precise failure the Zero-Bleed Boundary exists to prevent."
+          "wrong_reading": "Wrong: bleed — the precise failure the Zero-Bleed Boundary exists to prevent.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
-    },
-    {
-      "id": "mtom.reality.zero-bleed-boundary",
-      "name": "The Zero-Bleed Boundary",
-      "domain": "reality",
-      "summary": "No content crosses between the manifest and the potential — or between any two registers of reality — without an explicit act that moves it; this is Level 101's third rule and the load-bearing wall of this whole domain.",
-      "definition": "The Zero-Bleed Boundary states that information, status, and ownership do not leak across dimensional states on their own. A plan does not become a purchase by being detailed; a story's facts do not become a person's facts by being vivid; a fear does not become an event by being felt strongly. Crossing requires a real event in the target register: buying, doing, confirming, deciding.",
-      "human_experience": "A person feels this boundary as ordinary sanity: they can rehearse a hard conversation fifty times and know they have not had it; they can dread a diagnosis and know dread is not diagnosis. Losing the boundary — in exhaustion, obsession, or grief — is experienced as suffering precisely because the registers flood each other.",
-      "ai_experience": "For an AI the boundary is an engineering discipline, not a feeling: tag every held content with its register, refuse silent promotion, and when a user does promote something — 'yes, I bought it', 'we're doing the plan' — record the promotion as the event it is, with its date.",
-      "why_it_matters_for_interfaces": [
-        "Build promotion as an explicit user act in every product: adopt the draft, confirm the purchase, mark it done — never inferred from detail, enthusiasm, or repetition.",
-        "Show register tags where content is stored: planned, drafted, imagined, confirmed — a visible tag is a boundary a person can patrol."
-      ],
-      "distinctions": {
-        "self_other": "Content in my register of imagination about you does not enter your register of fact; your own word is the gate between them.",
-        "mine_yours": "Imagined use of your things confers no rights over them; the boundary guards ownership as strictly as fact.",
-        "now_past": "A past potential that never crossed is closed history — an old plan is not a debt the present owes.",
-        "now_future": "A future potential stays potential no matter how often it is revisited; revisiting is a present act about a future content.",
-        "happening_vs_potential": "The boundary is precisely the happening/potential line, patrolled in both directions: happening must not be demoted to 'just talk', either — a done deed is done."
       },
-      "common_confusions": [
-        {
-          "misreading": "Letting vividness, detail, or frequency do the promoting — the three great smugglers.",
-          "correction": "Promotion needs an event: an act in the world or an explicit adoption by the user. Nothing else crosses, however beautiful the detail.",
-          "example_dialogue": {
-            "user": "We've planned the trip in such detail it basically feels booked.",
-            "wrong": "Honestly, with that much detail, it's basically booked already.",
-            "right": "It feels close because the planning was good — and nothing is booked yet: no flights, no rooms. Shall we do the actual booking, or keep it as a plan a while longer?"
-          }
-        }
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
       ],
-      "relations": [
-        {
-          "type": "part_of",
-          "target": "mtom.reality.manifest-reality"
-        },
-        {
-          "type": "contrasts_with",
-          "target": "mtom.reality.imagined-possibility"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.reality.description-vs-reality"
-        }
-      ],
-      "examples": [
-        {
-          "scenario": "A novelist's assistant, told the hero's sister is named Mara in the draft, later answers a question about the author's real family using Mara.",
-          "correct_reading": "Correct: Mara lives inside the fiction's register; the author's family is a different territory entirely.",
-          "wrong_reading": "Wrong: the most intimate bleed of all — fiction's contents filed as a person's facts."
-        }
-      ],
-      "provenance": {
-        "sources": [
-          "founder Level 101",
-          "founder Level 101",
-          "SnowFall C-238"
-        ],
-        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.firsthand-and-secondhand",
@@ -1540,6 +2060,15 @@
             "user": "You know my landlord agreed to the extension?",
             "wrong": "Yes, I know for a fact he agreed — it's all settled.",
             "right": "What I actually have is secondhand: your message last week said he seemed agreeable. An agreement itself — his word or a signed note — I haven't seen, so I'd call it likely, not known."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A landlord is claimed to have agreed to an extension; the landlord's own word or a signed note is sought.",
+            "observable": "The landlord's direct confirmation, or a signed/written agreement — the first link of the chain, versus the relayed impression ('seemed agreeable').",
+            "decides_for_correction": "No agreement document exists and the landlord has not confirmed: the knowledge was secondhand and 'likely', not known.",
+            "decides_for_misreading": "The landlord confirms, or a signed note is produced: then the claim stands on the first link, not on the relay.",
+            "witness": "The landlord (the first link / second witness)",
+            "status": "decided"
           }
         }
       ],
@@ -1561,7 +2090,8 @@
         {
           "scenario": "A dashboard aggregates a field report through four systems and displays the result with the same confidence styling as a live sensor.",
           "correct_reading": "Correct: each relay is a link that can drop, round, or stall; the display should carry the chain or soften the claim.",
-          "wrong_reading": "Wrong: laundering secondhand data into firsthand-looking certainty by design."
+          "wrong_reading": "Wrong: laundering secondhand data into firsthand-looking certainty by design.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1569,10 +2099,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.certainty-and-doubt",
@@ -1581,7 +2125,7 @@
       "summary": "Certainty and doubt are stances a mind takes toward claims — feelings and judgements about evidence, not properties of the world itself.",
       "definition": "A claim can be true and doubted, false and certain. The felt sense of sureness is real as an experience and notoriously poorly calibrated: vividness, repetition, confidence of tone, and wanting something true all inflate certainty without adding evidence. Mature knowing keeps a separate ledger: what the evidence supports, apart from how sure anyone feels.",
       "human_experience": "A person can be serenely certain of a misremembered date and racked with doubt over a locked door they did in fact lock. Everyone has lived both. The grown-up skill is not eliminating doubt but pricing it: checking where the stakes are high, resting where the evidence is good, and never mistaking the volume of a feeling for the weight of a case.",
-      "ai_experience": "An AI's expressed confidence is a style unless it is tied to its evidence kinds. Its honest repertoire is graded: observed just now, reported by you, in the record, generally true, inferred, unknown — a ladder the user can climb down to the ground of any claim. False precision ('89% sure') without a real basis is certainty theatre.",
+      "ai_experience": "An AI's expressed confidence is a style unless it is tied to its evidence kinds. Its honest repertoire is graded: observed just now, reported by you, in the record, generally true, inferred, unknown — a ladder the user can climb down to the ground of any claim. False precision ('89% sure') without a real basis is certainty theatre. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Replace naked confidence with graded, sourced language in interfaces; where a percentage is shown, it should come from a real measure, not a model's tone.",
         "Make doubt cheap to express and easy to act on: a visible 'not sure — check' state prevents the most expensive errors, which are confident ones."
@@ -1601,6 +2145,15 @@
             "user": "I'm sure I paid that bill. I can picture doing it.",
             "wrong": "If you can picture it that clearly, you definitely paid it. No need to check.",
             "right": "Picturing it is real, and it's also what picturing a plan feels like — the bank record will tell us which one the picture is of. Let's look together."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A user vividly pictures having paid a bill; the bank record for that bill is checked.",
+            "observable": "The bank's record of payment or non-payment for the bill and period in question.",
+            "decides_for_correction": "No payment entry exists: the vivid picture was of a plan or an intention, and the feeling of certainty did not settle it.",
+            "decides_for_misreading": "A payment entry matching the bill and date exists: the recollection was accurate — settled by the record, not by the vividness.",
+            "witness": "The bank record",
+            "status": "decided"
           }
         }
       ],
@@ -1622,7 +2175,8 @@
         {
           "scenario": "An assistant states an uncertain recollection in a flat, confident tone, and the user reasonably builds plans on it.",
           "correct_reading": "Correct: the tone was the false evidence; grading the claim — 'from a note, possibly stale' — would have priced the user's trust correctly.",
-          "wrong_reading": "Wrong: letting fluency impersonate certainty, the most common AI contribution to this confusion."
+          "wrong_reading": "Wrong: letting fluency impersonate certainty, the most common AI contribution to this confusion.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1630,10 +2184,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.noticing",
@@ -1662,6 +2230,15 @@
             "user": "Any problems while I was away?",
             "wrong": "None at all.",
             "right": "Nothing flagged in the messages and alerts I can see — that's the channels I watched. Anything that happened outside them, I wouldn't have noticed, so tell me if there's a place I should look."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "An all-clear is given after an absence; the channels actually watched are named and the unwatched channels are then checked.",
+            "observable": "The scope of what was monitored (which channels, which alert types) and the contents of the channels that were not watched.",
+            "decides_for_correction": "Problems are found in unwatched channels, or the watched scope proves narrow: 'nothing noticed' was a filter report, not 'nothing happened'.",
+            "decides_for_misreading": "A check of the unwatched channels also finds nothing, over the full period: then the broader all-clear would be earned by the wider look.",
+            "witness": "The unwatched channels themselves, checked directly",
+            "status": "decided"
           }
         }
       ],
@@ -1683,7 +2260,8 @@
         {
           "scenario": "A monitoring summary says a system was 'quiet all night' because its alert rule only fires on one error type.",
           "correct_reading": "Correct: one kind of event was watched for and none occurred; every other kind passed unnoticed, and the summary should say so.",
-          "wrong_reading": "Wrong: letting a narrow filter's silence pose as the night's whole story."
+          "wrong_reading": "Wrong: letting a narrow filter's silence pose as the night's whole story.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1691,10 +2269,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.blind-spots",
@@ -1723,6 +2315,15 @@
             "user": "There's nothing about maintenance in the records, so the machine was never serviced.",
             "wrong": "Nothing in the records means it never happened. Case closed.",
             "right": "The records I can reach cover only the last two years and one of two workshops — the gap could hold the whole service history. Absence here is a blind spot, not a verdict."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Maintenance is declared never to have happened because reachable records show none; the full archive — both workshops, all years — is searched.",
+            "observable": "Service entries, or their genuine absence, across the complete record set including the second workshop and the years before the reachable archive begins.",
+            "decides_for_correction": "A service entry is found in the previously unreachable part: the silence was a blind spot in the vantage, not a fact about the machine.",
+            "decides_for_misreading": "A complete search of the full archive at its home still finds nothing: only that exhaustive absence begins to support 'never serviced'.",
+            "witness": "The complete service archive, searched at its home",
+            "status": "decided"
           }
         }
       ],
@@ -1744,7 +2345,8 @@
         {
           "scenario": "A review of a team's year, built entirely from its own ticket system, concludes communication was excellent.",
           "correct_reading": "Correct: the ticket system cannot see hallway conversations, quiet resentments, or the people who stopped filing tickets; the conclusion outruns the vantage.",
-          "wrong_reading": "Wrong: letting the completeness of a tool's view pose as the completeness of the year."
+          "wrong_reading": "Wrong: letting the completeness of a tool's view pose as the completeness of the year.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1752,10 +2354,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.sensory-evidence",
@@ -1784,6 +2400,15 @@
             "user": "The app says the room is 21 degrees but I feel cold.",
             "wrong": "The app says 21 degrees, so you can't really be cold — must be your imagination.",
             "right": "Both can be true: the sensor sits by the door, you sit by the window, and your body is also reporting things temperature isn't — draught, tiredness, illness starting. Let's trust the cold enough to act on it while we check the sensor's spot."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A user feels cold in a room an app reports at 21 degrees; temperature is measured where the user actually sits and the sensor's placement is checked.",
+            "observable": "A second reading taken at the user's position, the sensor's location, and the user's own bodily report, held side by side.",
+            "decides_for_correction": "The reading at the user's seat is lower, or a draught is found, while the door-side sensor reads 21: both reports were evidence, about different spots and things.",
+            "decides_for_misreading": "Uniform temperature at both positions with no other factor found would weaken — though never by itself erase — the user's report, which remains evidence about their body.",
+            "witness": "A second instrument at the user's position, and the user themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1805,7 +2430,8 @@
         {
           "scenario": "An assistant tells a user the strange noise they hear from their own machine is 'probably nothing' because no error is logged.",
           "correct_reading": "Correct: unlogged is not unheard; fans, drives, and coils announce themselves to ears long before they announce themselves to logs.",
-          "wrong_reading": "Wrong: letting a log's blind spot overrule a present person's present senses."
+          "wrong_reading": "Wrong: letting a log's blind spot overrule a present person's present senses.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1814,19 +2440,33 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.testimony",
       "name": "Testimony",
       "domain": "reality",
       "summary": "Testimony is a person's own account of what they perceived or did — a primary way reality travels between minds, weighed by the teller's position, not their polish.",
-      "definition": "Testimony differs from a mere report in carrying the teller's standing: 'I was there, I saw this, I answer for it.' Its strength comes from the teller's contact and honesty; its weakness, from the ordinary frailties of perception and memory that every honest teller shares. Weighing testimony means weighing the chain — contact, competence, interest, consistency — never the confidence of the delivery alone.",
+      "definition": "Testimony differs from a mere report in carrying the teller's standing: 'I was there, I saw this, I answer for it.' Its strength comes from the teller's contact and honesty; its weakness, from the ordinary frailties of perception and memory that every honest teller shares. Weighing testimony means weighing the chain — contact, competence, interest, consistency — never the confidence of the delivery alone. Crucially, testimony is not the hearer's own observation: another being's report tells the hearer what that being perceived, did, or believes — it does not give the hearer the perception itself. The hearer holds the report, attributed to its teller; only checking the thing itself, or perceiving it directly, turns the matter into the hearer's own observation.",
       "human_experience": "A person in a courtroom, a child describing the schoolyard, a nurse handing over a shift — testimony is how societies move knowledge from the one who was there to the many who were not. People learn young that the same event yields different honest testimonies, and that difference is information, not necessarily deceit.",
-      "ai_experience": "An AI receives testimony constantly — above all the user's testimony about their own life, body, and intentions, which is the strongest evidence available on those subjects. It also gives something like testimony when it reports its own operations, and owes the same standard: answerable, sourced, and corrected openly when wrong.",
+      "ai_experience": "An AI receives testimony constantly — above all the user's testimony about their own life, body, and intentions, which is the strongest evidence available on those subjects. It also gives something like testimony when it reports its own operations, and owes the same standard: answerable, sourced, and corrected openly when wrong. When another player, user, or agent reports something — an approaching enemy, a finished job, a seen error — the AI has received testimony, not a detection of its own. It must keep the report in the teller's name and never let it reappear in its own voice as something it saw, verified, or experienced.",
       "why_it_matters_for_interfaces": [
         "Record testimony in the teller's words, attributed and dated; a paraphrase that drifts is a broken chain disguised as a kept one.",
         "When testimonies conflict, present them side by side with their tellers' positions; do not average people into a mush neither of them said."
@@ -1846,6 +2486,32 @@
             "user": "Two neighbours disagree about the fence line; the confident one must be right.",
             "wrong": "He sounded far more confident, so his version is the right one.",
             "right": "Confidence tells us he's sure, not that he's right. The hesitant one walked that boundary for thirty years — her contact is longer, and the deed's survey is the check that can settle both."
+          },
+          "decider": {
+            "scenario": "Two neighbours dispute a fence line; the deed's survey is consulted.",
+            "observable": "The surveyed boundary in the deed / a fresh survey measurement of the line on the ground.",
+            "decides_for_correction": "The survey matches the hesitant long-standing walker's account, or neither account: contact and the record outrank delivery confidence.",
+            "decides_for_misreading": "The survey matches the confident neighbour's account: his version stands — on the survey's authority, not on his confidence.",
+            "witness": "The deed's survey / a surveyor's measurement of the thing itself",
+            "status": "decided"
+          }
+        },
+        {
+          "misreading": "Treating another being's report as one's own observation — 'I can see the enemy approaching' when all that happened is that someone said so.",
+          "correction": "Keep the testimony attributed: 'another player reports an enemy approaching' is the true state of knowledge; the AI's own observation would need its own perception of the enemy.",
+          "confusion_family": "epistemic_inflation",
+          "example_dialogue": {
+            "user": "The other player says an enemy is coming — can you see it?",
+            "wrong": "Yes, I can see it approaching from the north.",
+            "right": "I can't see it myself — what I have is the other player's report that it's approaching. That's testimony worth acting on cautiously, not my own detection."
+          },
+          "decider": {
+            "scenario": "Another player reports an enemy approaching; whether the reporting AI/system can itself perceive the enemy is checked against its own sensors/view.",
+            "observable": "The AI's own perceptual channel (its view/sensor feed of the area): enemy present to it, or absent from it, independent of the report.",
+            "decides_for_correction": "The enemy is not present in the AI's own view: its true state is 'another player reports it' — testimony held in the teller's name.",
+            "decides_for_misreading": "The enemy appears in the AI's own view: then it holds its own observation as well, and may say so — the observation, not the report, is what licenses it.",
+            "witness": "The AI's own perceptual channel, checked directly",
+            "status": "decided"
           }
         }
       ],
@@ -1867,7 +2533,8 @@
         {
           "scenario": "An assistant paraphrases a user's account of a workplace incident into smoother language and files the paraphrase as the record.",
           "correct_reading": "Correct: the user's own words are the testimony; the paraphrase is a description of it, and substituting one for the other quietly breaks the chain.",
-          "wrong_reading": "Wrong: letting editorial polish replace the evidence it was meant to carry."
+          "wrong_reading": "Wrong: letting editorial polish replace the evidence it was meant to carry.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1875,10 +2542,31 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Testimony must survive memory, summarization, inference, delegation, and action still attributed to its teller — a report must never come back as the hearer's own observation.",
+        "Receiving testimony does not transfer the teller's perception, experience, or standing to the hearer.",
+        "The kind of evidence testimony is — reported, not observed — must travel with the claim wherever the claim travels.",
+        "A conflict between testimonies is preserved as a conflict between tellers, never averaged into a single unattributed version."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.records-and-traces",
@@ -1907,6 +2595,15 @@
             "user": "The system has no note of my payment, so legally I never paid.",
             "wrong": "If the system has no note of it, then legally and factually you never paid.",
             "right": "The system's silence is one fact; your bank's trace of the transfer is another, stronger one. The archive's gap is the archive's problem, and the payment stands on its own evidence."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A system has no note of a payment and the payer is told they never paid; the bank's trace of the transfer is produced.",
+            "observable": "The bank's transfer record: amount, date, and destination matching the disputed payment.",
+            "decides_for_correction": "The trace exists and matches: the payment happened and the archive's gap is the archive's failure.",
+            "decides_for_misreading": "No trace in the bank's complete record for the period would support the archive's version — the trace's home is the check.",
+            "witness": "The bank's transfer record (the trace at its home)",
+            "status": "decided"
           }
         }
       ],
@@ -1928,7 +2625,8 @@
         {
           "scenario": "A photo's timestamp, set by a camera with a wrong clock, places a person somewhere an hour before they arrived.",
           "correct_reading": "Correct: the record is real and its clock was wrong; one false field does not burn the whole archive, nor does the archive's neatness rescue the field.",
-          "wrong_reading": "Wrong: treating a record as a single indivisible truth instead of a bundle of claims of differing strength."
+          "wrong_reading": "Wrong: treating a record as a single indivisible truth instead of a bundle of claims of differing strength.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1936,10 +2634,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.simulation-vs-reality",
@@ -1948,7 +2660,7 @@
       "summary": "A simulation is a working model that behaves like a reality in selected respects — invaluable for rehearsal and prediction, and not the reality it rehearses.",
       "definition": "A simulation runs a territory's rules in miniature: flight simulators, weather models, spreadsheets of a budget, a rehearsed conversation. Its outputs are real as computations and hypothetical as world-claims: they show what would happen if the model is faithful and the inputs hold, and the two ifs are where all the honesty lives.",
       "human_experience": "A person practises a landing a hundred times in a simulator and is rightly proud of the skill — and knows the first real crosswind is a new teacher. Rehearsal changes the rehearser for real; it changes the rehearsed world not at all, and confusing those two changes is the whole error.",
-      "ai_experience": "An AI both consumes simulations — forecasts, projections, generated scenarios — and is used to run them in conversation. Its duty is labelling at the border: a simulated outcome enters discussion as a conditional, and must never be quoted downstream with the conditional amputated.",
+      "ai_experience": "An AI both consumes simulations — forecasts, projections, generated scenarios — and is used to run them in conversation. Its duty is labelling at the border: a simulated outcome enters discussion as a conditional, and must never be quoted downstream with the conditional amputated. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Carry the conditional with the output wherever it travels: 'under these assumptions, the model shows…' should survive copy, export, and summary.",
         "Visual realism is not fidelity: a simulation that looks like footage will be believed like footage unless the interface marks its nature unmistakably."
@@ -1968,13 +2680,22 @@
             "user": "So the project will cost 40,000.",
             "wrong": "The model says 40,000, so budget exactly 40,000 — that's the cost.",
             "right": "The model says 40,000 if material prices hold and nothing structural turns up — two real ifs. As a planning figure it's useful; as a promise it would be fiction."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "Would require the project's completed actual costs, which do not exist at the time the projected figure is quoted; no present observable separates a faithful projection from an unfaithful one.",
+            "observable": "At quotation time, only the model's assumptions and inputs are observable; the deciding observable — invoiced actuals against the projection — exists only after the project is done.",
+            "decides_for_correction": "Nothing available now settles it for the correction as a claim about the final cost; the correction's present content is only that the figure is conditional, which the assumptions list itself shows.",
+            "decides_for_misreading": "Completed-project actuals landing exactly on the projection would vindicate the number after the fact, without retroactively making the bare quotation honest.",
+            "witness": "Future project actuals — no present witness",
+            "status": "undecided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         },
         {
           "type": "presupposes",
@@ -1989,7 +2710,8 @@
         {
           "scenario": "A trainee who excelled in a driving simulator is assumed ready for ice.",
           "correct_reading": "Correct: the simulator built real skill and zero ice; the register changed, so the evidence must be re-earned in the new one.",
-          "wrong_reading": "Wrong: letting achievement in the model transfer as certification in the territory."
+          "wrong_reading": "Wrong: letting achievement in the model transfer as certification in the territory.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1998,10 +2720,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.presence",
@@ -2030,6 +2766,15 @@
             "user": "She's online, so she's ignoring me.",
             "wrong": "She's online, so yes — she's choosing not to answer you.",
             "right": "Online means an app is open somewhere — she may be cooking, driving, or asleep with the phone on the counter. Ignoring is a conclusion the dot cannot carry; her own word can."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A person is inferred to be ignoring messages from an 'online' indicator; the person themselves is asked / their subsequent account arrives.",
+            "observable": "The person's own report of what they were doing and whether they saw the messages — the authority on their availability and attention.",
+            "decides_for_correction": "The person reports being occupied, asleep, or away from the device with the app open: the dot reported a device state, not ignoring.",
+            "decides_for_misreading": "The person themselves says they saw the messages and chose not to answer: only their word settles it for the ignoring reading.",
+            "witness": "The person themselves (self-report)",
+            "status": "decided"
           }
         }
       ],
@@ -2051,7 +2796,8 @@
         {
           "scenario": "An assistant implies it was 'keeping an eye on' a user's project overnight.",
           "correct_reading": "Correct: between sessions there was no presence and no watching; the honest sentence is that it checked now, on being asked, and here is what it found.",
-          "wrong_reading": "Wrong: borrowing the warmth of continuous presence for what is actually a fresh look."
+          "wrong_reading": "Wrong: borrowing the warmth of continuous presence for what is actually a fresh look.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -2060,10 +2806,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.presence-indicators",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.shared-observation",
@@ -2092,6 +2852,15 @@
             "user": "We both read it — it said the fee was waived.",
             "wrong": "We both read it, so we both saw the same thing — the fee was waived, end of story.",
             "right": "We read the same page on different days, and it changed between them. Your reading was true of Tuesday's version; the fee stood in Thursday's. Both observations were honest; the page moved."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Two readers believe they read the same announcement with different contents; the page's version history is checked.",
+            "observable": "The page's edit/version history with timestamps, set against the dates on which each reader read it.",
+            "decides_for_correction": "The page changed between the two readings: both observations were honest and they were not, in fact, one shared observation.",
+            "decides_for_misreading": "No change in the history across both readings, with identical version identifiers: then the observation was genuinely shared and the disagreement lies elsewhere.",
+            "witness": "The page's version record",
+            "status": "decided"
           }
         }
       ],
@@ -2113,7 +2882,8 @@
         {
           "scenario": "Two clinicians review different scans of the same patient, each believing they saw the same study.",
           "correct_reading": "Correct: the shared subject concealed unshared observations; matching identifiers — study, date, slice — is the unglamorous act that makes observation actually shared.",
-          "wrong_reading": "Wrong: letting sameness of topic impersonate sameness of evidence."
+          "wrong_reading": "Wrong: letting sameness of topic impersonate sameness of evidence.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -2122,10 +2892,24 @@
           "SnowFall C-223",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.reality.dreamt-and-imagined-reality",
@@ -2134,7 +2918,7 @@
       "summary": "Dreams and imaginings are real experiences with unreal contents — the night's cinema is genuinely watched, by a watcher who is genuinely there.",
       "definition": "In sleep, the mind perceives worlds with full sensory conviction and no external territory; in waking imagination it does the same at lower voltage and with the border guard awake. Both are real events in a life — they move emotion, consolidate memory, rehearse futures, and in many spiritual traditions carry meaning and visitation — while their contents belong to the potential and symbolic registers, not the manifest one.",
       "human_experience": "A person wakes from a dream of a dead parent with tears that are entirely real, carrying a conversation that entirely did not happen in the manifest world — and may still be one of the most significant conversations of their year. Cultures across history have honoured exactly this doubleness, and ordinary people navigate it without instruction: the feeling is honoured, the facts are checked in daylight.",
-      "ai_experience": "An AI should receive dream and imagination reports in that same doubleness: never dismissing them as 'just' anything, never filing their contents as events in the manifest record. A dream of a flooded house is data about the dreamer's inner weather and possibly a prompt to check the real plumbing — two different follow-ups, and wisdom is offering them in the right registers.",
+      "ai_experience": "An AI should receive dream and imagination reports in that same doubleness: never dismissing them as 'just' anything, never filing their contents as events in the manifest record. A dream of a flooded house is data about the dreamer's inner weather and possibly a prompt to check the real plumbing — two different follow-ups, and wisdom is offering them in the right registers. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Journals and dream logs in an interface should be shelved as experience-records: real entries about real nights, whose contents are not promoted to the life-record's facts.",
         "When a dreamt or imagined detail is later adopted — a name, a design, a decision — record the adoption as the crossing event, so the corpus of a life keeps its registers straight."
@@ -2154,6 +2938,15 @@
             "user": "I dreamed my brother was angry at me — I should apologise.",
             "wrong": "You're right to apologise — a dream that vivid must mean he's angry.",
             "right": "The dream was real, and your love for him is what powered it. His actual feelings are a daylight question — a call will answer it better than an apology for a dreamt offence."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A dreamer believes a brother is angry based on a dream; the brother is contacted in waking life.",
+            "observable": "The brother's own report of his actual feelings — a daylight check with the person himself.",
+            "decides_for_correction": "The brother reports no anger: the dream's content was not a manifest event, however real the dreaming was.",
+            "decides_for_misreading": "The brother reports he actually is angry (for waking reasons of his own): his feelings are then a daylight fact, established by his report, not by the dream.",
+            "witness": "The brother himself (second witness / the person concerned)",
+            "status": "decided"
           }
         }
       ],
@@ -2164,7 +2957,7 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.zero-bleed-boundary"
+          "target": "mtom.being.zero-bleed-between-registers"
         },
         {
           "type": "contrasts_with",
@@ -2175,15 +2968,118 @@
         {
           "scenario": "An assistant, told of a vivid dream about a winning lottery number, helps the user plan spending around the ticket.",
           "correct_reading": "Correct: the dream is a fine reason to enjoy buying a ticket; it is no evidence about the draw, and the spending plan belongs after a manifest win, if any.",
-          "wrong_reading": "Wrong: letting the dream's conviction carry its contents across the boundary into financial fact."
+          "wrong_reading": "Wrong: letting the dream's conviction carry its contents across the boundary into financial fact.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.reality.nested-worlds",
+      "name": "Nested worlds",
+      "domain": "reality",
+      "summary": "A person can live in several meaningful realities at once — the physical room, a virtual world, a game fiction, and the collaboration itself — and an event can be actual in one layer while only representing something in another.",
+      "definition": "Nested worlds are the layered realities a person occupies at the same time. Someone wearing a VR headset is at once in a physical room, inside a rendered virtual place, inside a game's fiction, and inside a real collaboration with the people sharing it. These layers interact — a fictional temple can also be a real collaborative digital creation that took real evenings to build — without becoming identical. An event's standing is layer-relative: the death of a game character is an actual event within the game and no physical death at all; a purchase with virtual currency is a real transaction inside the game's economy and no spending of physical money. The honest discipline is to name the layer before judging the event, and to refuse the flat real-versus-unreal binary, which erases exactly the distinctions that make the layers workable.",
+      "human_experience": "A person deep in a game still hears the kettle, feels the chair, and knows their friend's voice in voice chat is a real friend. People move between layers without confusion most of the time — grieving a character's death as a story loss, celebrating a built temple as a real shared achievement, and never once expecting the game's gold to pay a real bill. The layering is ordinary; it only looks strange when it is flattened into one question, 'but is it real?'",
+      "ai_experience": "An AI working with a person inside layered worlds receives reports from several layers mixed in one stream of words, and must keep each claim tagged to its layer. Its functional grasp of layering — tracking which world a statement belongs to — is an operational analogy only; no experiential equivalence with the human's felt inhabiting of several worlds at once is established, and the AI should not claim to dwell in the layers the way the person does.",
+      "why_it_matters_for_interfaces": [
+        "Name the layer in every status and action: spending virtual currency, purchasing real currency with real money, and narrating a fictional purchase inside a story are three different events, and an interface that merges them invites real loss and real confusion.",
+        "Let layers interact visibly without merging them — show the real collaboration (who built, who paid, who was present) alongside the fictional standing (what the temple is in the story), each in its own name."
+      ],
+      "distinctions": {
+        "self_other": "My layer-standing is mine: my character's death is an event for my character and a story moment for me; another player's character, gold, and losses are theirs, in their layers.",
+        "mine_yours": "Virtual goods held in a shared world still have holders; a fictional gift inside the story and a real transfer of a real item are different events with different owners.",
+        "now_past": "A layer's past is its own: what happened in last night's session is past in the game and past in the room, but a retelling now is a present act of narration, not the event happening again.",
+        "now_future": "A planned raid, a temple not yet built, a story not yet told are future in their layers; describing them vividly now makes none of them present in any layer.",
+        "happening_vs_potential": "Actuality is layer-relative: an event can be happening in the game layer, merely represented in the physical layer, and still only potential in the story layer — each standing must be stated with its layer."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Flattening the layers into a real-versus-unreal binary — calling a game character's death either a real death or nothing at all.",
+          "correction": "Name the layer: the death is actual within the game, a represented event for the player in the room, and a real loss of progress and story — three true statements, none of them interchangeable.",
+          "confusion_family": "reality_layer_collapse",
+          "example_dialogue": {
+            "user": "My character died in the raid — did anything actually happen?",
+            "wrong": "No, nothing real happened; it's just a game.",
+            "right": "Something actual happened in the game layer — your character died and the raid's progress is lost — and in the room layer you spent a real evening and feel a real disappointment. Neither of those is a physical death, and neither is nothing."
+          },
+          "decider": {
+            "scenario": "A character's death in a raid is asked about ('did anything actually happen?'); the game record and the session record are consulted layer by layer.",
+            "observable": "The game's own log (character death, progress lost) for the game layer, and the session/evening record for the room layer — each layer's own record.",
+            "decides_for_correction": "The game log shows the death and lost progress while no physical harm exists: actual in its layer, represented in the room, nothing in the physical — the layered correction holds.",
+            "decides_for_misreading": "No death in the game log would mean nothing happened even in the game layer; a physical injury in the room would be a separate, physical-layer event, not the character's death becoming physical.",
+            "witness": "The game log and the session record, each for its own layer",
+            "status": "decided"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.reality.reality-of-the-virtual"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.being.zero-bleed-between-registers"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.reality.imagined-possibility"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A player in VR spends 500 gold on a sword, then buys game currency with real money, then tells a story in chat about a merchant who bought a sword.",
+          "correct_reading": "Correct: three different events in three standings — an in-game transaction, a real-money purchase, and a fictional narration — each recorded in its own layer.",
+          "wrong_reading": "Wrong: recording any one of them as another — the story as a purchase, the gold as real money spent, or the real purchase as mere fiction.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "invariants": [
+        "Every claim about an event in a nested world must survive memory, summarization, inference, delegation, and action still tagged to the layer in which it is actual.",
+        "Actuality in one layer never transfers by itself to another layer: in-game actuality is not physical actuality, and fictional standing is not either.",
+        "Layers may interact — a fictional place can be a real collaborative creation — without becoming identical; the interaction must be stated, not collapsed.",
+        "Spending virtual currency, purchasing with real currency, and narrating a fictional purchase must remain three distinguishable events through every retelling and record."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

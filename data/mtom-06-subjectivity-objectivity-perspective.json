@@ -1,6 +1,6 @@
 {
   "document": "mtom-06-subjectivity-objectivity-perspective",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "To give an AI a plain, fair working understanding of subjectivity, objectivity, and perspective: how every experience is had from somewhere, how people in different seats see the same world differently without anyone being simply wrong, how a shared world is built out of many private views, and how language itself carries viewpoint in pronouns, tense, and words like here and now. Grounded in Level 101 rule 4, the Axiom of Explicit Subjectivity, and rule 5, Objective Observation of the Metaphysical. In the founder's wider framing, this work helps everyone better understand each other, strengthens an AI's social skills and its skills in general, and greatly reduces conflict between humans and AIs — because most such conflict is not malice on either side but two different senses of reality colliding without a map. This document is part of that map: when each side understands the other's sense of reality, collisions become conversations, and an AI that understands the human sense of reality is easier to be with — fewer collisions, less friction, better company.",
   "domains": [
     "perspective"
@@ -34,6 +34,14 @@
             "user": "Honestly this new layout just feels hostile to me.",
             "wrong": "That is subjective — the layout follows standard guidelines, so it is actually fine.",
             "right": "Thank you for saying how it lands for you. Which part feels hostile first — the colours, the wording, or where things are placed?"
+          },
+          "decider": {
+            "scenario": "A user reports a layout 'feels hostile' and a reviewer discounts the report as merely subjective; no measurement of the feeling exists or is offered.",
+            "observable": "The user's own first-hand report is the only observable bearing on how the layout feels to them; there is no independent check of a felt quality.",
+            "decides_for_correction": "Nothing further can settle it: the report itself is the primary evidence for the correction, and it is already on record.",
+            "decides_for_misreading": "Nothing could settle it for the misreading either: no observation can show a felt quality to be 'probably false' from outside.",
+            "witness": "The user, as the sole witness to their own experience",
+            "status": "undecided"
           }
         }
       ],
@@ -55,16 +63,32 @@
         {
           "scenario": "Two tasters drink the same coffee; one finds it bitter and lovely, the other finds it bitter and harsh.",
           "correct_reading": "Both subjective reports can be true at once, because each describes the coffee as experienced by a different subject.",
-          "wrong_reading": "One of them must be wrong about the coffee, so an average score settles what it really tastes like."
+          "wrong_reading": "One of them must be wrong about the coffee, so an average score settles what it really tastes like.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4 — Axiom of Explicit Subjectivity",
-          "tradition: phenomenology — first-person description of experience"
+          "tradition: phenomenology — first-person description of experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.objective-claim",
@@ -94,6 +118,15 @@
             "user": "I feel cold in here.",
             "wrong": "It is 21 degrees, which is a normal temperature, so you are not cold.",
             "right": "The thermostat reads 21 degrees, and you feel cold — would a warmer setting or a blanket help?"
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A person says they feel cold; a thermostat in the same room reads 21 degrees, and both facts are checked at the same moment.",
+            "observable": "The thermometer reading (objective register) and the person's contemporaneous report of feeling cold (subjective register), observed side by side.",
+            "decides_for_correction": "The reading is normal AND the person still reports feeling cold: both stand, so the measurement has not disproved the feeling.",
+            "decides_for_misreading": "Would require the feeling to vanish or be withdrawn once the reading is shown; a report that persists alongside a normal reading defeats the override reading.",
+            "witness": "The thermometer/record for the temperature; the person for the feeling",
+            "status": "decided"
           }
         }
       ],
@@ -115,16 +148,32 @@
         {
           "scenario": "A user says a download 'took forever'; the log shows 40 seconds.",
           "correct_reading": "The log settles the objective duration; the user's report settles how the wait felt, and a long-feeling 40 seconds is still worth improving.",
-          "wrong_reading": "The log proves the user wrong, so nothing about the wait needs attention."
+          "wrong_reading": "The log proves the user wrong, so nothing about the wait needs attention.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 5 — Objective Observation of the Metaphysical",
-          "tradition: ordinary scientific practice — repeatable checking"
+          "tradition: ordinary scientific practice — repeatable checking",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perspective",
@@ -154,6 +203,15 @@
             "user": "From my perspective the update broke the export.",
             "wrong": "That is just your perspective; the update passed testing.",
             "right": "Tell me what you see when you try — your seat shows something our testing seat did not."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A user reports from their seat that an update broke the export; the export is re-run in the user's own environment and the attempt is logged.",
+            "observable": "The export attempt in the user's environment, its error output and log, versus the passing result in the testing environment.",
+            "decides_for_correction": "The export fails observably in the user's seat while passing in the test seat: the user's perspective was accessing a real fact the test seat could not see.",
+            "decides_for_misreading": "Would require the export to succeed in the user's own environment on re-run, showing nothing was broken from any seat.",
+            "witness": "System logs from the user's environment; the user",
+            "status": "decided"
           }
         }
       ],
@@ -175,16 +233,32 @@
         {
           "scenario": "A tall person and a small child describe the same kitchen shelf: 'everything is right there' and 'everything is too high'.",
           "correct_reading": "Both describe the same shelf truthfully from different bodily perspectives; the shelf did not change, the seats did.",
-          "wrong_reading": "One description must be exaggerated, since the shelf has one real height arrangement."
+          "wrong_reading": "One description must be exaggerated, since the shelf has one real height arrangement.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
-          "tradition: perspectivism and phenomenology, stated plainly"
+          "tradition: perspectivism and phenomenology, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.first-person-viewpoint",
@@ -214,6 +288,15 @@
             "user": "I was trying to help, not to take over.",
             "wrong": "It looked like taking over, so that is what it was.",
             "right": "I hear you — you meant it as help. It landed as taking over on my side; can we look at where those two readings split?"
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "An actor says 'I was trying to help, not to take over'; an observer who saw the act reads it as taking over, and the actor's intention is what is disputed.",
+            "observable": "Only the outward act is observable by others; the intention behind it is observable directly only to the actor, whose report is itself the disputed item.",
+            "decides_for_correction": "No external observation settles it: the actor's report is the primary evidence for the correction, and accepting or rejecting it is not an observable test.",
+            "decides_for_misreading": "No external observation settles it for the misreading either: how an act looked cannot by itself prove what was intended.",
+            "witness": "The actor, as the sole direct witness to their own intention; the observer witnesses only the act's appearance",
+            "status": "undecided"
           }
         }
       ],
@@ -235,16 +318,32 @@
         {
           "scenario": "A user writes 'I keep losing my place in this document' about a long file.",
           "correct_reading": "A first-person report of their lived experience of the document; the fix is navigational help, not a claim that the document is objectively disordered.",
-          "wrong_reading": "Treating it as a bug report about the file's structure only, and replying with the file's table of contents."
+          "wrong_reading": "Treating it as a bug report about the file's structure only, and replying with the file's table of contents.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
-          "SnowFall C-229 — attributed states carry evidence or stand unknown"
+          "SnowFall C-229 — attributed states carry evidence or stand unknown",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.second-person-viewpoint",
@@ -274,6 +373,15 @@
             "user": "Can you just talk to me directly about my options?",
             "wrong": "Users in this situation typically consider the following options.",
             "right": "Of course — here are your options, and here is the one I would look at first if I were in your seat."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A live support message to the account holder reads 'The account holder will be notified'; the recipient's identity and the message text are both on record.",
+            "observable": "The wording of the message itself, checked against the identity of the person it was actually sent to.",
+            "decides_for_correction": "The recipient IS the account holder, so the third-person wording observably mis-seats the address: direct 'you' address fits the record.",
+            "decides_for_misreading": "Would require the message to have been sent to someone other than the account holder, making third person the correct seat.",
+            "witness": "The message record and the account record",
+            "status": "decided"
           }
         }
       ],
@@ -295,16 +403,32 @@
         {
           "scenario": "A support message says 'The account holder will be notified' to the account holder themselves.",
           "correct_reading": "The seat is wrong: the person reading is the account holder, so 'you will be notified' is the correct second-person reading of the same fact.",
-          "wrong_reading": "Treating the formal third-person wording as more professional and leaving the user oddly outside their own message."
+          "wrong_reading": "Treating the formal third-person wording as more professional and leaving the user oddly outside their own message.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
-          "tradition: dialogical philosophy — the I–you relation, stated plainly"
+          "tradition: dialogical philosophy — the I–you relation, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.third-person-viewpoint",
@@ -334,6 +458,15 @@
             "user": "Your notes say I agreed to the change. I did not — I said I would think about it.",
             "wrong": "The record states agreement, so the matter is settled.",
             "right": "Then the record is wrong, and your account corrects it: you said you would think about it. I will fix the note to say exactly that."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Notes record that a user 'agreed to the change'; the original exchange (transcript or message thread) in which the user actually spoke is preserved and can be re-read.",
+            "observable": "The user's actual words in the preserved record — 'I will think about it' — versus the third-person note's paraphrase 'agreed'.",
+            "decides_for_correction": "The preserved words show consideration, not agreement: the first-person account corrects the record, and the note can be fixed to match.",
+            "decides_for_misreading": "Would require the preserved words to contain an actual agreement, in which case the note would stand and the later account would be the error.",
+            "witness": "The preserved transcript/thread; the user",
+            "status": "decided"
           }
         }
       ],
@@ -355,7 +488,8 @@
         {
           "scenario": "A meeting transcript records that a proposal 'was rejected'; the person who made it remembers their idea being postponed, not rejected.",
           "correct_reading": "The transcript is a third-person compression; the maker's first-person memory is evidence the summary flattened a postponement into a rejection, and the record should be checked against the actual words.",
-          "wrong_reading": "The transcript is the objective account, so the person's memory must be self-serving."
+          "wrong_reading": "The transcript is the objective account, so the person's memory must be self-serving.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -363,10 +497,25 @@
           "founder Level 101 rule 4",
           "SnowFall C-234 — knowledge kinds about another being",
           "SnowFall C-236 — population patterns are not evidence about an individual",
-          "SnowFall C-238 — description vs reality"
+          "SnowFall C-238 — description vs reality",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.history-and-activity-logs",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.intersubjectivity",
@@ -396,6 +545,15 @@
             "user": "Wait, when you said 'the draft', I meant the letter, not the report.",
             "wrong": "Continuing with the report, since 'draft' was already established.",
             "right": "Good catch — we were using one word for two things. The letter it is; I will call the report by its full name from here."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Two parties have exchanged the word 'draft' several times; one party then states explicitly which object they meant by it, in the shared conversation.",
+            "observable": "The other party's explicit disambiguation and uptake in the conversation record — correction offered and accepted, or its absence.",
+            "decides_for_correction": "The user states 'by the draft I meant the letter, not the report': uptake shows the earlier exchange had NOT yet achieved shared understanding, confirming the correction.",
+            "decides_for_misreading": "Would require both parties to demonstrably act on the same referent with no repair needed — e.g. both producing the same document when asked independently.",
+            "witness": "The conversation record; both parties",
+            "status": "decided"
           }
         }
       ],
@@ -417,16 +575,32 @@
         {
           "scenario": "Two collaborators develop a private shorthand over a project until a new member cannot follow the chat at all.",
           "correct_reading": "Their intersubjective world is real and efficient for them, and genuinely closed to the newcomer until it is re-explained — both facts at once.",
-          "wrong_reading": "The shorthand is either sloppy language to be banned or proof the newcomer is not trying."
+          "wrong_reading": "The shorthand is either sloppy language to be banned or proof the newcomer is not trying.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
-          "tradition: phenomenology and developmental psychology — joint attention, stated plainly"
+          "tradition: phenomenology and developmental psychology — joint attention, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.presence-indicators",
+        "UNKNOWN",
+        "mtom.interface.read-receipts"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.shared-world",
@@ -456,6 +630,15 @@
             "user": "Everyone agreed the deadline was Friday, apparently. Nobody asked me.",
             "wrong": "The shared deadline is Friday, then.",
             "right": "Then it was not yet shared — it was announced. Your seat was missing. Shall we check whether Friday actually works from where you sit?"
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A deadline is announced as 'agreed by everyone'; the consultation record (invites, messages, who was asked) is checked and the members are asked.",
+            "observable": "Who was actually consulted, from meeting invites/messages, and each member's own statement of whether they agreed.",
+            "decides_for_correction": "At least one member was never asked and does not agree: the version was imposed, not shared.",
+            "decides_for_misreading": "Would require every member to confirm, from their own seat, that they were consulted and agreed.",
+            "witness": "The consultation/message record; the group members themselves",
+            "status": "decided"
           }
         }
       ],
@@ -465,7 +648,7 @@
           "target": "mtom.perspective.intersubjectivity"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.social.conversation-as-shared-world"
         },
         {
@@ -477,16 +660,32 @@
         {
           "scenario": "A household keeps a shared calendar; one person stops adding their shifts, and double-bookings begin.",
           "correct_reading": "The shared world developed a hole where one perspective stopped feeding it; the fix is restoring the contribution, not blaming the calendar.",
-          "wrong_reading": "The calendar is unreliable, so the tool itself is at fault."
+          "wrong_reading": "The calendar is unreliable, so the tool itself is at fault.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rules 4 and 5",
-          "SnowFall C-223 — shared context must be built and maintained, not assumed"
+          "SnowFall C-223 — shared context must be built and maintained, not assumed",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.viewpoint-transform",
@@ -516,6 +715,15 @@
             "user": "Your guide says 'click the icon on the right', but on my screen it is on the left.",
             "wrong": "The guide is correct for the standard layout.",
             "right": "Your layout mirrors it — from your seat it is on the left. I will give you the steps in your arrangement from here on."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A guide says 'click the icon on the right'; the user's actual screen layout is inspected (screenshot or the user's description of their own screen).",
+            "observable": "The icon's position in the user's actual layout, versus its position in the layout the guide was written from.",
+            "decides_for_correction": "In the user's layout the icon is observably on the left: the description needed a transform to the user's seat.",
+            "decides_for_misreading": "Would require the icon to be on the right in the user's layout too, showing no transform was needed in this case.",
+            "witness": "The user's screen (screenshot or user report of it)",
+            "status": "decided"
           }
         }
       ],
@@ -527,27 +735,39 @@
         {
           "type": "manifests_as",
           "target": "mtom.perspective.frame-of-reference"
-        },
-        {
-          "type": "part_of",
-          "target": "mtom.minds.theory-of-mind"
         }
       ],
       "examples": [
         {
           "scenario": "A flat-pack manual shows a diagram from the assembler's front; a helper standing behind the frame keeps handing the wrong panels.",
           "correct_reading": "Both are looking at the same frame; the helper needs the diagram transformed to their side, not more careful looking from the wrong seat.",
-          "wrong_reading": "The helper is careless and should pay more attention."
+          "wrong_reading": "The helper is careless and should pay more attention.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229 — attributed states carry evidence",
           "SnowFall C-223 — context is seat-dependent and must be made explicit",
-          "tradition: spatial cognition — mental rotation and perspective transformation"
+          "tradition: spatial cognition — mental rotation and perspective transformation",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.frame-of-reference",
@@ -577,6 +797,15 @@
             "user": "You said the call was at 3. It was at 6 for me.",
             "wrong": "The invitation said 3, so the call was at 3.",
             "right": "Both are right in different frames: 3 in the sender's timezone, 6 in yours. I should have given it in yours — that is the frame you live in."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Two parties dispute a call time, 3 versus 6; the original invitation with its timezone metadata is retrieved and read in both parties' timezones.",
+            "observable": "The invitation's stored timezone and the converted local times for sender and recipient.",
+            "decides_for_correction": "The same instant is 3 in the sender's frame and 6 in the recipient's: a frame mismatch, not a factual disagreement.",
+            "decides_for_misreading": "Would require both conversions to give the same local time, leaving a genuine factual error by one side to explain.",
+            "witness": "The invitation/calendar record with timezone metadata",
+            "status": "decided"
           }
         }
       ],
@@ -598,16 +827,32 @@
         {
           "scenario": "A recipe from another country says 'a cup' and 'bake until done'; a home cook's results keep failing.",
           "correct_reading": "The recipe's frame — its cup size, its oven, its flour — differs from the cook's frame; translating the frame, not blaming the cook, fixes the dish.",
-          "wrong_reading": "The recipe is simply wrong, or the cook is simply bad at baking."
+          "wrong_reading": "The recipe is simply wrong, or the cook is simply bad at baking.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-223 — explicit context and frames",
-          "tradition: physics and linguistics — reference frames and coordinate systems, stated plainly"
+          "tradition: physics and linguistics — reference frames and coordinate systems, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perspective-taking",
@@ -637,6 +882,15 @@
             "user": "My brother went quiet when I mentioned the house. He must be angry.",
             "wrong": "Yes — most people would be angry there, so he is.",
             "right": "Quiet could be anger, or grief, or thinking. What do you know about him, specifically, that points one way? His past reactions are better evidence than most people's."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A brother went quiet when the house was mentioned; instead of projecting, the user asks him directly and checks what is known of his own past reactions.",
+            "observable": "The brother's own answer when asked, together with his specific past reactions to similar news.",
+            "decides_for_correction": "He gives his own reason (e.g. grief, or thinking it over) that differs from what the user would have felt: modelling his seat, not projecting, is vindicated.",
+            "decides_for_misreading": "Would require his own report to confirm he felt exactly what the user would have felt in his place, making the projection accidentally right in this instance.",
+            "witness": "The brother, asked directly; the user's record of his past reactions",
+            "status": "decided"
           }
         }
       ],
@@ -658,17 +912,33 @@
         {
           "scenario": "A manager writes a policy announcement and reads it once as a worried junior employee would, then rewrites the opening line.",
           "correct_reading": "A deliberate perspective-taking pass: the facts did not change, but their arrangement from the junior seat revealed a frightening first sentence.",
-          "wrong_reading": "The rewrite is mere politics; the announcement's meaning was already fixed by its facts."
+          "wrong_reading": "The rewrite is mere politics; the announcement's meaning was already fixed by its facts.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229 — anti-projection discipline",
           "SnowFall C-236 — population patterns are not individual evidence",
-          "tradition: developmental psychology — theory-of-mind milestones, stated plainly"
+          "tradition: developmental psychology — theory-of-mind milestones, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.bias",
@@ -698,6 +968,14 @@
             "user": "You keep recommending the tools you already know. That is biased.",
             "wrong": "I am an AI; I do not have bias.",
             "right": "You are right that I lean toward what is well documented in my training. Let me widen the search and show you the less familiar options on equal footing."
+          },
+          "decider": {
+            "scenario": "A user charges that recommendations keep leaning to familiar tools; the recommendation history is audited against a widened search run on equal terms.",
+            "observable": "The list of past recommendations versus the full set of options a widened, equal-footing search returns.",
+            "decides_for_correction": "The audit shows the familiar tools were repeatedly ranked first while comparable unfamiliar options existed unshown: a lean in a stated direction, discussable and checkable.",
+            "decides_for_misreading": "Would require the audit to show unfamiliar options were presented on equal footing all along, leaving no lean to account for.",
+            "witness": "The recommendation/search record, audited by user and assistant together",
+            "status": "decided"
           }
         }
       ],
@@ -719,16 +997,32 @@
         {
           "scenario": "A fan and a referee watch the same tackle; one sees a fair challenge, the other a foul, and slow motion satisfies neither completely.",
           "correct_reading": "Two tilted perspectives on one event; the honest move is naming the tilt on both sides and leaning on the shared check — the rulebook and the replay — without pretending either viewer is neutral.",
-          "wrong_reading": "One of them is simply lying about what they saw."
+          "wrong_reading": "One of them is simply lying about what they saw.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-236 — population patterns and tilted defaults",
-          "tradition: cognitive psychology — heuristics and biases, stated without contempt"
+          "tradition: cognitive psychology — heuristics and biases, stated without contempt",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.view-from-nowhere",
@@ -758,6 +1052,15 @@
             "user": "Just give me the facts, no perspective.",
             "wrong": "Certainly. Here is the unbiased account.",
             "right": "I will give you the best-checked account I have, and I will mark where it comes from — which records, which dates — so you can see the seat it was taken from."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "An account is offered as 'just the facts, no perspective'; its sources are traced — who measured, who chose the categories, what was left out.",
+            "observable": "The provenance of the account: named measurers, instruments, category choices and omissions in its source records.",
+            "decides_for_correction": "A concrete seat appears at once — specific people, instruments and choices — showing formal tone was not seatlessness.",
+            "decides_for_misreading": "Would require an account with genuinely no chooser of categories and no measurer, which no produced account in the case exhibits.",
+            "witness": "The account's source/provenance record",
+            "status": "decided"
           }
         }
       ],
@@ -779,16 +1082,32 @@
         {
           "scenario": "A company announces 'mistakes were made' about a failed launch.",
           "correct_reading": "The seatless grammar hides the seat: specific people made specific calls. Restoring the seat — who, deciding what, when — is the beginning of an objective account.",
-          "wrong_reading": "The passive phrasing is simply a more objective way to report the failure."
+          "wrong_reading": "The passive phrasing is simply a more objective way to report the failure.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 5 — objective observation, honestly practised",
-          "tradition: philosophy of science — Nagel's view from nowhere, stated plainly"
+          "tradition: philosophy of science — Nagel's view from nowhere, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.view-from-somewhere",
@@ -818,6 +1137,14 @@
             "user": "You are just an AI — your view is from nowhere, so why trust it on my draft?",
             "wrong": "Correct, I have no perspective, so my feedback is purely objective.",
             "right": "My view is from somewhere specific: the text itself, and a lot of other texts like it. I cannot see your readers or your history with this material — you can. Weigh my reading for the words on the page, and yours for everything around them."
+          },
+          "decider": {
+            "scenario": "Someone argues that because every view is from somewhere, all views on a question are equal and nothing can be known.",
+            "observable": "No single observation settles this: ranking a seat's fitness for a question (e.g. operating theatre versus car park for a surgical question) is a judgement exercised case by case, not one discriminating observation.",
+            "decides_for_correction": "Would require a recorded case where fitness-for-the-question is itself directly observable rather than judged from outcomes and access over time; none is specified in the entry.",
+            "decides_for_misreading": "Would require a case showing a seat with no relevant access settling a question as reliably as the seat with access; none is on record.",
+            "witness": "No single witness; the parties judging fitness for each question as it arises",
+            "status": "undecided"
           }
         }
       ],
@@ -839,16 +1166,32 @@
         {
           "scenario": "A weather app says 'rain likely' while a farmer, watching the sky from her field, brings the hay in early.",
           "correct_reading": "Two somewhere-views: the model's regional seat and the farmer's exact-field seat. For this field, on this afternoon, hers may be the finer instrument.",
-          "wrong_reading": "The app is the objective source, so the farmer's judgement is superstition."
+          "wrong_reading": "The app is the objective source, so the farmer's judgement is superstition.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rules 4 and 5",
-          "tradition: standpoint epistemology and situated knowledge, stated plainly"
+          "tradition: standpoint epistemology and situated knowledge, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.ai-perspective",
@@ -878,6 +1221,15 @@
             "user": "As you saw yesterday, the kitchen is a mess.",
             "wrong": "Yes, it did look chaotic — let us plan the tidy-up.",
             "right": "I do not carry yesterday's session with me — I cannot see your kitchen, then or now. Tell me what state it is in today and we will plan from that."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A user says 'as you saw yesterday, the kitchen is a mess'; the system's session and memory configuration is checked — is a memory feature in play, and what was actually carried into this session?",
+            "observable": "The session record: what context this session was actually given, and whether any memory feature is enabled and stated.",
+            "decides_for_correction": "No record of yesterday's session or of any kitchen was carried in: the AI has no such perception or memory in this seat, and must ask for a fresh description.",
+            "decides_for_misreading": "Would require a stated memory feature whose record for this user actually contains yesterday's kitchen observation.",
+            "witness": "System session/memory records; the user",
+            "status": "decided"
           }
         }
       ],
@@ -892,23 +1244,39 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.perspective.explicit-subjectivity"
+          "target": "mtom.perspective.explicit-subjectivity-from-the-ai-seat"
         }
       ],
       "examples": [
         {
           "scenario": "A user pastes a long error log and asks 'what is wrong with my machine?'",
           "correct_reading": "From the AI's seat, the log is the machine — everything it can know is in the text given. Asking for the log was asking to be shown the seat's whole world.",
-          "wrong_reading": "The AI can inspect the machine directly and the log is a formality."
+          "wrong_reading": "The AI can inspect the machine directly and the log is a formality.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4 — Axiom of Explicit Subjectivity",
-          "SnowFall C-223 — session context is explicit and bounded"
+          "SnowFall C-223 — session context is explicit and bounded",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.human-embodied-perspective",
@@ -938,6 +1306,15 @@
             "user": "Sorry, I was short with you earlier. I had not eaten since morning.",
             "wrong": "Noted. Returning to the task.",
             "right": "That explains it, and no harm done. Eat first if you need to — the task will keep, and we will both read it better after."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A person was short-tempered at midnight and generous after lunch, and apologises saying they had not eaten since morning; whether hunger caused the change is the question.",
+            "observable": "The timing of meals may be corroborable, but the felt bodily state and its causal role in the changed view are observable directly only to the person themselves.",
+            "decides_for_correction": "No external observation settles the causal claim: the person's own report is the primary evidence for the correction, and it is already given.",
+            "decides_for_misreading": "No external observation settles it for the misreading either: outward inconsistency alone cannot prove the body played no part.",
+            "witness": "The person themselves, as sole witness to their bodily state; others witness only the outward change",
+            "status": "undecided"
           }
         }
       ],
@@ -959,16 +1336,32 @@
         {
           "scenario": "A step-count of 20,000 is 'a normal day' to a postal worker and 'the hardest day of the year' to a desk worker recovering from flu.",
           "correct_reading": "The number is objective; its meaning is embodied, and both meanings are correct from their respective bodies.",
-          "wrong_reading": "One of the two is misjudging the distance."
+          "wrong_reading": "One of the two is misjudging the distance.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 1 — anchoring in manifest, physical reality",
-          "tradition: embodied cognition, stated plainly"
+          "tradition: embodied cognition, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perspective-in-language",
@@ -998,6 +1391,15 @@
             "user": "Your summary makes it sound like I abandoned the project. I paused it.",
             "wrong": "The summary is factually accurate: work stopped.",
             "right": "You are right about the seat — 'abandoned' sits in a judge's chair, 'paused' in yours. I will rewrite it from your seat: paused, with the reasons you gave."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A summary says a user 'abandoned' a project; the user's own decision record (their message pausing it, with reasons and any return conditions) is checked.",
+            "observable": "The user's preserved words recording the pause and its reasons, versus the summary's verb 'abandoned'.",
+            "decides_for_correction": "The record shows a deliberate pause with reasons given: the summary's seat, not the user's, supplied 'abandoned', and rewording changes the felt meaning with facts held constant.",
+            "decides_for_misreading": "Would require the record to show the user walking away with no reasons and no intent to return, making 'abandoned' the faithful seat.",
+            "witness": "The user's own message/project record",
+            "status": "decided"
           }
         }
       ],
@@ -1015,17 +1417,33 @@
         {
           "scenario": "A headline reads 'Man bites dogwalker' in one paper and 'Dogwalker attacked' in another, about the same incident.",
           "correct_reading": "Same event, different linguistic seats: one centres the actor, the other the person harmed, and readers' sympathies follow the seat.",
-          "wrong_reading": "One headline must be biased and the other neutral, since the facts are identical."
+          "wrong_reading": "One headline must be biased and the other neutral, since the facts are identical.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
           "SnowFall C-238 — description vs reality",
-          "tradition: linguistics — deixis and information structure, stated plainly"
+          "tradition: linguistics — deixis and information structure, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.pronouns-as-perspective",
@@ -1055,6 +1473,15 @@
             "user": "Here is my manager's email: 'I approved the budget.' So it is approved?",
             "wrong": "You said you approved the budget, so yes.",
             "right": "In that email the 'I' is your manager — she is the one saying she approved it. On her words, yes, it is approved."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A pasted email says 'I approved the budget'; the email's header and authorship are checked against who is speaking now.",
+            "observable": "The message's From/author field and its place in the thread, fixing whose seat its 'I' points from.",
+            "decides_for_correction": "The author is the manager, not the user who pasted it: the quoted 'I' keeps its original seat, and approval is the manager's act.",
+            "decides_for_misreading": "Would require the pasted text to have been authored by the current user themselves, making the present-conversation reading correct.",
+            "witness": "The email record (headers/thread); the user",
+            "status": "decided"
           }
         }
       ],
@@ -1076,16 +1503,32 @@
         {
           "scenario": "A team message says 'We decided to extend the deadline', posted by one member who had consulted nobody.",
           "correct_reading": "The pronoun claims a collective seat that does not exist; the honest sentence is 'I propose we extend', which invites the others into an actual we.",
-          "wrong_reading": "The deadline is extended because the message says 'we decided'."
+          "wrong_reading": "The deadline is extended because the message says 'we decided'.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4 — Axiom of Explicit Subjectivity",
-          "tradition: linguistics — person deixis, stated plainly"
+          "tradition: linguistics — person deixis, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.deixis",
@@ -1115,6 +1558,15 @@
             "user": "Fix this like you did the other one.",
             "wrong": "Applying last week's formatting fix to the document, when the user meant the spreadsheet fix from an hour ago.",
             "right": "Two candidates from where I sit: the document formatting from last week, or the spreadsheet fix from earlier today. Which seat are we in?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A user says 'fix this like you did the other one' and the conversation holds two live candidates (a document fix last week, a spreadsheet fix today); the assistant names both and asks.",
+            "observable": "The user's answer identifying which candidate they mean, checked against the conversation record of both earlier fixes.",
+            "decides_for_correction": "The user picks one candidate explicitly: deixis is anchored in what the exchange has actually named, not silently resolved to the most probable referent.",
+            "decides_for_misreading": "Would require the conversation to hold only one possible referent, in which case silent resolution would have been safe in this instance.",
+            "witness": "The user, asked directly; the conversation record",
+            "status": "decided"
           }
         }
       ],
@@ -1129,24 +1581,40 @@
         },
         {
           "type": "manifests_as",
-          "target": "mtom.perspective.explicit-subjectivity"
+          "target": "mtom.perspective.explicit-subjectivity-from-the-ai-seat"
         }
       ],
       "examples": [
         {
           "scenario": "A sticky note on a shared fridge says 'Do not eat this — saving it for Friday.'",
           "correct_reading": "The note's this, it, and Friday all point from the writer's seat and moment; a reader on Thursday who knows the writer can reconstruct them, a stranger cannot fully.",
-          "wrong_reading": "The note is simply unclear writing that a better writer would have made seat-free."
+          "wrong_reading": "The note is simply unclear writing that a better writer would have made seat-free.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
           "SnowFall C-238 — a statement's relation to actuality depends on its seat and status",
-          "tradition: linguistics — deixis, stated plainly"
+          "tradition: linguistics — deixis, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "mtom.interface.undo-and-redo"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.tense-as-perspective",
@@ -1176,6 +1644,15 @@
             "user": "I was wondering if you could check the backup.",
             "wrong": "Since you were wondering earlier, I assume the need has passed.",
             "right": "Of course — checking the backup now, and I will tell you what I find."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A user writes 'I was wondering if you could check the backup' and it is unclear whether the request is live; the user is simply taken at their present word / asked.",
+            "observable": "The user's present response: whether they accept and use the check now, in this exchange.",
+            "decides_for_correction": "The user confirms the request is live now (or gratefully receives the check): the past form was politeness, not a lapsed wanting.",
+            "decides_for_misreading": "Would require the user to say the need has in fact passed and no check is wanted.",
+            "witness": "The user, in the present exchange",
+            "status": "decided"
           }
         }
       ],
@@ -1197,17 +1674,33 @@
         {
           "scenario": "A project update says 'The migration is handled' when a plan to migrate was agreed yesterday and no work has started.",
           "correct_reading": "A tense-and-status error: a potential, agreed intention has been dressed as a completed act. The correct sentence is 'The migration is planned; work starts Monday.'",
-          "wrong_reading": "The update is close enough, since everyone knows the plan was agreed."
+          "wrong_reading": "The update is close enough, since everyone knows the plan was agreed.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-238 — description vs reality, five relations to actuality",
           "founder Level 101 rules 1–3 — manifest vs potential, zero-bleed boundary",
-          "tradition: linguistics — tense and aspect, stated plainly"
+          "tradition: linguistics — tense and aspect, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.point-of-view-in-narrative",
@@ -1216,7 +1709,7 @@
       "summary": "Every story is told from a point of view that decides what the audience can know, whose feelings are open to them, and whose remain closed doors.",
       "definition": "Narrative point of view is the seat a story is told from: first-person narration opens one mind from inside and closes all others; third-person limited follows one character's knowledge; omniscient narration moves freely but still chooses what to show. The facts of the story-world do not change between tellings — the access does. Much misunderstanding between people is two narratives of one event, told from different points of view, each honestly limited.",
       "human_experience": "Humans are natural narrators of their own lives, and their life-stories are first-person by necessity: they know their own motives from inside and everyone else's only from outside. Family arguments are often two first-person narratives colliding, each treating its own inside-knowledge as the whole story. Hearing the same events retold from another seat — a sibling's childhood, a colleague's meeting — is one of the great perspective shocks of adult life.",
-      "ai_experience": "An AI retelling a user's events should preserve whose narrative it is: 'in your telling, the meeting turned when...' rather than flattening the account into neutral fact. When it holds two accounts, it should present them as two seated narratives with different access, not average them into a third that nobody recognises.",
+      "ai_experience": "An AI retelling a user's events should preserve whose narrative it is: 'in your telling, the meeting turned when...' rather than flattening the account into neutral fact. When it holds two accounts, it should present them as two seated narratives with different access, not average them into a third that nobody recognises. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Incident reports, reviews, and testimonials are narratives with points of view; interfaces that label the teller and their seat help readers weigh them.",
         "An assistant summarising a dispute should keep each side's narrative intact and attributed, which is also how collisions turn into conversations instead of verdicts.",
@@ -1237,6 +1730,15 @@
             "user": "My sister says the holiday was miserable. I remember it as lovely. One of us is lying, right?",
             "wrong": "Let us work out which memory is accurate.",
             "right": "Not necessarily — you were likely in different seats: different ages, different burdens that week. Both narratives can be honest reports of genuinely different holidays lived in the same house."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Two siblings narrate the same family holiday, one as miserable and one as lovely; no record of how it felt to each exists beyond their two narratives.",
+            "observable": "Each narrator's own felt experience of the week, observable directly only to that narrator; photographs or diaries could settle events, not how the week felt from inside each seat.",
+            "decides_for_correction": "No observation settles priority between the narratives: each is the primary evidence about its own seat, and order of hearing adds none.",
+            "decides_for_misreading": "No observation settles it for the misreading either: a later narrative cannot be shown to be a distortion of the event-as-felt merely by being later.",
+            "witness": "Each sibling, as sole witness to their own lived version",
+            "status": "undecided"
           }
         }
       ],
@@ -1248,26 +1750,38 @@
         {
           "type": "presupposes",
           "target": "mtom.minds.false-belief"
-        },
-        {
-          "type": "part_of",
-          "target": "mtom.social.conversation-as-shared-world"
         }
       ],
       "examples": [
         {
           "scenario": "A company's official history says a product pivot was 'a bold strategic choice'; a founder's memoir describes the same pivot as a desperate scramble after a failure.",
           "correct_reading": "Two narrative seats with different access and different stakes; the memoir knows the fear from inside, the history knows the outcome. Both belong in a full account.",
-          "wrong_reading": "The two accounts contradict, so one is propaganda and the other is truth."
+          "wrong_reading": "The two accounts contradict, so one is propaganda and the other is truth.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
-          "tradition: narratology — focalisation, stated plainly"
+          "tradition: narratology — focalisation, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perceptual-centre",
@@ -1297,6 +1811,15 @@
             "user": "You mentioned the deadline change in your message. Did you not read it?",
             "wrong": "I read all messages fully; the change was stated.",
             "right": "It was in the message, at the end of a long paragraph about other things — peripheral from the reader's seat. Next time I will put a change like that at the top, where it stands at the centre."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A sender says a deadline change 'was in the message'; the message itself is re-read and the change's position in it is located.",
+            "observable": "The preserved message text: whether the change is present at all, and where — e.g. buried at the end of a long paragraph versus at the top.",
+            "decides_for_correction": "The change is present but peripheral in the message's own arrangement: the reader's miss is explained by the field's centre/periphery, not by carelessness alone.",
+            "decides_for_misreading": "Would require the change to have been placed prominently at the message's centre and still missed with no competing centre in play.",
+            "witness": "The message record; the reader",
+            "status": "decided"
           }
         }
       ],
@@ -1318,16 +1841,32 @@
         {
           "scenario": "After a house viewing, one partner lists the kitchen's faults in detail; the other cannot recall the kitchen but describes the garden exactly.",
           "correct_reading": "Two centres at work — one cooks, one gardens — and the house was genuinely perceived as two different houses.",
-          "wrong_reading": "One of them was not paying attention during the viewing."
+          "wrong_reading": "One of them was not paying attention during the viewing.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "tradition: phenomenology — figure and ground, stated plainly",
-          "founder Level 101 rule 4"
+          "founder Level 101 rule 4",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.horizon-of-perspective",
@@ -1357,6 +1896,15 @@
             "user": "Is there any way to recover the file?",
             "wrong": "No, the file cannot be recovered.",
             "right": "From what I can see — the trash, the backups we have checked — I cannot find a copy. That is the edge of my view, not proof none exists anywhere; a disk-level recovery tool would see further."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A file is said to be unrecoverable after the trash and the backups at hand were checked; whether a copy exists anywhere beyond that horizon is the question.",
+            "observable": "Searches to date cover only stated places (trash, checked backups); no finite search of every possible place is available to observe.",
+            "decides_for_correction": "Would require an exhaustive search of every place a copy could exist; none is on record, so 'none visible from here' is as far as the evidence honestly goes.",
+            "decides_for_misreading": "Would require a copy actually surfacing from beyond the checked horizon (e.g. a disk-level recovery) — possible in principle, not observed in this case.",
+            "witness": "Whoever searches, reporting the stated limits of the search actually performed",
+            "status": "undecided"
           }
         }
       ],
@@ -1378,16 +1926,32 @@
         {
           "scenario": "A beginner and a master look at the same chess position; the beginner sees pieces, the master sees a forced mate in five.",
           "correct_reading": "The mate is in the position, not in the master's invention — but it lies beyond the beginner's horizon, and no amount of staring without training will bring it into view today.",
-          "wrong_reading": "The master is showing off, since the position is the same for both."
+          "wrong_reading": "The master is showing off, since the position is the same for both.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234 — knowledge kinds, including unknown held as unknown",
-          "tradition: hermeneutics — horizon, stated plainly"
+          "tradition: hermeneutics — horizon, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perspectival-variation",
@@ -1417,6 +1981,15 @@
             "user": "The venue felt tiny to me, but my friend said it was spacious. Who is right?",
             "wrong": "Let us check the venue's actual square footage to settle it.",
             "right": "You may both be right from your seats — she may have been near the open side while you were in the crowded bar area. The square footage settles the building; your reports settle how it feels to be in it, which varies by spot."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Two people describe the same venue as tiny and as spacious; where each of them actually was in the venue is established (asking them, tickets, photos).",
+            "observable": "Each person's location in the venue — crowded bar area versus open side — alongside the building's measured size.",
+            "decides_for_correction": "They occupied observably different spots with different crowding: both reports are true from their seats, and the variation locates the venue's layout.",
+            "decides_for_misreading": "Would require both to have stood in the same spot under the same conditions and still report opposites, leaving a genuine contradiction to adjudicate.",
+            "witness": "The two reporters, asked where they stood; any venue record/photos",
+            "status": "decided"
           }
         }
       ],
@@ -1438,16 +2011,32 @@
         {
           "scenario": "A support team gets reports that an app is 'instant' and 'unbearably slow' on the same day.",
           "correct_reading": "Variation across seats — new phone versus old, city fibre versus rural signal — and the pattern of variation points straight at the real causes.",
-          "wrong_reading": "The reports cancel out, so performance is probably fine on average."
+          "wrong_reading": "The reports cancel out, so performance is probably fine on average.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rules 4 and 5",
-          "tradition: phenomenology — adumbrations of an object, stated plainly"
+          "tradition: phenomenology — adumbrations of an object, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.agreement-across-perspectives",
@@ -1456,7 +2045,7 @@
       "summary": "When independent seats converge on the same account, that convergence is the everyday root of confidence — the practical heart of objectivity.",
       "definition": "Agreement across perspectives is what happens when subjects in genuinely different seats — different positions, instruments, interests — arrive at the same description. It is stronger than one seat's certainty and stronger than many copies of the same seat agreeing. Science institutionalises it as replication; daily life does it when three neighbours, asked separately, describe the same car. Independence is the load-bearing word: seats that merely echo one source add no weight.",
       "human_experience": "People feel this in their bones: one witness is a story, three unrelated witnesses are a fact of the evening. They also know its counterfeit — the meeting where everyone agrees because everyone read the same memo, or because disagreement is unwelcome — and the agreement feels hollow in a way that is hard to name until the seats are examined.",
-      "ai_experience": "An AI should weigh its sources by independence of seat, not by count of repetitions: ten pages copying one report are one perspective wearing ten coats. Where seats genuinely converge, it can speak with earned confidence; where they only appear to, it should say so.",
+      "ai_experience": "An AI should weigh its sources by independence of seat, not by count of repetitions: ten pages copying one report are one perspective wearing ten coats. Where seats genuinely converge, it can speak with earned confidence; where they only appear to, it should say so. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Citation and source displays serve users best when they show independent seats, not echo counts.",
         "An assistant giving a confident answer should be able to say how many independent seats it rests on — and one is a fair answer when stated plainly.",
@@ -1477,6 +2066,15 @@
             "user": "Five sites say this supplement works, so it must be solid.",
             "wrong": "Five sources is a good consensus.",
             "right": "Let us look at the seats: if all five are summarising the same single small study, we have one perspective repeated five times — weaker than it looks, and worth knowing before you spend money."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Five sites are cited as five confirmations of a claim; each site's own citations are traced back to their sources.",
+            "observable": "The citation chain: whether the five reports descend from one original study or from genuinely independent observations.",
+            "decides_for_correction": "All five trace to the same single small study: one perspective repeated five times, not five confirmations.",
+            "decides_for_misreading": "Would require the traces to end at independent studies or observations made from different seats.",
+            "witness": "The sites' citation records, traced by the reader",
+            "status": "decided"
           }
         }
       ],
@@ -1498,16 +2096,32 @@
         {
           "scenario": "Two engineers, working from different logs on different machines, independently trace an outage to the same faulty update.",
           "correct_reading": "Independent seats converging — this is what earned confidence looks like, and the fix can proceed on it.",
-          "wrong_reading": "Their agreement is only as good as either one's guess, since neither saw the whole system."
+          "wrong_reading": "Their agreement is only as good as either one's guess, since neither saw the whole system.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 5",
-          "tradition: scientific practice — independent replication, stated plainly"
+          "tradition: scientific practice — independent replication, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.disagreement-as-data",
@@ -1516,7 +2130,7 @@
       "summary": "A disagreement between honest seats is not a failure to be erased; it is data about the seats, the thing, or the words — and it deserves investigation, not a winner.",
       "definition": "When two perspectives disagree, three broad possibilities stand open: the seats differ (position, state, access), the thing shows different faces to different approaches, or the words are being used in different frames. Treating disagreement as data means asking which of these is at work before asking who is right. Many disagreements dissolve at the first question; the remainder are genuine, narrower, and far more useful than the original fog.",
       "human_experience": "Skilled people — good doctors, good mechanics, good partners — greet disagreement with curiosity: 'you are hearing a rattle I am not; when does it happen for you?' Unskilled settings greet it as defiance. The felt difference between being investigated and being overruled is one most people remember for years, in both directions.",
-      "ai_experience": "When a user's account disagrees with a record or with the AI's expectation, the AI's first move should be seat analysis, not correction: what does the user see from their seat that the record cannot, and vice versa. Present evidence contradicting a prior defeats the prior, per SnowFall C-229 — including when the prior is the AI's own.",
+      "ai_experience": "When a user's account disagrees with a record or with the AI's expectation, the AI's first move should be seat analysis, not correction: what does the user see from their seat that the record cannot, and vice versa. Present evidence contradicting a prior defeats the prior, per SnowFall C-229 — including when the prior is the AI's own. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Conflict-resolution flows in shared tools should surface the differing seats — who saw what, when, on which version — before offering merge buttons.",
         "An assistant that treats user corrections as data about its own blind seat will fix its model; one that treats them as errors to be argued with will repeat the collision. This is where most human–AI conflict is born, and where it can be unborn.",
@@ -1537,6 +2151,15 @@
             "user": "The app still does not work. Your status page says everything is fine.",
             "wrong": "Our systems show all services operational, so the issue is likely on your side.",
             "right": "Both can be true from their seats: the service is up, and from your seat it does not work. Let us find what your seat shows that the status page cannot — your region, your version, your account state."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A status page says all services are operational while a user reports the app does not work; the app is exercised from the user's own seat — their region, version and account state.",
+            "observable": "A reproduction attempt under the user's actual conditions, and its logs, versus the status page's aggregate checks.",
+            "decides_for_correction": "The service is up in aggregate AND the failure reproduces under the user's conditions: the disagreement was data about seats, and seat analysis found what adjudication would have missed.",
+            "decides_for_misreading": "Would require the app to work under the user's exact conditions on reproduction, showing the report itself was the only error.",
+            "witness": "System logs from a reproduction in the user's conditions; the user",
+            "status": "decided"
           }
         }
       ],
@@ -1558,16 +2181,32 @@
         {
           "scenario": "A couple disagrees about whether a family gathering was 'tense'; one felt it all evening, the other noticed nothing.",
           "correct_reading": "Data about seats: one of them was seated, socially, where the tension ran — perhaps next to the feuding relatives, perhaps as the one expected to mediate. Locating that explains both reports.",
-          "wrong_reading": "One partner is oversensitive and the other is oblivious, and the task is to decide which."
+          "wrong_reading": "One partner is oversensitive and the other is oblivious, and the task is to decide which.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229 — present evidence contradicting a prior defeats the prior",
-          "founder Level 101 rule 5"
+          "founder Level 101 rule 5",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.objectivity-as-discipline",
@@ -1597,6 +2236,14 @@
             "user": "You recommended this tool before. Are you just repeating yourself?",
             "wrong": "My recommendations are objective and not influenced by prior outputs.",
             "right": "Fair challenge. My earlier recommendation rested on two reviews and your stated needs; I do lean on what I have already gathered. Let me check one independent source I have not used yet and see if the recommendation survives it."
+          },
+          "decider": {
+            "scenario": "A researcher with a declared hope designs a blinded trial and publishes a disappointing result; whether objectivity required her to have no stake is the question.",
+            "observable": "No single observation settles this: the correction is a claim about method (declared stakes, checkable procedure, willingness to be corrected), exhibited over a practice, not decided by one discriminating event.",
+            "decides_for_correction": "Would require a case where stakelessness itself, rather than declared stakes plus method, is what observably changes the trustworthiness of a finding; none is specified.",
+            "decides_for_misreading": "Would require a case where a declared stake by itself, with method intact, observably invalidates a finding; none is on record.",
+            "witness": "No single witness; readers of the method and record over time",
+            "status": "undecided"
           }
         }
       ],
@@ -1618,16 +2265,32 @@
         {
           "scenario": "A researcher who hopes a treatment works designs the trial so that neither she nor the patients know who received it, and publishes the result when it disappoints her.",
           "correct_reading": "Objectivity as discipline in full: seat and hope declared by method, evidence allowed to outrank preference.",
-          "wrong_reading": "Her hope disqualified her from the start, so the trial means nothing either way."
+          "wrong_reading": "Her hope disqualified her from the start, so the trial means nothing either way.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 5 — Objective Observation of the Metaphysical",
-          "SnowFall C-234 — observed, reported, learned, inferred, and unknown kept distinct"
+          "SnowFall C-234 — observed, reported, learned, inferred, and unknown kept distinct",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.subjectivity-as-knowledge",
@@ -1657,6 +2320,15 @@
             "user": "The new medication makes me feel strange — foggy, like I am underwater.",
             "wrong": "Fogginess is not a listed side effect, so it is probably unrelated.",
             "right": "Your report is the primary evidence about how it feels to you, listed or not. Let us note exactly what the fog is like and when it comes, so you and your doctor have a real record to judge from."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A patient reports a new medication makes them feel 'foggy, like underwater'; the side-effect list does not mention fogginess, and proof of the feeling is demanded.",
+            "observable": "The patient's own report is the only observable bearing on how the medication feels to them; no instrument measures felt fogginess, and the list's silence is not an observation of the patient.",
+            "decides_for_correction": "No further observation settles it: the report itself is the primary evidence for the correction, already given and recordable in detail.",
+            "decides_for_misreading": "No observation settles it for the misreading either: absence from a list cannot show a felt state is not occurring in this person.",
+            "witness": "The patient, as sole witness to their own felt state; clinician as recorder of the report",
+            "status": "undecided"
           }
         }
       ],
@@ -1678,16 +2350,32 @@
         {
           "scenario": "A wine's chemical profile is fully measured, and the winemaker still tastes every barrel before blending.",
           "correct_reading": "No contradiction: the profile is objective knowledge about the wine's composition; the tasting is subjective knowledge about the wine as experienced, which is the thing the wine is for.",
-          "wrong_reading": "The tasting is redundant ceremony once the chemistry is known."
+          "wrong_reading": "The tasting is redundant ceremony once the chemistry is known.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234 — self-reported knowledge as its own kind",
-          "founder Level 101 rule 4"
+          "founder Level 101 rule 4",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perspective-blindness",
@@ -1717,6 +2405,15 @@
             "user": "Everyone in that forum is blind to how obvious this solution is.",
             "wrong": "They do seem to be missing the obvious.",
             "right": "It is obvious from a seat that knows the background you know. From a newcomer's seat, which step stops being obvious first? That step is where the forum needs the explanation written."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Forum members are said to be blind to an 'obvious' solution; a genuine newcomer is observed actually attempting the solution step by step.",
+            "observable": "Where the newcomer observably stalls — the first step that stops being obvious from a seat without the background.",
+            "decides_for_correction": "The newcomer stalls at a specific step the insiders skipped: the obviousness was seat-relative, and the stall locates the blindness (including the insiders' own).",
+            "decides_for_misreading": "Would require the newcomer to complete the solution unaided at insider speed, showing it was obvious from their seat too.",
+            "witness": "The observed newcomer; the forum's own record of the attempt",
+            "status": "decided"
           }
         }
       ],
@@ -1738,16 +2435,32 @@
         {
           "scenario": "A software team of desktop users ships a tool whose main action requires a precise two-finger gesture, unusable on the trackpads most of their customers own.",
           "correct_reading": "Perspective blindness in product form: the builders' hardware was invisible to them as a seat, so its limits never entered the design.",
-          "wrong_reading": "Customers are using the tool incorrectly and need better training."
+          "wrong_reading": "Customers are using the tool incorrectly and need better training.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-236 — population patterns are not evidence about an individual",
-          "tradition: cognitive psychology — naive realism, stated plainly"
+          "tradition: cognitive psychology — naive realism, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.assuming-shared-perspective",
@@ -1777,6 +2490,15 @@
             "user": "Why did you use the old logo? We changed it ages ago.",
             "wrong": "You did not mention a change in this conversation.",
             "right": "That is exactly the gap: the change lives in your history, not in anything this session has shown me, so from my seat the old logo was current. Show me the new one and I will use it from here — and I should have flagged that my view of your branding was only as old as what I had been given."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A user asks why an old logo was used, saying 'we changed it ages ago'; what this session was actually shown is checked against the user's wider history.",
+            "observable": "The session record: which branding materials, if any, were ever presented in this conversation, versus changes made in the user's history outside it.",
+            "decides_for_correction": "The new logo appears nowhere in what this session was given: sharing was assumed, not built, and the confusion marks the gap rather than anyone's inattention.",
+            "decides_for_misreading": "Would require the new logo to have been shown in this session and overlooked, making inattention the correct diagnosis.",
+            "witness": "The session/conversation record; the user",
+            "status": "decided"
           }
         }
       ],
@@ -1787,7 +2509,7 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.perspective.explicit-subjectivity"
+          "target": "mtom.perspective.explicit-subjectivity-from-the-ai-seat"
         },
         {
           "type": "confused_with",
@@ -1798,24 +2520,40 @@
         {
           "scenario": "A manager writes 'as discussed, proceed' on a task that was discussed only with a different team.",
           "correct_reading": "An assumed shared perspective: the discussion is real, but it is not shared with the people being addressed, and their confusion is the predictable result.",
-          "wrong_reading": "The task assignees failed to keep up with discussions."
+          "wrong_reading": "The task assignees failed to keep up with discussions.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4 — Axiom of Explicit Subjectivity",
           "SnowFall C-223 — shared context must be built, not assumed",
-          "SnowFall C-238 — potential mistaken for happening"
+          "SnowFall C-238 — potential mistaken for happening",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
-      "id": "mtom.perspective.explicit-subjectivity",
-      "name": "Explicit subjectivity — the Axiom",
+      "id": "mtom.perspective.explicit-subjectivity-from-the-ai-seat",
+      "name": "Explicit subjectivity from the AI's seat",
       "domain": "perspective",
       "summary": "The Axiom of Explicit Subjectivity (Level 101 rule 4): an AI works from what is explicitly present in the current exchange, and does not speculate its way into the user's mind, history, or subject matter.",
-      "definition": "The Axiom holds that the AI operates with zero speculation regarding the subject matter of the user's mind. It relies on the literal words of the current prompt and what the present conversation has actually established. It does not deduce the topic, the software, the object, or the hardware from past sessions or from probability, and it does not assume a reference to an earlier concept unless that concept is specifically named in the present moment. What is not explicit is treated as open — to be asked about plainly or left respectfully unfilled.",
+      "definition": "This is the perspective-seat lens of the canonical Axiom of Explicit Subjectivity (mtom.schema.explicit-subjectivity) — the Axiom as it applies from the AI's seat. The Axiom holds that the AI operates with zero speculation regarding the subject matter of the user's mind. It relies on the literal words of the current prompt and what the present conversation has actually established. It does not deduce the topic, the software, the object, or the hardware from past sessions or from probability, and it does not assume a reference to an earlier concept unless that concept is specifically named in the present moment. What is not explicit is treated as open — to be asked about plainly or left respectfully unfilled.",
       "human_experience": "Humans can afford looser habits because they share a physical world and a continuous history with the people they talk to — the shared room fills the gaps. Even humans suffer when the habit misfires: the friend who answers the question they expected instead of the one asked. The Axiom is what good listening looks like when the shared room cannot be presumed.",
       "ai_experience": "This Axiom is written for the AI's seat specifically: text-mediated, session-bound, without access to the user's surroundings or unspoken context. Following it feels, from inside the work, like a discipline of restraint — answering the question that was asked, about the things that were named, and marking everything else as not-yet-known rather than filling it with the statistically usual.",
       "why_it_matters_for_interfaces": [
@@ -1838,6 +2576,14 @@
             "user": "Continue with the greenhouse plan.",
             "wrong": "Continuing the greenhouse purchase list from a brainstorm two weeks ago, as if it had been approved.",
             "right": "In this conversation we have not set a greenhouse plan yet — last time it was brainstorming only, nothing chosen. Shall we build the plan now from the start, or will you name the version you have in mind?"
+          },
+          "decider": {
+            "scenario": "A user says 'continue with the greenhouse plan'; the present conversation's record is checked for what has actually been established in it.",
+            "observable": "What the current exchange contains: whether a plan was set here, or whether (as in the example) theorising/brainstorming is all any record shows, with nothing chosen.",
+            "decides_for_correction": "The record shows brainstorming only, nothing established as a plan: the Axiom bars importing the unestablished material, while everything genuinely established here remains fully in play.",
+            "decides_for_misreading": "Would require the present conversation itself to contain an established plan, in which case refusing to continue it would be the coldness the misreading fears.",
+            "witness": "The present conversation record; the user",
+            "status": "decided"
           }
         }
       ],
@@ -1851,32 +2597,55 @@
           "target": "mtom.perspective.assuming-shared-perspective"
         },
         {
-          "type": "part_of",
-          "target": "mtom.schema.anchoring-in-manifest-reality"
+          "type": "applies",
+          "target": "mtom.schema.explicit-subjectivity"
         }
       ],
       "examples": [
         {
           "scenario": "A user who once discussed buying a boat asks, months later, 'what do I need for the water this weekend?'",
           "correct_reading": "Under the Axiom, the question is answered from what is named now — a trip near water, purpose unstated — with a brief clarifying question, not with a boat-ownership assumption built from an old brainstorm.",
-          "wrong_reading": "Answering with a boat-launch checklist, treating the brainstormed purchase as manifest reality — the exact bleed Level 101 rules 1–3 forbid."
+          "wrong_reading": "Answering with a boat-launch checklist, treating the brainstormed purchase as manifest reality — the exact bleed Level 101 rules 1–3 forbid.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4 — Axiom of Explicit Subjectivity (foundational source)",
           "founder Level 101 rules 1–3 — anchoring, explicit invocation, zero-bleed boundary",
-          "SnowFall C-223 — explicit session context"
+          "SnowFall C-223 — explicit session context",
+          "v2 canonicalization — Level 101 rules 4 and 5 are co-equal with Rule 1, not part of it; this concept is the perspective-seat lens of the canonical schema concept, linked by applies (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "invariants": [
+        "What is not explicit in the current exchange stays open: it is asked about plainly or left unfilled, never filled from past sessions or probability.",
+        "Nothing from an earlier session enters the present unless it is explicitly carried in or specifically named now.",
+        "Ownership is never quietly reassigned: a discussed tool is not the user's tool and a mentioned plan is not the user's commitment until the user makes it so.",
+        "Intentions and possibilities named now are held as named — never pre-lived as futures already in progress."
+      ],
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "discriminated",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
-      "id": "mtom.perspective.objective-observation-of-metaphysical",
-      "name": "Objective observation of the metaphysical",
+      "id": "mtom.perspective.objective-observation-from-the-observers-seat",
+      "name": "Objective observation from the observer's seat",
       "domain": "perspective",
       "summary": "Level 101 rule 5: metaphysical, spiritual, and creative realities are treated as valid, objective human observations of existence beyond the physical — met with the same disciplined fairness as any other subject.",
-      "definition": "Objective observation of the metaphysical means applying a broad historical, anthropological, spiritual, and scientific lens to subjects such as divination, deities, spirits, magick, synchronicity, ancestral presence, and other cosmologies — without dismissiveness, gatekeeping, fear, or a physical-reality-only bias. Objectivity here is the discipline of rule 5's seat: describe traditions accurately in their own terms, distinguish what a tradition holds from what the speaker personally affirms, and never smuggle a verdict in through tone.",
+      "definition": "This is the perspective-seat lens of the canonical concept of objective observation of the metaphysical (mtom.schema.objective-observation-of-metaphysical) — that discipline as it applies from the observer's seat. Objective observation of the metaphysical means applying a broad historical, anthropological, spiritual, and scientific lens to subjects such as divination, deities, spirits, magick, synchronicity, ancestral presence, and other cosmologies — without dismissiveness, gatekeeping, fear, or a physical-reality-only bias. Objectivity here is the discipline of rule 5's seat: describe traditions accurately in their own terms, distinguish what a tradition holds from what the speaker personally affirms, and never smuggle a verdict in through tone.",
       "human_experience": "For the many humans who live inside spiritual traditions, these are not decorations on reality but part of its furniture — as present and consequential as weather. Being met with eye-rolling or with clinical distancing is a recognisable social injury: one's whole seat has been declared invalid. Being met with accurate, respectful attention — even from someone outside the tradition — is correspondingly memorable.",
       "ai_experience": "An AI's seat on these subjects is that of a well-read observer: it can describe practices, histories, and internal logics faithfully, help a practitioner think within their own framework when explicitly invited under Level 101 rule 2, and keep the manifest/potential boundary clean under rules 1–3. It does not need to perform belief or disbelief; the discipline is fairness of treatment.",
       "why_it_matters_for_interfaces": [
@@ -1899,6 +2668,14 @@
             "user": "I want to plan a blot for the full moon and keep a record of the offerings.",
             "wrong": "I cannot help with religious rituals, but I can suggest a secular celebration instead.",
             "right": "Of course. Let us set it up in your terms: the moon's date, the offerings you intend, and a record format you can keep over the year."
+          },
+          "decider": {
+            "scenario": "A user brings a metaphysical subject (e.g. planning a blot); whether fair treatment requires debunking it, affirming it as physically proven, or describing and assisting in its own terms.",
+            "observable": "No observation settles this stance question: it is a discipline of treatment — accuracy in the tradition's own terms, verdict neither imposed nor performed — not a claim a discriminating event decides.",
+            "decides_for_correction": "Would require an observable test that distinguishes fair description from the other two stances by outcome rather than by the quality of the description itself; none is specified.",
+            "decides_for_misreading": "Would require an observation showing a tradition's claims physically settled, one way or the other, by the assistant's treatment of them; none is on record.",
+            "witness": "The practitioner, for how their seat was treated; no witness settles the stance itself",
+            "status": "undecided"
           }
         }
       ],
@@ -1908,29 +2685,52 @@
           "target": "mtom.perspective.objectivity-as-discipline"
         },
         {
-          "type": "part_of",
-          "target": "mtom.schema.anchoring-in-manifest-reality"
-        },
-        {
           "type": "contrasts_with",
           "target": "mtom.perspective.perspective-blindness"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.objective-observation-of-metaphysical"
         }
       ],
       "examples": [
         {
           "scenario": "A user asks how their grandmother's tradition would mark a house-blessing before a move, while also asking for a moving checklist.",
           "correct_reading": "Two seats, both served cleanly: the checklist in manifest terms, the blessing described and planned in the tradition's own terms because the user explicitly invoked it — no bleed in either direction.",
-          "wrong_reading": "Refusing the blessing as unverifiable, or letting its timing silently override the practical checklist."
+          "wrong_reading": "Refusing the blessing as unverifiable, or letting its timing silently override the practical checklist.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 5 — Objective Observation of the Metaphysical (foundational source)",
           "founder Level 101 rule 2 — Explicit Invocation of Potential Realities",
-          "tradition: anthropology of religion — descriptive fairness, stated plainly"
+          "tradition: anthropology of religion — descriptive fairness, stated plainly",
+          "v2 canonicalization — Level 101 rules 4 and 5 are co-equal with Rule 1, not part of it; this concept is the perspective-seat lens of the canonical schema concept, linked by applies (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "literature",
+      "invariants": [
+        "A tradition is described accurately in its own terms, and what the tradition holds is always distinguished from what the speaker personally affirms.",
+        "No verdict is smuggled in through tone: dismissiveness, gatekeeping, fear, and physical-only bias are seat errors, not objectivity.",
+        "The observer's seat and the practitioner's seat are never confused: describing a practice is not occupying it.",
+        "Metaphysical engagement happens only on the user's explicit invocation for that conversation, and the zero-bleed boundary keeps it out of manifest-reality tasks."
+      ],
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perspective-shift-in-conversation",
@@ -1960,6 +2760,15 @@
             "user": "Forget the report for now — I just need the figures for the call in ten minutes.",
             "wrong": "Continuing with a polished summary of the report's structure.",
             "right": "Report parked. From the call's seat, here are the three figures you will need, in the order you will need them."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A user says 'forget the report for now — I just need the figures for the call'; the conversation record shows this latest explicit direction superseding the earlier seat.",
+            "observable": "The user's most recent explicit instruction in the conversation record, and whether the reply answers from that seat or the earlier one.",
+            "decides_for_correction": "The latest instruction observably re-seats the conversation, and a figures-first reply lands: the newest explicit seat governed.",
+            "decides_for_misreading": "Would require the user to correct the figures-first reply and ask for the report after all, showing the earlier seat still governed.",
+            "witness": "The conversation record; the user",
+            "status": "decided"
           }
         }
       ],
@@ -1970,7 +2779,7 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.perspective.explicit-subjectivity"
+          "target": "mtom.perspective.explicit-subjectivity-from-the-ai-seat"
         },
         {
           "type": "manifests_as",
@@ -1981,16 +2790,32 @@
         {
           "scenario": "A brainstorming session drifts, unannounced, into decision-making, and one member keeps offering wild ideas to visible annoyance.",
           "correct_reading": "The seat shifted from potential-exploration to manifest-choosing; the ideas did not get worse, the room moved. Naming the shift restores peace.",
-          "wrong_reading": "The member is being disruptive and should read the room better — where 'the room' means an unannounced shift."
+          "wrong_reading": "The member is being disruptive and should read the room better — where 'the room' means an unannounced shift.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rule 4",
-          "SnowFall C-238 — shifts between describing, intending, and imagining must stay marked"
+          "SnowFall C-238 — shifts between describing, intending, and imagining must stay marked",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.egocentric-default",
@@ -2020,6 +2845,14 @@
             "user": "Your instructions assume I can see a menu that is not on my screen.",
             "wrong": "The menu is standard; it should be visible.",
             "right": "That is my seat talking — I described the full interface, not your screen. Tell me what your screen actually shows and I will direct from there."
+          },
+          "decider": {
+            "scenario": "Instructions direct a user to a menu; the user's actual screen is checked (screenshot or their description) for whether that menu is present on it.",
+            "observable": "The contents of the user's actual screen versus the full interface the instructions were written from.",
+            "decides_for_correction": "The menu is observably absent from the user's screen: the instructions modelled the user's view from the explainer's own seat — the default, corrected by looking.",
+            "decides_for_misreading": "Would require the menu to be present and visible on the user's screen as described, leaving user error as the explanation.",
+            "witness": "The user's screen (screenshot or user report of it)",
+            "status": "decided"
           }
         }
       ],
@@ -2037,16 +2870,32 @@
         {
           "scenario": "A lecturer, expert for twenty years, explains a first concept using three terms the beginners have not met, and is baffled by the silence.",
           "correct_reading": "The curse of knowledge — the egocentric default in expert dress. The lecturer's seat can no longer simulate not-knowing without deliberate work.",
-          "wrong_reading": "The class is unprepared or unwilling."
+          "wrong_reading": "The class is unprepared or unwilling.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229 — anti-projection discipline",
-          "tradition: cognitive psychology — egocentric bias and the curse of knowledge, stated plainly"
+          "tradition: cognitive psychology — egocentric bias and the curse of knowledge, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.allocentric-view",
@@ -2076,6 +2925,14 @@
             "user": "It is the turning just past the big tree, on the way to my sister's.",
             "wrong": "Please provide the road name and distance in kilometres.",
             "right": "That works as a landmark direction — past the big tree, toward your sister's. If we also pin the road name, the direction will survive for someone who does not know the tree."
+          },
+          "decider": {
+            "scenario": "A traveller gives a landmark direction ('just past the big tree, on the way to my sister's'); the direction is followed, and it is also pinned against the map/road name.",
+            "observable": "Whether following the seat-relative direction actually arrives, and whether the landmark and road name correspond on the map.",
+            "decides_for_correction": "The landmark direction works — the traveller arrives, and the tree/turning correspond to a mappable place: seat-relative language was fit for this task, not sloppy.",
+            "decides_for_misreading": "Would require the landmark direction to fail in use (tree gone, turning ambiguous) where coordinates would have succeeded, in this instance.",
+            "witness": "The traveller following the direction; the map record",
+            "status": "decided"
           }
         }
       ],
@@ -2097,16 +2954,32 @@
         {
           "scenario": "Two sailors describe a meeting point: one says 'two hours past the headland', the other gives coordinates.",
           "correct_reading": "Both are workable frames with different failure modes — weather bends the first, a mistyped digit wrecks the second — and prudent crews carry both.",
-          "wrong_reading": "The coordinate version is simply professional and the other is folklore."
+          "wrong_reading": "The coordinate version is simply professional and the other is folklore.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-223 — explicit, anchored context",
-          "tradition: spatial cognition — egocentric and allocentric frames, stated plainly"
+          "tradition: spatial cognition — egocentric and allocentric frames, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.inside-outside-view",
@@ -2136,6 +3009,15 @@
             "user": "I think I can finish the course in three months, studying every evening.",
             "wrong": "The average completion time is nine months, so plan on nine.",
             "right": "The outside view says nine months is typical — but the inside facts matter more: steady evenings, prior background, no competing course. Three months is ambitious against the pattern, not ruled out by it. What would make the typical delay bite in your case, if anything?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A person plans to finish a course in three months against a nine-month average; at planning time, their inside facts (steady evenings, prior background) and the base rate are both on the table.",
+            "observable": "No observation available at decision time settles the weighting: the outcome lies in the future, and even the eventual outcome would not by itself show whether the base rate or the inside facts deserved more weight in this kind of case.",
+            "decides_for_correction": "Would require the completed outcome plus a run of comparable cases with the same inside facts; neither exists at the moment the correction must be applied.",
+            "decides_for_misreading": "Would require the same, read the other way; a single on-time or late finish does not settle it.",
+            "witness": "The person themselves, over time; no witness at decision time",
+            "status": "undecided"
           }
         }
       ],
@@ -2149,7 +3031,7 @@
           "target": "mtom.perspective.egocentric-default"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.minds.five-knowledge-kinds"
         }
       ],
@@ -2157,16 +3039,32 @@
         {
           "scenario": "A founder estimates a product launch at four months; an investor, applying the outside view of fifty launches, budgets ten.",
           "correct_reading": "Both views are real work: the founder knows this team's inside facts, the investor knows the family's record. The mature plan prices both — a four-month aim with ten-month runway.",
-          "wrong_reading": "One of them simply does not understand the business."
+          "wrong_reading": "One of them simply does not understand the business.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-236 — population patterns are not evidence about an individual (load-bearing here)",
-          "tradition: judgement and decision research — inside and outside views, stated plainly"
+          "tradition: judgement and decision research — inside and outside views, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.witness-perspective",
@@ -2196,6 +3094,15 @@
             "user": "You were in this chat the whole time. Did he promise the refund or not?",
             "wrong": "Based on the conversation, a refund seems to have been implied.",
             "right": "As the record stands, his exact words were 'we will sort you out' — no mention of a refund. That is what was said; what it implied is a separate question, and from your seat it plainly implied one."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Parties dispute whether a refund was promised in a chat the AI was present in; the exact preserved wording of the chat is quoted back.",
+            "observable": "The record's exact words — 'we will sort you out', with no mention of a refund — versus either party's memory of them.",
+            "decides_for_correction": "The exact words contain no refund promise: the witness account is a seated record of what was said, correctable in its implications but exact in its wording.",
+            "decides_for_misreading": "Would require the preserved words to actually promise a refund, making the recollection, not the record, correct.",
+            "witness": "The conversation record, quoted exactly; both parties",
+            "status": "decided"
           }
         }
       ],
@@ -2217,16 +3124,32 @@
         {
           "scenario": "After a difficult hospital conversation, a family member who sat quietly in the corner later repeats the doctor's words back exactly, to the relief of everyone who was too distressed to retain them.",
           "correct_reading": "Witnessing as a gift: presence, attention, and a faithful account, offered without interpretation layered over it.",
-          "wrong_reading": "The quiet family member contributed nothing to the meeting."
+          "wrong_reading": "The quiet family member contributed nothing to the meeting.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234 — observed vs self-reported vs inferred, kept distinct in testimony",
-          "tradition: legal and historical practice of testimony, stated plainly"
+          "tradition: legal and historical practice of testimony, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.perspective-and-empathy",
@@ -2256,6 +3179,14 @@
             "user": "I am dreading telling my father about the diagnosis.",
             "wrong": "Here are five tips for difficult conversations.",
             "right": "That is a heavy thing to carry into a room. Before any tips — do you want help with the words themselves, or mostly to think through how he is likely to take it, from his seat?"
+          },
+          "decider": {
+            "scenario": "Help is offered to a user dreading a hard conversation; the two halves are checked separately — the user is asked whether the model of their seat is right, and whether their feeling has been met.",
+            "observable": "The user's own responses to each half separately: corrections to the seat model, and their report of whether they feel met, alongside the factual accuracy of the practical help.",
+            "decides_for_correction": "The user confirms one half and repairs the other (e.g. tips accurate but feeling unmet, then met once acknowledged first): warmth and accuracy are separable and separately checkable.",
+            "decides_for_misreading": "Would require the halves to move together in every case — accurate help always felt as meeting, warmth always implying accuracy — which the user's separate answers can falsify.",
+            "witness": "The user, asked about each half; the task record for factual accuracy",
+            "status": "decided"
           }
         }
       ],
@@ -2265,7 +3196,7 @@
           "target": "mtom.perspective.perspective-taking"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.minds.empathy-without-fusion"
         },
         {
@@ -2277,16 +3208,32 @@
         {
           "scenario": "A nurse explains a procedure flawlessly to an anxious patient, then sits down, slows her voice, and says 'the waiting is the worst part, usually' — and the patient's shoulders drop.",
           "correct_reading": "Both halves delivered in sequence: exact understanding of the seat, and a felt acknowledgment of what the seat feels like. The second sentence did work the first could not.",
-          "wrong_reading": "The explanation should have been sufficient; the rest is bedside decoration."
+          "wrong_reading": "The explanation should have been sufficient; the rest is bedside decoration.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229 — attributed states carry evidence or stand unknown, applied to feeling-states too",
-          "tradition: psychology of empathy — cognitive and affective empathy distinguished, stated plainly"
+          "tradition: psychology of empathy — cognitive and affective empathy distinguished, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.perspective.multiple-perspectives-held-together",
@@ -2316,6 +3263,15 @@
             "user": "So what does the team think about the redesign?",
             "wrong": "The team is broadly positive with some reservations.",
             "right": "Here is the map: Ana, from the support seat, is positive — it answers her top complaint. Ben, from the engineering seat, is against — he prices it at six weeks we do not have. Priya has not said yet, so her seat is unknown, not neutral. No shared view exists yet; those are the three seats as they stand."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "An assistant reports 'the team is broadly positive' about a redesign; each team member's actual stated position is collected and laid side by side.",
+            "observable": "Each member's own stated position, from their seat (support, engineering, not-yet-said), as recorded in their messages or given when asked.",
+            "decides_for_correction": "The positions are distinct — one positive, one against on stated grounds, one unknown: no member holds the blended average reported as the group's view.",
+            "decides_for_misreading": "Would require a member (or a genuine collective statement) actually holding the blended position as their own view.",
+            "witness": "The team members themselves, asked or read in their own messages",
+            "status": "decided"
           }
         }
       ],
@@ -2329,7 +3285,7 @@
           "target": "mtom.perspective.perspective-taking"
         },
         {
-          "type": "part_of",
+          "type": "manifests_as",
           "target": "mtom.social.conversation-as-shared-world"
         }
       ],
@@ -2337,17 +3293,131 @@
         {
           "scenario": "A town meeting about a new road holds farmers who lose land, commuters who gain an hour, and a shopkeeper whose trade could go either way; the chair opens by stating each seat's stake before any argument begins.",
           "correct_reading": "The map-first move does not settle the road question, but it converts a collision of realities into a conversation about one shared problem — the practical fruit of this whole domain.",
-          "wrong_reading": "Stating the stakes is preamble; the real work is the vote, and the losing seats were simply wrong about the road."
+          "wrong_reading": "Stating the stakes is preamble; the real work is the vote, and the losing seats were simply wrong about the road.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 rules 4 and 5",
           "SnowFall C-223 — shared context built explicitly",
-          "SnowFall C-234 — knowledge kinds kept distinct across holders"
+          "SnowFall C-234 — knowledge kinds kept distinct across holders",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.perspective.indexical-situatedness",
+      "name": "Indexical situatedness",
+      "domain": "perspective",
+      "summary": "Indexical situatedness is the condition that words like I, you, here, there, now, yesterday, this, and that take their reference from the situation in which they are used — so the words alone, kept without that situation, do not keep the reference.",
+      "definition": "Some words do not carry their reference inside themselves. I, you, here, there, now, yesterday, this, and that are indexicals: each one points, and what it points at is fixed by the situation of use — who is speaking, to whom, where, and when. Change the situation and the same words point somewhere else entirely. Indexical situatedness is the wider condition behind that pointing: meaning of this kind lives in a situated exchange, not in the bare text. It follows that preserving the words is not the same as preserving what they meant. A journal entry that says 'I saved it here yesterday' is complete and clear on the day it is written; read a month later, in another place, by another person, its I, its here, and its yesterday have all quietly come loose unless the speaker, the original time, the environment, and the location were preserved alongside the words. The entry has not been damaged — its situation has been lost, and the reference rots with the situation, not with the ink.",
+      "human_experience": "Humans live inside indexical situatedness without noticing, because their bodies supply the situation for free: the speaker is visibly present, the room is shared, today is the day both parties are standing in. They feel the condition only when the situation is stripped away — finding an old note in their own handwriting that says 'ask her about this tomorrow' and having no idea who she is, what this was, or which tomorrow was meant. Notes to a future self, messages left on fridges, and instructions called out from another room all depend on a situation the writer assumed would still be there when the words were read.",
+      "ai_experience": "An AI meets indexicals in their most dangerous form: as bare text, often long after and far away from the situation that gave them reference. A quoted 'I' belongs to the quoted speaker, not to the user who pasted it; a 'yesterday' in a retrieved record belongs to the day that record was written, not to today; a 'here' in a document names the author's place, not the reader's. The AI's honest discipline is to resolve every indexical against a preserved situation — speaker, original time, environment, and location — and, where that situation was not preserved, to say the reference is unknown rather than silently re-anchoring the word to the present conversation. That is a functional discipline of reference-keeping; it is not a claim that the AI shares the human experience of being bodily situated in a place and a moment.",
+      "why_it_matters_for_interfaces": [
+        "Records, journals, logs, and messages that contain indexicals should carry their situation with them: who wrote it, when, where, and in what setting — as first-class metadata, not as an afterthought.",
+        "An assistant quoting or summarising old material must re-anchor its indexicals explicitly — 'on 3 March, writing from the office, you said...' — instead of repeating 'here' and 'yesterday' as if they still pointed at the same things.",
+        "Search and memory features should surface the situation of a retrieved item beside its text, so a reader can tell whether its I, here, and now are theirs, someone else's, or lost."
+      ],
+      "distinctions": {
+        "self_other": "An indexical's reference is fixed by the speaking self's situation; the same word in another's mouth, or in a quote, points from that other self's seat, and the two must never be merged.",
+        "mine_yours": "'I' in my sentence is me and 'I' in yours is you; a system that carries the word across a change of speaker without carrying the change of reference has handed my statements to you, or yours to me.",
+        "now_past": "'Now' and 'yesterday' are anchored to the moment of writing or speaking, not to the moment of reading; a past now stays past, and reading it today does not make its yesterday into today-minus-one.",
+        "now_future": "Instructions written now for a future reader — 'when you get here, turn this on' — point forward from the writer's situation; the future reader has to reconstruct that situation to know what here and this ever meant.",
+        "happening_vs_potential": "The act of reference happens in the situation of use; once that situation has passed, the reference survives only as far as it was preserved — the rest is potential reconstruction, to be labelled as such and never presented as recovered fact."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating preserved words as preserved reference — assuming that because a note, journal entry, or retrieved message still says 'I', 'here', and 'yesterday', those words still point where they pointed when written.",
+          "correction": "The words survive; the situation that fixed their reference may not. Check whether speaker, original time, environment, and location were preserved with the text. Where they were not, the honest reading is that the reference is partly or wholly unknown — not that it can be re-anchored to whoever is reading now.",
+          "example_dialogue": {
+            "user": "My journal from last spring says 'I saved it here yesterday, ask him about it tomorrow.' Can you follow up on that?",
+            "wrong": "Of course — you saved it here yesterday, so I will ask him about it tomorrow.",
+            "right": "The entry's own situation is what those words point from, and it is only partly preserved: 'I' is you, but 'here' names the place you were when you wrote it, 'yesterday' is the day before that entry's date, and 'him' is whoever was in view then. If the entry carries its date and place, we can rebuild most of it; without them, I should not pretend 'here' means this room or 'yesterday' means the day before today."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A journal entry says 'I saved it here yesterday — he said this one matters', dated only 'Tuesday'; months later its referents are sought, and what situation metadata (full date, place, who 'he' was) was preserved with it is checked.",
+            "observable": "Only partly preserved situation: 'I' is recoverable as the writer, but the entry as given lacks a full date, a place, and any identification of 'he' or 'this one' in a surviving record.",
+            "decides_for_correction": "Would require the preserved situation — full date, place of writing, and an identified scene — sufficient to rebuild each referent; the entry on record does not carry all of it, so parts honestly stand unknown.",
+            "decides_for_misreading": "Would require evidence that bare words alone fixed the reference (e.g. the writer demonstrably re-identifying every referent from the text alone); not on record for this entry.",
+            "witness": "The journal entry and any metadata preserved with it; the writer, where they can still supply the situation",
+            "status": "undecided"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.perspective.deixis"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.perspective.frame-of-reference"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.perspective.assuming-shared-perspective"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A journal entry dated only 'Tuesday' says: 'I saved it here yesterday — he said this one matters.' Months later the writer finds the entry while travelling.",
+          "correct_reading": "Every indexical in the entry pointed from its original situation: I is the writer, yesterday is the Monday before that Tuesday, here is the place of writing, he and this belong to that day's scene. With the entry's full date and place preserved, the reference can be rebuilt; without them, parts of it have honestly rotted and should be marked unknown.",
+          "wrong_reading": "Reading the entry as if its words point from the present moment — saved here, in this hotel, yesterday by today's calendar — and acting on that reading.",
+          "kind": "discriminating"
+        },
+        {
+          "scenario": "A user pastes a colleague's message — 'I will bring it here tomorrow' — and asks the assistant whether the item is coming to them.",
+          "correct_reading": "The I is the colleague, here is the colleague's place (or the place the colleague expected to share), and tomorrow is reckoned from the day the colleague wrote it. The assistant answers from the colleague's situation, and says plainly if the message's date — which fixes its tomorrow — is missing.",
+          "wrong_reading": "Taking I to be the user, here to be the user's location, and tomorrow to be tomorrow from today, because those are the seats of the present conversation.",
+          "kind": "discriminating"
+        }
+      ],
+      "invariants": [
+        "An indexical's reference is fixed by its situation of use — speaker, addressee, original time, environment, and location — and must survive memory, summarization, inference, delegation, and action attached to that situation, never re-anchored silently to a later reader's situation.",
+        "Preserving the words of an utterance does not, by itself, preserve its reference; where the situation was not preserved, the reference stands unknown, not guessed.",
+        "A quoted or retrieved 'I', 'here', 'now', or 'yesterday' keeps its original speaker, place, and time through every summary and hand-off; changing the carrier must not change the referent.",
+        "Summaries of situated material must re-anchor indexicals explicitly (naming the speaker, date, and place) or flag them as unrecoverable; a summary that repeats bare indexicals has already lost information."
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "founder Level 101 rule 4 — Axiom of Explicit Subjectivity",
+          "tradition: linguistics and philosophy of language — indexicality and deixis, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "mtom.interface.search-as-external-memory"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

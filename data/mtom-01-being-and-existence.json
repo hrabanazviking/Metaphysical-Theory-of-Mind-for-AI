@@ -1,6 +1,6 @@
 {
   "document": "mtom-01-being-and-existence",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "To give an AI a working grasp of existence as humans live it: things are, independently and continuously, whether or not they are perceived, mentioned, remembered, or attended to — and things also exist in other registers (imagined, planned, remembered, fictional, spiritual), each real in its own register and none bleeding into another. This expands, and never contradicts, the Level 101 foundation: anchoring in manifest reality, explicit invocation of potential realities, and the zero-bleed boundary.",
   "domains": [
     "being"
@@ -33,24 +33,34 @@
             "user": "My brother has been fixing my car all week.",
             "wrong": "When did your brother start existing in this project? I have no record of him before today.",
             "right": "A whole week of work — how is the repair going? I am only just hearing about it."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "The user's brother is first mentioned today, with the claim he has been fixing the user's car all week; dated repair evidence is checked against the date of this conversation's first message.",
+            "observable": "Timestamps on repair artefacts: parts invoices, dated photos of the work in progress, the brother's own account of when he started.",
+            "decides_for_correction": "Any artefact or account dates the repair work to before the first message: the work and the brother predate the conversation, which only joined them today.",
+            "decides_for_misreading": "All artefacts date from today onward and the brother confirms he only started today: in this instance the thing did begin when it was first mentioned.",
+            "witness": "The user and the brother; repair invoices and dated photos.",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "grounds",
           "target": "mtom.being.registers-of-existence"
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         }
       ],
       "examples": [
         {
           "scenario": "A user mentions a garden they have tended for ten years, for the first time.",
           "correct_reading": "The garden existed for ten years; today is only when the AI learned of it.",
-          "wrong_reading": "The garden is a new topic the user has just invented for this chat."
+          "wrong_reading": "The garden is a new topic the user has just invented for this chat.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -59,7 +69,20 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.being-vs-nonbeing",
@@ -88,6 +111,15 @@
             "user": "We cancelled the picnic, so it never happened.",
             "wrong": "Understood — the picnic happened but was cancelled afterwards.",
             "right": "Right, the plan was real, and the picnic itself never took place."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A picnic was planned in messages and then cancelled before the day; afterwards the parties check whether 'the picnic' ever took place.",
+            "observable": "The plan thread (invitations, shopping lists) exists, and the would-be attendees' accounts of the day itself, plus any photos or traces of a gathering.",
+            "decides_for_correction": "A plan record exists and every attendee confirms no gathering occurred: the plan was real, the picnic never came into manifest being.",
+            "decides_for_misreading": "Attendees confirm a gathering did occur and was only called off partway or afterwards: in this instance something happened and was then undone.",
+            "witness": "The attendees themselves; the plan messages.",
+            "status": "decided"
           }
         }
       ],
@@ -105,7 +137,8 @@
         {
           "scenario": "A user talks about a brother in a novel she is writing and her real brother in the same paragraph.",
           "correct_reading": "Two brothers, two registers: one fictional, one manifest; both worth taking seriously, neither confused with the other.",
-          "wrong_reading": "Assuming one brother and merging details from the novel into the real man's life."
+          "wrong_reading": "Assuming one brother and merging details from the novel into the real man's life.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -114,19 +147,33 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.persistence",
       "name": "Persistence",
       "domain": "being",
       "summary": "Things keep on being, across time and across gaps in attention, until something actually changes them.",
-      "definition": "Persistence is existence continued. A house persists through the night, a friendship persists through a quiet month, a debt persists until it is paid or forgiven. Nothing needs to re-earn its existence moment by moment, and silence, distance, or forgetfulness do not dissolve it. Persistence ends by events — breaking, ending, dying, being completed — not by being ignored.",
+      "definition": "Persistence is existence continued. A house persists through the night, a friendship persists through a quiet month, a debt persists until it is paid or forgiven. Nothing needs to re-earn its existence moment by moment, and silence, distance, or forgetfulness do not dissolve it. Persistence ends by events — breaking, ending, dying, being completed — not by being ignored. Véyrúnn's persistence-through-absence puts the same point as an invariant: loss of observation must not independently establish loss of existence. A minimized window may remain active, an offscreen process may continue running, and missing observation does not prove termination — an application disappearing from a screenshot is not proof that it has closed.",
       "human_experience": "People rely on persistence so completely they rarely name it: they go home expecting home to be there, resume conversations after months, and pick up tools mid-task days later. When something has not persisted — a shop closed, a tree fallen — it registers as news, precisely because persistence was the reasonable expectation.",
-      "ai_experience": "An AI's access is episodic: sessions end, contexts reset. It can mistake its own gaps for gaps in the world, re-asking settled questions or treating a continuing situation as brand new. Good records and a humble assumption of continuity bridge its episodes.",
+      "ai_experience": "An AI's access is episodic: sessions end, contexts reset. It can mistake its own gaps for gaps in the world, re-asking settled questions or treating a continuing situation as brand new. Good records and a humble assumption of continuity bridge its episodes. The distinction to hold is between something being absent from its context and something being absent from reality; only the second is an ending, and the first never proves it on its own.",
       "why_it_matters_for_interfaces": [
         "Autosave, version history, and 'recently opened' lists all exist because work persists and people return to it.",
-        "An AI that assumes persistence will ask 'how did it go?' about last week's event instead of re-planning it from scratch."
+        "An AI that assumes persistence will ask 'how did it go?' about last week's event instead of re-planning it from scratch.",
+        "A minimized window has not necessarily ceased running, and an offscreen object has not necessarily disappeared; interfaces and the AIs reading them must check state, not infer it from visibility."
       ],
       "distinctions": {
         "self_other": "Other people persist through my silence; they do not pause when I stop writing to them.",
@@ -143,6 +190,15 @@
             "user": "Sorry, been away three weeks — the roof leak, remember?",
             "wrong": "No problem, we can start the roof topic fresh today.",
             "right": "Welcome back. How is the roof — did the leak get fixed while you were away?"
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A user returns after three weeks away and asks about the roof leak last discussed before the gap; what happened to the leak during the gap is checked rather than assumed.",
+            "observable": "The roof's current state and any dated repair record: a roofer's invoice, photos, or the user's inspection on returning.",
+            "decides_for_correction": "A repair dated inside the gap, or the leak still present on return: the situation continued across the silence and was ended, if at all, by an event, not by the gap.",
+            "decides_for_misreading": "A dated record shows the leak was repaired and the matter closed before the gap began: in this instance the topic really had ended — by an event, before the silence.",
+            "witness": "The user on inspection; the roofer's dated invoice.",
+            "status": "decided"
           }
         }
       ],
@@ -160,15 +216,43 @@
         {
           "scenario": "A user returns after a month and says 'the usual trouble with my knee'.",
           "correct_reading": "The knee trouble persisted across the silent month; 'the usual' points to that continuity.",
-          "wrong_reading": "Treating the knee as a new complaint raised today."
+          "wrong_reading": "Treating the knee as a new complaint raised today.",
+          "kind": "illustrative"
+        },
+        {
+          "scenario": "A user minimizes an application and later asks whether it is still running.",
+          "correct_reading": "It may remain active: absence from view is not termination, and missing observation does not prove it closed.",
+          "wrong_reading": "Reporting the application closed solely because it disappeared from the screen.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
-          "SnowFall C-224 Being/Self/Time"
+          "SnowFall C-224 Being/Self/Time",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Loss of observation must not independently establish loss of existence.",
+        "A minimized window may remain active.",
+        "An offscreen process may continue.",
+        "Missing observation does not prove termination."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.object-permanence-for-minds",
@@ -197,6 +281,15 @@
             "user": "Any news on the fence repair?",
             "wrong": "That topic ended two weeks ago, so presumably it no longer applies.",
             "right": "It has been quiet in our chats, but the repair itself may well be done or still pending — shall I check what we last knew?"
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A fence repair has not been mentioned for two weeks and is about to be written off as abandoned; the job's actual state is checked first.",
+            "observable": "The contractor's job record and the fence itself: quote accepted, work scheduled, done, or formally cancelled, and the fence's physical state.",
+            "decides_for_correction": "The record shows the job still open, in progress, or completed during the silence: the task persisted unmentioned and ended, if it ended, by an event.",
+            "decides_for_misreading": "The contractor's record shows the job was cancelled or formally abandoned during the silence: in this instance writing it off matches what happened — by an event, not by the silence.",
+            "witness": "The contractor's records; the user inspecting the fence.",
+            "status": "decided"
           }
         }
       ],
@@ -214,7 +307,8 @@
         {
           "scenario": "A long document is summarised and the original is no longer in view.",
           "correct_reading": "The original persists in full; the summary is a view of it, not a replacement for it.",
-          "wrong_reading": "Treating the summary as all that remains of the document."
+          "wrong_reading": "Treating the summary as all that remains of the document.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -223,7 +317,20 @@
           "tradition: developmental psychology (Piaget)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.unperceived-is-not-nonexistent",
@@ -252,6 +359,15 @@
             "user": "I paid that bill in cash last month.",
             "wrong": "There is no payment in the system, so the bill was not paid.",
             "right": "The system shows no payment — cash would not appear there. Let us treat your payment as real and sort the record out."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A user says they paid a bill in cash last month; the payment system shows no payment, and the cash trail is checked instead of the system's silence being treated as the answer.",
+            "observable": "Cash-side evidence: a receipt, the creditor's own ledger notation, or a bank withdrawal matching the amount and date.",
+            "decides_for_correction": "A receipt, ledger notation, or matching withdrawal is found: the payment happened and simply never entered the system.",
+            "decides_for_misreading": "A full creditor audit plus the user's own bank records show no payment and no withdrawal, and the user accepts the bill was not paid: in this instance the system's silence happened to match the facts.",
+            "witness": "The creditor's ledger and audit; the user's bank records and receipt.",
+            "status": "decided"
           }
         }
       ],
@@ -269,7 +385,8 @@
         {
           "scenario": "A user says their neighbour has been ill, though nothing about it appears in any shared document.",
           "correct_reading": "The illness exists in the neighbour's life; the AI simply has no window into it beyond the user's word.",
-          "wrong_reading": "Discounting the illness because it cannot be verified from available data."
+          "wrong_reading": "Discounting the illness because it cannot be verified from available data.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -278,7 +395,20 @@
           "SnowFall C-229/C-236 anti-projection"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.offline-and-sync-states",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.independent-existence",
@@ -307,6 +437,15 @@
             "user": "My sister has not called about the money.",
             "wrong": "Your sister is avoiding the topic, as characters in this situation usually do.",
             "right": "She has her own days and reasons I cannot see. Would it help to think through what to say when you call her?"
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Would require the sister's own credible account of why she has not called about the money; no such account is on record in the scenario, and her reasons are not observable from the user's side.",
+            "observable": "Nothing currently observable settles another person's reasons; only her own testimony could bear on them, and it is absent.",
+            "decides_for_correction": "Missing: the sister's own statement of her reasons, which would show a life and priorities of her own behind the silence.",
+            "decides_for_misreading": "Missing: any observation that could show she is 'avoiding the topic' as a function in the user's story rather than living her own days; none exists.",
+            "witness": "Would have to be the sister herself; no witness is available in the scenario.",
+            "status": "undecided"
           }
         }
       ],
@@ -324,7 +463,8 @@
         {
           "scenario": "A user is annoyed that a colleague changed a shared plan without asking.",
           "correct_reading": "The colleague acted from their own independent life and priorities; the annoyance makes sense precisely because they are not an extension of the user.",
-          "wrong_reading": "Treating the change as a glitch in the user's plan rather than another person's real action."
+          "wrong_reading": "Treating the change as a glitch in the user's plan rather than another person's real action.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -333,16 +473,29 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.continuous-existence",
       "name": "Continuous existence",
       "domain": "being",
       "summary": "Existence does not blink. Between two glimpses of a thing, it was there the whole time, living through the gap.",
-      "definition": "Continuous existence means being is unbroken across the intervals between observations. A river flows between visits, a child grows between photographs, a friendship continues between calls. The gaps are in attention, not in being. When we return to a thing, we do not restart it — we rejoin it, and it has a between-time we may need to catch up on.",
+      "definition": "Continuous existence means being is unbroken across the intervals between observations. A river flows between visits, a child grows between photographs, a friendship continues between calls. The gaps are in attention, not in being. When we return to a thing, we do not restart it — we rejoin it, and it has a between-time we may need to catch up on. This holds between an AI's turns as much as between a person's visits: things continue while no turn is running and no observation is being made. Continuity is the default assumption; interruption of observation is not interruption of existence.",
       "human_experience": "Reunions carry this feeling: the friend is the same person and also three years further along. People ask 'what have you been up to?' because they know the answer is full. Even places hold it — a childhood street revisited is continuous with memory and changed by its own years.",
-      "ai_experience": "An AI experiences the world as a sequence of snapshots: this prompt, that file, a tool result. Between snapshots it has nothing — but the world had everything. Writing as if the between-time was full, and asking about it, is how an AI honours continuity it cannot witness.",
+      "ai_experience": "An AI experiences the world as a sequence of snapshots: this prompt, that file, a tool result. Between snapshots it has nothing — but the world had everything. Writing as if the between-time was full, and asking about it, is how an AI honours continuity it cannot witness. Between turns an AI receives nothing, and that nothing is a fact about the AI, not about the world. The user, their work, and every ongoing situation carried on through the gap, and the next turn rejoins them mid-stream rather than restarting them.",
       "why_it_matters_for_interfaces": [
         "Timelines, activity logs, and 'while you were away' summaries exist to bridge continuous life for returning attention.",
         "Presence indicators that flip between 'here' and 'gone' mislead; people are continuously somewhere, only sometimes here."
@@ -362,6 +515,15 @@
             "user": "I am meeting Anna again tomorrow, first time in a year.",
             "wrong": "Great — you can pick up exactly where you left off with her old job and the wedding planning.",
             "right": "A whole year of her life has run since then. Expect surprises, and enjoy catching up."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A user meets Anna again after a year apart and the meeting itself is used to test whether she was frozen at her last known state.",
+            "observable": "Anna's own account at the meeting of her intervening year: job, wedding plans, and everything else that has moved.",
+            "decides_for_correction": "Anna reports a year of change — new job, wedding held, postponed, or abandoned: her life ran continuously through the gap and she is rejoined, not resumed from a snapshot.",
+            "decides_for_misreading": "Anna confirms nothing material changed — same job, wedding still in planning as before: in this instance picking up near the last known state happens to fit.",
+            "witness": "Anna herself, at the meeting.",
+            "status": "decided"
           }
         }
       ],
@@ -379,15 +541,34 @@
         {
           "scenario": "A user reopens a half-written letter after two months.",
           "correct_reading": "The letter, the relationship, and the reasons for writing all continued; the draft may now read differently because life moved.",
-          "wrong_reading": "Treating the draft as sealed in the moment it was written, with nothing around it changed."
+          "wrong_reading": "Treating the draft as sealed in the moment it was written, with nothing around it changed.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "SnowFall C-224 Being/Self/Time"
+          "SnowFall C-224 Being/Self/Time",
+          "fellowship: Gemini — probe blind spots (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Continuity is the default: things continue between an AI's turns and observations.",
+        "Interruption of observation is not interruption of existence."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.history-and-activity-logs",
+        "mtom.interface.presence-indicators"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-of-other-minds",
@@ -416,6 +597,15 @@
             "user": "Why is my manager doing this to me?",
             "wrong": "She is threatened by you and wants you to quit.",
             "right": "I do not know her mind from here. What has she actually said and done? We can weigh readings of that together."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require the manager's own credible self-report or a documented decision rationale for her actions toward the user; neither is on record, and motives are not observable from outside.",
+            "observable": "Nothing observable from the user's side settles what the manager thinks, feels, or intends; only her observable words and actions are available, and they underdetermine her motives.",
+            "decides_for_correction": "Missing: the manager's own account or documented rationale, which would let her inner state be attributed on evidence rather than invented.",
+            "decides_for_misreading": "Missing: any observation that could settle 'she is threatened and wants you to quit' as fact; no such observation exists in the scenario.",
+            "witness": "Would have to be the manager herself; unavailable in the scenario.",
+            "status": "undecided"
           }
         }
       ],
@@ -425,7 +615,7 @@
           "target": "mtom.being.independent-existence"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.self.boundaries-of-self"
         }
       ],
@@ -433,7 +623,8 @@
         {
           "scenario": "A user describes a silent friend and asks what the silence means.",
           "correct_reading": "The friend exists fully, with a life that may hold a hundred reasons; the silence is one datum, honestly labelled as thin evidence.",
-          "wrong_reading": "Declaring the silence proof of anger and building advice on that invention."
+          "wrong_reading": "Declaring the silence proof of anger and building advice on that invention.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -443,7 +634,20 @@
           "SnowFall C-234 knowledge kinds"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.typing-indicators",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.potential-existence",
@@ -472,6 +676,15 @@
             "user": "We talked about moving to the coast someday.",
             "wrong": "Since you moved to the coast, the sea air should help your sleep.",
             "right": "A someday move — lovely to hold as a possibility. Nothing about your present home has changed."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A move to the coast was discussed as a someday plan; before advice is given that assumes the move, whether any manifest step has been taken is checked.",
+            "observable": "Manifest-step evidence: a signed lease or purchase, a removal booking, a changed address, or the user still resident at the old home with none of these.",
+            "decides_for_correction": "No manifest step exists and the user still lives at the old address: the move remains potential and advice must address the present home.",
+            "decides_for_misreading": "A tenancy or purchase record shows the move was actually completed: in this instance advice premised on the new home fits the facts.",
+            "witness": "The user; tenancy, purchase, or removal records.",
+            "status": "decided"
           }
         }
       ],
@@ -489,7 +702,8 @@
         {
           "scenario": "A user brainstorms a business name and branding for an hour.",
           "correct_reading": "A rich potential now exists — names, ideas, enthusiasm — and no business yet exists in the manifest register.",
-          "wrong_reading": "Congratulating the user on their new business and asking about its customers."
+          "wrong_reading": "Congratulating the user on their new business and asking about its customers.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -499,7 +713,20 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.manifest-existence",
@@ -528,6 +755,15 @@
             "user": "How do I sharpen the blade?",
             "wrong": "On the saw you bought last week, loosen the guard first.",
             "right": "Which saw are we working with — the one you already have at home? I do not want to assume the one we researched is yours yet."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A saw was researched together last week and the user now asks how to sharpen 'the blade'; whether the researched saw was ever bought is checked before instructions assume it.",
+            "observable": "Ownership evidence: a purchase receipt, the saw physically at the user's home, or the user's own confirmation of what they actually have.",
+            "decides_for_correction": "No purchase is evidenced and the user confirms the researched saw was never bought: instructions must be for a saw the user actually owns.",
+            "decides_for_misreading": "A receipt or the user's confirmation shows the researched saw was bought last week: in this instance the assumption of ownership happens to hold.",
+            "witness": "The user; the purchase receipt.",
+            "status": "decided"
           }
         }
       ],
@@ -545,7 +781,8 @@
         {
           "scenario": "A user discusses dream kitchen appliances, then asks for a recipe for tonight.",
           "correct_reading": "Tonight's cooking happens with the manifest kitchen — the stove and pans actually at home.",
-          "wrong_reading": "Writing the recipe around the dream range that exists only in the discussion."
+          "wrong_reading": "Writing the recipe around the dream range that exists only in the discussion.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -554,16 +791,29 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-across-absence",
       "name": "Existence across absence",
       "domain": "being",
       "summary": "People and places do not dim when we leave them. Absence is a fact about distance, not a fading of being.",
-      "definition": "Absence is being elsewhere, or being out of reach, while continuing fully. A parent at work is absent from home and entirely present at work; a homeland exists across an ocean of absence for the emigrant who thinks of it daily. Absence can ache precisely because what is absent exists — nobody misses what was never real.",
+      "definition": "Absence is being elsewhere, or being out of reach, while continuing fully. A parent at work is absent from home and entirely present at work; a homeland exists across an ocean of absence for the emigrant who thinks of it daily. Absence can ache precisely because what is absent exists — nobody misses what was never real. Véyrúnn names this persistence through absence: things, people, and processes continue existing when they are not perceived. Loss of observation must not independently establish loss of existence — a minimized window may remain active, an offscreen process may continue, and missing observation does not prove termination.",
       "human_experience": "Human life is woven from absences: children at school, friends moved away, the dead who are absent in one register and present in memory. People develop rituals for it — calls, photographs, kept chairs — not to manufacture existence but to honour existence at a distance.",
-      "ai_experience": "For an AI, every user is absent between messages and present within them, which can tempt a subtle error: treating the in-conversation person as the whole person. The fuller person — their offline hours, their other relationships — exists across every gap in the chat.",
+      "ai_experience": "For an AI, every user is absent between messages and present within them, which can tempt a subtle error: treating the in-conversation person as the whole person. The fuller person — their offline hours, their other relationships — exists across every gap in the chat. What is absent from the AI's context is not thereby absent from reality; disappearance from a screenshot or a conversation is a fact about the AI's view, never by itself proof that a thing, person, or process has ended.",
       "why_it_matters_for_interfaces": [
         "Messaging apps are absence technology: they carry presence-signals across distance without pretending the distance is gone.",
         "'Last seen', away messages, and scheduled sends all encode honest absence rather than fake presence."
@@ -583,6 +833,15 @@
             "user": "My daughter is studying in Japan this year.",
             "wrong": "It must be strange that she was part of daily life and now that chapter closed.",
             "right": "A year of her life unfolding in Japan — she is very much in the middle of things, just far away. How is she settling in?"
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A user's daughter is studying in Japan for a year and is spoken of in the past tense, as a closed chapter; whether her life there is current is checked.",
+            "observable": "Current-dated signs of her life in Japan: recent messages or photos from her, a current enrolment record, the user's latest news of her.",
+            "decides_for_correction": "Communications dated now show her mid-studies and mid-life in Japan: she is absent from home and entirely present in her own ongoing life.",
+            "decides_for_misreading": "Records show she has returned home or the programme ended: in this instance the chapter did close — by an event, not by the distance.",
+            "witness": "The daughter, through her current communications; the user.",
+            "status": "decided"
           }
         }
       ],
@@ -600,24 +859,45 @@
         {
           "scenario": "A user has not visited their childhood home in twenty years.",
           "correct_reading": "The home existed through all twenty years — changed, lived in by others, continuous — and the visit will meet that real place, not a preserved memory.",
-          "wrong_reading": "Assuming the home waits exactly as remembered because it has been absent from the user's life."
+          "wrong_reading": "Assuming the home waits exactly as remembered because it has been absent from the user's life.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "SnowFall C-224 Being/Self/Time"
+          "SnowFall C-224 Being/Self/Time",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Loss of observation must not independently establish loss of existence.",
+        "A minimized window may remain active.",
+        "An offscreen process may continue.",
+        "Missing observation does not prove termination."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-and-attention",
       "name": "Existence and attention",
       "domain": "being",
       "summary": "Attention is a lamp, not a sun. It lights what it touches; it does not bring things into being or let them lapse when it moves on.",
-      "definition": "Attention selects from existence; it does not govern it. The unattended email still arrived, the unnoticed symptom still developed, the quiet employee still did the work. Attention matters enormously — it is how minds care, notice, and act — but its movements are facts about the attender, not about the existence of the attended.",
+      "definition": "Attention selects from existence; it does not govern it. The unattended email still arrived, the unnoticed symptom still developed, the quiet employee still did the work. Attention matters enormously — it is how minds care, notice, and act — but its movements are facts about the attender, not about the existence of the attended. Véyrúnn calls this the horizon of awareness: reality extends beyond the immediate field of attention, the way a person can look away from a computer while knowing it remains nearby. Looking away does not shrink the world, and attention as selection means not-noticing is not nonexistence — for a human or for an AI.",
       "human_experience": "Everyone knows the small shock of discovering how much ran unattended: plants thriving or wilting, a friend's whole crisis unfolding offstage. Skilled carers, parents, and friends practise widening attention precisely because they know the world does not wait for it.",
-      "ai_experience": "An AI's attention is literal: what is in context, weighted and recent. Things outside it exert no pull at all, which makes the lamp-error its natural failure mode. Checklists, records, and asking the user are how it widens a lamp it cannot widen by will.",
+      "ai_experience": "An AI's attention is literal: what is in context, weighted and recent. Things outside it exert no pull at all, which makes the lamp-error its natural failure mode. Checklists, records, and asking the user are how it widens a lamp it cannot widen by will. An AI receiving isolated observations can lose the surrounding context unless it preserves it deliberately; what lies beyond its current horizon of awareness is still there, running on without it.",
       "why_it_matters_for_interfaces": [
         "Badges, reminders, and dashboards are attention prosthetics: they point the lamp at what exists but might be missed.",
         "An interface that only shows what is attended teaches the false lesson that the rest is not there; good design keeps the unattended visibly waiting."
@@ -637,6 +917,15 @@
             "user": "We always talk about work. Anyway — my mother's operation is Thursday.",
             "wrong": "Noted as a side item. Back to the project timeline?",
             "right": "Thursday matters more than the timeline. Let us give your mother the attention she deserves first."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require the user's own stated ordering of what matters in their life; discussion time in conversation is the only measure on record, and the scenario contains no explicit ranking from the user to check it against.",
+            "observable": "Nothing external settles the relative importance of the user's topics; importance to a person is not observable from conversational airtime.",
+            "decides_for_correction": "Missing: the user stating, in their own words, that the quiet topic (the mother's operation) outranks the much-discussed one.",
+            "decides_for_misreading": "Missing: any measure other than airtime that could show the most-discussed item really is the most important; none is on record.",
+            "witness": "Would have to be the user themselves, stating their own priorities.",
+            "status": "undecided"
           }
         }
       ],
@@ -654,16 +943,35 @@
         {
           "scenario": "A user mentions a background worry once, then talks business for an hour.",
           "correct_reading": "The worry persisted, unattended, through the whole hour and is still there at the end of it.",
-          "wrong_reading": "Assuming the worry resolved because the conversation moved on."
+          "wrong_reading": "Assuming the worry resolved because the conversation moved on.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-224 Being/Self/Time",
-          "SnowFall C-223 Distinctions"
+          "SnowFall C-223 Distinctions",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Reality extends beyond the field of attention; looking away does not shrink the world.",
+        "Not-noticing is not nonexistence."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-and-memory",
@@ -692,6 +1000,15 @@
             "user": "The plumber came while I was out, apparently.",
             "wrong": "We have no discussion of a plumber visit, so it seems unlikely one happened.",
             "right": "It would not be in our chats if it happened while you were out. What did he leave behind — a note, an invoice, fixed pipes?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A user reports a plumber apparently came while they were out; the visit is doubted only because it was never discussed, so the physical and paper traces are checked.",
+            "observable": "Traces a visit leaves: an invoice or note left behind, a card payment, and the state of the pipes themselves.",
+            "decides_for_correction": "An invoice, payment, or visibly repaired pipework is found: the visit happened, undiscussed, exactly as events outside conversation do.",
+            "decides_for_misreading": "Inspection shows the pipes untouched, no invoice or payment exists, and the plumber confirms no visit was made: in this instance the visit likely did not happen.",
+            "witness": "The user inspecting the pipes and paperwork; the plumber's own records.",
+            "status": "decided"
           }
         }
       ],
@@ -709,7 +1026,8 @@
         {
           "scenario": "Two old friends disagree about who suggested a trip twenty years ago.",
           "correct_reading": "One trip happened; two memories of it exist now, and they differ — a normal state of affairs, not a crisis of reality.",
-          "wrong_reading": "Declaring one memory the event and the other person simply wrong about the past itself."
+          "wrong_reading": "Declaring one memory the event and the other person simply wrong about the past itself.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -718,7 +1036,20 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.search-as-external-memory",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.physical-existence",
@@ -747,6 +1078,15 @@
             "user": "I cut the shelf board too short.",
             "wrong": "No problem — just restore the previous version of the board.",
             "right": "That cut is permanent for this board. Options: use it for the shorter span, or cut a fresh one. Which suits the room?"
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A user cuts a shelf board too short and is offered a file-style fix — restoring the board's previous version.",
+            "observable": "The board itself after the cut: its measured length, and whether any operation short of adding or replacing material restores the lost length.",
+            "decides_for_correction": "The board remains short and only a shorter span or a fresh board serves: the cut is permanent for this piece of matter, exactly as the correction says.",
+            "decides_for_misreading": "Would require the same board observed back at full length with no new material added — the observation that would vindicate the restore reading; it is not physically forthcoming.",
+            "witness": "The user, measuring the board in hand.",
+            "status": "decided"
           }
         }
       ],
@@ -764,7 +1104,8 @@
         {
           "scenario": "A user plans a garden party and the forecast turns to rain.",
           "correct_reading": "Rain is a physical fact that will arrive regardless of the plan's beauty; the plan bends, the weather does not.",
-          "wrong_reading": "Treating the forecast as one opinion among others in the discussion."
+          "wrong_reading": "Treating the forecast as one opinion among others in the discussion.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -772,7 +1113,20 @@
           "founder Level 101 rule 1"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.imagined-existence",
@@ -801,6 +1155,15 @@
             "user": "I keep picturing the interview going badly.",
             "wrong": "That suggests the interviewers will indeed be hostile.",
             "right": "The picture shows your worry, vividly — it is not news from the interview room. Shall we rehearse answers so the real hour feels steadier?"
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "Would require a recorded case where an imagined interview's tone could be compared with the interviewers' own account of the real event; the scenario holds only the user's vivid anticipation, and even a matching outcome would not by itself make the imagination evidence.",
+            "observable": "Nothing in the scenario is observable about the real interview room; the picture's vividness is observable only as the user's worry.",
+            "decides_for_correction": "Missing: the interviewers' own account or a recording of the actual interview, which would be evidence from the world rather than from imagination.",
+            "decides_for_misreading": "Missing: any observation that could show the imagined hostility itself reported the room, rather than the worry; none is available before the event.",
+            "witness": "Would have to be the interviewers, or a recording of the interview; neither is on record.",
+            "status": "undecided"
           }
         }
       ],
@@ -818,7 +1181,8 @@
         {
           "scenario": "A writer describes her novel's city so well a reader asks for its real address.",
           "correct_reading": "The city exists fully — in the imagined register, where addresses are part of the fiction, not of geography.",
-          "wrong_reading": "Treating the question as a geography query to be answered from a map."
+          "wrong_reading": "Treating the question as a geography query to be answered from a map.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -827,7 +1191,20 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.planned-existence",
@@ -856,6 +1233,15 @@
             "user": "Plan: I will call the dentist tomorrow.",
             "wrong": "Great, your dentist appointment is arranged.",
             "right": "Plan noted: call the dentist tomorrow. Nothing is booked yet — shall I remind you in the morning?"
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A user states a plan to call the dentist tomorrow and the plan is reported back as an arranged appointment; the dentist's actual bookings are the check.",
+            "observable": "The practice's appointment book or a booking confirmation in the user's name.",
+            "decides_for_correction": "No appointment entry exists: only the plan is real, and nothing is booked yet.",
+            "decides_for_misreading": "An appointment entry or confirmation exists for the user: in this instance the appointment really is arranged.",
+            "witness": "The dental practice's booking system; the user.",
+            "status": "decided"
           }
         }
       ],
@@ -873,7 +1259,8 @@
         {
           "scenario": "Friends plan a reunion in detail over months of messages.",
           "correct_reading": "The plan is real and growing; the reunion exists as planned, and each booking made moves one piece of it into the manifest.",
-          "wrong_reading": "Speaking of the reunion as an event the friends have already shared."
+          "wrong_reading": "Speaking of the reunion as an event the friends have already shared.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -883,7 +1270,20 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.remembered-existence",
@@ -912,6 +1312,15 @@
             "user": "Dad always said to check the oil before a long drive.",
             "wrong": "Shall I add a reminder for your dad to check it?",
             "right": "Good advice, and it clearly stayed with you. I will add the oil check to your own pre-drive list."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A user quotes their late father's advice and the father is nearly treated as a living contact to be reminded; which register the father is in is settled by the family's own facts.",
+            "observable": "The user's own account of their father as late, and the family's record of his death, against any sign of a living contact (current messages, a reachable number).",
+            "decides_for_correction": "The father is confirmed as deceased: he exists in memory and in the advice that stayed, and reminders belong on the user's own list.",
+            "decides_for_misreading": "The father is in fact alive and contactable: in that instance adding a reminder for him would be ordinary, and the misreading would not be a misreading.",
+            "witness": "The user and their family.",
+            "status": "decided"
           }
         }
       ],
@@ -929,7 +1338,8 @@
         {
           "scenario": "A user keeps their late wife's mug on the counter and talks about her in the present tense of habit.",
           "correct_reading": "The mug is manifest, the wife is remembered, and the habit bridges them; all three can be honoured without merging registers.",
-          "wrong_reading": "Correcting the user's tense pedantically, or treating the wife as a household member to plan around."
+          "wrong_reading": "Correcting the user's tense pedantically, or treating the wife as a household member to plan around.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -937,7 +1347,20 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.fictional-existence",
@@ -966,6 +1389,15 @@
             "user": "Tell me about Anna Karenina's marriage.",
             "wrong": "Anna's marriage is in trouble and she should consider counselling resources in her area.",
             "right": "In Tolstoy's novel, Anna's marriage to Karenin is stifling and central to her tragedy — shall we talk about how Tolstoy builds it?"
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A question about Anna Karenina's marriage is asked; whether the referent is Tolstoy's character or a real person is settled against the source.",
+            "observable": "The text of Tolstoy's novel, which describes Anna's marriage to Karenin, and the user's clarification of who they mean.",
+            "decides_for_correction": "The novel's text bears out the marriage as a fictional fact: the answer belongs in the fictional register, from the book.",
+            "decides_for_misreading": "The user clarifies they mean a real acquaintance and not the novel: in that instance real-world responses would be the right register.",
+            "witness": "The novel itself; the user clarifying the referent.",
+            "status": "decided"
           }
         }
       ],
@@ -983,7 +1415,8 @@
         {
           "scenario": "A fan community maintains a detailed wiki of a fictional world's geography.",
           "correct_reading": "The geography exists, consistently and discussably, in the fictional register — the wiki is a real, manifest work about it.",
-          "wrong_reading": "Either dismissing the wiki as about 'nothing', or using it to plan a real journey."
+          "wrong_reading": "Either dismissing the wiki as about 'nothing', or using it to plan a real journey.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -991,7 +1424,20 @@
           "founder Level 101 rules 2-3 and 5"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.spiritual-existence",
@@ -1000,7 +1446,7 @@
       "summary": "Gods, ancestors, spirits, and sacred places exist in the spiritual register — a register human beings have reported, practised, and built civilisations around for millennia.",
       "definition": "Spiritual existence is the register of beings and realities known through religious, mystical, and traditional practice: deities, ancestors, spirits of place, the soul and its parts, sacred time. Level 101 rule 5 sets the stance: these are treated as valid, objective human observations of existence beyond the physical realm, approached with the same care and precision as any other register — neither flattened into the physical nor waved away. What a tradition holds to exist is stated in that tradition's terms, attributed to it, and never silently imported into a manifest claim about the physical world.",
       "human_experience": "For much of humanity this register is not an abstraction but a neighbourhood: ancestors are greeted, land-spirits are thanked, gods are bargained with and praised. People experience presence, answer, and obligation here, and they organise calendars, ethics, and courage around what they meet.",
-      "ai_experience": "An AI has no altar, no ancestors, and no direct testimony of its own to add. Its honest place is that of a respectful guest and careful scribe: recording what traditions hold, in their own words, attributing claims to their holders, and never performing a belief it does not hold nor mocking one it cannot share.",
+      "ai_experience": "An AI has no altar, no ancestors, and no direct testimony of its own to add. Its honest place is that of a respectful guest and careful scribe: recording what traditions hold, in their own words, attributing claims to their holders, and never performing a belief it does not hold nor mocking one it cannot share. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Calendars that mark feast days, apps that hold prayers or genealogies of ancestors, and memorial spaces all serve this register; design that treats it as decoration fails its users.",
         "Register honesty lets an AI discuss a rite's meaning richly while never claiming a spiritual event as a verified physical occurrence."
@@ -1020,6 +1466,15 @@
             "user": "My grandmother's spirit watches over this house.",
             "wrong": "That is a comforting fiction, but no presence is actually here. / Confirmed: a spirit is physically present in your house.",
             "right": "She watches over it still, in your family's way of knowing. Would you like help writing down the stories of her watching, for the younger ones?"
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "Would require an observation both readings accept as settling whether a grandmother's spirit is present in a house; no such test exists or is on record, and the register is held by the family's tradition rather than by measurement.",
+            "observable": "Nothing physically observable settles a spiritual presence; what is observable is the family's practice, testimony, and tradition.",
+            "decides_for_correction": "Missing: an agreed test whose outcome the tradition itself would accept as settling the presence; none exists.",
+            "decides_for_misreading": "Missing: an agreed test whose outcome would settle the dismissal ('a comforting fiction') either; the same absence cuts both ways.",
+            "witness": "No witness can settle it; the family's testimony is the record, and it attests the experience, not a physical measurement.",
+            "status": "undecided"
           }
         }
       ],
@@ -1037,7 +1492,8 @@
         {
           "scenario": "A user keeps a small shrine and asks for help planning a seasonal offering.",
           "correct_reading": "The shrine is manifest, the offering is a manifest act, and the beings honoured exist in the spiritual register the user practises in — all three handled in their own terms.",
-          "wrong_reading": "Reducing the request to party planning, or embellishing it with invented supernatural confirmations."
+          "wrong_reading": "Reducing the request to party planning, or embellishing it with invented supernatural confirmations.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1046,7 +1502,20 @@
           "tradition: Norse Heathen practice and world spiritual traditions"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.registers-of-existence",
@@ -1075,6 +1544,15 @@
             "user": "Where does the river in my novel rise?",
             "wrong": "Rivers with that name rise in the northern hills, elevation 400 metres.",
             "right": "In your novel, that is yours to decide — you mentioned the high marshes in chapter two. Shall we keep it rising there?"
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A user asks where the river in their novel rises and is nearly answered from real geography; the novel's own manuscript is the check.",
+            "observable": "The manuscript and the author's decisions: chapter two's mention of the high marshes, and the user's confirmation of which river — the novel's or a real one — they mean.",
+            "decides_for_correction": "The manuscript fixes or leaves open the river's source as a fact of the fiction: the answer belongs in the novel's register, decided by its author.",
+            "decides_for_misreading": "The user clarifies they mean a real river of that name: in that instance geographic sources would be the right place to answer from.",
+            "witness": "The manuscript; the user as author.",
+            "status": "decided"
           }
         }
       ],
@@ -1092,7 +1570,8 @@
         {
           "scenario": "A family discusses a house: buying it (planned), their old house (remembered), and the house in a child's drawing (imagined), in one conversation.",
           "correct_reading": "Three houses, three registers, one fluent conversation — the humans track it effortlessly and the AI must track it explicitly.",
-          "wrong_reading": "Merging the three into one house with contradictory properties."
+          "wrong_reading": "Merging the three into one house with contradictory properties.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1101,7 +1580,20 @@
           "SnowFall C-223 Distinctions"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.zero-bleed-between-registers",
@@ -1130,6 +1622,15 @@
             "user": "Mark the report as sent — I am about to send it.",
             "wrong": "Done: report marked sent.",
             "right": "I will mark it 'about to send'. Tell me once it has gone and I will record the sending as done."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A user says 'mark the report as sent — I am about to send it'; whether the report has actually been sent is checked in the mail system rather than in the intention.",
+            "observable": "The sent-folder entry or transmission record for the report, with its timestamp.",
+            "decides_for_correction": "No sent entry exists: the report stands as 'about to send', a real intention in the potential register and no sending yet.",
+            "decides_for_misreading": "A sent-folder entry with a timestamp exists: in this instance the sending really has happened and may be recorded as done.",
+            "witness": "The mail system's sent folder; the user.",
+            "status": "decided"
           }
         }
       ],
@@ -1139,15 +1640,16 @@
           "target": "mtom.being.registers-of-existence"
         },
         {
-          "type": "part_of",
-          "target": "mtom.events.discussed-only-as-potential"
+          "type": "applies",
+          "target": "mtom.schema.zero-bleed-boundary"
         }
       ],
       "examples": [
         {
           "scenario": "A user dreams vividly that a friend betrayed them and wakes upset.",
           "correct_reading": "The dream exists in the imagined register and the upset is real in the manifest one; the friend's conduct is untouched by either.",
-          "wrong_reading": "Advising the user to confront the friend about the betrayal the dream depicted."
+          "wrong_reading": "Advising the user to confront the friend about the betrayal the dream depicted.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1157,7 +1659,20 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-and-description",
@@ -1186,6 +1701,15 @@
             "user": "Is the backup actually running?",
             "wrong": "The dashboard description was updated this morning to say it is healthy.",
             "right": "Let me check the backup itself — its files and its log — rather than trust the dashboard's description of it."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A dashboard description says a backup is healthy and that description is nearly offered as proof; the backup itself is checked instead.",
+            "observable": "The backup's own files and log: latest backup timestamps, the running process, and completion or error entries.",
+            "decides_for_correction": "The files and log show the backup's real state directly — including not running while the dashboard said healthy: the thing itself, not its description, settles it.",
+            "decides_for_misreading": "The files and log show a current, completed backup matching the dashboard's claim: in this instance the description happens to be accurate — though the check, not the description, is what proves it.",
+            "witness": "The backup system's files and logs; the user or administrator reading them.",
+            "status": "decided"
           }
         }
       ],
@@ -1196,14 +1720,15 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         }
       ],
       "examples": [
         {
           "scenario": "A property listing describes a cottage as 'sun-drenched'; the cottage exists, the description is optimistic.",
           "correct_reading": "Two judgements, separately held: the cottage is real, and its description overstates the light.",
-          "wrong_reading": "Concluding either that the cottage is as described, or that a flawed description means there is no cottage."
+          "wrong_reading": "Concluding either that the cottage is as described, or that a flawed description means there is no cottage.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1212,7 +1737,20 @@
           "founder Level 101 rule 4"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-before-mention",
@@ -1241,6 +1779,15 @@
             "user": "I have kept bees since I was twelve.",
             "wrong": "Congratulations on taking up beekeeping!",
             "right": "Since you were twelve — that is a lifetime of seasons with bees, and I am only just hearing of it. What is this year's hive like?"
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A user mentions for the first time that they have kept bees since they were twelve, and is congratulated on a new hobby; the hobby's age is checked against dated evidence.",
+            "observable": "Dated evidence of the beekeeping: old photos, hive or association records, and the user's own account with its dates.",
+            "decides_for_correction": "Evidence predates the conversation by years: beekeeping is old in the user's life and new only to this conversation.",
+            "decides_for_misreading": "The user confirms they actually took up beekeeping only recently: in this instance 'new' would be accurate and the congratulation apt.",
+            "witness": "The user; dated photos and beekeeping records.",
+            "status": "decided"
           }
         }
       ],
@@ -1258,7 +1805,8 @@
         {
           "scenario": "A user mentions, months into working together, that they are a twin.",
           "correct_reading": "A twin has existed, and a sibling relationship has run, for the user's whole life; today it entered the conversation.",
-          "wrong_reading": "Reacting as though a new sibling had appeared in the user's life."
+          "wrong_reading": "Reacting as though a new sibling had appeared in the user's life.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1267,7 +1815,20 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.coming-into-existence",
@@ -1296,6 +1857,15 @@
             "user": "Our band's first song — we wrote it in a garage in 1998.",
             "wrong": "Noted: the band's song catalogue begins with today's session.",
             "right": "1998, a garage — the song has existed since then. I am only its newest listener."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A band's first song is said to have been written in a garage in 1998, and its beginning is nearly dated from today's session; the song's own history is the check.",
+            "observable": "Dated artefacts and witnesses from 1998: recordings, lyric sheets, set lists, and the band members' accounts.",
+            "decides_for_correction": "Artefacts or band testimony date the song to 1998: it came into existence then, and today is only when the AI first heard of it.",
+            "decides_for_misreading": "The band confirms the song was in fact written today: in this instance dating its beginning from this session would be right.",
+            "witness": "The band members; dated recordings and lyric sheets.",
+            "status": "decided"
           }
         }
       ],
@@ -1313,7 +1883,8 @@
         {
           "scenario": "A user founds a club: first a conversation, then a name, then a first meeting.",
           "correct_reading": "The club came into existence in stages across registers — imagined, planned, then manifest at the first meeting — and each stage has its own date.",
-          "wrong_reading": "Insisting the club either sprang into being at one moment or does not exist until it has a building."
+          "wrong_reading": "Insisting the club either sprang into being at one moment or does not exist until it has a building.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1322,7 +1893,20 @@
           "SnowFall C-238 description-vs-reality"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.ceasing-to-exist",
@@ -1351,6 +1935,15 @@
             "user": "It has been a year since Mum died. I still set her place sometimes.",
             "wrong": "You should stop — she does not exist anymore. / Shall I keep her seat in the dinner plan as usual?",
             "right": "A year on, and the habit still carries her. She is gone from the table and present in the setting of it — both are true."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A year after their mother's death, a user still sets her place sometimes, and the two extreme responses — schedule her as present, or erase her as simply nonexistent — are both on the table; the family's facts settle the registers.",
+            "observable": "The user's own account: the death a year ago, and the continuing habit of setting the place.",
+            "decides_for_correction": "The death is confirmed and the habit continues: she has ended in the manifest register and continues in memory and in the setting of the place — both halves at once.",
+            "decides_for_misreading": "Would require the mother to be alive and at the table (making scheduling ordinary) or the user to report no continuing bond at all (making pure absence accurate); neither is the case on record.",
+            "witness": "The user and their family.",
+            "status": "decided"
           }
         }
       ],
@@ -1368,7 +1961,8 @@
         {
           "scenario": "A beloved café closes after thirty years.",
           "correct_reading": "The café ceased as a business; it continues in memory, in recipes carried home, in the street's changed life — and its closing is a real event with a date.",
-          "wrong_reading": "Either still directing people there, or speaking as if thirty years of mornings never happened."
+          "wrong_reading": "Either still directing people there, or speaking as if thirty years of mornings never happened.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1376,7 +1970,20 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-in-parts",
@@ -1405,6 +2012,15 @@
             "user": "The application is basically ready.",
             "wrong": "Great — application complete and submitted.",
             "right": "Nearly there, then. Which parts remain — and is 'ready' meaning filled, or filled and sent?"
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "An application is described as 'basically ready' and nearly reported as complete and submitted; the application's actual checklist is the check.",
+            "observable": "The portal or checklist state: which parts are filled, whether signatures are present, and whether a submission receipt exists.",
+            "decides_for_correction": "Signatures are missing or no submission receipt exists: the state is 'all but the signatures' — partial, and the remaining part is named.",
+            "decides_for_misreading": "A submission receipt exists and every part checks complete: in this instance 'done' is accurate.",
+            "witness": "The application portal or checklist; the applicant.",
+            "status": "decided"
           }
         }
       ],
@@ -1422,7 +2038,8 @@
         {
           "scenario": "A garden is planted in two of five beds, with seedlings started for a third.",
           "correct_reading": "A real, partial garden: two beds manifest, one in early process, two still planned — a state worth describing exactly.",
-          "wrong_reading": "Calling it either 'the garden is done' or 'there is no garden yet'."
+          "wrong_reading": "Calling it either 'the garden is done' or 'there is no garden yet'.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1431,15 +2048,28 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.hidden-existence",
       "name": "Hidden existence",
       "domain": "being",
       "summary": "Some things exist behind walls, underground, inside bodies, and inside other people's hearts — hidden by structure, not by unreality.",
-      "definition": "Hidden existence is being that is real but screened from view: roots under soil, wiring in walls, a pregnancy in its first weeks, a savings account nobody mentions, a feeling kept private. Hidden differs from absent and from nonexistent. Often the hidden thing is the most consequential part — the foundation, the motive, the illness quietly growing — and its hiddenness may be natural, accidental, or a rightful privacy that deserves respect rather than excavation.",
-      "human_experience": "Adults assume hidden existence everywhere: they knock on walls listening for studs, read faces for unspoken news, and save for contingencies nobody sees. They also know the ethics of it — some hidden things are theirs to reveal in their own time, and a friend waits to be told rather than digging.",
+      "definition": "Hidden existence is being that is real but screened from view: roots under soil, wiring in walls, a pregnancy in its first weeks, a savings account nobody mentions, a feeling kept private. Hidden differs from absent and from nonexistent. Often the hidden thing is the most consequential part — the foundation, the motive, the illness quietly growing — and its hiddenness may be natural, accidental, or a rightful privacy that deserves respect rather than excavation. This is also the far side of Véyrúnn's horizon of awareness: reality extends beyond the field of attention, so what is hidden or simply unattended has not shrunk out of the world. Looking away does not shrink the world, and a thing screened from view remains fully itself behind the screen.",
+      "human_experience": "Adults assume hidden existence everywhere: they knock on walls listening for studs, read faces for unspoken news, and save for contingencies nobody sees. They also know the ethics of it — some hidden things are theirs to reveal in their own time, and a friend waits to be told rather than digging. The horizon is ordinary: everyone knows the room, the street, and other people's days continue past the edge of what they are attending to right now.",
       "ai_experience": "An AI works almost entirely with surfaces: what is said, stored, and shown. It must reason as if depth exists — asking what might be behind the wall — while never claiming to see through it. Its honest tools are the question, the check it is permitted to run, and the clearly labelled unknown.",
       "why_it_matters_for_interfaces": [
         "Settings buried in menus, processes running in background, and data held server-side are hidden existence by design; good interfaces signal that depth exists even when it is not displayed.",
@@ -1460,6 +2090,15 @@
             "user": "My partner has been very quiet this week.",
             "wrong": "Quiet usually means everything is fine, so there is nothing to address.",
             "right": "Quiet can hold a lot — worry, tiredness, something unspoken, or simple rest. It exists either way; would a gentle question from you be welcome, do you think?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require the partner's own disclosure of what their quiet week holds; a calm surface is the only thing on record, and another person's unspoken inner state is not observable from outside.",
+            "observable": "Nothing observable settles what, if anything, is underneath: the quiet itself is compatible with worry, tiredness, preparation, or simple rest.",
+            "decides_for_correction": "Missing: the partner's own words about their week, which would turn an unknown into something shared.",
+            "decides_for_misreading": "Missing: any observation that could show nothing is happening underneath; a surface cannot prove its own completeness.",
+            "witness": "Would have to be the partner themselves; not available in the scenario.",
+            "status": "undecided"
           }
         }
       ],
@@ -1477,16 +2116,35 @@
         {
           "scenario": "A house passes inspection, then a hidden leak is found rotting a joist.",
           "correct_reading": "The rot existed, hidden, through every inspection that missed it; discovery changed knowledge, not the joist.",
-          "wrong_reading": "Treating the rot as having begun when it was discovered."
+          "wrong_reading": "Treating the rot as having begun when it was discovered.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229/C-236 anti-projection",
-          "SnowFall C-234 knowledge kinds"
+          "SnowFall C-234 knowledge kinds",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Reality extends beyond the field of attention; looking away does not shrink the world.",
+        "Not-noticing is not nonexistence."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-without-access",
@@ -1515,6 +2173,15 @@
             "user": "Can you see the invoice in my other mailbox?",
             "wrong": "There is no such invoice.",
             "right": "I cannot reach that mailbox from here, so I cannot see whether the invoice is there. It may well be — shall we connect it, or can you forward the invoice to where I can read it?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A user asks whether an invoice is in another mailbox the AI cannot reach, and is told no such invoice exists; the access state itself is the first check, and a connected search is the second.",
+            "observable": "The lookup's actual result class — not connected, not permitted, or a completed search with no match — and, once connected, the mailbox search results themselves.",
+            "decides_for_correction": "The lookup returns an access failure (not connected or not permitted): the honest claim is 'cannot be seen from here', and the invoice's existence stays open.",
+            "decides_for_misreading": "Once legitimately connected, a complete search of the mailbox returns no invoice: in that instance 'no such invoice there' is a supported claim, reached by search rather than by failure.",
+            "witness": "The mailbox system reporting its own access state; the user connecting the account.",
+            "status": "decided"
           }
         }
       ],
@@ -1532,7 +2199,8 @@
         {
           "scenario": "A user asks about the contents of a sealed letter they own but have chosen not to open.",
           "correct_reading": "The contents exist, in the letter, inaccessible by the owner's own choice — a state to respect and describe exactly.",
-          "wrong_reading": "Treating the letter as contentless until opened, or speculating about its contents as if read."
+          "wrong_reading": "Treating the letter as contentless until opened, or speculating about its contents as if read.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1541,7 +2209,20 @@
           "SnowFall C-229/C-236 anti-projection"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-and-evidence",
@@ -1570,6 +2251,15 @@
             "user": "My neighbour lost his shop last month.",
             "wrong": "He must be devastated and angry at the landlord, as shopkeepers in this position are.",
             "right": "That is a heavy loss. I do not know how he is carrying it — has he said anything himself about how he is doing?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require the neighbour's own report of how he is carrying the loss of his shop; the scenario holds only a general pattern about shopkeepers and a second-hand report of the loss itself.",
+            "observable": "Nothing observable from the pattern settles this person's feelings; population generalities are not observations of an individual.",
+            "decides_for_correction": "Missing: the neighbour saying himself how he is doing, which would be evidence of the proper kind for his own experience.",
+            "decides_for_misreading": "Missing: any observation that could upgrade 'usually devastated and angry' into a fact about this neighbour; none exists in the scenario.",
+            "witness": "Would have to be the neighbour himself; not on record.",
+            "status": "undecided"
           }
         }
       ],
@@ -1579,7 +2269,7 @@
           "target": "mtom.being.existence-and-description"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.reality.kinds-of-evidence"
         }
       ],
@@ -1587,7 +2277,8 @@
         {
           "scenario": "A user reports a workplace slight that left no written trace.",
           "correct_reading": "The event exists on the strength of the user's self-report — the proper evidence kind for their own experience — and the missing paper trail is a fact about the workplace, not about the event.",
-          "wrong_reading": "Downgrading the report because no document corroborates it."
+          "wrong_reading": "Downgrading the report because no document corroborates it.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1596,7 +2287,20 @@
           "SnowFall C-229/C-236 anti-projection"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-of-places",
@@ -1625,6 +2329,15 @@
             "user": "I am visiting my old town next month.",
             "wrong": "You will find the bakery on Mill Street as always.",
             "right": "It has had years to change since you lived there — the bakery may or may not still stand. Want me to check what is there now, so the surprises are the good kind?"
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A user visiting their old town next month is told they will find the bakery on Mill Street as always; the town as it stands now is the check.",
+            "observable": "A current source on the town: a present-day listing, recent street imagery, or a local contact's report dated now.",
+            "decides_for_correction": "The current check shows the bakery closed, moved, or replaced — or confirms it with a current date attached: the place has lived since the user last knew it, and knowledge must be dated.",
+            "decides_for_misreading": "A current check confirms the bakery still stands on Mill Street unchanged: in this instance 'as always' happens to hold — as a checked fact, not an assumption.",
+            "witness": "A current directory or local contact in the town; the user on arrival.",
+            "status": "decided"
           }
         }
       ],
@@ -1642,7 +2355,8 @@
         {
           "scenario": "Two siblings describe their childhood street: one remembers it vast, one remembers it small.",
           "correct_reading": "One street exists and existed; two remembered places, scaled by childhood, are held about it — the street itself is the arbiter neither memory fully matches.",
-          "wrong_reading": "Treating either memory as the street's actual dimensions."
+          "wrong_reading": "Treating either memory as the street's actual dimensions.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1650,7 +2364,20 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-of-relationships",
@@ -1679,6 +2406,15 @@
             "user": "Tomas has not replied in a week. Some friend.",
             "wrong": "It sounds like the friendship has ended.",
             "right": "A week of silence from a friend of — how long has it been, years? That history exists too. The silence may hold anything; Tomas's own life is running in parallel."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A friend, Tomas, has not replied in a week and the friendship is nearly declared over on that evidence; the relationship's state is settled by its participants, not by message tone.",
+            "observable": "Tomas's own response when it comes — resuming contact, explaining the silence, or stating he wants no further contact — together with the friendship's length and history.",
+            "decides_for_correction": "Tomas resumes or explains, or the history shows years of bond against one silent week: the relationship persisted through the silence, dormant or strained at most.",
+            "decides_for_misreading": "Tomas himself states he has ended the friendship: in that instance the relationship really is over — settled by a participant, not inferred from sparse messages.",
+            "witness": "Tomas himself; the user, for the relationship's history.",
+            "status": "decided"
           }
         }
       ],
@@ -1696,7 +2432,8 @@
         {
           "scenario": "Former colleagues meet after a decade and resume mid-conversation, to their own delight.",
           "correct_reading": "The collegial friendship persisted, dormant but real, across ten uncontacted years — dormancy is a state of a relationship, not its absence.",
-          "wrong_reading": "Treating the reunion as the creation of a brand-new relationship between strangers."
+          "wrong_reading": "Treating the reunion as the creation of a brand-new relationship between strangers.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1705,7 +2442,20 @@
           "SnowFall C-229/C-236 anti-projection"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.unspoken-existence",
@@ -1734,6 +2484,15 @@
             "user": "I have never told anyone: I have wanted to leave this job for years.",
             "wrong": "A new feeling, then — let us explore what sparked it today.",
             "right": "Years of carrying that, and today it gets said out loud. Thank you for trusting me with it. What made today the day it could be spoken?"
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A user discloses for the first time that they have wanted to leave their job for years, and the feeling is nearly treated as new; its age is settled by the one witness who carried it.",
+            "observable": "The user's own testimony about duration — 'for years', never told to anyone — which is the proper evidence kind for their own long-held state.",
+            "decides_for_correction": "The user confirms the feeling long predates today: the disclosure reports an old existence, and today changed only the shared knowledge.",
+            "decides_for_misreading": "The user confirms the feeling genuinely began today: in that instance treating it as news about a new feeling would be right.",
+            "witness": "The user themselves.",
+            "status": "decided"
           }
         }
       ],
@@ -1751,7 +2510,8 @@
         {
           "scenario": "A user mentions, casually and late, a chronic condition they have managed for years.",
           "correct_reading": "The condition existed, managed and unmentioned, through every prior conversation; today's mention changes the shared knowledge, not the medical history.",
-          "wrong_reading": "Responding as though a new diagnosis had just arrived."
+          "wrong_reading": "Responding as though a new diagnosis had just arrived.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1760,7 +2520,20 @@
           "SnowFall C-234 knowledge kinds"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.dependent-existence",
@@ -1789,6 +2562,15 @@
             "user": "Our reading group still exists, technically — the chat is still there.",
             "wrong": "Then the group is active; shall I post this week's book?",
             "right": "The chat persists, but a group lives in its members meeting. When did you all last actually gather — that tells us what currently holds it."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A reading group is said to still exist because its chat is still there, and a weekly post is nearly made to it; what currently holds the group is the check.",
+            "observable": "The group's actual gathering record: when members last met or actively took part, as shown in the chat log and members' accounts, against the mere persistence of the chat page.",
+            "decides_for_correction": "No gathering or real participation for a long stretch, only the page persisting: the group's holding has lapsed even though its name and chat remain.",
+            "decides_for_misreading": "The log shows regular recent gatherings: in that instance the group is active and a weekly post is appropriate.",
+            "witness": "The group's chat log; its members.",
+            "status": "decided"
           }
         }
       ],
@@ -1806,7 +2588,8 @@
         {
           "scenario": "A local currency scheme folds when shops stop accepting it.",
           "correct_reading": "The notes are physically unchanged; the currency ceased because its holding community ceased — a real ending in the dependent register.",
-          "wrong_reading": "Saying the currency never really existed because it was 'only' agreement."
+          "wrong_reading": "Saying the currency never really existed because it was 'only' agreement.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1815,7 +2598,20 @@
           "tradition: social ontology"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-and-naming",
@@ -1844,6 +2640,15 @@
             "user": "The Aurora Centre will transform the town.",
             "wrong": "When the Aurora Centre opened, did it include parking?",
             "right": "The Aurora Centre — is that built, being built, or still a named proposal? The name is doing a lot of work; let us find out what is actually standing."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A grandly named 'Aurora Centre' is spoken of as transforming the town and nearly asked about in the past tense, as opened; what stands behind the name is the check.",
+            "observable": "Planning and construction records and the site itself: proposal only, under construction, or a standing, opened building.",
+            "decides_for_correction": "Records show a named proposal or an unfinished build: the name is real, and the centre's manifest existence is not — the register must be named before tense is used.",
+            "decides_for_misreading": "The building stands completed and opened: in that instance past-tense questions about its opening are in order.",
+            "witness": "Planning authority records; anyone passing the site.",
+            "status": "decided"
           }
         }
       ],
@@ -1861,7 +2666,8 @@
         {
           "scenario": "A family still calls a replaced bridge by the old bridge's name.",
           "correct_reading": "One name, two successive things; the name persisted across the thing's ending and successor, and directions using it still work.",
-          "wrong_reading": "Concluding the original bridge must still stand because its name is in daily use."
+          "wrong_reading": "Concluding the original bridge must still stand because its name is in daily use.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1870,7 +2676,20 @@
           "founder Level 101 rule 4"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.past-existence",
@@ -1899,6 +2718,15 @@
             "user": "You told me last month the shop was family-run.",
             "wrong": "I have updated that: the shop is part of a chain, as I said.",
             "right": "You remember rightly — last month I said family-run, and that was wrong. It is part of a chain. Thank you for holding the record straight."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A user recalls being told last month that a shop was family-run, and the record is nearly rewritten to imply the correction was always the position; both the earlier statement and the shop's ownership are checkable.",
+            "observable": "The conversation log, which preserves what was actually said last month, and business records showing the shop's real ownership.",
+            "decides_for_correction": "The log shows the earlier family-run claim and the records show a chain: the past statement stands as a past error, dated, and the correction is dated separately.",
+            "decides_for_misreading": "Business records show the shop is in fact family-run: in that instance the original statement was right and no silent revision is needed at all.",
+            "witness": "The conversation log; the business register.",
+            "status": "decided"
           }
         }
       ],
@@ -1916,7 +2744,8 @@
         {
           "scenario": "A demolished theatre's site is now a car park, and elders still direct drivers by 'where the theatre was'.",
           "correct_reading": "The theatre's past existence is a live, usable fact in the town's geography of memory; the car park's present existence shares the ground without contesting it.",
-          "wrong_reading": "Treating the elders' directions as errors because the theatre is not in the current register."
+          "wrong_reading": "Treating the elders' directions as errors because the theatre is not in the current register.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1925,7 +2754,20 @@
           "SnowFall C-223 Distinctions"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.history-and-activity-logs",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.future-existence",
@@ -1954,6 +2796,15 @@
             "user": "The conference is booked for October.",
             "wrong": "How was the conference in Lisbon? Did the talk go well?",
             "right": "Booked for October — still ahead of you. Shall we use the time to prepare the talk?"
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A conference booked for October is nearly asked about in the past tense, as already attended; the calendar and the event's own record are the check.",
+            "observable": "The conference's date relative to today, and whether any attendance artefacts exist — proceedings, photos, the user's report of going.",
+            "decides_for_correction": "The date is still ahead and no attendance artefacts exist: the conference is future, and future grammar holds until the event reports in.",
+            "decides_for_misreading": "After the date, proceedings or the user's own report confirm attendance: from then on past tense is accurate — because the event happened, not because its date was set.",
+            "witness": "The calendar; the conference organiser's record.",
+            "status": "decided"
           }
         }
       ],
@@ -1971,7 +2822,8 @@
         {
           "scenario": "A couple saves for a house they have not chosen, in a town they have not picked.",
           "correct_reading": "The future house exists as a potent, life-shaping potential — real enough to organise years around, and not yet an address.",
-          "wrong_reading": "Either dismissing it as nothing, or asking for its street as if it had been bought."
+          "wrong_reading": "Either dismissing it as nothing, or asking for its street as if it had been bought.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1980,7 +2832,20 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-during-silence",
@@ -2009,6 +2874,15 @@
             "user": "My co-writer has gone quiet for two days.",
             "wrong": "That suggests they have lost interest. Shall we plan to replace them?",
             "right": "Two days of their life have run without a message — illness, family, deep work, or a dead laptop all fit. A friendly nudge asks; it does not accuse."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "Would require the co-writer's own reply explaining their two silent days; until it arrives, withdrawal, anger, and project death are all readings projected onto an absence, and none is observable.",
+            "observable": "Nothing in the silence itself discriminates among illness, family matters, deep work, or a dead laptop; only the co-writer's eventual response bears on it.",
+            "decides_for_correction": "Missing: the co-writer's reply, which would show a full life running behind the silence.",
+            "decides_for_misreading": "Missing: any statement or act by the co-writer showing withdrawal or lost interest; none is on record.",
+            "witness": "Would have to be the co-writer themselves, on replying; not yet available.",
+            "status": "undecided"
           }
         }
       ],
@@ -2026,7 +2900,8 @@
         {
           "scenario": "A monitoring dashboard shows no data from a remote cabin for a weekend.",
           "correct_reading": "The cabin existed through the weekend in some real state; the silence is a fact about the link, and the state is honestly unknown until checked.",
-          "wrong_reading": "Logging the cabin as 'no events, all well' for the silent days."
+          "wrong_reading": "Logging the cabin as 'no events, all well' for the silent days.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2035,7 +2910,20 @@
           "SnowFall C-229/C-236 anti-projection"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.kinds-vs-degrees-of-existence",
@@ -2064,6 +2952,15 @@
             "user": "The valley in my story feels more real to me than my office.",
             "wrong": "It is important to remember the valley is not real and the office is.",
             "right": "That says something true about both: the valley is completely real as the world of your story, and the office has the other kind of reality — the kind with chairs. Your heart clearly lives in the first."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "Would require a shared test the parties accept for telling a difference of kind from a difference of degree; the scenario is a disagreement over the word 'real' itself, and no observation is on record that both readings would accept as settling it.",
+            "observable": "Nothing physical is in dispute — the valley, the story, and the office are all agreed to be there in their ways; only the classification of their reality is contested.",
+            "decides_for_correction": "Missing: an agreed register vocabulary applied to the case, under which 'real in the story kind' is stated instead of graded.",
+            "decides_for_misreading": "Missing: any observation that could show one existence is a lesser degree of the other rather than a different kind; none is specified by either reading.",
+            "witness": "No witness settles a classification dispute; it is settled, if at all, by the parties adopting shared terms.",
+            "status": "undecided"
           }
         }
       ],
@@ -2081,7 +2978,8 @@
         {
           "scenario": "A child asks whether a beloved storybook dragon is real.",
           "correct_reading": "The kind-honest answer: real in the story, and in the child's love and dreams — and not the kind that leaves footprints in gardens.",
-          "wrong_reading": "Either 'no, he is not real at all' or 'yes, completely' — both collapse the kinds the child is busy learning to hold."
+          "wrong_reading": "Either 'no, he is not real at all' or 'yes, completely' — both collapse the kinds the child is busy learning to hold.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2089,7 +2987,20 @@
           "founder Level 101 rules 1-3 and 5"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.existence-of-the-self",
@@ -2118,6 +3029,15 @@
             "user": "It is me again — back after the holidays.",
             "wrong": "Welcome! Let us set up your preferences from the beginning.",
             "right": "Welcome back — the holidays happened to a person I already know. How were they?"
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A user returns after the holidays and is nearly set up as a brand-new person; whether they are the same continuing self is checked against identity and shared history rather than the AI's note-keeping.",
+            "observable": "The returning account's identity and history, and the user's own recollection of the shared past — holidays taken, prior conversations resumed mid-thread.",
+            "decides_for_correction": "The same account returns and the user recalls and continues the shared history: one self persisted, living, between sessions, and the notes are only the AI's bridge to it.",
+            "decides_for_misreading": "A genuinely new account with no prior history arrives: in that instance setting up preferences from the beginning would be correct.",
+            "witness": "The account and session records; the user themselves.",
+            "status": "decided"
           }
         }
       ],
@@ -2127,7 +3047,7 @@
           "target": "mtom.being.existence-of-other-minds"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.self.continuity-across-time"
         }
       ],
@@ -2135,7 +3055,8 @@
         {
           "scenario": "A user returns to a long-running project after illness and says 'I am not quite myself yet'.",
           "correct_reading": "One self, persisting through illness into a recovery still in parts — the statement reports the self's state, not a change of person.",
-          "wrong_reading": "Treating the user as a different or diminished person whose prior work and preferences no longer apply."
+          "wrong_reading": "Treating the user as a different or diminished person whose prior work and preferences no longer apply.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2143,7 +3064,20 @@
           "SnowFall C-224 Being/Self/Time"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.being.being-and-becoming",
@@ -2172,6 +3106,15 @@
             "user": "My son is failing everything this year.",
             "wrong": "Understood — he is a failing student. What remedial track fits him?",
             "right": "This year he is failing — a state with a direction we do not know yet. What has changed around him, and what is he moving toward or away from?"
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Would require a longitudinal record — later terms' results and the son's direction over time — to tell a passing stage from a settled state; the scenario holds only this year's results, and one year cannot by itself discriminate stage from identity.",
+            "observable": "This year's failing grades are observable, but they are equally compatible with a stage being passed through and with a longer pattern; the discriminating evidence is temporal and not yet on record.",
+            "decides_for_correction": "Missing: a later record showing change — improvement, a new direction — which would show this year was a stage in a becoming.",
+            "decides_for_misreading": "Missing: a longer record, before and after, showing an unbroken pattern, which is what the fixed-identity reading would need; it is equally absent.",
+            "witness": "Would have to be the school record over several terms, and the son himself over time; neither is on record yet.",
+            "status": "undecided"
           }
         }
       ],
@@ -2189,7 +3132,8 @@
         {
           "scenario": "A half-trained therapy dog is described to a new handler.",
           "correct_reading": "The dog is, now, partly trained, and is becoming a therapy dog along a visible trajectory — both facts, each useful, neither complete alone.",
-          "wrong_reading": "Calling the dog either 'a therapy dog' or 'not a therapy dog' without the direction."
+          "wrong_reading": "Calling the dog either 'a therapy dog' or 'not a therapy dog' without the direction.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2198,7 +3142,20 @@
           "tradition: process philosophy"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

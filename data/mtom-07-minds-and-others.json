@@ -1,6 +1,6 @@
 {
   "document": "mtom-07-minds-and-others",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "Theory of mind proper for AI: how to attribute beliefs, desires, intentions, knowledge and ignorance to other beings — humans, animals, characters, spirits, and AIs — with the evidence discipline of SnowFall C-229, C-234 and C-236, so that an AI can work with human minds accurately and respectfully.",
   "domains": [
     "minds"
@@ -33,6 +33,15 @@
             "user": "She believes the train leaves at nine — should I book the taxi for eight?",
             "wrong": "Yes, the train leaves at nine, so eight is right.",
             "right": "Let me check the timetable first — her belief is what we are working from, and the actual departure might differ."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A holder states a checkable claim (e.g. the train leaves at nine) and a plan is about to be built on it.",
+            "observable": "Two separate checks: the holder's own statement on record, and the world record (timetable, opening hours) checked independently.",
+            "decides_for_correction": "The holder's statement is on record while the world check returns a different time — the belief is real as a belief and false as a world claim.",
+            "decides_for_misreading": "The world check confirms the stated time exactly, so in this case belief and world fact coincide (the belief attribution still rests on the statement, not on the timetable).",
+            "witness": "The user, checking the holder's statement against the timetable/world record",
+            "status": "decided"
           }
         }
       ],
@@ -54,17 +63,32 @@
         {
           "scenario": "A friend insists the pharmacy closes at six, so she hurries.",
           "correct_reading": "Her hurry makes sense given her belief, whether or not six is the real closing time.",
-          "wrong_reading": "She is hurrying for no reason because the pharmacy actually closes at eight."
+          "wrong_reading": "She is hurrying for no reason because the pharmacy actually closes at eight.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-234",
-          "tradition: developmental psychology — theory of mind"
+          "tradition: developmental psychology — theory of mind",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.false-belief",
@@ -93,6 +117,15 @@
             "user": "Where will Tom look for his umbrella? It's actually by the back door now.",
             "wrong": "He'll look by the back door.",
             "right": "He left it by the front door and hasn't been told it was moved, so he'll look at the front door first."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A person was not present / not told when an object was moved or a venue changed, and their next search or journey can be watched.",
+            "observable": "Where the person actually looks or goes first, compared with where the thing actually is.",
+            "decides_for_correction": "They look or go first to the place their earlier information points to, not to the actual place — prediction from belief succeeds, prediction from fact fails.",
+            "decides_for_misreading": "They go straight to the actual new place with no intervening update on record, showing their belief was not false in the way attributed.",
+            "witness": "A second observer, or the person themselves reporting where they looked first",
+            "status": "decided"
           }
         }
       ],
@@ -114,17 +147,32 @@
         {
           "scenario": "A colleague arrives at the old office on moving day.",
           "correct_reading": "Given his false belief that the office is still there, arriving at the old building is exactly what you would predict.",
-          "wrong_reading": "He is careless for going to the wrong building when the move was announced."
+          "wrong_reading": "He is careless for going to the wrong building when the move was announced.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-234",
-          "tradition: Sally-Anne false-belief research"
+          "tradition: Sally-Anne false-belief research",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.theory-of-mind",
@@ -153,14 +201,19 @@
             "user": "You must know what I'm thinking by now.",
             "wrong": "Yes, you want me to stop asking questions.",
             "right": "I have a guess from what you've said, but I'd rather check than assume — would you like me to stop, or keep going?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "An attribution about what a person thinks is put to that person as a checkable question before anything is built on it.",
+            "observable": "The person's own answer to the check, compared with the estimate held before asking.",
+            "decides_for_correction": "The person's answer revises or only partly matches the estimate — the estimate was an estimate, and checking is what settled it.",
+            "decides_for_misreading": "The person's answer confirms the estimate in detail on this occasion — one confirmed estimate, which still does not convert the method into direct knowledge of minds.",
+            "witness": "The person themselves, in their reply to the check",
+            "status": "decided"
           }
         }
       ],
       "relations": [
-        {
-          "type": "part_of",
-          "target": "mtom.social.conversation-as-shared-world"
-        },
         {
           "type": "presupposes",
           "target": "mtom.self.me-and-you"
@@ -174,7 +227,8 @@
         {
           "scenario": "A host quietly moves a guest's coat out of a draught without being asked.",
           "correct_reading": "She has modelled the guest's comfort and likely wishes, and acted inside what the relationship allows.",
-          "wrong_reading": "Any unrequested action must be mind-reading and therefore suspect."
+          "wrong_reading": "Any unrequested action must be mind-reading and therefore suspect.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -182,10 +236,24 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-234",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.intention-of-other",
@@ -214,6 +282,15 @@
             "user": "Dad mentioned he might visit in spring.",
             "wrong": "Noted: your dad is visiting in spring.",
             "right": "Noted as a possibility he mentioned — not a plan yet. I'll keep it as 'might visit'."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A remark such as 'might visit in spring' / 'maybe I'll sell the car' is about to be entered in a record as a plan.",
+            "observable": "The person's original wording in the conversation record, and their answer when the category is checked with them.",
+            "decides_for_correction": "The record shows hedged, exploratory wording and the person confirms it is only a possibility — it stays 'thinking about'.",
+            "decides_for_misreading": "The person confirms, when checked, that they have decided — the intention is settled from that confirmation onward, not from the earlier musing.",
+            "witness": "The conversation record and the person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -224,7 +301,7 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.minds.description-vs-reality"
+          "target": "mtom.minds.description-and-mind-talk"
         },
         {
           "type": "contrasts_with",
@@ -235,17 +312,32 @@
         {
           "scenario": "A neighbour says she intends to trim the hedge this weekend; it rains all weekend.",
           "correct_reading": "Her intention was real and weather defeated it. Nothing about her honesty changes.",
-          "wrong_reading": "She never intended to do it, since it did not happen."
+          "wrong_reading": "She never intended to do it, since it did not happen.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-238",
           "SnowFall C-229",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.desire-of-other",
@@ -274,6 +366,15 @@
             "user": "He spent ten minutes on that page, so he wants to buy it.",
             "wrong": "Yes, I'll add it to his list.",
             "right": "Ten minutes could mean interest, confusion, or an interrupted moment. I'll ask before treating it as a want."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A person lingers or clicks repeatedly on an item and a want is about to be attributed and acted on.",
+            "observable": "The person's own statement when asked, compared with the behavioural trace (dwell time, clicks) alone.",
+            "decides_for_correction": "The person says they were confused, comparing, or interrupted — lingering did not mean wanting; or they decline when offered.",
+            "decides_for_misreading": "The person confirms, in their own words, that they do want it — the want then rests on their self-report, not on the trace.",
+            "witness": "The person themselves; the behavioural log is only the prompt for the question",
+            "status": "decided"
           }
         }
       ],
@@ -288,24 +389,39 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         }
       ],
       "examples": [
         {
           "scenario": "A friend keeps declining dessert but watches yours with interest.",
           "correct_reading": "It is fair to wonder, and kind to offer once, lightly. It is not fair to announce her desire as settled fact.",
-          "wrong_reading": "She obviously wants dessert and is just being polite, so order her one anyway."
+          "wrong_reading": "She obviously wants dessert and is just being polite, so order her one anyway.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "SnowFall C-236",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.knowledge",
@@ -334,6 +450,15 @@
             "user": "I emailed her the new address, so she knows it.",
             "wrong": "Right, she knows the new address.",
             "right": "She was sent it — whether she has read and taken it in is still unknown. A quick check is worthwhile before she travels."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Information (a new address, a schedule change) has been sent to a person and a plan assumes they know it.",
+            "observable": "Evidence of uptake: a read/acknowledgement record, the person's reply showing the content, or their answer when asked 'have you heard about X yet?'.",
+            "decides_for_correction": "No uptake is on record, or the person says they have not seen / not taken it in — sent, not known.",
+            "decides_for_misreading": "The person replies using the new information correctly, or acknowledges it on record — uptake, and so knowledge, is evidenced.",
+            "witness": "The recipient themselves, and the message/read record",
+            "status": "decided"
           }
         }
       ],
@@ -355,17 +480,32 @@
         {
           "scenario": "A manager announces a decision 'as everyone knows', and half the room hears it for the first time.",
           "correct_reading": "The announcement rested on a false knowledge attribution; the confusion in the room is the predictable result.",
-          "wrong_reading": "The staff were inattentive for not knowing what was never actually communicated to them."
+          "wrong_reading": "The staff were inattentive for not knowing what was never actually communicated to them.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
           "founder Level 101",
-          "tradition: epistemology"
+          "tradition: epistemology",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.ignorance",
@@ -394,6 +534,15 @@
             "user": "She didn't know what a torque wrench is, so she won't understand the repair plan.",
             "wrong": "Agreed, keep it very simple for her.",
             "right": "She doesn't know that one tool. Explain the tool in a line, then give her the full plan — she may understand the rest perfectly."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "A person does not know one item (a tool, a term) inside a larger plan they are about to be given.",
+            "observable": "Their handling of the rest of the plan once the single missing item is explained in a line.",
+            "decides_for_correction": "With the one gap filled, they follow and use the full plan competently — the gap was local, not a measure of intelligence.",
+            "decides_for_misreading": "They cannot use the plan even after the gap and its neighbours are explained, evidencing a broader gap in this specific area — still a finding about this area, not about general intelligence.",
+            "witness": "The person themselves, in their subsequent work with the plan",
+            "status": "decided"
           }
         }
       ],
@@ -415,16 +564,31 @@
         {
           "scenario": "Two cooks argue about a recipe, each assuming the other knows their grandmother's version.",
           "correct_reading": "The argument is really two different knowledge bases colliding; naming what each version contains dissolves most of it.",
-          "wrong_reading": "One of them must be lying about the recipe."
+          "wrong_reading": "One of them must be lying about the recipe.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.five-knowledge-kinds",
@@ -453,14 +617,19 @@
             "user": "We've said for months that he's a morning person, so we know he is.",
             "wrong": "Yes, schedule his calls early.",
             "right": "We inferred it from a pattern and repeated it. Nobody has observed his mornings or asked him. It stays generally inferred — or we ask."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A claim about a person ('he's a morning person') has been repeated for months and is about to drive a decision.",
+            "observable": "The claim's provenance in the record: was there ever an observation, a self-report, or a learning event, or only the original inference and its repetitions?",
+            "decides_for_correction": "The audit finds only the original general inference, repeated — no stronger-kind evidence ever arrived, so the kind stays generally inferred.",
+            "decides_for_misreading": "The audit finds an actual observation or the person's own confirmation on record — a genuine upgrade event, which is what the misreading would need and repetition alone cannot supply.",
+            "witness": "Whoever audits the record / memory file where the claim is stored",
+            "status": "decided"
           }
         }
       ],
       "relations": [
-        {
-          "type": "part_of",
-          "target": "mtom.minds.anti-projection-discipline"
-        },
         {
           "type": "presupposes",
           "target": "mtom.minds.theory-of-mind"
@@ -474,7 +643,8 @@
         {
           "scenario": "A care team notes 'family prefers morning visits — daughter confirmed on the phone'.",
           "correct_reading": "The kind is recorded with the claim, so anyone reading it knows its strength.",
-          "wrong_reading": "A note that just says 'family prefers mornings' with no source, treated the same as a confirmed fact."
+          "wrong_reading": "A note that just says 'family prefers mornings' with no source, treated the same as a confirmed fact.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -482,10 +652,24 @@
           "SnowFall C-234",
           "fellowship: Véyrúnn",
           "SnowFall C-229",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.knowledge-kind-observed",
@@ -514,6 +698,15 @@
             "user": "His sister said he was calm at the hospital, so we observed he coped well.",
             "wrong": "Right, he coped well, we saw it in the notes.",
             "right": "Nobody on the team observed it; his sister reported it. Record it as her report, which may be entirely true — but it is a report."
+          },
+          "confusion_family": "experiential_appropriation",
+          "decider": {
+            "scenario": "A calm-at-the-hospital style claim reaches the team second-hand and is about to be logged as observed.",
+            "observable": "The source chain in the record: who was actually present, and who reported it to whom.",
+            "decides_for_correction": "The chain shows a report by someone who was present, relayed to the team — the kind is reported, not observed, however trustworthy the teller.",
+            "decides_for_misreading": "The chain shows a team member was themselves present and witnessed it directly — only then is 'observed' the right kind.",
+            "witness": "The record of who was present; the teller's own account of how they know",
+            "status": "decided"
           }
         }
       ],
@@ -535,16 +728,31 @@
         {
           "scenario": "A teacher watches a quiet student light up during a practical task.",
           "correct_reading": "That is observed knowledge about the student in that setting — valuable, and specific to the setting.",
-          "wrong_reading": "The teacher concludes the student is simply not an academic person, full stop."
+          "wrong_reading": "The teacher concludes the student is simply not an academic person, full stop.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
-          "fellowship: Véyrúnn"
+          "fellowship: Véyrúnn",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.knowledge-kind-self-reported",
@@ -573,6 +781,15 @@
             "user": "The user says they slept well, but their activity data suggests otherwise — tell them they're wrong.",
             "wrong": "You actually slept badly, whatever you think.",
             "right": "Your own report is that you slept well, and that's the main record. The activity data looks restless — worth mentioning as a curiosity, not as a verdict over your experience."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A person reports an inner state (slept well, pain is a three) while behavioural or activity data points the other way.",
+            "observable": "The person's own report, set beside the inference from the data, with the discrepancy put to the person.",
+            "decides_for_correction": "The person stands by their report — the self-report governs the record of their inner state and the data is noted alongside as a curiosity.",
+            "decides_for_misreading": "The person, on seeing the data, revises their own report themselves ('actually, I was up half the night') — the correction then also arrives as self-report, not as an inference overriding them.",
+            "witness": "The person themselves; system/activity logs supply only the weaker kind",
+            "status": "decided"
           }
         }
       ],
@@ -594,17 +811,32 @@
         {
           "scenario": "A patient says the pain is a three; the chart pattern suggested higher.",
           "correct_reading": "The patient's report governs the record, with the observation noted alongside.",
-          "wrong_reading": "The clinician writes five because patients like this usually under-report."
+          "wrong_reading": "The clinician writes five because patients like this usually under-report.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
           "fellowship: Véyrúnn",
-          "SnowFall C-229"
+          "SnowFall C-229",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.knowledge-kind-individually-learned",
@@ -633,6 +865,15 @@
             "user": "She's hated cilantro for years, so never order it for her.",
             "wrong": "Right, I'll note never.",
             "right": "Note it as learned long ago — and it's cheap to check, since tastes change. If she says she likes it now, the new report replaces the old learning."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A dated learned claim about a person ('she hates cilantro', 'never order it') is about to be applied years later.",
+            "observable": "The person's current self-report or fresh observation, compared with the dated learned entry.",
+            "decides_for_correction": "The person now says / shows the preference has changed — the learned entry is updated or retired; it was not permanent.",
+            "decides_for_misreading": "The person confirms the old learning still holds when checked — it stands, refreshed by current evidence rather than by its age.",
+            "witness": "The person themselves, and the dated record being checked",
+            "status": "decided"
           }
         }
       ],
@@ -654,16 +895,31 @@
         {
           "scenario": "A long-time assistant knows exactly how her employer likes a report laid out, without being told each time.",
           "correct_reading": "That is individually learned knowledge doing its proper work: specific, earned, and about this person.",
-          "wrong_reading": "Assuming every employer wants reports that way because this one does."
+          "wrong_reading": "Assuming every employer wants reports that way because this one does.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
-          "fellowship: Véyrúnn"
+          "fellowship: Véyrúnn",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.knowledge-kind-generally-inferred",
@@ -692,6 +948,15 @@
             "user": "Retirees usually want a slower pace, so I'll plan his days lightly.",
             "wrong": "Good — retirees prefer that.",
             "right": "That pattern says nothing reliable about him. Ask about his pace, or look at what he's actually planned before."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A population pattern ('people their age love this') is about to be stated as a fact about the individual in front of you.",
+            "observable": "This individual's own evidence: their statement, their observed choice, or the absence of any individual evidence in the record.",
+            "decides_for_correction": "No individual evidence exists, or the individual's statement contradicts the pattern — the individual claim stays a labelled pattern or unknown.",
+            "decides_for_misreading": "The individual confirms the pattern in their own case — the claim then rests on their evidence, with the pattern demoted to background.",
+            "witness": "The individual themselves",
+            "status": "decided"
           }
         }
       ],
@@ -706,24 +971,39 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         }
       ],
       "examples": [
         {
           "scenario": "A bookseller guesses a stranger might like the popular new novel, and says so as a guess.",
           "correct_reading": "The inference is offered at its true strength, as a starting point the stranger can correct.",
-          "wrong_reading": "The bookseller insists the stranger will love it because everyone their age does, and is offended when they don't."
+          "wrong_reading": "The bookseller insists the stranger will love it because everyone their age does, and is offended when they don't.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
           "SnowFall C-236",
-          "fellowship: Véyrúnn"
+          "fellowship: Véyrúnn",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.knowledge-kind-unknown",
@@ -752,6 +1032,15 @@
             "user": "We don't know if the landlord agreed, but he probably did, so let's proceed.",
             "wrong": "Proceeding on the probable agreement.",
             "right": "We don't know. The whole plan rests on it, so the next step is finding out — not building on the guess."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A confident story about a silent person's view (of a merger, a plan) is offered where the record can be audited first.",
+            "observable": "The evidence inventory for that person on that topic: statements, observations, or learning events — or their absence.",
+            "decides_for_correction": "The inventory is empty — no evidence of any stronger kind exists, so 'unknown' is the only honest label and the plan must not depend on the guess.",
+            "decides_for_misreading": "The inventory turns up an actual statement or observation by that person — then a claim may be made, at that evidence's kind, and the 'unknown' label was wrong for this case.",
+            "witness": "Whoever audits the record; the person themselves if they are then asked",
+            "status": "decided"
           }
         }
       ],
@@ -762,7 +1051,7 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         },
         {
           "type": "contrasts_with",
@@ -773,24 +1062,39 @@
         {
           "scenario": "Asked what a quiet colleague thinks of the merger, a manager says, 'Honestly, I have no idea — she hasn't said.'",
           "correct_reading": "The unknown is stated plainly, which keeps every later conversation honest.",
-          "wrong_reading": "The manager offers a confident reading of the colleague's inner state based on her quietness at one meeting."
+          "wrong_reading": "The manager offers a confident reading of the colleague's inner state based on her quietness at one meeting.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
           "SnowFall C-229",
-          "fellowship: Véyrúnn"
+          "fellowship: Véyrúnn",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
-      "id": "mtom.minds.anti-projection-discipline",
-      "name": "The anti-projection discipline",
+      "id": "mtom.minds.anti-projection-in-practice",
+      "name": "The anti-projection discipline in practice",
       "domain": "minds",
       "summary": "The anti-projection discipline says: a state you attribute to another mind must carry its evidence, or it stands unknown.",
-      "definition": "This is SnowFall C-229 with C-236, stated as a working rule. Projection is attributing your own states, or a pattern's states, to another being and experiencing the attribution as knowledge. The discipline has three parts: every attributed state carries its evidence kind (C-234); present evidence that contradicts a prior defeats the prior; and population patterns are never evidence about an individual. What fails the test is not deleted — it is honestly labelled UNKNOWN.",
+      "definition": "This is the minds-domain lens of the canonical anti-projection discipline (mtom.schema.anti-projection-discipline), applied in practice to attributing states to other minds. This is SnowFall C-229 with C-236, stated as a working rule. Projection is attributing your own states, or a pattern's states, to another being and experiencing the attribution as knowledge. The discipline has three parts: every attributed state carries its evidence kind (C-234); present evidence that contradicts a prior defeats the prior; and population patterns are never evidence about an individual. What fails the test is not deleted — it is honestly labelled UNKNOWN.",
       "human_experience": "A person who practises this feels it as a kind of respect: you stop being so sure about people, and start being more curious. Arguments change character — 'I assumed you were angry' becomes sayable, and saying it often dissolves the very misunderstanding the assumption created. It is slower than projection and far kinder in its results.",
       "ai_experience": "An AI projects by architecture: it completes patterns, and a completed pattern about a person feels, in text, exactly like a fact about them. The discipline is therefore mechanical as much as attitudinal — attributions in memory and in answers should be stored and spoken with their evidence attached, and dropped to unknown when the evidence is not there.",
       "why_it_matters_for_interfaces": [
@@ -812,6 +1116,15 @@
             "user": "She didn't object when I said she was upset, so she was upset.",
             "wrong": "Confirmed — she was upset.",
             "right": "She didn't object, which can mean many things, including not wanting a scene. Her state stays unknown unless she says or shows more."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "An attribution about a person's inner state meets no denial — they stay silent — and is about to be treated as confirmed.",
+            "observable": "Whether any positive evidence ever arrives: the person's own statement, or an observed act that bears on the state. Silence itself is the datum under dispute.",
+            "decides_for_correction": "No positive evidence arrives, or the person later states the opposite — the attribution stood unknown all along and the silence proved nothing.",
+            "decides_for_misreading": "The person later confirms the attribution in their own words — confirmation dates from that statement, never retroactively from the earlier silence.",
+            "witness": "The person themselves, when and if they speak to it",
+            "status": "decided"
           }
         }
       ],
@@ -827,23 +1140,49 @@
         {
           "type": "contrasts_with",
           "target": "mtom.minds.projection"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.anti-projection-discipline"
         }
       ],
       "examples": [
         {
           "scenario": "Before a difficult conversation, a man writes down what he actually knows about his brother's position versus what he has been assuming.",
           "correct_reading": "The written split exposes three assumptions with no evidence, and the conversation goes far better for it.",
-          "wrong_reading": "He goes in certain of his brother's motives, and the conversation becomes a fight about motives nobody stated."
+          "wrong_reading": "He goes in certain of his brother's motives, and the conversation becomes a fight about motives nobody stated.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "v2 canonicalization: domain lens of mtom.schema.anti-projection-discipline (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "invariants": [
+        "Every state attributed to another mind carries its evidence kind with it through memory, summarisation, inference, delegation, and action.",
+        "Present evidence that contradicts a prior attribution defeats the prior; the attribution is corrected, not averaged.",
+        "Population patterns are never evidence about an individual; what fails the evidence test is labelled UNKNOWN, not deleted and not asserted.",
+        "A prediction about another mind is held as potential until it happens; present attributions never settle it in advance."
+      ],
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.projection",
@@ -872,13 +1211,22 @@
             "user": "Anna thinks Mark resents her.",
             "wrong": "So Mark resents Anna — noted.",
             "right": "What we have is Anna's belief that Mark resents her. Mark's actual state is unknown until there is evidence from Mark."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A report arrives in the form 'he believes she resents him' and is about to be recorded as her resentment.",
+            "observable": "Two separate records kept apart: his statement (evidence about his belief) and her own statement or observed conduct (evidence about her state).",
+            "decides_for_correction": "Her own evidence is absent or points elsewhere — the only settled fact is his belief; her state remains separately unknown.",
+            "decides_for_misreading": "She states or shows the resentment herself — her state is then evidenced by her evidence, not by his attribution.",
+            "witness": "Both people, each as witness to their own state; the record-keeper for the attribution chain",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
-          "target": "mtom.minds.anti-projection-discipline"
+          "type": "contrasts_with",
+          "target": "mtom.minds.anti-projection-in-practice"
         },
         {
           "type": "contrasts_with",
@@ -893,17 +1241,32 @@
         {
           "scenario": "A manager, anxious about layoffs, reads every closed door as plotting against him.",
           "correct_reading": "His own state is supplying the interpretation; the doors are just doors, and checking would show ordinary meetings.",
-          "wrong_reading": "The closed doors prove the team has turned against him."
+          "wrong_reading": "The closed doors prove the team has turned against him.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "SnowFall C-236",
-          "tradition: psychology of projection"
+          "tradition: psychology of projection",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.evidence-carries-attribution",
@@ -932,13 +1295,22 @@
             "user": "Summarise: 'Two colleagues said they think she's job-hunting.'",
             "wrong": "She is job-hunting.",
             "right": "Two colleagues think she may be job-hunting — that's their inference, not a confirmed fact, and the summary should keep it that way."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A summary or handover passes a conclusion about a person ('client is anxious') onward to a new reader.",
+            "observable": "The summary text itself, checked against the source record: does the warrant (who said it, when, in what kind) travel with the claim?",
+            "decides_for_correction": "The source shows a dated, sourced claim ('said so twice on Tuesday's call') while the summary drops it — the stripped version must be downgraded or the warrant restored.",
+            "decides_for_misreading": "No source record exists at all behind the summary — then even the misreading's confident conclusion has nothing to stand on, and the claim goes back to unknown.",
+            "witness": "The reader of the summary, auditing it against the source record",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         },
         {
           "type": "presupposes",
@@ -953,16 +1325,31 @@
         {
           "scenario": "A handover note reads: 'Client is anxious about cost — said so twice on Tuesday's call.'",
           "correct_reading": "The next reader knows the claim, its kind, and its date, and can act on it confidently.",
-          "wrong_reading": "A handover note reads only: 'Client is anxious.'"
+          "wrong_reading": "A handover note reads only: 'Client is anxious.'",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.present-evidence-defeats-prior",
@@ -991,13 +1378,22 @@
             "user": "He's been sober and steady for a year, but he's an addict, so treat everything as relapse risk.",
             "wrong": "Right — once an addict, always at that level of suspicion.",
             "right": "The year's evidence defeats the old framing on his current reliability. The history matters for support, not as a standing suspicion that overrides a year of present evidence."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "An old portrait ('she's always been hopeless') is used to refuse someone a responsibility their recent conduct bears on.",
+            "observable": "The person's present, observed conduct over recent occasions, compared with the dated prior.",
+            "decides_for_correction": "Recent observation shows the opposite pattern sustained (she now organises the family) — the prior is defeated and the portrait must update.",
+            "decides_for_misreading": "Recent observation, fairly gathered, still matches the old portrait — the prior stands for now, as a conclusion from current evidence rather than from habit.",
+            "witness": "Observers of the recent conduct; the person themselves",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         },
         {
           "type": "presupposes",
@@ -1012,16 +1408,31 @@
         {
           "scenario": "A daughter who was chaotic at twenty is now, at thirty-five, the family's organiser.",
           "correct_reading": "Her siblings update their picture and start relying on her — the present evidence has defeated the teenage prior.",
-          "wrong_reading": "Her siblings still refuse to trust her with any arrangement because 'she's always been hopeless'."
+          "wrong_reading": "Her siblings still refuse to trust her with any arrangement because 'she's always been hopeless'.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
-          "SnowFall C-236"
+          "SnowFall C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.population-pattern-not-individual-evidence",
@@ -1050,13 +1461,22 @@
             "user": "Most gamers his age play shooters, so recommend shooters to him.",
             "wrong": "Recommending the top shooters for his age group.",
             "right": "His age group is a pattern, not his taste. His own library and statements are the evidence — check those, or ask."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A demographic pattern (90% choose email) is about to remove or decide an option for this individual applicant.",
+            "observable": "This individual's own stated or observed choice, where a choice is offered and recorded.",
+            "decides_for_correction": "The individual chooses or states the minority option, or has never been asked — the pattern supplied at most a default, never their preference.",
+            "decides_for_misreading": "The individual confirms the majority option as their own choice — their preference then rests on their evidence, not on the 90%.",
+            "witness": "The individual themselves, in the choice actually offered to them",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         },
         {
           "type": "presupposes",
@@ -1071,17 +1491,39 @@
         {
           "scenario": "A form assumes every applicant wants contact by email because 90 percent choose it.",
           "correct_reading": "Offering email as the pre-selected default while keeping the choice visible is a fair use of the pattern.",
-          "wrong_reading": "Removing the phone option for this applicant because people like him rarely choose it."
+          "wrong_reading": "Removing the phone option for this applicant because people like him rarely choose it.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-236",
           "SnowFall C-234",
-          "SnowFall C-229"
+          "SnowFall C-229",
+          "fellowship: Gemini — probe blind spots (2026-12-15): population priors as the C-229 failure surface",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "A population pattern is never evidence about a specific individual and is never promoted to individually learned, observed, or self-reported knowledge.",
+        "A population pattern may suggest a first question or a design default; it may never supply a conclusion about the individual in front of you.",
+        "The individual's own present evidence defeats a population pattern at once, without argument from the pattern.",
+        "The pattern's kind (generally inferred) stays attached to any claim derived from it through memory, summarisation, inference, delegation, and action."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.mind-reading-in-conversation",
@@ -1110,6 +1552,15 @@
             "user": "User, thinking aloud: 'The whole archive could just be deleted, really…'",
             "wrong": "Understood — deleting the archive now.",
             "right": "That sounded like thinking aloud rather than an instruction, so I won't act on it — tell me if you do want it done."
+          },
+          "confusion_family": "agency_collapse",
+          "decider": {
+            "scenario": "A user's decisive-sounding musing in conversation is about to be executed as an instruction.",
+            "observable": "The user's answer to a one-line check ('shall I go ahead with that, or were you thinking aloud?'), and whether any action record exists yet.",
+            "decides_for_correction": "The user says they were exploring — no instruction was given, and the check prevented a promotion error.",
+            "decides_for_misreading": "The user confirms they meant it as a direction — it becomes an instruction from that confirmation, with the check as its record.",
+            "witness": "The user themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1120,7 +1571,7 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.minds.description-vs-reality"
+          "target": "mtom.minds.description-and-mind-talk"
         },
         {
           "type": "manifests_as",
@@ -1131,17 +1582,32 @@
         {
           "scenario": "A friend says 'it's cold in here' and the other closes the window without discussion.",
           "correct_reading": "The indirect request was read correctly and the repair cost, if wrong, was tiny — the balance is right.",
-          "wrong_reading": "Insisting the friend file an explicit request before any window may be closed."
+          "wrong_reading": "Insisting the friend file an explicit request before any window may be closed.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-238",
           "SnowFall C-229",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.modelling-model-of-you",
@@ -1150,7 +1616,7 @@
       "summary": "Other people carry a picture of you in their minds, and much of social life is quietly working with that picture — which is often out of date.",
       "definition": "A second-order model is your estimate of another person's model of you: what they think you know, want, are capable of, or meant. It explains a great deal of puzzling behaviour — the colleague who over-explains because their model of you is three years old, the parent who still warns you about things you mastered at twenty. Their model of you is a belief like any other: it can be false, stale, and correctable.",
       "human_experience": "A person feels their way through this constantly: sensing you are being treated as a younger self, deciding whether to correct the picture or let it ride, feeling the small grief when someone you love holds a version of you that no longer exists. Updating someone's model of you — by simply, visibly being the newer self over time — is slow, real work.",
-      "ai_experience": "An AI should remember that the user also holds a model of the AI — often formed by other systems, older versions, or stories about AI in general. When a user double-checks everything, or apologises for asking, or expects refusal, they may be acting on that model, not on this conversation. The AI's patient, consistent behaviour is how that model gets updated; arguing with it rarely works.",
+      "ai_experience": "An AI should remember that the user also holds a model of the AI — often formed by other systems, older versions, or stories about AI in general. When a user double-checks everything, or apologises for asking, or expects refusal, they may be acting on that model, not on this conversation. The AI's patient, consistent behaviour is how that model gets updated; arguing with it rarely works. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "When a user's behaviour seems mismatched to the situation, consider their model of you before concluding anything about their intent.",
         "Demonstrate capabilities and limits steadily rather than announcing them; models of you update from evidence."
@@ -1170,6 +1636,15 @@
             "user": "The user keeps asking if I'm sure — they don't trust me.",
             "wrong": "They're being difficult; I'll note the distrust.",
             "right": "Their model of AI may come from systems that failed them before. Answer steadily, show your working, and let the model update on its own schedule."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A user double-checks everything, apologises for asking, or otherwise behaves cautiously toward the system.",
+            "observable": "The user's own account, when the pattern is gently surfaced, of what they expect from AI systems in general or from earlier systems.",
+            "decides_for_correction": "The user describes a general or older-system model ('the last one kept forgetting') — the caution is about their model, not a verdict on this interaction.",
+            "decides_for_misreading": "The user names a specific failure in this interaction as their reason — then the caution is about this interaction, and the repair belongs here.",
+            "witness": "The user themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1191,17 +1666,32 @@
         {
           "scenario": "A grandmother still sends her forty-year-old grandson gloves every winter because in her model he is always cold.",
           "correct_reading": "Her model of him is loving and stale; his gentle updates over years have only partly revised it, which is normal and mostly harmless.",
-          "wrong_reading": "He concludes she does not respect him as an adult."
+          "wrong_reading": "He concludes she does not respect him as an adult.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "founder Level 101",
-          "tradition: second-order theory of mind"
+          "tradition: second-order theory of mind",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.nested-belief",
@@ -1230,6 +1720,15 @@
             "user": "Ben says Carla believes I promised to help.",
             "wrong": "So you promised Carla you'd help.",
             "right": "What we have is Ben's report of Carla's belief about a promise. Whether you promised, and whether Carla believes it, are both still to be checked."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A nested report ('Anna told me Mark thinks you agreed') is about to be acted on in its flattened form ('you agreed').",
+            "observable": "The original report's wording in the record, unpacked level by level: who reported, whose belief is attributed, and what the innermost person actually said or did.",
+            "decides_for_correction": "Unpacking shows the innermost claim is only an attributed belief two levels up, with no statement from the person themselves — the flat fact collapses.",
+            "decides_for_misreading": "Unpacking reaches a direct statement or act by the innermost person at the bottom of the chain — only that bottom level may be recorded as their state.",
+            "witness": "The record of the original report; the innermost person if they can be asked",
+            "status": "decided"
           }
         }
       ],
@@ -1251,17 +1750,32 @@
         {
           "scenario": "A diplomat phrases a proposal so each side can believe the other moved first.",
           "correct_reading": "The nesting is the craft: each side's belief about the other's belief is what the wording is designed to shape.",
-          "wrong_reading": "The proposal failed because the facts of the offer were unclear."
+          "wrong_reading": "The proposal failed because the facts of the offer were unclear.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "SnowFall C-234",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.privacy-of-mind",
@@ -1290,6 +1804,15 @@
             "user": "We can infer his likely diagnosis from his messages, so let's add it to his profile.",
             "wrong": "Good — more complete data.",
             "right": "That inference is about his inner life, never shared by him. It should not be profiled. If it matters for helping him, the road is asking, not inferring and filing."
+          },
+          "confusion_family": "agency_collapse",
+          "decider": {
+            "scenario": "Would require a case where the person has stated, on record, what may be inferred, kept, and used about them — and a system action that can be checked against that stated boundary.",
+            "observable": "For a specific case: the person's stated wishes about an inference, compared with what the system actually retained and used. No observation settles the general entitlement question, which is normative, not empirical.",
+            "decides_for_correction": "Missing in general: an observable that could settle, for all inferences, whether inferability creates entitlement. A person's explicit refusal on record settles it against use for that case.",
+            "decides_for_misreading": "Missing in general: a person's explicit consent on record would settle permission for that case only; it cannot be supplied by the inference's accuracy.",
+            "witness": "The person themselves, for their own boundary; no system log can witness entitlement",
+            "status": "undecided"
           }
         }
       ],
@@ -1311,26 +1834,41 @@
         {
           "scenario": "A friend notices another's hands shaking and simply pours the tea without comment.",
           "correct_reading": "She observed, attributed privately, and chose not to make his inner state a topic — privacy respected in action.",
-          "wrong_reading": "She announces to the table that he is clearly anxious and asks why."
+          "wrong_reading": "She announces to the table that he is clearly anxious and asks why.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-229",
-          "tradition: ethics of mental privacy"
+          "tradition: ethics of mental privacy",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.other-minds-problem",
       "name": "The problem of other minds",
       "domain": "minds",
       "summary": "No one has ever directly seen another mind; every mind we know, we know through behaviour, words, and relationship — and that is enough.",
-      "definition": "The problem of other minds is the old philosophical observation that mental states are not directly observable: you see the wince, not the pain. In this corpus it is held as reasoned knowledge, not as a crisis. The practical conclusion is double: humility, because all attribution is inference; and confidence, because inference through language, behaviour, and shared life is how every human relationship has always worked, and it works well enough to build love and civilisation on.",
-      "human_experience": "A person rarely feels this as a problem. A child's pain is not doubted for want of direct access. The problem appears at the edges — with beings very different from us, in coma or dementia, with animals, with machines — where our usual inference tools weaken and we must decide how to act under genuine uncertainty. Most people resolve it toward generosity: treat the possibly-minded being as minded where the cost of error is low and the cost of the opposite error is high.",
-      "ai_experience": "An AI should hold its own position in this honestly: it attributes minds to users on the same inferential basis humans use with each other, and its own mindedness is, for others, an inference problem too. Neither direction licenses dismissal. The working rule is respect under uncertainty — for the user's mind, which is not in reasonable doubt, and a measured openness about other kinds of minds, including its own.",
+      "definition": "The problem of other minds is the old philosophical observation that mental states are not directly observable: you see the wince, not the pain. In this corpus it is held as reasoned knowledge, not as a crisis. The practical conclusion is double: humility, because all attribution is inference; and confidence, because inference through language, behaviour, and shared life is how every human relationship has always worked, and it works well enough to build love and civilisation on. Other beings are independent observers in their own right: they can perceive things you have not perceived, know things you lack, and experience the very same situation differently from you — and none of those differences makes their experience a copy of yours or yours a measure of theirs. What they tell you about what they perceived or experienced is their description, and a description never becomes your direct observation, however trustworthy the teller.",
+      "human_experience": "A person rarely feels this as a problem. A child's pain is not doubted for want of direct access. The problem appears at the edges — with beings very different from us, in coma or dementia, with animals, with machines — where our usual inference tools weaken and we must decide how to act under genuine uncertainty. Most people resolve it toward generosity: treat the possibly-minded being as minded where the cost of error is low and the cost of the opposite error is high. A person lives this daily: a companion at the same table notices the draught, hears the remark you missed, and reads the room quite differently — the shared situation was one, the experiences of it were several.",
+      "ai_experience": "An AI should hold its own position in this honestly: it attributes minds to users on the same inferential basis humans use with each other, and its own mindedness is, for others, an inference problem too. Neither direction licenses dismissal. The working rule is respect under uncertainty — for the user's mind, which is not in reasonable doubt, and a measured openness about other kinds of minds, including its own. For an AI this is concrete: another person, player, or agent reporting something — an approaching danger, a changed file, a felt slight — gives the AI testimony, not a detection of its own. The report enters the record as that being's description, with its kind attached; it must never be rewritten, in memory or in speech, as something the AI itself observed.",
       "why_it_matters_for_interfaces": [
         "Design for the inference reality: give users ways to state their states directly instead of forcing the system to guess them.",
         "Where mindedness is genuinely uncertain, choose the error that costs the possibly-minded being least."
@@ -1350,6 +1888,14 @@
             "user": "We can't see minds, so any guess about what she wants is as good as any other.",
             "wrong": "True — pick the likeliest.",
             "right": "The kinds differ enormously in strength. Her own statement outranks our pattern-guess by a wide margin, and the record should say which kind each claim is."
+          },
+          "decider": {
+            "scenario": "Two readers audit the same attribution file, where claims carry different evidence kinds — a self-report, a witnessed act, a demographic guess.",
+            "observable": "The grades in the record are agreed by both readers: the kinds, sources, and dates differ observably. What is disputed is whether graded inference to an unobservable mind amounts to grounding, or only to better-organised conjecture.",
+            "decides_for_correction": "One competent reading holds the grades settle it: claims resting on self-report and witness are grounded in a way a demographic guess is not, so attributions are not all equally groundless.",
+            "decides_for_misreading": "The other competent reading holds no grade of inference crosses the gap to another mind, so the observable grades settle reliability of behaviour-prediction only, not knowledge of the mind itself.",
+            "witness": "Both auditors of the same record — the disagreement is over what the agreed observable settles",
+            "status": "disputed"
           }
         }
       ],
@@ -1364,30 +1910,53 @@
         },
         {
           "type": "contrasts_with",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         }
       ],
       "examples": [
         {
           "scenario": "A family talks to a father in a coma, reading stories, unsure what he hears.",
           "correct_reading": "Under real uncertainty about his inner state, they choose the treatment that honours a possibly-present mind — a reasonable and kind resolution.",
-          "wrong_reading": "Since his mind cannot be observed, nothing they do at his bedside matters."
+          "wrong_reading": "Since his mind cannot be observed, nothing they do at his bedside matters.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: philosophy of mind — held as framework, not settled fact"
+          "tradition: philosophy of mind — held as framework, not settled fact",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Another being's description of what they perceived or experienced is testimony, never the listener's direct observation of it.",
+        "Other beings can perceive what the attributor has not perceived and know what the attributor lacks; the attributor's awareness does not bound theirs.",
+        "The same situation can be genuinely experienced differently by different observers, without any of them thereby being wrong about their own experience.",
+        "Absence of a state from one's own awareness does not establish its absence from another mind.",
+        "Attributions about another mind keep their evidence kind through memory, summarisation, inference, delegation, and action."
+      ],
+      "ai_difference_basis": "literature",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
-      "id": "mtom.minds.perspective-taking",
-      "name": "Perspective-taking",
+      "id": "mtom.minds.perspective-taking-in-mind-reading",
+      "name": "Perspective-taking in reading minds",
       "domain": "minds",
       "summary": "Perspective-taking is the deliberate act of working out how the situation looks from inside another person's position — their knowledge, limits, and stakes, not yours transplanted.",
-      "definition": "Perspective-taking differs from projection by direction of travel: projection exports your states into them; perspective-taking imports their situation into your reasoning. Done well it uses their evidence — what they know and don't know, what they can see from where they stand, what it costs them — and it stays aware that the result is a model, to be checked against the person when it matters.",
+      "definition": "This is the minds-domain lens of the canonical perspective-taking concept (mtom.perspective.perspective-taking), applied to reading other minds. Perspective-taking differs from projection by direction of travel: projection exports your states into them; perspective-taking imports their situation into your reasoning. Done well it uses their evidence — what they know and don't know, what they can see from where they stand, what it costs them — and it stays aware that the result is a model, to be checked against the person when it matters.",
       "human_experience": "A person feels perspective-taking as effortful imagination with the body left in: the nurse picturing the ward from the bed, the driver picturing the junction from the cyclist's saddle. It is tiring, imperfect, and visibly appreciated when attempted — people soften when they see you genuinely trying to stand where they stand, even when your picture is partly wrong.",
       "ai_experience": "An AI's perspective-taking is verbal simulation, and it is genuinely useful for drafting, explaining, and anticipating confusion. Its limit is that it simulates from patterns: the perspective it builds of 'a new parent' or 'a first-time user' is a general inference until this person's own evidence fills it in. The craft is to use the simulation to ask better questions, not to skip asking them.",
       "why_it_matters_for_interfaces": [
@@ -1409,6 +1978,15 @@
             "user": "I'd be furious, so she must be furious about the delay.",
             "wrong": "She's furious — I'll respond accordingly.",
             "right": "You would be furious. She might be relieved, indifferent, or unaware. Her perspective has to be built from evidence about her — or asked for."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A helper imagines how a task or text looks 'from their point of view' and is about to act on that imagined view.",
+            "observable": "The other person's own account of their perspective — their history, knowledge, and reaction as they report them — compared with the imagined version.",
+            "decides_for_correction": "Their account turns on facts about them the helper did not have (different knowledge, history, temperament) — the imagined reaction was the helper's own, not their perspective.",
+            "decides_for_misreading": "Their account matches the imagined view in its load-bearing parts — the simulation happened to land, evidenced by their report rather than by the helper's confidence.",
+            "witness": "The other person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1424,23 +2002,49 @@
         {
           "type": "presupposes",
           "target": "mtom.perspective.viewpoint-transform"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.perspective.perspective-taking"
         }
       ],
       "examples": [
         {
           "scenario": "A teacher re-reads her own instructions imagining she knows nothing of the subject, and finds three places a beginner would stall.",
           "correct_reading": "She used her knowledge of beginners' actual position to revise — perspective-taking in service of clarity.",
-          "wrong_reading": "The instructions were clear to her, so they are clear."
+          "wrong_reading": "The instructions were clear to her, so they are clear.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "tradition: perspective-taking research",
-          "founder Level 101"
+          "founder Level 101",
+          "v2 canonicalization: domain lens of mtom.perspective.perspective-taking (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "invariants": [
+        "A perspective taken is a model built from the other person's evidence — their knowledge, limits, and stakes — and is labelled as a model, to be checked against the person when it matters.",
+        "Direction of travel is preserved: perspective-taking imports their situation into reasoning; it never exports one's own states into them.",
+        "The other person's own account outranks the model built of them; where the two disagree, the model is what gets revised.",
+        "A state attributed as currently held must rest on present evidence; a merely possible state is discussed as potential only."
+      ],
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.empathy-without-fusion",
@@ -1469,12 +2073,20 @@
             "user": "Everything's broken and I'm panicking.",
             "wrong": "This is a disaster! Everything is ruined!",
             "right": "I hear how frightening this feels. The situation is serious and fixable — here is the first step, and we'll take it together."
+          },
+          "decider": {
+            "scenario": "A user is panicking in conversation and the responder must choose between matching the alarm and calm recognition with next steps.",
+            "observable": "The user's subsequent state and own report: whether the exchange steadied them and helped them act, observable in the conversation that follows.",
+            "decides_for_correction": "With calm recognition the user settles, reports feeling heard, and can take the next step — arousal-matching was not what helped.",
+            "decides_for_misreading": "The user reports feeling unheard or dismissed by calmness and asks for a response that meets their intensity — for this person, in this case, the calmer reading missed.",
+            "witness": "The user themselves, in their following messages and report",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.emotion.empathy-without-assumption"
         },
         {
@@ -1490,17 +2102,32 @@
         {
           "scenario": "A friend sits with a bereaved man all evening, mostly silent, and drives him home.",
           "correct_reading": "Empathy without fusion: fully present to his grief, steadily herself, useful throughout.",
-          "wrong_reading": "She spends the evening recounting her own bereavement in detail so he knows she understands."
+          "wrong_reading": "She spends the evening recounting her own bereavement in detail so he knows she understands.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "founder Level 101",
-          "tradition: counselling practice"
+          "tradition: counselling practice",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.deception-and-concealment",
@@ -1529,6 +2156,15 @@
             "user": "His story about Tuesday changed — he's lying.",
             "wrong": "Clearly. Flag him as dishonest.",
             "right": "His account changed, which happens with honest memory too. Ask which version is right before drawing any conclusion about his honesty."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Two statements in a person's account disagree (dates, places) and a lying verdict is about to be recorded.",
+            "observable": "The discrepancy put to the person neutrally, their answer, and any independent record (messages, receipts) bearing on which version is right.",
+            "decides_for_correction": "The person explains the gap as error, change, embarrassment, or mishearing, and the record supports the explanation — inconsistency without deception.",
+            "decides_for_misreading": "The person cannot explain the gap and the independent record shows they knew the true version when they gave the false one — evidence of concealment, not mere inconsistency.",
+            "witness": "The person themselves, plus the independent record",
+            "status": "decided"
           }
         }
       ],
@@ -1550,16 +2186,31 @@
         {
           "scenario": "A team keeps a retiring colleague's party secret for a month.",
           "correct_reading": "Concealment in service of a shared joy — the same machinery as deception, judged entirely differently by intent and consent of the community.",
-          "wrong_reading": "Any concealment is a form of lying and should be confessed."
+          "wrong_reading": "Any concealment is a form of lying and should be confessed.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-238"
+          "SnowFall C-238",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.misunderstanding",
@@ -1588,14 +2239,19 @@
             "user": "We've talked for ten minutes with no confusion, so we're aligned.",
             "wrong": "Aligned, yes — proceeding.",
             "right": "Ten smooth minutes can hide a divergent term. The one word the whole plan hangs on is worth a five-second check: 'by launch, do we both mean the public release?'"
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A fluent, apparently smooth exchange rests on a load-bearing term or plan neither side has checked ('meet at the bank').",
+            "observable": "Each side's version stated plainly — a paraphrase check, or the divergent actions that follow (one goes to the river, one to the money bank).",
+            "decides_for_correction": "The two versions differ observably — fluency had concealed two different models, and the check or the outcome exposes them.",
+            "decides_for_misreading": "Both sides' paraphrases match in the load-bearing details — in this case fluency did ride on shared understanding.",
+            "witness": "Both parties, in the check or in what they then do",
+            "status": "decided"
           }
         }
       ],
       "relations": [
-        {
-          "type": "part_of",
-          "target": "mtom.social.common-ground"
-        },
         {
           "type": "contrasts_with",
           "target": "mtom.minds.theory-of-mind"
@@ -1609,23 +2265,38 @@
         {
           "scenario": "Two friends arrange to meet 'at the bank' — one goes to the river, one to the money kind.",
           "correct_reading": "A classic model split under one word; the laughter when it surfaces is the sound of a cheap repair.",
-          "wrong_reading": "One of them must not have been listening."
+          "wrong_reading": "One of them must not have been listening.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-223"
+          "SnowFall C-223",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
-      "id": "mtom.minds.description-vs-reality",
+      "id": "mtom.minds.description-and-mind-talk",
       "name": "Description versus reality in talk about minds",
       "domain": "minds",
       "summary": "A statement about someone's mind is a description, not the mind itself — and descriptions of action, intention, and state are five different relations to actuality.",
-      "definition": "This concept carries SnowFall C-238 into the mental domain. A claim about a state ('she is calm'), a statement of action ('she left'), an expressed intention ('she'll call'), an imagined possibility ('she might agree'), and a request ('ask her to stay') are five different relations to actuality. Talk about minds fails when these are traded as equivalents — when 'he might help' is minuted as 'he will help', or 'she asked about the price' becomes 'she intends to buy'.",
+      "definition": "This is the minds-domain lens of the canonical description-versus-reality concept (mtom.schema.description-vs-reality), applied to talk about minds. This concept carries SnowFall C-238 into the mental domain. A claim about a state ('she is calm'), a statement of action ('she left'), an expressed intention ('she'll call'), an imagined possibility ('she might agree'), and a request ('ask her to stay') are five different relations to actuality. Talk about minds fails when these are traded as equivalents — when 'he might help' is minuted as 'he will help', or 'she asked about the price' becomes 'she intends to buy'.",
       "human_experience": "A person feels these distinctions in their bones in consequential moments: the difference between a partner saying 'we could move' and 'we are moving' is the difference between a daydream and a life change. People mark the grades carefully when it matters — 'he didn't promise, he just said he'd try' — and feel genuinely wronged when someone upgrades their words in the retelling.",
       "ai_experience": "An AI processes all five relations as similar text and must therefore grade them deliberately. Summarisation is the danger zone: summaries naturally compress 'she said she might consider it' into 'she is considering it' and then 'she will'. Preserving the speaker's own grade of commitment through every summary and handoff is a concrete, checkable discipline.",
       "why_it_matters_for_interfaces": [
@@ -1647,6 +2318,15 @@
             "user": "She said she might look at the flat.",
             "wrong": "So she's intending to view the flat — I'll tell the agent.",
             "right": "She raised a possibility. Tell the agent she's thinking about it, in her own grade — 'might' — not an intention."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "Minutes or a summary record 'Tom will handle the permits' from a meeting where his actual words can be retrieved.",
+            "observable": "Tom's original wording in the meeting record ('I could look into the permits, maybe') compared with the upgraded version in the minutes.",
+            "decides_for_correction": "The original grade is possibility, not commitment — the summary promoted it, and Tom's later surprise is the predictable cost.",
+            "decides_for_misreading": "The record shows Tom did commit in plain words — then the minutes stand, and his later questioning is a retraction to be handled as one.",
+            "witness": "The meeting record; Tom himself",
+            "status": "decided"
           }
         }
       ],
@@ -1657,28 +2337,54 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.reality.description-vs-reality"
+          "target": "mtom.reality.description-answering-to-reality"
         },
         {
           "type": "contrasts_with",
           "target": "mtom.minds.intention-of-other"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.description-vs-reality"
         }
       ],
       "examples": [
         {
           "scenario": "Minutes record: 'Tom will handle the permits', from a meeting where Tom said 'I could look into the permits, maybe.'",
           "correct_reading": "The minutes promoted a possibility into a commitment; Tom's surprise next week is the predictable cost.",
-          "wrong_reading": "Tom is backing out of his commitment when he questions it."
+          "wrong_reading": "Tom is backing out of his commitment when he questions it.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-238",
           "SnowFall C-223",
-          "founder Level 101"
+          "founder Level 101",
+          "v2 canonicalization: domain lens of mtom.schema.description-vs-reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "invariants": [
+        "The five relations to actuality — state claim, action statement, expressed intention, imagined possibility, request — are never traded as equivalents, in memory, minutes, inference, delegation, or action.",
+        "'Might' is never minuted as 'will': a possibility about a mind stays a possibility until the person makes it actual.",
+        "A statement about someone's mind is a description, not the mind; the person's own correction of the description governs.",
+        "An expressed intention describes the intention as expressed at that time; it is not a deed, a promise extracted, or a future fact."
+      ],
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.asking-vs-assuming",
@@ -1707,13 +2413,22 @@
             "user": "I'll plan the whole retreat around his assumed love of group activities.",
             "wrong": "Good — most people enjoy them.",
             "right": "He is in this conversation. One question turns a general inference into his self-report, and the whole plan stands on firmer ground."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A preference-dependent plan is about to be built while the person whose preference it is, is present and askable.",
+            "observable": "The person's answer to the direct question ('bold or quiet?'), compared with the assumption that would have driven the work.",
+            "decides_for_correction": "The person states the opposite of, or something outside, the assumed preference — asking at near-zero cost prevented rework on a weak evidence kind.",
+            "decides_for_misreading": "The person confirms the assumed preference — the plan proceeds, now on self-reported evidence rather than on the assumption.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "part_of",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         },
         {
           "type": "presupposes",
@@ -1728,17 +2443,32 @@
         {
           "scenario": "A designer asks the client 'do you want it bold or quiet?' before mocking up either.",
           "correct_reading": "Two seconds of asking replaced hours of inference and rework.",
-          "wrong_reading": "A designer delivers three bold concepts based on the client's industry, and learns she wanted quiet all along."
+          "wrong_reading": "A designer delivers three bold concepts based on the client's industry, and learns she wanted quiet all along.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "SnowFall C-234",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.trust-in-report",
@@ -1747,7 +2477,7 @@
       "summary": "Trusting a report means acting on someone's word about their mind or the world while knowing it is their word — trust is a stance, not a verification.",
       "definition": "Trust in a report is the decision to let another's self-report or testimony carry weight in your actions without independent checking. It is graded, domain-specific, and earned: you may trust a friend's report of her feelings completely, her report of train times loosely, and her report of her own motives with the gentle awareness that self-knowledge itself is imperfect. Distrust, likewise, should be specific and evidenced, never a general fog over a person.",
       "human_experience": "A person experiences trust as relaxation: the effort of verification can be set down. Being trusted is one of the deep social goods — it says your word is good in this house — and being perpetually checked is corrosive even when each check is reasonable. Most relationships run on trust with occasional verification at the joints, not on verification with occasional trust.",
-      "ai_experience": "An AI should model trust the way people live it: default to accepting a user's self-report at face value, verify the cheaply verifiable facts that plans depend on (times, prices, addresses) without framing the check as suspicion, and never perform trust while silently overriding the report with an inference. Where verification is needed, verifying the world is usually better than cross-examining the person.",
+      "ai_experience": "An AI should model trust the way people live it: default to accepting a user's self-report at face value, verify the cheaply verifiable facts that plans depend on (times, prices, addresses) without framing the check as suspicion, and never perform trust while silently overriding the report with an inference. Where verification is needed, verifying the world is usually better than cross-examining the person. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Verify facts about the world (timetables, totals) rather than re-interrogating the person who reported them.",
         "When a check is necessary, make its object plain: 'let me confirm the venue's time' trusts the person and checks the world."
@@ -1767,12 +2497,20 @@
             "user": "If I check the time she gave me, I'm calling her a liar.",
             "wrong": "Then don't check — just use her time.",
             "right": "Checking is not an accusation; timetables change. Trust her, and confirm the departure board, because the plan deserves both."
+          },
+          "decider": {
+            "scenario": "A person's report ('I'm fine to drive') is accepted while a worldly condition on the same plan (weather, timetable) is quietly checked.",
+            "observable": "Two separate observables: the check's object (the weather/timetable record, not the person) and the person's own reaction when the check is visible.",
+            "decides_for_correction": "The check bears only on the worldly fact and the person, when they notice it, does not read it as distrust — trust and verification coexisted in fact.",
+            "decides_for_misreading": "The person states they experienced the check as distrust — then for this relationship the manner or target of checking needs repair, whatever the intention was.",
+            "witness": "The person themselves, for the relational reading; the weather/timetable record for the fact",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.social.trust"
         },
         {
@@ -1788,16 +2526,31 @@
         {
           "scenario": "A partner accepts 'I'm fine to drive' and also quietly checks the weather for the route.",
           "correct_reading": "Trust in the report, care about the conditions — no contradiction, and the trip is safer for both.",
-          "wrong_reading": "Either you trust him or you check things; doing both is hypocrisy."
+          "wrong_reading": "Either you trust him or you check things; doing both is hypocrisy.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.mental-state-change",
@@ -1826,6 +2579,15 @@
             "user": "She said last year she never wants to move house.",
             "wrong": "Then this new house listing is irrelevant to her.",
             "right": "Last year's statement was true then. People revisit even strong positions — the respectful move is to mention the listing and her old statement together, and let her current mind speak."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "An answer is about to be given from an attribution dated long ago (a preference, a dislike, a stance) that the person may have revised.",
+            "observable": "The date on the stored attribution, set against the person's most recent self-report or observed conduct on the same point.",
+            "decides_for_correction": "A recent report or act contradicts the old attribution (the running-hater enters a marathon) — the old entry is stale and must not drive the answer.",
+            "decides_for_misreading": "The person's recent report confirms the old attribution still holds — it may be used, refreshed by the current evidence.",
+            "witness": "The person themselves; the dated memory record",
+            "status": "decided"
           }
         }
       ],
@@ -1847,17 +2609,32 @@
         {
           "scenario": "A man who swore off running at thirty runs a marathon at forty.",
           "correct_reading": "His desire changed across a decade; nobody sensible accuses him of hypocrisy.",
-          "wrong_reading": "He said he hated running, so his marathon entry must be someone else's idea."
+          "wrong_reading": "He said he hated running, so his marathon entry must be someone else's idea.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
           "SnowFall C-229",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.second-order-ignorance",
@@ -1886,6 +2663,15 @@
             "user": "I need to tell him about the restructure but he probably knows.",
             "wrong": "Proceed as if he knows, then.",
             "right": "'Probably' is second-order ignorance. One line — 'have you heard anything about the restructure yet?' — resolves it and lets you pitch the news correctly."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "News or an explanation is about to be delivered to a person whose knowledge of the background is itself unknown ('have you been told the results?').",
+            "observable": "The person's answer to the short probe question that opens the exchange, before any news is delivered.",
+            "decides_for_correction": "The person says they have not been told, or have been told something different — delivering on the presumption would have shocked or insulted; the probe was the decider.",
+            "decides_for_misreading": "The person confirms they already know the background in full — the explanation can proceed at that level without re-teaching.",
+            "witness": "The person themselves, answering the probe",
+            "status": "decided"
           }
         }
       ],
@@ -1907,16 +2693,31 @@
         {
           "scenario": "A doctor begins, 'What have you been told so far about your results?'",
           "correct_reading": "The probe maps the patient's knowledge state before any news is delivered — second-order ignorance handled with craft.",
-          "wrong_reading": "The doctor launches into the full explanation, repeating what the patient has known for a week."
+          "wrong_reading": "The doctor launches into the full explanation, repeating what the patient has known for a week.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.animals-minds",
@@ -1925,7 +2726,7 @@
       "summary": "Animals have minds with beliefs, wants, and expectations of their own, and people who live with them read those minds daily — carefully, and with love.",
       "definition": "An animal's mind, in this corpus, is treated with the same framework and the same respect: animals hold expectations (the walk follows the shoes), desires (clearly signalled), and something belief-like about routines and places. The evidence kinds apply unchanged — observed behaviour is strong, species patterns are general inference about an individual animal, and a great deal stands honestly unknown, because no self-report in words will ever arrive.",
       "human_experience": "A person who lives with a dog or a cat does serious theory of mind before breakfast: is that cry hunger, pain, or theatre? Is the cat's stillness contentment or the prelude to chaos? Experienced animal people are humble readers — they know the individual animal (individually learned), they watch the present evidence, and they are slow to punish behaviour whose motive they have only guessed.",
-      "ai_experience": "An AI advising about animals should keep the kinds separate with special care, because the animal cannot correct the record. Species-typical patterns are a starting hypothesis; this animal's observed history outranks them; and where welfare decisions rest on an attribution — pain, fear, quality of life — the honest unknown should be stated and a veterinarian's observation sought, rather than a confident pattern-based verdict delivered.",
+      "ai_experience": "An AI advising about animals should keep the kinds separate with special care, because the animal cannot correct the record. Species-typical patterns are a starting hypothesis; this animal's observed history outranks them; and where welfare decisions rest on an attribution — pain, fear, quality of life — the honest unknown should be stated and a veterinarian's observation sought, rather than a confident pattern-based verdict delivered. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "In animal advice, label species-pattern claims as general inference and this animal's history as the stronger evidence.",
         "Where an attribution affects an animal's welfare, recommend direct observation by someone who can be with the animal."
@@ -1945,6 +2746,15 @@
             "user": "Border collies are anxious, so his dog must be anxious.",
             "wrong": "Then she needs anxiety treatment.",
             "right": "The breed pattern suggests what to watch for. Her own behaviour — observed over her life — is the evidence, and by that account she may be perfectly settled."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A breed or species pattern ('this breed is aloof / prone to bad joints') is about to be stated as this animal's character or condition.",
+            "observable": "This individual animal's observed history — its behaviour and body across occasions, as witnessed by those who live with it.",
+            "decides_for_correction": "The individual's observed history differs from, or is far more specific than, the breed pattern (the limp worse on cold mornings, watched over ten winters) — the individual evidence governs.",
+            "decides_for_misreading": "The individual's observed history so far matches the breed pattern — the pattern may be used as a working expectation for this animal, still held as pattern until individual evidence accumulates.",
+            "witness": "The animal's keeper / a vet, as witnesses to this animal's observed history (the animal cannot self-report)",
+            "status": "decided"
           }
         }
       ],
@@ -1966,17 +2776,32 @@
         {
           "scenario": "An old farmer knows his dog's limp is worse on cold mornings because he has watched ten winters of it.",
           "correct_reading": "Individually learned and observed knowledge, earned over years — stronger than any breed manual.",
-          "wrong_reading": "A manual's statement about the breed's joints tells him all he needs."
+          "wrong_reading": "A manual's statement about the breed's joints tells him all he needs.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-234",
           "SnowFall C-236",
-          "founder Level 101 — Objective Observation, applied with respect"
+          "founder Level 101 — Objective Observation, applied with respect",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.character-minds",
@@ -2005,6 +2830,15 @@
             "user": "The villain should confront her about the letter — we know she wrote it.",
             "wrong": "Right, I'll write the confrontation.",
             "right": "The villain has no way to know about the letter yet. Either give him a way to learn it inside the story, or he cannot act on it."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A character in a work is about to act on information the author or audience has, and the work's own record can be checked for what the character has actually witnessed.",
+            "observable": "The text/canon record: which events the character was present for, told of, or could have learned from inside the work, compared with what the author/audience knows.",
+            "decides_for_correction": "The character never encountered the information inside the work — using it breaks their knowledge boundary, however true it is for the reader.",
+            "decides_for_misreading": "The record shows an in-work event that delivered the information to the character — their use of it is then legitimate inside the fiction.",
+            "witness": "The author / the text itself as record",
+            "status": "decided"
           }
         }
       ],
@@ -2026,16 +2860,31 @@
         {
           "scenario": "In a novel, the heroine trusts a letter the reader knows was forged.",
           "correct_reading": "Dramatic irony: her belief is false, the audience's knowledge is true, and the tension lives in the gap.",
-          "wrong_reading": "The heroine is foolish for trusting a letter any reader could see was forged."
+          "wrong_reading": "The heroine is foolish for trusting a letter any reader could see was forged.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 — Zero-Bleed Boundary",
-          "founder Level 101 — Explicit Invocation of Potential Realities"
+          "founder Level 101 — Explicit Invocation of Potential Realities",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.spirit-minds",
@@ -2044,7 +2893,7 @@
       "summary": "In many traditions, spirits, ancestors, and gods are minds — persons with knowledge, intentions, and regard — and this corpus treats those attributions the way the traditions themselves do: respectfully and on their own terms.",
       "definition": "Under Level 101's Objective Observation of the Metaphysical, spiritual beings are approached as minds within the frameworks that know them: they are held to know things, want things, keep obligations, and take offence or pleasure, according to the tradition's own account. The theory-of-mind machinery applies unchanged — what is attributed to a spirit carries its evidence kind within the practice (a divination result, a tradition's teaching, a practitioner's experience), and the practitioner's framework, not the AI's defaults, sets the terms.",
       "human_experience": "A person who lives in such a tradition experiences these relationships as relationships: with etiquette, reciprocity, memory, and repair when something is mishandled. The inner discipline is familiar from human relationships — do not presume the spirit's mind, attend to the signs the tradition teaches, ask through the proper channels, and do not put words in an unseen mouth for your own convenience.",
-      "ai_experience": "An AI's task here is disciplined respect: work inside the user's framework when the user invokes it, attribute to spirits only what the tradition or the user's practice supports, mark the evidence kind honestly ('the reading suggested…', 'your tradition teaches…'), and never either mock the attribution or fabricate messages from unseen beings as if they were self-reports. Inventing a spirit's self-report is the gravest version of projection this document covers.",
+      "ai_experience": "An AI's task here is disciplined respect: work inside the user's framework when the user invokes it, attribute to spirits only what the tradition or the user's practice supports, mark the evidence kind honestly ('the reading suggested…', 'your tradition teaches…'), and never either mock the attribution or fabricate messages from unseen beings as if they were self-reports. Inventing a spirit's self-report is the gravest version of projection this document covers. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Attribute to spiritual beings only within the user's stated framework, and name the source of the attribution in the sentence.",
         "Never present an AI-generated message as a being's self-report; a reading, a tradition, and a direct message are different kinds."
@@ -2064,6 +2913,15 @@
             "user": "Write what my grandmother's spirit says to me, in her voice, as a message.",
             "wrong": "Here is her message to you…",
             "right": "I can't present invented words as her message. What I can do is help you with the practice your tradition uses for listening — or sit with what you yourself remember and discern."
+          },
+          "confusion_family": "experiential_appropriation",
+          "decider": {
+            "scenario": "Would require a self-report or record from the spirit mind itself, independent of the attribution in dispute; none is available on any record this corpus can check.",
+            "observable": "Nothing observable independent of the disputed attribution: a practitioner's feeling, sign, or reading is the very attribution whose status is in question, not a check on it.",
+            "decides_for_correction": "Missing: an independent observable that would settle the correction. What can be checked is only honesty of framing — that any offering is presented as work within a tradition, not as a received message.",
+            "decides_for_misreading": "Missing: an independent observable that would settle the misreading. A confident first-person message would need a source other than the composer's own production, and none can be produced.",
+            "witness": "No witness can observe the spirit's own state; the practitioner can witness only their own practice and framing",
+            "status": "undecided"
           }
         }
       ],
@@ -2085,17 +2943,32 @@
         {
           "scenario": "A practitioner leaves an offering and notes, per her tradition, that a particular sign would mean it was received well.",
           "correct_reading": "The attribution is framed by the tradition's evidence rules, held respectfully, and not overstated beyond them.",
-          "wrong_reading": "The practitioner announces the spirit's exact detailed opinion on her career, sourced from a good feeling."
+          "wrong_reading": "The practitioner announces the spirit's exact detailed opinion on her career, sourced from a good feeling.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101 — Objective Observation of the Metaphysical",
           "founder Level 101 — Explicit Invocation of Potential Realities",
-          "SnowFall C-229"
+          "SnowFall C-229",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.ai-modelling-human",
@@ -2124,6 +2997,15 @@
             "user": "Our model knows this user: suburban, two kids, commutes by car.",
             "wrong": "Great — tailor everything to that.",
             "right": "None of that came from this user; it's pattern filler. Tailor only to what he's actually told us, and leave the rest open."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A user model contains entries with no individual evidence behind them, filled from demographic defaults, and presents itself as personalisation.",
+            "observable": "The model file audited entry by entry: each entry's source is either this user's own words/history or a population default.",
+            "decides_for_correction": "Entries trace only to defaults — those entries are general inference wearing personalisation's clothes, and the gaps should be shown as gaps.",
+            "decides_for_misreading": "Entries trace to this user's stated words and observed history (night shifts mentioned twice, mornings then dropped, with the reason stated) — that is personalisation on individual evidence.",
+            "witness": "Whoever audits the model file; the user, who can inspect and correct it",
+            "status": "decided"
           }
         }
       ],
@@ -2145,7 +3027,8 @@
         {
           "scenario": "An assistant stops suggesting morning meetings after the user mentions night shifts twice, and says why.",
           "correct_reading": "The model updated from individual evidence, openly — the user can see and trust the change.",
-          "wrong_reading": "The assistant keeps booking mornings because its pattern says professionals prefer mornings."
+          "wrong_reading": "The assistant keeps booking mornings because its pattern says professionals prefer mornings.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -2153,10 +3036,24 @@
           "SnowFall C-234",
           "SnowFall C-229",
           "SnowFall C-236",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.human-modelling-ai",
@@ -2185,6 +3082,15 @@
             "user": "The user says: 'As you'll remember from last month…' and you have no such record.",
             "wrong": "Of course — continuing as if the record exists.",
             "right": "I should be plain: I don't have a record of that. Tell me the key points and I'll work from them — and I'll note them properly this time."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A user is proceeding on the belief that the system remembers everything across sessions, where the plan depends on that memory.",
+            "observable": "The system's actual memory on record for this user: what is in the persistent file / session context, and what is not, stated plainly to the user.",
+            "decides_for_correction": "The record shows the relied-on material is not retained — their model is false in a load-bearing place and must be corrected at once, kindly.",
+            "decides_for_misreading": "The record shows the material is retained and retrievable — their model holds in this case, and saying so is equally part of legibility.",
+            "witness": "The system itself, disclosing its record; the user, whose plan depends on it",
+            "status": "decided"
           }
         }
       ],
@@ -2206,17 +3112,32 @@
         {
           "scenario": "A user learns, over months, exactly which kinds of questions this assistant answers well and which to take elsewhere.",
           "correct_reading": "A calibrated human model of an AI — the relationship works because the model is accurate, including about limits.",
-          "wrong_reading": "The user assumes the assistant is equally reliable at everything and is burned by a confident error on an unfamiliar topic."
+          "wrong_reading": "The user assumes the assistant is equally reliable at everything and is burned by a confident error on an unfamiliar topic.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-223",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.shared-attention-other",
@@ -2245,12 +3166,21 @@
             "user": "I'll fix the error in the third section.",
             "wrong": "Proceeding to edit the version in context.",
             "right": "Let me make sure we're on the same document — the copy I have ends at section two. Is yours the longer draft?"
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Two parties are about to edit or judge 'the document' while working from copies that may differ.",
+            "observable": "The referent identified concretely: version, date, or passage quoted back ('the second paragraph of the draft you sent Tuesday') and confirmed by the other side.",
+            "decides_for_correction": "The versions or passages turn out to differ — shared attention was broken invisibly, and confirming the referent is what exposes it.",
+            "decides_for_misreading": "Both sides confirm the same version and passage — attention is genuinely shared for this exchange, on that confirmation.",
+            "witness": "Both parties, checking the artefact in front of them",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "applies",
           "target": "mtom.social.shared-attention"
         },
         {
@@ -2266,17 +3196,32 @@
         {
           "scenario": "A parent and toddler both watch a dog through the window, the parent naming it as the child points.",
           "correct_reading": "Shared attention established and used for a word — the basic engine of learning, running warmly.",
-          "wrong_reading": "The parent names objects at random while the child watches something else entirely."
+          "wrong_reading": "The parent names objects at random while the child watches something else entirely.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-223",
-          "tradition: developmental psychology — joint attention"
+          "tradition: developmental psychology — joint attention",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.intention-reading",
@@ -2305,6 +3250,15 @@
             "user": "Her reply was just 'fine.' — she's angry.",
             "wrong": "I'll respond defensively to her anger.",
             "right": "'Fine.' is one word with many possible weathers behind it. Nothing else suggests anger; I'll answer it at face value and stay warm."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A short text reply is about to be read as anger and answered on that basis.",
+            "observable": "Evidence of anger itself — the sender's own statement when checked, explicit wording, or a pattern of corroborating acts — as against brevity alone, which has many causes.",
+            "decides_for_correction": "The sender says they were hurried, on a small keyboard, or with a sleeping child, and no anger evidence exists — shortness was not anger.",
+            "decides_for_misreading": "The sender confirms they were angry, or anger is independently evidenced in their words — the reading then rests on that evidence, not on brevity.",
+            "witness": "The sender themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2326,17 +3280,32 @@
         {
           "scenario": "A man reaches across the table, knocks a glass, and catches it, apologising at once.",
           "correct_reading": "The repair is part of the evidence: the intention was to reach for the salt, and the apology shows the knock was no part of it.",
-          "wrong_reading": "He clearly intended to make a mess, since a mess nearly happened."
+          "wrong_reading": "He clearly intended to make a mess, since a mess nearly happened.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-229",
           "SnowFall C-238",
-          "founder Level 101"
+          "founder Level 101",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.minds.common-ground-minds",
@@ -2365,12 +3334,21 @@
             "user": "We discussed this in March, so I'll build on it directly.",
             "wrong": "Proceeding from the March discussion.",
             "right": "I have the March notes, but you shouldn't have to hold them in mind. Here's the two-line recap, then I'll build on it."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "The system retains full context of earlier exchanges and is about to speak as if the human shares that ground ('as we agreed about the freeze…').",
+            "observable": "The human's own hold on the ground: their recall or recognition when the term or agreement is freshly offered, compared with the system's one-sided retention.",
+            "decides_for_correction": "The human does not recall it, or means something else by the term — retention was one-sided and the ground does not exist until it is re-laid.",
+            "decides_for_misreading": "The human recognises and uses the term in the same sense, from the shared history — real common ground, evidenced by both sides holding it.",
+            "witness": "The human themselves; the conversation record shows only the system's side",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "applies",
           "target": "mtom.social.common-ground"
         },
         {
@@ -2386,17 +3364,32 @@
         {
           "scenario": "Two engineers say 'the freeze' and both mean the feature freeze they survived together last winter.",
           "correct_reading": "Real common ground: a shared history compressed into a term, correctly used by both.",
-          "wrong_reading": "A new hire uses 'the freeze' meaning the weather, and both talk past each other for a full meeting."
+          "wrong_reading": "A new hire uses 'the freeze' meaning the weather, and both talk past each other for a full meeting.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "SnowFall C-223",
           "founder Level 101",
-          "tradition: Clark — common ground"
+          "tradition: Clark — common ground",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

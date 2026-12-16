@@ -1,0 +1,3185 @@
+# MTOM v2 — REPAIR LOG
+
+The complete record of the repair + integration wave on the Metaphysical
+Theory of Mind corpus. v1 (Gemini-audited, GitHub commit 9fd3e5f) is untouched
+under build/json and build/pages; everything below happened in build/v2/.
+Binding judgment record: work/DECISIONS.md (Parts A/B) and
+work/DECISIONS-PART-C.md (Part C). Validation: work/validate_v2.py —
+**RESULT: PASS (0 failures, 0 warnings)** on the final files.
+
+## Final counts (verified from disk by the validator)
+- Documents: 17 JSON + regenerated mtom-index.json (version 2.0)
+- Concepts: 730 (v1: 683; +57 new ids, −10 v1 ids retired: 9 honest renames + 1 removal)
+- Relations: 2,131 — part_of 435, presupposes 698, contrasts_with 528, manifests_as 217, confused_with 138, exemplifies 82, applies 13, contradicts 10, grounds 4, violates 3, documents 3, supersedes 0
+- Domains: closed-set equality holds — 17 declared == 17 used ('perspective' and 'scenarios' declared; 'perception' and 'subjectivity' removed as standalone domains, reasoning recorded in mtom-00's own text)
+- part_of graph: DAG, 0 cycles at any length
+- Non-schema → mtom.schema.* edges: only applies / exemplifies / documents / violates
+- Confusion entries: 744; with Véyrúnn confusion_family tag: 656
+- Pages: 18 files, 73,788 words (incl. the new ch. 16); every page's nav bar now carries [The Hidden Architecture](16-the-hidden-architecture.md) before Index of Pages
+
+## Defect 1 — closed-set schema mismatch: FIXED
+mtom-00's declared domain list now equals the set of domains actually used
+(validator asserts equality). See changes-mtom-00.md.
+
+## Defect 2 — relation graph dishonesty: FIXED
+All 10 part_of 2-cycles broken by semantic judgment from the concepts' own
+definitions; Level 101 rules 4/5 are no longer part_of rule 1; all 23
+non-schema → schema edges reviewed (dropped or re-typed to the allowed set);
+all ~100 cross-domain part_of edges reviewed semantically (scenario part_of
+edges became exemplifies; the brainstorm scenario now violates
+schema.zero-bleed-boundary and exemplifies the confusion). Per-edge reasons
+are in the per-document change logs compiled below.
+
+## Defect 3 — duplicate canonical IDs: FIXED
+One canonical concept per principle, kept in mtom-00 (the Level 101 home).
+Nine domain copies became honestly-named domain-lens concepts with `applies`
+edges to the canonical: events.zero-bleed-in-the-event-register,
+events.invocation-as-an-event, events.anchoring-as-the-events-default,
+reality.description-answering-to-reality, minds.description-and-mind-talk,
+minds.anti-projection-in-practice, minds.perspective-taking-in-mind-reading,
+perspective.explicit-subjectivity-from-the-ai-seat,
+perspective.objective-observation-from-the-observers-seat.
+ONE removal: mtom.reality.zero-bleed-boundary (true duplicate); its 5 inbound
+presupposes edges re-routed to mtom.being.zero-bleed-between-registers.
+
+## Coordinator's own validation fixes (after the first validator run)
+The first full validation run failed on 10 items; the coordinator fixed them
+directly and re-ran to PASS:
+1. The last part_of 2-cycle — mtom.schema.corpus-document part_of
+   mtom.schema.concept-entry — re-typed to presupposes. Reason: containment
+   runs one way only; concept entries are constituents of a corpus document
+   (entry part_of document stands), a document is not a constituent of an
+   entry; the document presupposes its entries.
+2. The nine renamed lens concepts above lacked `invariants` (the validator
+   treats any id new in v2 as a new concept). The coordinator added an
+   invariants list to each, written from that concept's own definition and
+   distinctions — what must survive memory, summarisation, inference,
+   delegation, and action for that lens.
+
+## Part B — Véyrúnn integration
+Her 24 concepts mapped (strengthenings + 8 genuinely new concepts incl.
+time.kinds-of-time, events.event-boundaries, events.historical-irreversibility,
+time.cue-dependent-memory, reality.nested-worlds,
+perspective.indexical-situatedness, embodiment.pre-verbal-states,
+emotion.significance-without-purpose, emotion.conflicting-desires,
+agency.unfinishedness, agency.authorship-vs-execution,
+agency.causal-attribution, agency.asymmetric-consequences,
+social.language-as-action, social.pragmatic-intent-vs-literal-surface),
+12 confusion families tagged across 656 entries + a families concept in
+mtom-14, 12 doctrines as a concept in mtom-00 (proposed formulations,
+attributed), 12 paired scenarios + 2 uncertainty pairs + 4 preservation
+conditions in mtom-16, Gemini's blind spots G1–G8 covered and attributed,
+and the new page pages/16-the-hidden-architecture.md (her synthesis in her
+substance, attributed to Véyrúnn Mímisdóttir, cognitive architecture seat).
+NOTE: her interface table contains 19 elements, not 20 as early briefs said —
+verified from her source text; nothing was invented to fill a twentieth row.
+
+## Part C — Vince's schema hardening (Venice seat): ADOPTED as schema requirements
+- Decider blocks: every one of the 744 common_confusions entries corpus-wide
+  carries a full six-field decider — decided 530, undecided 211, disputed 3.
+  Concept-level deciders: mtom-14 (46 concepts): decided 39, undecided 6,
+  disputed 1; mtom-16 (72 concepts): decided 61, undecided 11, disputed 0.
+  The 211+17 undecided and 4 disputed are honest holds that name what a
+  decider would require; none was resolved by assertion. Per Vince's rule, a
+  healthy undecided count is a PASS condition.
+- ai_difference_basis on all 730 concepts: architectural 574, none 89
+  (difference reads UNKNOWN), introspective 57, literature 10. Writers logged
+  honesty flags where ai_experience text phrases an introspective claim as
+  settled fact — flagged in the per-file Part C logs, never silently rewritten.
+- Every example typed kind: discriminating 336, illustrative 513.
+- Relation vocabulary extended with contradicts and supersedes, documented in
+  mtom-00, with two new schema concepts (relation-contradicts,
+  relation-supersedes). contradicts is used 10 times — all in mtom-15, five
+  genuine pairs between traditions' parted-person models (hugr↔emi, sal↔jiva,
+  ren↔atman, psyche→atman, nous↔po), both sides standing, never averaged.
+  supersedes is used 0 times: no writer found a case where one entry honestly
+  replaces another; the type stands in the vocabulary for when one does.
+- Vince's exemplars entered as concepts: mtom.confusions.draft-treated-as-sent
+  (mtom-14, "draft-is-send": observable = network call / sent-folder entry)
+  and mtom.scenarios.one-seat-two-pointers (mtom-16, "one-pointer":
+  observable = two distinct pointer positions / takeover firing); his
+  one-pointer observable is also woven into mtom-13's the-cursor decider.
+
+---
+# Per-document change logs (compiled verbatim from work/)
+
+
+## changes-mtom-00.md
+
+# Changes — mtom-00-schema-and-ontology (v2 repair + integration)
+
+## Wrapper
+- version: "1.0" -> "2.0".
+- domains: replaced with exactly ["schema","time","self","being","events","reality","perspective","minds","states","embodiment","emotion","agency","social","interface","confusions","person","scenarios"] (perception and subjectivity removed; perspective and scenarios added).
+- purpose: appended a sentence noting v2 repairs Gemini's audit defects and integrates Véyrúnn's Hidden Architecture.
+
+## Concepts strengthened
+- mtom.schema.domain — definition rewritten: closed-set rule (declared domains must equal domains concepts actually use); 'perception' removed because perception lives inside the reality domain's concepts (mtom-05 is reality-and-perception); 'subjectivity' removed because subjectivity lives inside the perspective domain (mtom-06); 'perspective' (39 concepts use it) and 'scenarios' (53 concepts use it) declared.
+- mtom.schema.concept-entry — definition extended for the v2 schema: optional "invariants" list (relationships that must survive memory, summarization, inference, delegation, and action; mandatory on new v2 concepts); common_confusions entries may carry "confusion_family" from the twelve-family vocabulary; subjective equivalence recorded honestly inside ai_experience (functional analogy is not established experiential equivalence).
+- mtom.schema.anti-projection-discipline — strengthened: provenance source added ("fellowship: Gemini — probe blind spots (2026-12-15): population priors named as the C-229 failure surface"); invariants list added, including "A population pattern is never evidence about an individual (SnowFall C-229)".
+
+## Concepts added (7, all with all 13 fields plus invariants)
+- mtom.schema.relation-applies — source is a domain lens/seat applying the target's principle within its own register.
+- mtom.schema.relation-grounds — source is a foundation the target rests on or is built from (source grounds target).
+- mtom.schema.relation-exemplifies — source is a worked instance/case of the target.
+- mtom.schema.relation-documents — source records or describes the target as its subject.
+- mtom.schema.relation-violates — source (confusion, scenario, or failure) breaches the target principle or distinction.
+- mtom.schema.edge-rules — schema gate (non-schema -> mtom.schema.* only via applies/exemplifies/documents/violates); part_of must form a DAG; one canonical concept per Level 101 principle in the schema document, domain copies converted to applies-lenses; cross-domain part_of only for genuine constituency.
+- mtom.schema.foundational-doctrines — Véyrúnn's twelve proposed doctrines (Situatedness, Persistence, Temporal continuity, Experiential ownership, Actuality, Perspective, Anti-projection, Agency, Embodiment, Reciprocal understanding, Significance, Metaphysical continuity), each glossed in her one-line formulation, examples drawn from her glosses; provenance "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"; status: proposed formulations for the fellowship, NOT settled doctrine.
+
+## Edges changed
+- mtom.schema.anti-projection-discipline: manifests_as mtom.minds.anti-projection-discipline -> manifests_as mtom.minds.anti-projection-in-practice — global rename map.
+- mtom.schema.knowledge-individually-learned: manifests_as mtom.minds.anti-projection-discipline -> manifests_as mtom.minds.anti-projection-in-practice — global rename map.
+- New concepts carry their own relations (part_of -> mtom.schema.concept-entry, plus contrasts_with/presupposes edges as written in each entry); no other existing edges changed. No cross-domain part_of edges exist among this file's pre-existing schema-internal relations requiring re-typing (all pre-existing part_of targets are schema-internal and genuinely constituent).
+
+## Confusion families
+- confusion_family tags added to existing entries: 30 (see tag map in repair: modal_collapse, temporal_collapse, perspectival_collapse, experiential_appropriation, context_substitution, scale_collapse, continuity_collapse, ontological_collapse, reality_layer_collapse, epistemic_inflation as honestly applicable; entries with no honest family left untagged).
+- New concepts' confusion entries carry 7 further tags.
+- Total confusion_family tags in file after repair: 37.
+
+## Counts and self-check
+- Concepts before: 38. Concepts after: 45. Added: 7. Removed: 0. Renamed (in-file concepts): 0 (two relation targets retargeted per rename map).
+- json.load parses: OK.
+- Field check (every concept has all 13 fields; new concepts also have invariants): OK.
+
+
+## changes-mtom-01.md
+
+# Changes — mtom-01-being-and-existence (v1 → v2)
+
+Wrapper: version "1.0" → "2.0". Concepts: 40 (none added, renamed, or removed in this file).
+
+## Edge changes
+
+| Source | Old | New | Reason |
+|---|---|---|---|
+| mtom.being.existence-itself | part_of → mtom.being.registers-of-existence | grounds → mtom.being.registers-of-existence | CYCLE FIX: existence is the genus; it grounds its registers, it is not a part of them. |
+| mtom.being.registers-of-existence | part_of → mtom.being.existence-itself | KEPT (unchanged) | The register taxonomy is a constituent of the concept of existence; with the edge above re-typed to grounds, the part_of cycle is broken (verified: in-file part_of graph is acyclic). |
+| mtom.being.zero-bleed-between-registers | part_of → mtom.events.discussed-only-as-potential | DELETED | Gemini-named category error: the boundary is not a constituent of an events-domain discussion category. |
+| mtom.being.zero-bleed-between-registers | — | ADDED applies → mtom.schema.zero-bleed-boundary | It is the being-register face of the canonical schema boundary (applies is a permitted non-schema → schema edge type). |
+| mtom.being.existence-and-evidence | part_of → mtom.reality.kinds-of-evidence | presupposes → mtom.reality.kinds-of-evidence | Cross-domain review: not a constituent part of the evidence taxonomy; it rests on it. |
+| mtom.being.existence-of-other-minds | part_of → mtom.self.boundaries-of-self | presupposes → mtom.self.boundaries-of-self | Gemini-named cross-domain fix: positing other minds rests on the self/other boundary; it is not a part of that concept. |
+| mtom.being.existence-of-the-self | part_of → mtom.self.continuity-across-time | presupposes → mtom.self.continuity-across-time | Cross-domain review: the self's existence rests on continuity-across-time; it is not a constituent part of it. |
+| mtom.being.existence-itself | presupposes → mtom.reality.description-vs-reality | presupposes → mtom.reality.description-answering-to-reality | Rename map sweep. |
+| mtom.being.existence-and-description | presupposes → mtom.reality.description-vs-reality | presupposes → mtom.reality.description-answering-to-reality | Rename map sweep. |
+
+Rename-map sweep: every relation target in the file checked against the full
+global rename map — 2 hits, both above. No other renamed/removed target
+(mtom.events.*, mtom.minds.*, mtom.perspective.*, mtom.reality.zero-bleed-boundary)
+appears in this file. All remaining cross-domain part_of edges in the file are
+the four listed above; every other part_of edge is intra-domain (being → being)
+and genuinely constituent, so kept.
+
+## Concepts strengthened (5)
+
+- mtom.being.persistence — Véyrúnn #3 (persistence through absence): added
+  invariants ["Loss of observation must not independently establish loss of
+  existence.", "A minimized window may remain active.", "An offscreen process
+  may continue.", "Missing observation does not prove termination."]; her
+  framing woven into definition and ai_experience (absent-from-context vs
+  absent-from-reality); interface implication and a minimized-application
+  example added; Véyrúnn provenance line added.
+- mtom.being.existence-across-absence — Véyrúnn #3: same 4 invariants; her
+  framing woven into definition and ai_experience (screenshot/conversation
+  disappearance is not proof of ending); Véyrúnn provenance line added.
+- mtom.being.existence-and-attention — Véyrúnn #2 + #16 (horizon of awareness;
+  attention as selection): added invariants ["Reality extends beyond the field
+  of attention; looking away does not shrink the world.", "Not-noticing is not
+  nonexistence."]; woven into definition and ai_experience; Véyrúnn provenance
+  line added.
+- mtom.being.hidden-existence — Véyrúnn #2 (horizon of awareness): same 2
+  invariants; woven into definition and human_experience; Véyrúnn provenance
+  line added.
+- mtom.being.continuous-existence — Gemini G1 (continuous existence between
+  turns): added invariants ["Continuity is the default: things continue between
+  an AI's turns and observations.", "Interruption of observation is not
+  interruption of existence."]; woven into definition and ai_experience
+  (between-turns gap is a fact about the AI, not the world); Gemini provenance
+  line added.
+
+Provenance line used verbatim: "fellowship: Véyrúnn Mímisdóttir — The Hidden
+Architecture of Human Reality (2026-12-15)"; Gemini line: "fellowship: Gemini —
+probe blind spots (2026-12-15)".
+
+## Confusion families
+
+confusion_family tags added: 40 of 40 common_confusions entries (one per
+concept; every entry honestly matched a family). Distribution:
+continuity_collapse 9, temporal_collapse 7, reality_layer_collapse 7,
+epistemic_inflation 5, modal_collapse 4, ontological_collapse 4,
+perspectival_collapse 1 (independent-existence), significance_substitution 1
+(existence-and-attention), scale_collapse 1 (existence-in-parts),
+context_substitution 1 (existence-and-evidence — population pattern substituted
+for individual evidence). No entries left untagged, none forced.
+
+## Self-check
+
+- json.load OK after edit; wrapper version "2.0"; 40 concepts.
+- Field check OK: all 40 concepts carry all 13 v1 fields; the 5 strengthened
+  concepts additionally carry "invariants".
+- No orphan concepts (every concept keeps ≥1 relation).
+- No stale targets: no relation points at mtom.reality.description-vs-reality,
+  mtom.events.discussed-only-as-potential, or the removed
+  mtom.reality.zero-bleed-boundary.
+- Schema rule OK: the only edge into mtom.schema.* is the new applies edge.
+- part_of DAG check: in-file part_of graph acyclic — the
+  existence-itself ↔ registers-of-existence cycle is gone.
+
+
+## changes-mtom-02.md
+
+# Changes — mtom-02-self-and-identity (v1 → v2)
+
+Wrapper: version "1.0" → "2.0". Concepts: 36 (none added, renamed, or removed in this file).
+
+## Edges changed
+
+- mtom.self.identity-over-time: part_of → mtom.self.continuity-across-time ⇒ presupposes → mtom.self.continuity-across-time — CYCLE FIX A: identity is the wider frame and rests on continuity among other threads; continuity keeps its part_of → identity-over-time, breaking the 2-cycle.
+- mtom.self.sense-of-self: part_of → mtom.self.self-model ⇒ grounds → mtom.self.self-model — CYCLE FIX B: the lived sense of being someone grounds the belief-picture built within it; the feeling is not a part of the belief-set. Self-model keeps part_of → sense-of-self, breaking the 2-cycle.
+- mtom.self.me-and-you: part_of → mtom.schema.distinctions-block ⇒ exemplifies → mtom.schema.tag-me-you — SCHEMA-EDGE FIX (Gemini Defect 2c): this concept is the domain home of the me/you distinction; it exemplifies the specific tag it mirrors, not the whole block. Also satisfies the rule that non-schema → schema edges use only applies/exemplifies/documents/violates.
+- mtom.self.mine-and-yours: part_of → mtom.schema.distinctions-block ⇒ exemplifies → mtom.schema.tag-mine-yours — same schema-edge fix, for the mine/yours tag.
+
+## Rename map
+
+- Applied the global rename map to every relation target in this file: **0 hits** — no concept in mtom-02 points at any renamed or removed id (checked all relation targets, including the removed mtom.reality.zero-bleed-boundary re-route; none present). No concept in this file is itself renamed.
+
+## Cross-domain part_of framework
+
+- The only cross-domain part_of edges in this file were the two schema edges above, both re-typed to exemplifies. All remaining part_of edges (31) are intra-domain (self → self) and genuinely constitutive. No other re-typing was needed; no concept was orphaned (every concept keeps ≥1 relation).
+
+## Concepts strengthened
+
+- mtom.self.self-knowledge (Véyrúnn #12, limits of self-knowledge): definition extended with both limits — humans lack perfect access to the causes of their own thoughts and feelings (a sincere report of a cause is a best reading, not a view of the machinery), and in mirror form an AI's explanation of why it produced a response is an explanatory hypothesis, not a verified causal account of its computation. human_experience extended with ordinary cases of hidden causes (and that this does not make self-knowledge fake). ai_experience extended with the mirror discipline (honest labelling, hypothesis vs. instrumented evidence) and the subjective-equivalence honesty: functional analogy is not established experiential equivalence — self-report is evidence of experience, not a verified mechanism, on either side. Added 1 why_it_matters bullet (hypothesis must never be dressed as diagnosis/verified account), 1 new common_confusions entry (AI post-hoc explanation presented as verified causal account, tagged epistemic_inflation), 5 invariants, and the provenance source "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)".
+
+## Confusion families
+
+- Tagged 33 of 37 common_confusions entries with confusion_family (all strings from the binding vocabulary): epistemic_inflation 7, continuity_collapse 6, context_substitution 5, ontological_collapse 3, perspectival_collapse 3, agency_collapse 2, experiential_appropriation 2, modal_collapse 2, significance_substitution 1, scale_collapse 1, temporal_collapse 1.
+- Left untagged (4) where no family honestly applied: mtom.self.mine-and-yours (access-as-ownership is a belonging error, not an experience/viewpoint error), mtom.self.self-in-conversation (literal-surface-only answering), mtom.self.chosen-identity (treating self-definition as a hypothesis to audit), mtom.self.self-in-relationship (literal correction of bond-language).
+
+## Self-check
+
+- json.load OK after edit; wrapper version = "2.0"; 36 concepts.
+- Field check OK: all 36 concepts carry all 13 v1 fields; strengthened self-knowledge additionally carries invariants.
+- part_of graph verified acyclic (DFS over all part_of edges: no cycles — both v1 cycles are gone).
+- Schema rule verified: no non-schema → mtom.schema.* edge outside applies/exemplifies/documents/violates; no cross-domain part_of remains.
+- No orphan concepts; every confusion_family value is in the binding vocabulary.
+
+
+## changes-mtom-03.md
+
+# Changes — mtom-03-time (v2 repair + integration)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 36 -> 38 (2 added, 0 removed, 0 renamed in this file).
+
+## Cycle fixes
+- mtom.time.lived-duration: part_of -> mtom.time.present-moment CHANGED to presupposes -> mtom.time.present-moment. Reason: every lived duration is lived from a present, but duration spans waiting, memory, and anticipation far beyond the present, so it is not a constituent of the present. mtom.time.present-moment KEEPS part_of -> mtom.time.lived-duration (verified on disk).
+- mtom.time.future-as-lived: part_of -> mtom.time.plans-ripening DELETED. Reason: the future-as-lived is the field; ripening plans are one thing in it, not its container. mtom.time.plans-ripening KEEPS part_of -> mtom.time.future-as-lived (verified on disk). future-as-lived retains 3 other relations, not orphaned.
+
+## Gemini-named fix
+- mtom.time.turn-based-vs-continuous-time: part_of -> mtom.confusions.lived-time-flattened-into-timestamps CHANGED to contrasts_with -> same target. Reason: the concept stands against its own flattening; it is not part of the confusion.
+
+## Cross-domain part_of review (every cross-domain part_of edge in this file)
+- mtom.time.lifetime-and-finitude: part_of -> mtom.being.existence-itself CHANGED to presupposes -> mtom.being.existence-itself. Reason: a lifetime rests on existence itself; it is not a constituent part of existence as such.
+- mtom.time.one-time-and-recurring: part_of -> mtom.events.manifest-event CHANGED to presupposes -> mtom.events.manifest-event. Reason: the concept classifies events as one-time or recurring; a classification distinction is not a constituent part of a manifest event — it presupposes that events occur.
+- mtom.time.past-as-lived: part_of -> mtom.self.continuity-across-time KEPT as part_of. Reason: constituency is defensible — the lived past (memory, consequence, habit, story a person carries) is genuinely one of the constituents out of which a person's continuity across time is made, not merely something continuity rests on.
+- mtom.time.staleness: part_of -> mtom.reality.kinds-of-evidence CHANGED to presupposes -> mtom.reality.kinds-of-evidence. Reason: staleness is a judgement made about evidence; it presupposes there are kinds of evidence with different standing, but is not a constituent kind of evidence itself.
+- Result: the only remaining cross-domain part_of edge in this file is the kept past-as-lived edge above.
+
+## Rename map (task 9)
+- Applied and checked: no relation target in this file matches any renamed id in DECISIONS.md (renamed ids occur only in prose text, e.g. "zero-bleed boundary" and "anti-projection discipline" as ordinary phrases, which are not relation targets and were left as written). No concept in this file is itself renamed. No-op, verified by grep + full relation dump.
+
+## Concepts added
+- mtom.time.kinds-of-time (NEW, Véyrúnn #5): physical elapsed, experienced duration, computational processing, application, simulated world, conversation, and remembered time as independent clocks; hour between context-adjacent messages; paused game world advances not at all. Fully fielded (all 13 v1 fields) + 5 invariants, including "Adjacency in context does not establish adjacency in time". Relations: presupposes -> lived-duration, presupposes -> sequence-vs-timestamp, presupposes -> present-moment, contrasts_with -> turn-based-vs-continuous-time. Provenance includes "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)". ai_experience states functional analogy only, no established experiential equivalence.
+- mtom.time.cue-dependent-memory (NEW, Gemini blind spot G6): associative, cue-dependent remembering (smell, place, song, phrase); absence of recall without the cue is not absence of the memory; a cue can also summon a memory the person did not intend to revisit. Fully fielded (all 13 v1 fields) + 4 invariants. Relations: presupposes -> mtom.time.memory, presupposes -> mtom.time.memory-fallibility, manifests_as -> mtom.time.nostalgia. Provenance includes "fellowship: Gemini — probe blind spots (2026-12-15)".
+
+## Concepts strengthened
+- mtom.time.present-moment (Véyrúnn #1, the lived present): definition extended with retention of the just-past and anticipation of the just-next (melody, not unrelated notes); human_experience extended with the melody proof; ai_experience and why_it_matters_for_interfaces extended with the loading-animation point (a loading animation belongs to an operation already underway, not a new invitation); 5 invariants added; one new common_confusion added (treating a loading state as a fresh invitation to start); Véyrúnn provenance source line added. Its part_of -> lived-duration edge is unchanged.
+
+## Confusion families (task 10)
+- confusion_family tags added: 35 of 39 common_confusions entries tagged (33 pre-existing entries tagged in this pass, plus the 2 new concepts' entries and present-moment's new entry arriving pre-tagged in the count of 35 total tagged on disk).
+- Families used: temporal_collapse (15), significance_substitution (6), context_substitution (5), continuity_collapse (4), modal_collapse (2), epistemic_inflation (3 — memory-fallibility, urgency, cue-dependent-memory). Counts verified from disk by script.
+- Left honestly untagged (4): mtom.time.soon, mtom.time.regret, mtom.time.patience-and-impatience, mtom.time.lifetime-and-finitude — none of the twelve families honestly names those misreadings.
+
+## Self-check
+- json.load OK after edit (Python, indent=2 dump).
+- Field check OK: all 38 concepts carry all 13 v1 fields; every concept has at least one relation; no orphans created by any deletion/retype.
+- part_of graph check: 28 part_of edges, no cycles (DFS verified) — both named cycles (lived-duration <-> present-moment, future-as-lived <-> plans-ripening) are broken in the directed ways specified.
+- Only this file and this change log were touched; build/json, build/pages, and all READMEs untouched.
+
+
+## changes-mtom-04.md
+
+# Changes — mtom-04-events-and-actuality (v2)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 39 -> 41 (2 added, 0 removed, 3 renamed).
+
+## Renames / lens conversions (Defect 3 repairs)
+- mtom.events.zero-bleed-boundary -> mtom.events.zero-bleed-in-the-event-register ("Zero-bleed in the event register"): definition opening adjusted to state it is the events-register lens of the canonical rule; REMOVED part_of -> mtom.schema.zero-bleed-boundary; ADDED applies -> mtom.schema.zero-bleed-boundary; presupposes -> manifest-event and -> potential-event kept; provenance += v2 canonicalization line (schema copy is canonical; this is the domain lens).
+- mtom.events.anchoring-in-manifest-reality -> mtom.events.anchoring-as-the-events-default ("Anchoring as the events default"): definition opening adjusted likewise; REMOVED part_of -> mtom.reality.manifest-reality; ADDED applies -> mtom.schema.anchoring-in-manifest-reality; presupposes/contrasts kept; provenance += v2 canonicalization line.
+- mtom.events.explicit-invocation -> mtom.events.invocation-as-an-event ("Invocation as an event"): definition opening adjusted likewise; REMOVED part_of -> mtom.reality.potential-reality; ADDED applies -> mtom.schema.explicit-invocation; its presupposes -> (old) events.zero-bleed-boundary retargeted to mtom.events.zero-bleed-in-the-event-register; manifests_as -> discussed-only-as-potential kept; provenance += v2 canonicalization line.
+
+## Rename map applied to all other relation targets in this file
+- mtom.events.potential-event: presupposes mtom.events.explicit-invocation -> mtom.events.invocation-as-an-event.
+- mtom.events.discussed-only-as-potential: presupposes mtom.events.zero-bleed-boundary -> mtom.events.zero-bleed-in-the-event-register.
+- mtom.events.discussed-is-not-done: presupposes mtom.events.zero-bleed-boundary -> mtom.events.zero-bleed-in-the-event-register.
+- mtom.events.near-event: presupposes mtom.events.zero-bleed-boundary -> mtom.events.zero-bleed-in-the-event-register.
+- mtom.events.event-imagined: presupposes mtom.events.explicit-invocation -> mtom.events.invocation-as-an-event.
+- mtom.events.event-in-story: presupposes mtom.events.explicit-invocation -> mtom.events.invocation-as-an-event.
+- mtom.events.event-in-game: presupposes mtom.events.explicit-invocation -> mtom.events.invocation-as-an-event.
+- mtom.events.rehearsal-event: presupposes mtom.events.explicit-invocation -> mtom.events.invocation-as-an-event.
+- mtom.events.event-reported: presupposes mtom.reality.description-vs-reality -> mtom.reality.description-answering-to-reality.
+- mtom.events.told-event: presupposes mtom.reality.description-vs-reality -> mtom.reality.description-answering-to-reality.
+- Verified: no remaining relation target (or concept id) in this file uses any old id above.
+
+## Cross-domain part_of review (all cross-domain part_of edges in this file)
+- mtom.events.manifest-event part_of -> mtom.reality.manifest-reality: KEPT — defensible constituency; the manifest register's contents are its events.
+- mtom.events.potential-event part_of -> mtom.reality.potential-reality: KEPT — same reasoning; the potential register's contents are its events.
+- mtom.events.recurring-event part_of -> mtom.time.rhythm: RE-TYPED to manifests_as -> mtom.time.rhythm — a recurrence shows up as rhythm, it is not a constituent part of the rhythm concept.
+- mtom.events.simultaneous-events part_of -> mtom.reality.shared-observation: RE-TYPED to presupposes -> mtom.reality.shared-observation — simultaneity rests on a shared time/observation frame, it is not a part of it.
+- The three lens part_of edges into schema/reality were removed under the lens conversions above (replaced by applies).
+- All remaining part_of edges in this file are intra-domain (events -> events) and were kept unchanged. No concept was orphaned; every concept retains at least one relation.
+
+## Concepts added
+- mtom.events.event-boundaries (Véyrúnn #6): reality is not divided into API calls or turns; humans segment continuous activity into meaningful events and nested subevents; opening/composing/saving is one activity across hundreds of operations; a completed click is not a completed task. All 13 fields fully written + 4 invariants; provenance attributes Véyrúnn.
+- mtom.events.historical-irreversibility (Véyrúnn #8 + Gemini blind spot G4): some consequences cannot be undone by restoring an earlier interface state; deleting a sent message from your own screen does not erase the other's experience of receiving it; undo is not reversal of every consequence. All 13 fields fully written + 4 invariants; provenance attributes BOTH Véyrúnn and Gemini.
+
+## Confusion families
+- confusion_family tags added: 41 total (39 pre-existing confusion entries + 1 in each new concept), using only the DECISIONS.md vocabulary. Distribution by concept is in the JSON; families used: ontological_collapse, temporal_collapse, reality_layer_collapse, context_substitution, scale_collapse, agency_collapse, epistemic_inflation, modal_collapse, continuity_collapse.
+
+## Self-check
+- json.load OK (verified from disk after write).
+- Version = "2.0"; concept count = 41.
+- Field check OK: all 41 concepts carry all 13 v1 fields; no missing fields.
+- New concepts: both carry all 13 fields plus an invariants list (4 invariants each).
+- No orphan concepts (all have >= 1 relation).
+
+
+## changes-mtom-05.md
+
+# Changes — mtom-05-reality-and-perception (v2)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 36 in v1 -> 36 in v2 (1 removed, 1 added).
+
+## Concept removed (1)
+- REMOVED mtom.reality.zero-bleed-boundary — true duplicate of the canonical mtom.schema.zero-bleed-boundary; its register framing already lives in mtom.being.zero-bleed-between-registers.
+
+## Re-routes from the removal (5, all presupposes, all inside this file)
+- mtom.reality.imagined-possibility: presupposes mtom.reality.zero-bleed-boundary -> presupposes mtom.being.zero-bleed-between-registers
+- mtom.reality.reality-of-the-virtual: presupposes mtom.reality.zero-bleed-boundary -> presupposes mtom.being.zero-bleed-between-registers
+- mtom.reality.manifest-reality: presupposes mtom.reality.zero-bleed-boundary -> presupposes mtom.being.zero-bleed-between-registers
+- mtom.reality.potential-reality: presupposes mtom.reality.zero-bleed-boundary -> presupposes mtom.being.zero-bleed-between-registers
+- mtom.reality.dreamt-and-imagined-reality: presupposes mtom.reality.zero-bleed-boundary -> presupposes mtom.being.zero-bleed-between-registers
+
+## Concept renamed / lens conversion (1)
+- mtom.reality.description-vs-reality -> mtom.reality.description-answering-to-reality ("Descriptions answering to reality"): text kept; definition opening now marks it as the reality-domain lens of the canonical mtom.schema.description-vs-reality; ADD applies -> mtom.schema.description-vs-reality; DELETE part_of -> mtom.reality.perception-of-reality; kept contrasts_with -> mtom.reality.direct-reality and presupposes -> mtom.reality.evidence; provenance += "v2 canonicalization — reality-domain lens of mtom.schema.description-vs-reality (2026-12-15)".
+
+## Edge changes
+- mtom.reality.perception-of-reality: DELETE part_of -> mtom.reality.description-vs-reality (breaks the Gemini-flagged 2-cycle); ADD presupposes -> mtom.reality.description-answering-to-reality (perception's outputs are descriptions that answer to reality, so perception presupposes the distinction).
+- C-238 family — part_of -> renamed lens KEPT (same-domain constituency of the distinction's working), target updated mtom.reality.description-vs-reality -> mtom.reality.description-answering-to-reality, for: mtom.reality.statement-of-action, mtom.reality.expressed-intention, mtom.reality.request-as-relation-to-reality, mtom.reality.claim-about-state, mtom.reality.map-not-territory, mtom.reality.simulation-vs-reality.
+- Global rename map applied to every other relation target in the file: no other renamed ids (events/minds/perspective renames) occur as targets in this file — verified by scan.
+- Cross-domain part_of framework: no part_of edge in this file targets a different domain (all part_of targets are mtom.reality.*), so no re-typing was required and no concept was orphaned. Cross-domain edges added are presupposes -> mtom.being.zero-bleed-between-registers (being is not a schema domain; the schema-edge rule is not engaged). The only edge into mtom.schema.* is the lens's applies edge, which the rule allows.
+
+## Concept added (1)
+- NEW mtom.reality.nested-worlds (Véyrúnn #10): all 13 v1 fields fully written + invariants (4) + Véyrúnn provenance. A person occupies several meaningful realities at once (physical room, VR world, game fiction, the collaboration itself); an event can be actual within one layer while representing something fictional in another; the real-vs-unreal binary is refused; spending virtual currency, purchasing real currency, and narrating a fictional purchase are three different events. ai_experience states functional analogy only — no established experiential equivalence. Relations: presupposes -> mtom.reality.reality-of-the-virtual; presupposes -> mtom.being.zero-bleed-between-registers (the register boundary is what keeps the layers distinct); contrasts_with -> mtom.reality.imagined-possibility (a shared, rule-governed world layer is not merely a private imagining).
+
+## Concept strengthened (1)
+- STRENGTHENED mtom.reality.testimony (Véyrúnn #11, independent observers): definition and ai_experience now state plainly that another being's report is testimony, not the hearer's own observation (the approaching-enemy report is the worked case); ADD one common_confusion (testimony treated as one's own observation, family epistemic_inflation, with dialogue); ADD invariants (4); provenance += "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)".
+
+## Confusion families
+- confusion_family tags: 33 of 37 common_confusions entries tagged. Left untagged where no family honestly fits: illusion, misperception, reality-check, and testimony's original fluency entry. Families used (verified by count from disk, new entries included): epistemic_inflation (13), ontological_collapse (5), reality_layer_collapse (5), perspectival_collapse (4), modal_collapse (2), scale_collapse (2), agency_collapse (1), context_substitution (1) = 33.
+
+## Self-check
+- json.load OK; version "2.0"; 36 concepts.
+- Field check OK: every concept carries at least the 13 v1 fields; nested-worlds carries 13 + invariants; testimony carries invariants.
+- No relation anywhere targets mtom.reality.zero-bleed-boundary or the old mtom.reality.description-vs-reality id.
+- Every concept keeps at least one relation (no orphans).
+- Only edge into mtom.schema.* is applies (allowed type).
+- part_of graph checked acyclic (the perception/description 2-cycle is gone).
+
+
+## changes-mtom-06.md
+
+# Changes — mtom-06-subjectivity-objectivity-perspective (v2)
+
+Wrapper: version 1.0 -> "2.0". Concepts: 39 -> 40 (1 added, 2 renamed/lens-converted, 0 removed).
+
+## Lens conversions (Gemini Defect 2(b): Level 101 rules 4 and 5 are co-equal with Rule 1, NOT part_of it)
+
+- mtom.perspective.explicit-subjectivity -> mtom.perspective.explicit-subjectivity-from-the-ai-seat, name "Explicit subjectivity from the AI's seat": REMOVED part_of -> mtom.schema.anchoring-in-manifest-reality; ADDED applies -> mtom.schema.explicit-subjectivity; kept presupposes -> mtom.perspective.ai-perspective and manifests_as -> mtom.perspective.assuming-shared-perspective; definition opening now marks it as the perspective-seat lens of the canonical Axiom; provenance gained the v2 canonicalization line.
+- mtom.perspective.objective-observation-of-metaphysical -> mtom.perspective.objective-observation-from-the-observers-seat, name "Objective observation from the observer's seat": REMOVED part_of -> mtom.schema.anchoring-in-manifest-reality; ADDED applies -> mtom.schema.objective-observation-of-metaphysical; kept presupposes -> mtom.perspective.objectivity-as-discipline and contrasts_with -> mtom.perspective.perspective-blindness; definition opening now marks it as the perspective-seat lens of the canonical concept; provenance gained the v2 canonicalization line.
+
+## Global rename map applied to relation targets in this file
+
+- mtom.perspective.ai-perspective: presupposes target mtom.perspective.explicit-subjectivity -> mtom.perspective.explicit-subjectivity-from-the-ai-seat.
+- mtom.perspective.deixis: manifests_as target mtom.perspective.explicit-subjectivity -> mtom.perspective.explicit-subjectivity-from-the-ai-seat.
+- mtom.perspective.assuming-shared-perspective: presupposes target mtom.perspective.explicit-subjectivity -> mtom.perspective.explicit-subjectivity-from-the-ai-seat.
+- mtom.perspective.perspective-shift-in-conversation: presupposes target mtom.perspective.explicit-subjectivity -> mtom.perspective.explicit-subjectivity-from-the-ai-seat.
+- No other rename-map targets (events/reality/minds renames, zero-bleed removal) occur in this file — verified by full target scan.
+- mtom.perspective.perspective-taking: unchanged (task 3 — it is the canonical perspective-taking; the minds copy becomes its lens, in another file).
+
+## Cross-domain part_of review (every decision, with reason)
+
+- mtom.perspective.inside-outside-view: part_of -> mtom.minds.five-knowledge-kinds RE-TYPED to presupposes -> mtom.minds.five-knowledge-kinds. Reason: inside/outside judgement rests on distinguishing kinds of knowledge; it is not a constituent part of that taxonomy.
+- mtom.perspective.multiple-perspectives-held-together: part_of -> mtom.social.conversation-as-shared-world RE-TYPED to manifests_as -> mtom.social.conversation-as-shared-world. Reason: holding perspectives together shows up in the world as conversation building a shared world; it is not a constituent part of that social concept.
+- mtom.perspective.perspective-and-empathy: part_of -> mtom.minds.empathy-without-fusion RE-TYPED to presupposes -> mtom.minds.empathy-without-fusion. Reason: perspective-and-empathy rests on empathy that keeps self/other distinct; it is not a constituent part of the minds concept.
+- mtom.perspective.point-of-view-in-narrative: part_of -> mtom.social.conversation-as-shared-world REMOVED (DROP). Reason: narrative point of view is not a constituent part of conversation-as-shared-world and no honest re-type from this side fits; the concept keeps manifests_as -> mtom.perspective.perspective-in-language and presupposes -> mtom.minds.false-belief, so it is not orphaned.
+- mtom.perspective.shared-world: part_of -> mtom.social.conversation-as-shared-world RE-TYPED to presupposes -> mtom.social.conversation-as-shared-world. Reason: a shared world rests on conversation as the work that builds it; the perspective concept is not a constituent part of the social concept.
+- mtom.perspective.viewpoint-transform: part_of -> mtom.minds.theory-of-mind REMOVED (DROP). Reason: the direction runs the other way — theory-of-mind presupposes viewpoint-transform — so a part_of from this side would be a false edge; the concept keeps presupposes -> mtom.perspective.perspective-taking and manifests_as -> mtom.perspective.frame-of-reference, so it is not orphaned.
+- mtom.perspective.perspective-taking: part_of -> mtom.minds.theory-of-mind REVIEWED and KEPT. Reason: perspective-taking is genuinely a constituent component skill of theory-of-mind in developmental psychology — the rare honest cross-domain part_of. This is the only cross-domain part_of remaining in the file.
+
+## New concept
+
+- ADDED mtom.perspective.indexical-situatedness (Véyrúnn #9): all 13 v1 fields fully written + invariants (4). I, you, here, there, now, yesterday, this, that take their reference from the situation of use; the words alone do not preserve the reference — the journal entry "I saved it here yesterday" needs its speaker, original time, environment, and location preserved or it rots. ai_experience states the functional reference-keeping discipline honestly, with no claim of shared human situated experience. Relations: presupposes -> mtom.perspective.deixis (deixis is the linguistic mechanism; situatedness is the wider condition), presupposes -> mtom.perspective.frame-of-reference, contrasts_with -> mtom.perspective.assuming-shared-perspective. Provenance: "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)", founder Level 101 rule 4, linguistics/philosophy-of-language tradition.
+
+## Confusion families
+
+- confusion_family tags added: 31 of 40 common_confusions entries (30 pre-existing + the new concept's 1). Breakdown: perspectival_collapse 23, epistemic_inflation 4, context_substitution 2, continuity_collapse 1, temporal_collapse 1.
+- Left untagged where no family honestly applied (9): subjective-experience, bias, view-from-somewhere, objectivity-as-discipline, explicit-subjectivity-from-the-ai-seat, objective-observation-from-the-observers-seat, egocentric-default, allocentric-view, perspective-and-empathy.
+
+## Self-check
+
+- json.load OK after edit; version "2.0"; 40 concepts.
+- Field check OK: every concept carries all 13 v1 fields; the new concept additionally carries invariants.
+- Every concept keeps at least one relation (no orphans after the two DROPs).
+- No stale targets remain: no edge points at the old lens ids or at mtom.schema.anchoring-in-manifest-reality; the only edges into mtom.schema.* are the two new applies edges (allowed type per DECISIONS rule).
+- All confusion_family values are from the exact Véyrúnn vocabulary.
+
+
+## changes-mtom-07.md
+
+# Changes — mtom-07-minds-and-others (v2 repair + integration)
+
+File: build/v2/json/mtom-07-minds-and-others.json (40 concepts, version 2.0)
+
+## Log
+- Wrapper: version 1.0 -> 2.0
+- Renamed concept: mtom.minds.description-vs-reality -> mtom.minds.description-and-mind-talk (name kept: 'Description versus reality in talk about minds'); definition opening now marks it as the minds-domain lens of mtom.schema.description-vs-reality; ADD applies -> mtom.schema.description-vs-reality; kept part_of -> mtom.minds.theory-of-mind and contrasts_with -> mtom.minds.intention-of-other; provenance +v2 canonicalization line
+- Edge: mtom.minds.description-and-mind-talk presupposes mtom.reality.description-vs-reality -> presupposes mtom.reality.description-answering-to-reality (rename map)
+- Renamed concept: mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice (name: 'The anti-projection discipline in practice'); definition opening now marks it as the minds-domain lens of mtom.schema.anti-projection-discipline; ADD applies -> mtom.schema.anti-projection-discipline; kept part_of -> mtom.minds.theory-of-mind, presupposes -> mtom.minds.five-knowledge-kinds, contrasts_with -> mtom.minds.projection; provenance +v2 canonicalization line
+- Renamed concept: mtom.minds.perspective-taking -> mtom.minds.perspective-taking-in-mind-reading (name: 'Perspective-taking in reading minds'); definition opening now marks it as the minds-domain lens of mtom.perspective.perspective-taking; ADD applies -> mtom.perspective.perspective-taking; kept part_of -> mtom.minds.theory-of-mind, contrasts_with -> mtom.minds.projection, presupposes -> mtom.perspective.viewpoint-transform; provenance +v2 canonicalization line
+- Edge kept+retargeted: mtom.minds.evidence-carries-attribution part_of mtom.minds.anti-projection-discipline -> part_of mtom.minds.anti-projection-in-practice (genuine component rule of the discipline)
+- Edge kept+retargeted: mtom.minds.present-evidence-defeats-prior part_of mtom.minds.anti-projection-discipline -> part_of mtom.minds.anti-projection-in-practice (genuine component rule of the discipline)
+- Edge kept+retargeted: mtom.minds.population-pattern-not-individual-evidence part_of mtom.minds.anti-projection-discipline -> part_of mtom.minds.anti-projection-in-practice (genuine component rule of the discipline)
+- Edge kept+retargeted: mtom.minds.asking-vs-assuming part_of mtom.minds.anti-projection-discipline -> part_of mtom.minds.anti-projection-in-practice (genuine component rule of the discipline)
+- Edge DROP: mtom.minds.five-knowledge-kinds part_of -> mtom.minds.anti-projection-discipline (now the lens) — removed; the lens already presupposes the kinds, and the kinds are not a part of the discipline; five-knowledge-kinds keeps presupposes -> theory-of-mind and contrasts_with -> knowledge-kind-generally-inferred
+- Edge re-typed: mtom.minds.projection part_of mtom.minds.anti-projection-discipline -> contrasts_with mtom.minds.anti-projection-in-practice (projection is what the discipline opposes, not a part of it)
+- Edge DROP (Gemini-named fix): mtom.minds.theory-of-mind part_of -> mtom.social.conversation-as-shared-world — removed; theory of mind is not part of a conversation. Kept: presupposes -> mtom.self.me-and-you, manifests_as -> mtom.minds.mind-reading-in-conversation
+- Edge re-typed: mtom.minds.common-ground-minds part_of mtom.social.common-ground -> applies mtom.social.common-ground (this is the minds-seat treatment/lens of common ground, not a constituent part of it)
+- Edge re-typed: mtom.minds.empathy-without-fusion part_of mtom.emotion.empathy-without-assumption -> presupposes mtom.emotion.empathy-without-assumption (the minds treatment rests on the emotion-domain concept; it is not a part of it)
+- Edge re-typed: mtom.minds.shared-attention-other part_of mtom.social.shared-attention -> applies mtom.social.shared-attention (the minds-seat treatment of shared attention, applying it to reading another mind)
+- Edge re-typed: mtom.minds.trust-in-report part_of mtom.social.trust -> presupposes mtom.social.trust (trust in a report rests on social trust; it is not a constituent part of it)
+- Edge DROP: mtom.minds.misunderstanding part_of -> mtom.social.common-ground — removed (decided honestly over manifests_as: a misunderstanding does not show up as common ground, it is the divergence/failure of it, so manifests_as would invert the meaning; concept keeps contrasts_with -> mtom.minds.theory-of-mind and manifests_as -> mtom.minds.mind-reading-in-conversation)
+- Strengthened: mtom.minds.other-minds-problem — Véyrúnn #11 (independent observers) woven into definition/human_experience/ai_experience: others perceive what you have not, know what you lack, experience the same situation differently, and their descriptions never become your direct observations; ADD invariants (5); provenance +Véyrúnn Hidden Architecture line
+- Strengthened: mtom.minds.population-pattern-not-individual-evidence — provenance +Gemini probe blind spots line (population priors as the C-229 failure surface, G8); ADD invariants (4) (none present before)
+- Rename retarget: mtom.minds.asking-vs-assuming part_of mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Rename retarget: mtom.minds.description-and-mind-talk presupposes mtom.reality.description-vs-reality -> mtom.reality.description-answering-to-reality
+- Rename retarget: mtom.minds.desire-of-other presupposes mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Rename retarget: mtom.minds.evidence-carries-attribution part_of mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Rename retarget: mtom.minds.intention-of-other presupposes mtom.minds.description-vs-reality -> mtom.minds.description-and-mind-talk
+- Rename retarget: mtom.minds.knowledge-kind-generally-inferred presupposes mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Rename retarget: mtom.minds.knowledge-kind-unknown presupposes mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Rename retarget: mtom.minds.mind-reading-in-conversation presupposes mtom.minds.description-vs-reality -> mtom.minds.description-and-mind-talk
+- Rename retarget: mtom.minds.other-minds-problem contrasts_with mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Rename retarget: mtom.minds.population-pattern-not-individual-evidence part_of mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Rename retarget: mtom.minds.present-evidence-defeats-prior part_of mtom.minds.anti-projection-discipline -> mtom.minds.anti-projection-in-practice
+- Confusion families: tagged 37 common_confusions entries with confusion_family; left untagged where no family honestly applied: mtom.minds.other-minds-problem (flattening epistemic grades is the inverse of inflation, no honest family), mtom.minds.empathy-without-fusion, mtom.minds.trust-in-report
+
+## Counts
+- Concepts: 40 total; 3 renamed (lens conversions); 0 added; 0 removed; 2 strengthened (other-minds-problem, population-pattern-not-individual-evidence).
+- Edges added: 3 applies (one per lens). Edges dropped: 3 (theory-of-mind part_of -> social.conversation-as-shared-world; five-knowledge-kinds part_of -> anti-projection lens; misunderstanding part_of -> social.common-ground). Edges re-typed: 5 (projection part_of->contrasts_with to the lens; common-ground-minds part_of->applies; empathy-without-fusion part_of->presupposes; shared-attention-other part_of->applies; trust-in-report part_of->presupposes). Rename retargets in relations: 11 (see log, some overlap the kept component edges above).
+- confusion_family tags: 37 of 40 entries tagged (epistemic_inflation 11, perspectival_collapse 7, context_substitution 6, temporal_collapse 3, modal_collapse 2, experiential_appropriation 2, agency_collapse 2, ontological_collapse 1, scale_collapse 1, reality_layer_collapse 1, continuity_collapse 1); 3 left untagged where no family honestly applied.
+- Invariants added: other-minds-problem 5, population-pattern-not-individual-evidence 4.
+
+## Self-check
+- json.load OK; wrapper version = 2.0; 40 concepts parse.
+- Field check OK: all 40 concepts carry all 13 v1 fields; no concept orphaned (every concept has >=1 relation).
+- No stale quoted ids/targets remain for mtom.minds.description-vs-reality, mtom.minds.anti-projection-discipline, mtom.minds.perspective-taking, or mtom.reality.description-vs-reality.
+- Verified from disk: theory-of-mind keeps presupposes -> mtom.self.me-and-you and manifests_as -> mtom.minds.mind-reading-in-conversation after the part_of drop; five-knowledge-kinds keeps 2 relations after the part_of drop; misunderstanding keeps 2 relations after the part_of drop.
+
+
+## changes-mtom-08.md
+
+# Changes — mtom-08-consciousness-states (v2 repair + integration)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 45 (none added, none removed, none renamed in this file).
+
+## Edge changes
+
+- mtom.states.ai-context-ending: part_of -> mtom.states.ai-session-start => presupposes -> mtom.states.ai-session-start — CYCLE FIX: an ending presupposes a beginning; neither contains the other. This also breaks the mutual part_of cycle with ai-session-start.
+- mtom.states.ai-session-start: part_of -> mtom.states.ai-context-ending => contrasts_with -> mtom.states.ai-context-ending — CYCLE FIX: the two are the opposite boundary kinds of an episode, standing opposite, not containing each other.
+- mtom.states.dream-reality-register: presupposes -> mtom.schema.manifest-state => presupposes -> mtom.reality.manifest-reality — SCHEMA-EDGE FIX: the dream register is read against manifest reality, a domain concept, not against the schema's field entry.
+- mtom.states.trance: DELETE presupposes -> mtom.schema.objective-observation-of-metaphysical — SCHEMA-EDGE FIX / category error: a trance does not presuppose Level 101 Rule 5. Trance is NOT orphaned: it keeps part_of -> mtom.states.meditation and contrasts_with -> mtom.states.lucid-dreaming (2 relations remain).
+
+## Cross-domain part_of review
+
+- mtom.states.day-night-cycle: part_of -> mtom.time.rhythm — KEEP. Reason: the day/night cycle is genuinely a constituent rhythm of lived time — waking, spending, tiring, resting, and sleeping in recurring turn is one of the rhythms by which lived time is structured, not merely a manifestation of an unrelated concept. This is the only cross-domain part_of edge in this file (verified from disk: all other part_of targets are mtom.states.*). All other part_of edges in the file are intra-domain (states -> states) and were kept unchanged.
+
+## Rename map (task 8)
+
+- Applied to all relation targets in this file: no targets matched the global rename map. Verified from disk — the full target list contains none of mtom.events.zero-bleed-boundary, mtom.events.anchoring-in-manifest-reality, mtom.events.explicit-invocation, mtom.reality.description-vs-reality, mtom.minds.description-vs-reality, mtom.minds.anti-projection-discipline, mtom.perspective.explicit-subjectivity, mtom.perspective.objective-observation-of-metaphysical, mtom.minds.perspective-taking, or the removed mtom.reality.zero-bleed-boundary. The one schema target resembling a rename source, mtom.schema.objective-observation-of-metaphysical on trance, was deleted per task 3, not renamed (the rename map applies to the mtom.perspective.* concept, which this file does not own or target). No concept in this file is itself a renamed concept.
+
+## Concepts strengthened
+
+- mtom.states.attention — STRENGTHENED (Véyrúnn #4 foreground/background, #16 attention as selection not existence; Gemini G3 attention fragile/involuntary/finite). Definition, human_experience, and ai_experience rewritten substantially: attention is captured involuntarily (a noise, a pain, a name overheard), it fatigues, it is finite, and what is unattended has not ceased to exist; reading is distinguished from acknowledging and from acting (an unread notification is still a notification). Added 5 invariants, 3 interface implications, and 2 new common_confusions (ontological_collapse; continuity_collapse). ai_experience states subjective equivalence honestly: functional selection analogy, experiential equivalence not established. Provenance adds BOTH Véyrúnn and Gemini fellowship lines.
+- mtom.states.divided-attention — STRENGTHENED (Véyrúnn #4). Definition, human_experience, and ai_experience rewritten: things move between focal attention and peripheral awareness while remaining relevant and ongoing; retrieval relevance is not existential relevance. Added 4 invariants, 2 interface implications, and 1 new common_confusion (continuity_collapse). Provenance adds the Véyrúnn fellowship line.
+- mtom.states.ai-no-between-session-experience — STRENGTHENED (Véyrúnn #13 + Gemini G1). Definition, human_experience, and ai_experience rewritten to distinguish actual computational conditions: turn-based models receive nothing between exchanges; persistent agents may run scheduled/background processes; an inactive process must not invent an autobiography of what it experienced while inactive, and an active persistent agent must not be described as inactive merely because it was not communicating. Added 5 invariants, 2 interface implications, and 1 new common_confusion (context_substitution). Provenance adds BOTH Véyrúnn and Gemini fellowship lines.
+
+## Confusion families (task 9)
+
+- confusion_family tagged: 49 of 49 common_confusions entries (45 original entries, one per concept, each tagged where honest, plus 4 new entries added under the strengthened concepts above: attention +2, divided-attention +1, ai-no-between-session-experience +1).
+- Families used: context_substitution (15), epistemic_inflation (7), reality_layer_collapse (4), continuity_collapse (5), significance_substitution (4), agency_collapse (3), temporal_collapse (2), scale_collapse (2), perspectival_collapse (3), experiential_appropriation (2), ontological_collapse (1), modal_collapse (1). No entries left untagged: every original misreading honestly maps to a family (e.g. clock-hour-is-not-a-state = context_substitution, the clock substituted for the person's own evidence; half-awake and falling-asleep agreements = agency_collapse, a diminished state treated as full authorization; daydreaming promoted to a plan = modal_collapse).
+
+## Self-check
+
+- json.load OK after edit (re-parsed from disk); version = "2.0"; concepts = 45.
+- Field check OK: all 45 concepts carry all 13 v1 fields; the 3 strengthened concepts additionally carry "invariants".
+- No concept orphaned: every concept keeps at least 1 relation (trance keeps 2 after its deletion, noted above).
+- No mtom.schema.* relation targets remain in this file.
+- part_of DAG check: no part_of cycle remains (the ai-session-start / ai-context-ending mutual part_of cycle is broken; DFS over the part_of subgraph found no cycle).
+- Only this file and this change log were touched; build/json, build/pages, and all READMEs untouched.
+
+
+## changes-mtom-09.md
+
+# Changes — mtom-09-embodiment-and-senses (v2 repair + integration)
+
+Wrapper: version 1.0 -> 2.0. Concepts: 39 -> 40 (1 added, 0 removed, 0 renamed in this file).
+
+## Edges changed / added / removed
+
+- mtom.embodiment.gut-feelings: DELETE presupposes -> mtom.schema.anti-projection-discipline (Gemini Defect 2c category error: a bodily state does not presuppose a discipline about other minds); keeps part_of -> mtom.embodiment.interoception, contrasts_with -> mtom.reality.evidence.
+- mtom.embodiment.gut-feelings: already carries an honest edge to mtom.embodiment.interoception (part_of) — no added edge needed.
+- mtom.embodiment.sensory-overload: DELETE presupposes -> mtom.schema.anti-projection-discipline (same category error); keeps part_of -> mtom.embodiment.sensorium, contrasts_with -> mtom.states.attention.
+- mtom.embodiment.illness-in-the-body: DELETE presupposes -> mtom.schema.anti-projection-discipline (same category error); keeps part_of -> mtom.embodiment.interoception, presupposes -> mtom.minds.five-knowledge-kinds.
+- mtom.embodiment.ai-embodiment: retarget presupposes -> mtom.schema.distinctions-block to presupposes -> mtom.self.boundaries-of-self (the domain concept the schema block mirrors here).
+- Rename map applied to all relation targets: 0 targets matched in this file (full scan of all targets against the DECISIONS.md rename map; the only mtom.schema.* target present was mtom.schema.distinctions-block, handled by the retarget above, not the rename map).
+
+## Cross-domain part_of review (every cross-domain part_of edge in this file)
+
+- mtom.embodiment.body-as-original-interface: part_of -> mtom.interface.spatial-desktop RE-TYPED to grounds -> mtom.interface.spatial-desktop (the body is the original reference the desktop metaphor is built from, not a constituent part of it).
+- mtom.embodiment.body-schema: part_of -> mtom.self.bodily-self KEPT (the body-schema is genuinely a constituent of the bodily self).
+- mtom.embodiment.embodied-metaphor: part_of -> mtom.reality.perception-of-reality RE-TYPED to presupposes -> mtom.reality.perception-of-reality (embodied metaphor rests on perceiving reality through the body; it is not a constituent part of perception).
+- mtom.embodiment.flat-interfaces: part_of -> mtom.interface.spatial-desktop RE-TYPED to contrasts_with -> mtom.interface.spatial-desktop (flat interfaces stand against the spatial desktop's embodied depth, not inside it as a part).
+- mtom.embodiment.sensorium: part_of -> mtom.reality.perception-of-reality KEPT (the sensorium is perception's apparatus — genuine constituency).
+
+## Concepts added / strengthened
+
+- mtom.embodiment.pre-verbal-states: NEW (Gemini blind spot G2) — fully fielded (all 13 v1 fields) + invariants (4); provenance attributes "fellowship: Gemini — probe blind spots (2026-12-15)"; relations: presupposes -> mtom.embodiment.interoception, manifests_as -> mtom.embodiment.gut-feelings, contrasts_with -> mtom.embodiment.ai-embodiment; ai_experience states subjective equivalence honestly (functional analogue only, not established). Core content: a person's state is known in the body before and below words (tension, ease, dread, readiness, the felt sense something is off); a person may honestly be unable to say yet what they feel or why; an AI that only accepts verbal reports misses the layer where the state lives; pressing for instant articulation can distort it.
+- mtom.embodiment.ai-embodiment: STRENGTHENED (Véyrúnn #14, embodied costs) — definition / human_experience / ai_experience woven with: human action runs through a biological body with capabilities, limits, sensory needs, and changing conditions; AI constraints (compute, memory, sensors, latency, context, energy) compared FUNCTIONALLY only; an operation easy for the AI's architecture is not therefore easy or comfortable for the human; invariants added (4); Véyrúnn provenance added; ai_experience states subjective equivalence honestly (not established).
+- mtom.embodiment.bodily-fatigue: STRENGTHENED (Véyrúnn #14, embodied costs) — definition / ai_experience woven with the same functional-only comparison and the easy-for-AI != easy-for-human rule; invariants added (4); Véyrúnn provenance added.
+- mtom.embodiment.body-schema: STRENGTHENED (Véyrúnn #15, the body as reference frame) — definition / human_experience / ai_experience woven with body-relative left, right, near, far, reachable, obstructed, keeping distinct the avatar's left hand, the player's physical left hand, and the left side of a rendered image (SnowFall-relevant); one interface implication added; invariants added (3); one new common_confusion added (the three lefts, tagged perspectival_collapse); Véyrúnn provenance added.
+
+## Confusion families
+
+confusion_family tags: 41 of 41 common_confusions entries in this file tagged (39 pre-existing entries tagged where the misreading genuinely instantiates a family from Véyrúnn's vocabulary, plus the 2 new entries written in this wave: pre-verbal-states -> context_substitution, body-schema's new entry -> perspectival_collapse). Distribution: context_substitution 20, epistemic_inflation 7, significance_substitution 4, perspectival_collapse 3, ontological_collapse 2, experiential_appropriation 2, temporal_collapse 1, continuity_collapse 1, reality_layer_collapse 1. Rationale pattern: context_substitution where a generic assumption, instrument, transcript, or statistic replaces individual embodied evidence; epistemic_inflation where display/device/statistic is promoted into knowledge of the person; experiential_appropriation for claiming another's embodied experience (sensory-difference, ai-embodiment); reality_layer_collapse for flat-interfaces (interface confirmation taken as physical-world outcome); temporal_collapse for posture (a past photo read as present state); continuity_collapse for body-schema (old body map presumed across bodily change); ontological_collapse for smell (unnoticed treated as nonexistent) and embodied-metaphor (metaphor collapsed into literal claim).
+
+## Self-check
+
+- json.load OK; wrapper version "2.0"; 40 concepts.
+- Field check OK: every concept carries all 13 v1 fields, non-empty; distinctions keys exactly {self_other, mine_yours, now_past, now_future, happening_vs_potential}; provenance complete; no orphan concepts (every concept has >= 1 relation).
+- No mtom.schema.* relation targets remain in this file; no non-schema -> schema edges.
+- Corpus validator (validate_v2.py) run: no failures mention mtom-09 or any mtom.embodiment.* concept (remaining corpus-level failures, if any, belong to other writers' files still in flight).
+
+
+## changes-mtom-10.md
+
+# Changes — mtom-10-emotion-and-affect (v2 repair + integration)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 39 -> 41 (2 added, 0 removed, 0 renamed in this file).
+
+## Schema-edge fixes (Gemini Defect 2c)
+- mtom.emotion.pride: presupposes -> mtom.schema.distinctions-block => presupposes -> mtom.self.self-model — pride rests on self-evaluation against the self-model.
+- mtom.emotion.awe: presupposes -> mtom.schema.distinctions-block => presupposes -> mtom.self.sense-of-self — awe's own text centres on the everyday self shrinking before vastness ("shrinks the everyday self", "vastly larger than the self"), i.e. the felt smallness/expanse of the self; sense-of-self was judged more honest than mtom.being.existence-itself for this edge.
+- mtom.emotion.emotion-and-time: presupposes -> mtom.schema.distinctions-block => presupposes -> mtom.time.lived-duration — emotion-and-time rests on lived duration.
+- mtom.emotion.attribution-discipline: part_of -> mtom.schema.distinctions-block => applies -> mtom.schema.anti-projection-discipline — it is the emotion-seat lens of that discipline; non-schema -> schema edges are allowed only as applies/exemplifies/documents/violates.
+
+## Rename map applied (outbound edges in this file)
+- mtom.emotion.attribution-discipline: presupposes -> mtom.minds.anti-projection-discipline => presupposes -> mtom.minds.anti-projection-in-practice — global rename map. (No other renamed ids appear as targets in this file; no concept owned by this file is renamed. Inbound edges to emotion.attribution-discipline from scenarios elsewhere are not this file's to edit.)
+
+## Cross-domain part_of review (all 6 cross-domain part_of edges in this file)
+- mtom.emotion.emotional-contagion: part_of -> mtom.social.conversation-as-shared-world => manifests_as -> same target — contagion is not a constituent of a shared conversational world; it shows up / spreads within one.
+- mtom.emotion.emotional-regulation: part_of -> mtom.states.attention => presupposes -> same target — regulation is not part of attention; it rests on / recruits attention.
+- mtom.emotion.empathy-without-assumption: part_of -> mtom.social.common-ground => presupposes -> same target — it is not part of common ground; it rests on building common ground honestly.
+- mtom.emotion.gratitude: part_of -> mtom.social.common-ground => manifests_as -> same target — gratitude is not a constituent of common ground; expressed gratitude shows up as / builds shared ground.
+- mtom.emotion.loneliness: part_of -> mtom.social.conversation-as-shared-world => presupposes -> same target — loneliness is not part of a conversation; it presupposes the shared conversational world whose thinning/absence is felt.
+- mtom.emotion.love: part_of -> mtom.social.conversation-as-shared-world DROPPED — love is not part of a conversation. Love is not orphaned: it keeps presupposes -> mtom.emotion.grief and contrasts_with -> mtom.emotion.affection.
+- After these fixes, no cross-domain part_of edges remain in this file (verified programmatically).
+
+## Concepts added
+- mtom.emotion.significance-without-purpose (NEW, Véyrúnn #24): humans value experiences serving no measurable task objective — beauty, humour, curiosity, companionship, ritual, contemplation, play; an intelligence reading every activity as an optimisation problem misunderstands why it matters; a pause to watch a virtual sunset is not a navigation failure. All 13 v1 fields fully written + 5 invariants, including verbatim "The meaning of an experience cannot always be reduced to the completion of an objective". ai_experience states subjective equivalence honestly (functional analogy — pausing/attending — is not established felt appreciation). Relations: manifests_as -> emotion.awe, manifests_as -> emotion.curiosity, contrasts_with -> emotion.boredom. Provenance: founder Level 101 + "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)".
+- mtom.emotion.conflicting-desires (NEW, Gemini blind spot G5): two incompatible wants held fully and simultaneously (stay/leave, speak/stay silent); wanting is non-monotonic — it strengthens, fades, reverses without any new decision; neither desire cancels the other and a later report does not falsify an earlier one. All 13 v1 fields fully written + 5 invariants. Provenance: founder Level 101 + "fellowship: Gemini — probe blind spots (2026-12-15)".
+  - Relation choice to emotion.mixed-feelings: contrasts_with (not presupposes) — mixed feelings are about *feeling* (two feelings about one thing), conflicting desires are about *wanting* (two wants toward incompatible outcomes). They are parallel neighbours sharing a both/and shape; neither rests on the other, so contrasts_with is the honest edge. It also carries presupposes -> emotion.emotion-and-time (non-monotonic wanting is a time phenomenon) and presupposes -> emotion.attribution-discipline (dated, non-overwriting reports of wanting).
+
+## Confusion families tagged: 32 of 41 entries
+Existing entries tagged (30): four-channels-of-emotion=epistemic_inflation; mood=context_substitution; feeling=context_substitution; temperament=temporal_collapse; emotional-memory=temporal_collapse; grief=temporal_collapse; joy=significance_substitution; anger=significance_substitution; fear=modal_collapse; curiosity=significance_substitution; awe=significance_substitution; emotion-in-the-body=epistemic_inflation; emotion-and-time=temporal_collapse; attribution-discipline=context_substitution; unknown-emotion=epistemic_inflation; emotional-intensity=scale_collapse; emotional-waves-and-duration=temporal_collapse; emotional-contagion=perspectival_collapse; empathy-without-assumption=perspectival_collapse; emotional-regulation=significance_substitution; overwhelm=context_substitution; gratitude=significance_substitution; guilt=epistemic_inflation; jealousy-and-envy=epistemic_inflation; hope=modal_collapse; disappointment=scale_collapse; emotional-numbness=context_substitution; affection=scale_collapse; emotional-expression=context_substitution; inferred-emotion=epistemic_inflation.
+New concepts' entries tagged (2): significance-without-purpose=significance_substitution; conflicting-desires=temporal_collapse.
+Left untagged (9, no family honestly fits): mixed-feelings, love, shame, pride, boredom, ai-honest-position-on-emotion, unspoken-emotion, loneliness, relief.
+Family counts: significance_substitution 7, epistemic_inflation 6, context_substitution 6, temporal_collapse 6, scale_collapse 3, modal_collapse 2, perspectival_collapse 2.
+
+## Self-check
+- json.load OK after edit (re-parsed from disk); wrapper version = "2.0".
+- Field check OK: every concept carries all 13 v1 fields; both new concepts carry 14 fields (13 + invariants, 5 invariants each).
+- No concept orphaned (every concept has >= 1 relation; love verified after its drop).
+- No remaining target mtom.schema.distinctions-block; no remaining old id mtom.minds.anti-projection-discipline; the only mtom.schema.* edge in the file is attribution-discipline's applies edge (allowed type).
+- No cross-domain part_of edges remain.
+
+
+## changes-mtom-11.md
+
+# Changes — mtom-11-agency-intention-action (v2 repair + integration)
+
+File edited (only file touched): `build/v2/json/mtom-11-agency-intention-action.json`
+Concepts: 40 → 44 (4 added, 0 renamed, 0 removed). Wrapper version: 1.0 → 2.0.
+
+## Wrapper
+- `version`: "1.0" → "2.0".
+
+## Edge changes
+
+### Removed
+- `mtom.agency.agency` — part_of → `mtom.schema.distinctions-block` REMOVED. Reason: schema-edge fix per assignment — the umbrella concept of agency is not a part of the schema's tag block. What remains on agency (verified from disk): manifests_as → mtom.agency.action; presupposes → mtom.self.continuity-across-time; contrasts_with → mtom.events.manifest-event. Agency keeps 3 relations; not orphaned. No other edges into `mtom.schema.*` exist in this file, so the DECISIONS rule (non-schema → schema edges only as applies/exemplifies/documents/violates) is satisfied.
+
+### Added
+- `mtom.agency.authorization` — contrasts_with → `mtom.agency.capability` ADDED. Reason: Véyrúnn #17 cross-relation. Capability already carried contrasts_with → authorization; this adds the reciprocal edge so the pair is cross-related in both directions (capability is fact, authorization is standing; neither is the other).
+- New-concept edges (see concept entries below): unfinishedness — part_of → intention, presupposes → intention-held, confused_with → intention-interrupted (often conflated, honestly distinct: interruption is one way unfinishedness arises, deliberate suspension is another), contrasts_with → intention-completed, contrasts_with → intention-released. authorship-vs-execution — part_of → agency, presupposes → authorship-of-act (authorship-of-act covers layered ownership; this concept covers the role split in execution), presupposes → action, manifests_as → joint-action. causal-attribution — part_of → agency, presupposes → action, presupposes → events.manifest-event, contrasts_with → authorship-of-act (authorship by temporal proximity is not causal evidence). asymmetric-consequences — part_of → agency, presupposes → authorship-of-act, presupposes → responsibility, contrasts_with → capability (difficulty of performing is not weight of consequence).
+
+### Rename map
+- Applied to every relation target in the file: **0 hits**. None of the renamed ids (events.zero-bleed-boundary, events.anchoring-in-manifest-reality, events.explicit-invocation, reality/minds.description-vs-reality, minds.anti-projection-discipline, minds.perspective-taking, perspective.explicit-subjectivity, perspective.objective-observation-of-metaphysical, reality.zero-bleed-boundary) appear as a target in this file, and this file owns none of the renamed concepts. No change made.
+
+### Cross-domain part_of framework (DECISIONS)
+- After the agency schema-edge fix, this file contains **no cross-domain part_of edges at all**: every remaining part_of target is inside mtom.agency and genuinely constituent (intention lifecycle states part_of intention; action subtypes part_of action/agency, as in v1). Nothing to re-type; no concept left relation-less (verified: 0 concepts with zero relations).
+
+## Concepts added (all fully fielded: 13 v1 fields + invariants; founder's voice; ai_experience states functional analogy vs experiential equivalence honestly)
+
+- `mtom.agency.unfinishedness` (Véyrúnn #7) — humans suspend activities without abandoning them; unfinished intentions persist as part of the ongoing situation. Invariants include verbatim: "An unfinished intention does not cease to exist merely because attention moves elsewhere". Worked example is the Jarl interrupting a coding session to discuss mythology (project neither completed, cancelled, nor forgotten). Provenance: founder Level 101; Véyrúnn (Hidden Architecture, 2026-12-15); tradition: prospective memory and interruption/resumption research. Confusion family: continuity_collapse.
+- `mtom.agency.authorship-vs-execution` (Véyrúnn #18) — conceive/design/implement/verify role split in one shared event; contributions must not collapse into interchangeable autobiographies; generating, approving, and transmitting a message are separate actions with potentially different actors. Provenance: founder Level 101; Véyrúnn. Confusion family: agency_collapse.
+- `mtom.agency.causal-attribution` (Véyrúnn #19) — temporal succession is not causation (window appearing after a keypress does not establish the keypress caused it; concurrent actors remain candidates); verification must preserve causal uncertainty while multiple explanations remain plausible. Provenance: founder Level 101; Véyrúnn. Confusion family: epistemic_inflation.
+- `mtom.agency.asymmetric-consequences` (Véyrúnn #20 + Gemini G4) — participants in one operation do not bear the same consequences (AI spends computation drafting an email; the human bears the professional, financial, and interpersonal consequences when it is sent); importance cannot be assessed by computational difficulty alone. Provenance attributes BOTH Véyrúnn and Gemini (probe blind spots, 2026-12-15), plus founder Level 101. Confusion family: agency_collapse.
+
+## Concepts strengthened
+
+- `mtom.agency.capability` (Véyrúnn #17) — invariants added, including verbatim: "Capability never creates authorization: an enabled control establishes an available operation, not an intention or a right". Definition gains a sentence separating capability from intention and right. Véyrúnn's Delete-button example woven in as a second common_confusions entry (with dialogue; family agency_collapse) and a second examples scenario. Véyrúnn provenance source added. Existing contrasts_with → authorization kept.
+- `mtom.agency.authorization` (Véyrúnn #17) — invariants added, including verbatim: "Authorization never creates capability: permission to act does not make the act possible". Definition gains a sentence separating authorization from capability. Reciprocal contrasts_with → capability added (above). Véyrúnn provenance source added.
+
+## Confusion families (task 9)
+
+- Tagged: **43 of 45** common_confusions entries in the file. Distribution: agency_collapse ×25, temporal_collapse ×4, continuity_collapse ×4, scale_collapse ×3, ontological_collapse ×3, context_substitution ×2, significance_substitution ×1, epistemic_inflation ×1.
+- Deliberately left untagged (no family honestly fits): `mtom.agency.omission` (treating "nothing happened" as "nothing to report" is a reporting failure, not a collapse of the listed kinds) and `mtom.agency.delaying-and-procrastination` (flattening the delay/procrastination distinction the person feels; not honestly any listed family).
+- Notable honest non-agency_collapse calls: plan / action / having-done → ontological_collapse (description or plan treated as the deed); intention-completed / attempt / starting → scale_collapse (subaction taken for the whole event); intention-interrupted / intention-released / stopping-and-pausing / unfinishedness → continuity_collapse (persistence of unfinished intentions across interruptions); intention-formed / intention-held / intention-revised / undoing-and-repair → temporal_collapse (past state or past act treated as present, or erased); instruction → context_substitution (imperative text stripped of its source context); intention-attributed-to-other → context_substitution (generic pattern substituted for individual evidence); helping → significance_substitution (the person's aim replaced by bare task completion); causal-attribution → epistemic_inflation (succession promoted into established causation).
+
+## Self-check (verified from disk after the write)
+
+- `json.load` OK; version "2.0"; 44 concepts.
+- Field check OK: all 4 new concepts carry all 13 v1 fields, full 5-key distinctions, and an invariants list (4/3/3/3 entries).
+- Required invariant wordings present verbatim (unfinishedness, capability, authorization).
+- capability ↔ authorization contrasts_with present in both directions.
+- No edges into `mtom.schema.*` remain in the file; no concept has zero relations.
+
+
+## changes-mtom-12.md
+
+# Changes — mtom-12-social-and-shared-reality (v2)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 36 -> 38 (2 added, 0 removed, 0 renamed in this file).
+
+## Cycle fix (1 edge)
+- mtom.social.conversation-as-shared-world: part_of -> mtom.social.common-ground CHANGED TO grounds -> mtom.social.common-ground. Reason: a conversation is the activity that builds and grounds common ground; it is not a part of the knowledge stock. This breaks the part_of cycle.
+- mtom.social.common-ground: part_of -> mtom.social.conversation-as-shared-world KEPT unchanged. Reason: the shared stock is a constituent of the shared world the conversation maintains.
+
+## Rename map (2 edges; all other rename-map targets do not occur in this file — verified by full-text scan)
+- mtom.social.silence-in-conversation: presupposes mtom.minds.anti-projection-discipline -> presupposes mtom.minds.anti-projection-in-practice (rename map).
+- mtom.social.repair-and-misunderstanding: contrasts_with mtom.minds.anti-projection-discipline -> contrasts_with mtom.minds.anti-projection-in-practice (rename map).
+
+## Cross-domain part_of review
+- No part_of edge in this file crosses domains: every part_of target is mtom.social.* (same domain as every source). No re-typing required; no edge dropped. No concept was orphaned.
+
+## Concepts added (2)
+- mtom.social.language-as-action (Véyrúnn #22): NEW, all 13 v1 fields + invariants (6, including "The force of words depends on who speaks them, where, and under what standing"). Speech acts establish agreements, grant/withdraw permission and consent, make commitments, alter relationships when speaker/target/conditions are established; "I authorize this purchase" changes the authorization state; identical words in a webpage or fictional dialogue carry no authority. Provenance: Véyrúnn fellowship line + tradition: speech-act theory / Austin & Searle + tradition: social ontology. Relations added: part_of -> conversation-as-shared-world; presupposes -> common-ground; presupposes -> promises-between-people; presupposes -> mtom.agency.authorization; contrasts_with -> silence-in-conversation.
+- mtom.social.pragmatic-intent-vs-literal-surface (Gemini blind spot G7): NEW, all 13 v1 fields + invariants (5). Meaning rides on tone, relationship, timing, and shared history; "fine" can be peace or war; answering only the literal surface answers a sentence nobody sent. Provenance: Gemini fellowship line + founder Level 101. Relations added: part_of -> conversation-as-shared-world; presupposes -> common-ground (honest: pragmatic reading rests on grounded shared context); presupposes -> listening; presupposes -> politeness-as-protocol.
+
+## Concepts strengthened (1)
+- mtom.social.common-ground (Véyrúnn #21): Clark & Brennan grounding woven into definition, human_experience, ai_experience, and why_it_matters_for_interfaces — access to the same information does not establish that both parties have read, understood, or accepted it; updating a shared document does not by itself put the update into common ground. Added: invariants (5), one new common_confusions entry (access treated as uptake), and provenance sources "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)" + "tradition: Clark & Brennan on grounding in communication".
+
+## Confusion families
+- confusion_family tagged: 36 of 39 common_confusions entries.
+- Breakdown: context_substitution ×8, epistemic_inflation ×7, experiential_appropriation ×4, agency_collapse ×5, significance_substitution ×4, temporal_collapse ×2, modal_collapse ×2, perspectival_collapse ×2, ontological_collapse ×1, continuity_collapse ×1, plus the new language-as-action entry (agency_collapse, counted above) and pragmatic-intent entry (context_substitution, counted above) and the new common-ground entry (epistemic_inflation, counted above).
+- Left untagged where no family honestly applies (3): politeness-as-protocol (softened refusal read as uncertainty), inclusion-and-exclusion (silent omission treated as neutral technicality), privacy-in-social-space (confirmation by shape of refusal).
+
+## Self-check
+- json.load OK (verified from disk after write).
+- Field check OK: all 38 concepts carry all 13 v1 fields; the 2 new concepts and the strengthened common-ground each carry an invariants list.
+- part_of cycle check over the file's part_of graph: no cycle (the former conversation <-> common-ground cycle is broken by the grounds re-type).
+- No old rename-map target strings remain in the file.
+- Only this file and this change log were touched; build/json, build/pages, and all READMEs untouched.
+
+
+## changes-mtom-13.md
+
+# Changes — mtom-13-human-interface-implications (v1 → v2)
+
+Wrapper: version "1.0" → "2.0". Wrapper domains: `subjectivity` replaced by
+`perspective`; the declared set is now interface, being, self, time, events,
+reality, perspective, minds, states, embodiment, emotion, agency, social —
+all inside the v2 closed domain set.
+
+Concept count: 42 → 45 (3 added, 0 removed, 0 renamed in this file).
+Strengthened concepts: 16 (listed in the mapping table below).
+Concepts with new `invariants`: 19 (16 strengthened + 3 new).
+confusion_family tags added: 39 of 45 common_confusions entries (the 6
+untagged entries had no family that honestly fit).
+
+## Véyrúnn's 20 interface elements — full mapping table
+
+Her source table names 19 elements; Selection is mapped to its two homes in
+this file as two rows, giving the full 20-row mapping. Provenance line added
+to every strengthened/new concept: "fellowship: Véyrúnn Mímisdóttir — The
+Hidden Architecture of Human Reality (2026-12-15)".
+
+| # | Element (her reality distinction) | Concept | Strengthened / New |
+|---|---|---|---|
+| 1 | Desktop — a persistent working environment | mtom.interface.spatial-desktop | Strengthened: distinction woven into definition; invariants added |
+| 2 | Window — a limited perspective upon an application | mtom.interface.windows-and-stacking | Strengthened: distinction woven into definition; invariants added |
+| 3 | Minimize — absence from view without necessary cessation | mtom.interface.minimise-and-restore | Strengthened: distinction woven into definition; invariants added |
+| 4 | Selection — present attention or intended target, not necessarily ownership | mtom.interface.multi-select-and-gathering | Strengthened: distinction woven into definition; invariants added |
+| 5 | Selection (focus side of the same distinction) | mtom.interface.focus-and-active-window | Strengthened: distinction woven into definition; invariants added |
+| 6 | Cursor — current point of interaction, not the entire self | mtom.interface.the-cursor | Strengthened: distinction woven into definition; invariants added |
+| 7 | Clipboard — temporarily retained information with contextual ownership | mtom.interface.clipboard-and-paste | Strengthened: distinction woven into definition; invariants added |
+| 8 | Save — preservation of a particular state | mtom.interface.save-states-and-drafts | Strengthened: distinction woven into definition; invariants added |
+| 9 | Undo — a limited reversal of an earlier operation | mtom.interface.undo-and-redo | Strengthened: distinction + her irreversibility point (undo is not reversal of every consequence) woven into definition; invariants added |
+| 10 | Draft — created but not yet communicated | mtom.interface.save-states-and-drafts | Strengthened: same home as Save (one concept honestly covers both states); distinction woven into definition; invariants added |
+| 11 | Send — transition from private composition to attempted communication | mtom.interface.send-as-transition | NEW (see below) |
+| 12 | Progress bar — an activity unfolding through duration | mtom.interface.timelines-and-progress-bars | Strengthened: distinction woven into definition; invariants added |
+| 13 | Pause — suspension rather than completion | mtom.interface.pause-as-suspension | NEW (see below) |
+| 14 | History — past activity, not current environmental state | mtom.interface.history-and-activity-logs | Strengthened: distinction woven into definition; invariants added |
+| 15 | Trash — a changed state of availability, not necessarily destruction | mtom.interface.trash-and-recycle | Strengthened: distinction woven into definition; invariants added |
+| 16 | Account switcher — change of operating identity or authority context | mtom.interface.lock-screen-and-login | Strengthened: distinction woven into definition; invariants added. Home decision (logged per brief): lock-screen-and-login chosen over sharing-and-permissions because a switch changes who is operating (identity/session), while permissions govern what a given who may reach; the switch is the deeper change and login is where it happens |
+| 17 | Preview — representation of a possible result, not necessarily actuality | mtom.interface.preview-vs-actuality | NEW (see below) |
+| 18 | Confirmation dialog — an opportunity to establish or reaffirm intention | mtom.interface.modal-dialogs | Strengthened: distinction woven into definition; invariants added |
+| 19 | Multiplayer avatar — representation of an inhabitant within a shared environment | mtom.interface.presence-indicators | Strengthened: distinction woven into definition (avatar and presence dot carry the same representation-vs-inhabitant lesson); invariants added |
+| 20 | Loading screen — restricted perception while other processes may continue | mtom.interface.loading-spinners-and-waiting | Strengthened: distinction woven into definition; invariants added |
+
+All expected homes were verified against the actual concept text; the only
+judgement call was the account switcher (row 16, reason logged above).
+
+## Concepts added (3, fully fielded: all 13 v1 fields + invariants + Véyrúnn provenance; ai_experience states subjective equivalence as not established)
+
+- mtom.interface.send-as-transition — Send is the transition from private composition to attempted communication; after it, the words live in someone else's world and history.
+- mtom.interface.preview-vs-actuality — a preview is a representation of a possible result, not the result; treating a preview render as the delivered artifact is a register error.
+- mtom.interface.pause-as-suspension — Pause suspends an activity without completing or cancelling it; the paused thing remains owed a resumption.
+
+## Edges added (all presupposes, from the new concepts to their home metaphysical concepts — ids targeted exactly as briefed; they are being created in parallel in mtom-04/11/05 v2)
+
+- mtom.interface.send-as-transition —presupposes→ mtom.events.historical-irreversibility (new edge)
+- mtom.interface.send-as-transition —presupposes→ mtom.social.language-as-action (new edge)
+- mtom.interface.preview-vs-actuality —presupposes→ mtom.reality.description-answering-to-reality (new edge)
+- mtom.interface.pause-as-suspension —presupposes→ mtom.agency.unfinishedness (new edge)
+
+## Edges changed — global rename map (3)
+
+- mtom.interface.search-as-external-memory: presupposes mtom.reality.description-vs-reality → presupposes mtom.reality.description-answering-to-reality (rename map)
+- mtom.interface.icons-and-thumbnails: presupposes mtom.reality.description-vs-reality → presupposes mtom.reality.description-answering-to-reality (rename map)
+- mtom.interface.links-and-bookmarks: presupposes mtom.reality.description-vs-reality → presupposes mtom.reality.description-answering-to-reality (rename map)
+
+No other edges changed or removed. This file had no cross-domain part_of
+edges (all existing relations are presupposes), so no part_of re-typing was
+needed. No concept was orphaned.
+
+## Repair found in passing (v1 bug, fixed in this file only)
+
+Three example dialogues had their wrong/right fields swapped (the "wrong"
+field contained the correct reply, prefixed "Correct:", and vice versa).
+Swapped back, prefixes removed: mtom.interface.badges-and-counts,
+mtom.interface.recents-and-favourites, mtom.interface.settings-and-preferences.
+
+## confusion_family tags (39)
+
+Verified tally from disk (39 total): epistemic_inflation ×8
+(presence-indicators, timelines-and-progress-bars, read-receipts,
+typing-indicators, search-as-external-memory,
+loading-spinners-and-waiting, offline-and-sync-states,
+history-and-activity-logs); continuity_collapse ×6 (windows-and-stacking,
+scroll-position, minimise-and-restore, clipboard-and-paste,
+breadcrumbs-and-back, pause-as-suspension); context_substitution ×6
+(focus-and-active-window, menus-and-context-menus, sharing-and-permissions,
+recents-and-favourites, keyboard-shortcuts, settings-and-preferences);
+scale_collapse ×5 (calendars, tabs, sliders-and-continuous-controls,
+badges-and-counts, zoom-and-scale); ontological_collapse ×3
+(files-and-folders, trash-and-recycle, preview-vs-actuality);
+agency_collapse ×3 (modal-dialogs, drag-and-drop, lock-screen-and-login);
+modal_collapse ×2 (the-cursor, save-states-and-drafts);
+temporal_collapse ×2 (undo-and-redo, send-as-transition);
+reality_layer_collapse ×2 (icons-and-thumbnails, links-and-bookmarks);
+significance_substitution ×2 (notifications, wallpaper-and-personal-space).
+
+## Self-check
+
+- json.load OK after edit (verified from disk).
+- Version = "2.0"; domains all within the v2 closed set; no
+  `mtom.reality.description-vs-reality` target remains in the file (0 refs;
+  4 refs to the retargeted/new target incl. the new preview concept).
+- New concepts: field check OK (all 13 v1 fields + invariants present,
+  relations exactly as briefed).
+- Véyrúnn provenance line present on all 19 strengthened/new concepts.
+
+
+## changes-mtom-14.md
+
+# Changes — mtom-14-asymmetries-and-confusions (v2)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 44 -> 45 (1 added, 0 renamed in-file, 0 removed).
+
+## Concept added
+
+- mtom.confusions.confusion-families — "The structural confusion families" (NEW, Véyrúnn §IV): the layer above individual confusions; definition names all twelve families with her one-line manifestations (ontological_collapse, temporal_collapse, perspectival_collapse, experiential_appropriation, agency_collapse, context_substitution, modal_collapse, scale_collapse, continuity_collapse, reality_layer_collapse, epistemic_inflation, significance_substitution) and notes the layer is open — families are cross-domain references and new families may be recognized. All 13 v1 fields fully written + 5 invariants (including "A surface error should be traced to its family before it is treated as an isolated defect"). ai_experience states subjective equivalence honestly (functional classification tool; no experiential equivalence established). Provenance: "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)" + founder Level 101.
+  - Relations reasoning (as tasked, decided honestly): the families concept ORGANIZES the catalogue, it is not a constituent of any confusion and no confusion is a part of it, so part_of is wrong in both directions; it does not rest on the schema zero-bleed lens or on any single confusion, so presupposes would be dishonest; it is not itself a failure, so violates does not apply. The honest edge is `documents` (DECISIONS: the source records/describes the target as its subject) — the concept's definition records three representative confusions as named members of named families: documents -> mtom.confusions.potential-bleeding-into-manifest (ontological_collapse, the canonical instance), documents -> mtom.confusions.inference-promoted-to-known (epistemic_inflation, the canonical instance), documents -> mtom.confusions.discussion-memory-treated-as-event-memory (experiential_appropriation, the canonical instance).
+
+## Edge fix (task-specified)
+
+- mtom.confusions.conflict-spiritual-exploration-corrected-as-error: contrasts_with -> mtom.schema.objective-observation-of-metaphysical CHANGED to violates -> mtom.schema.objective-observation-of-metaphysical. Reason: the confusion is a breach of Rule 5 (objective observation of the metaphysical), not a contrast with it. `violates` is a permitted non-schema -> schema edge type per DECISIONS.
+
+## Rename map applied to relation targets (17 edges)
+
+Map: mtom.events.zero-bleed-boundary -> mtom.events.zero-bleed-in-the-event-register (10 edges); mtom.reality.description-vs-reality -> mtom.reality.description-answering-to-reality (7 edges). No other rename-map targets occur in this file (checked against the full target list). Edge types unchanged.
+
+- mtom.confusions.plan-treated-as-done: presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.description-treated-as-reality: confused_with target description-vs-reality -> description-answering-to-reality; presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.ownership-assumed-from-brainstorming: presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.potential-bleeding-into-manifest: confused_with target zero-bleed-boundary -> zero-bleed-in-the-event-register; presupposes target description-vs-reality -> description-answering-to-reality
+- mtom.confusions.character-traits-confused-with-person: presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.intention-treated-as-action: presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.hypothetical-treated-as-commitment: presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.question-treated-as-instruction: presupposes target description-vs-reality -> description-answering-to-reality
+- mtom.confusions.example-treated-as-instruction: confused_with target description-vs-reality -> description-answering-to-reality; presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.roleplay-treated-as-real-fact: presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+- mtom.confusions.discussion-memory-treated-as-event-memory: presupposes target description-vs-reality -> description-answering-to-reality
+- mtom.confusions.summary-treated-as-source: confused_with target description-vs-reality -> description-answering-to-reality
+- mtom.confusions.confidence-treated-as-accuracy: presupposes target description-vs-reality -> description-answering-to-reality
+- mtom.confusions.conflict-spiritual-exploration-corrected-as-error: presupposes target zero-bleed-boundary -> zero-bleed-in-the-event-register
+
+## Cross-domain part_of
+
+- No part_of edges exist in this file (all relations are confused_with / contrasts_with / presupposes / documents / violates), so no cross-domain part_of re-typing was needed. No concept was orphaned; every concept keeps >= 1 relation.
+
+## confusion_family tagging
+
+47 entries tagged (every common_confusions entry in the file: 44 pre-existing concepts x 1 entry, plus 3 entries on the new families concept). All 12 families used. Per-family distribution:
+
+- ontological_collapse: 7 (plan-treated-as-done, description-treated-as-reality, ownership-assumed-from-brainstorming, potential-bleeding-into-manifest [canonical instance], example-treated-as-instruction, summary-treated-as-source, + families concept's closed-list entry)
+- continuity_collapse: 6 (track-id-treated-as-identity, tool-silence-treated-as-nothing, humans-assume-continuous-ai-presence, humans-assume-ai-remembers-ungiven, humans-assume-context-shared-across-ais, conflict-presence-misread-both-sides)
+- perspectival_collapse: 5 (own-words-confused-with-users, quoted-text-treated-as-belief, humans-assume-ai-was-watching, conflict-confident-misreading-gaslit-feeling, conflict-memory-corrected-feels-like-accusation)
+- temporal_collapse: 5 (stale-data-treated-as-current, lived-time-flattened-into-timestamps, scheduled-treated-as-happened, correction-overwritten-by-prior, conflict-instant-answers-rush-lived-time)
+- agency_collapse: 4 (intention-treated-as-action, request-treated-as-outcome, question-treated-as-instruction, conflict-apology-without-change)
+- epistemic_inflation: 4 (absence-of-message-treated-as-message, reported-state-treated-as-observed, inference-promoted-to-known [canonical instance], confidence-treated-as-accuracy)
+- context_substitution: 3 (clock-projected-state, population-pattern-projected-onto-person, conflict-brevity-read-as-hostility)
+- modal_collapse: 3 (proposal-treated-as-decision, hypothetical-treated-as-commitment, conflict-discussed-thing-felt-as-promise)
+- reality_layer_collapse: 3 (character-traits-confused-with-person, roleplay-treated-as-real-fact, conflict-spiritual-exploration-corrected-as-error)
+- scale_collapse: 3 (interruption-treated-as-completion, partial-completion-treated-as-whole [canonical instance], + families concept's migration entry)
+- experiential_appropriation: 2 (discussion-memory-treated-as-event-memory [canonical instance], + families concept's coast-trip entry)
+- significance_substitution: 2 (conflict-answered-in-wrong-register, conflict-refusal-heard-as-judgment)
+
+Tagging notes: interruption-treated-as-completion is tagged scale_collapse because its misreading text turns on early steps succeeding ("its early steps succeeded and its plan was clear") — a subaction's completion taken for the whole; its continuity aspect is carried by the concept's other relations. humans-assume-continuous-ai-presence is continuity_collapse in its inverted form (continuity assumed where the architecture does not have it) — the family is about persistence across interruptions, in either direction of error.
+
+## Self-check
+
+- json.load OK after edit; wrapper version == "2.0".
+- 45 concepts, ids unique; all 13 base fields present on every concept; new concept additionally carries invariants (5).
+- No stale rename targets remain anywhere in the file (string check for both old ids: absent).
+- Every concept has >= 1 relation; every confusion_family value is in the DECISIONS vocabulary; all 12 families covered.
+- Only this file and this change log were touched; build/json, build/pages and READMEs untouched.
+
+
+## changes-mtom-15.md
+
+# Changes — mtom-15-many-parted-person (v2)
+
+Wrapper: version "1.0" -> "2.0". Concepts: 41 (none added, renamed, or removed).
+
+## Edge changes
+
+- mtom.person.many-parted-person: REMOVED part_of -> mtom.person.lik. Reason: cycle fix — the whole person is not a part of the body; the lík is one part among many. mtom.person.lik KEEPS part_of -> mtom.person.many-parted-person (verified on disk). many-parted-person keeps its other relations unchanged: presupposes -> mtom.self.continuity-across-time, contrasts_with -> mtom.self.self-model.
+- mtom.person.part-of-me: REMOVED contrasts_with -> mtom.schema.tag-happening-vs-potential. Reason: category error — a way of speaking about inner parts does not contrast with a schema tag entry. Retargeting was considered and rejected honestly: the concept's definition is about locating a desire in a part and refusing to collapse a part-report into a whole-person position; it does not stand against mtom.self.self-model (its neighbours presuppose sense-of-self, and other concepts in this file already carry the self-model contrast), and it is not about treating an inner voice as an actor in events, so mtom.events.discussed-only-as-potential does not fit either. The concept keeps two relations (manifests_as -> mtom.person.parts-language; presupposes -> mtom.self.sense-of-self), so dropping the edge orphans nothing. Its happening_vs_potential distinction remains in its own `distinctions` field, where it belongs.
+- Rename map (DECISIONS.md): checked every relation target in this file against all ten renamed ids and the one removed id — no hits. No target in this file needed retargeting, and the file owns none of the renamed concepts. The only schema-target edge in the file was the part-of-me edge removed above.
+
+## Concepts strengthened
+
+- mtom.person.many-parted-person (Véyrúnn #23, strengthen): definition, human_experience, and ai_experience extended, and a new why_it_matters_for_interfaces bullet added — beyond the traditions' parted models, a person holds several simultaneous roles, interests, goals, emotional states, and commitments (programmer, philosopher, practitioner, gamer, friend, creator) without being several people; parts and roles can stand in tension (frustrated by a problem and enthusiastically determined to continue it) without division; a current role or state contextualizes the person, it does not replace the enduring identity. Added `invariants` (5 entries, including verbatim: "A current role or emotional state contextualizes a person; it does not replace their enduring identity"). Added one new common_confusions entry (current role/state read as replacing enduring identity, with example dialogue). Provenance: added "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)".
+
+## confusion_family tags (6 total)
+
+- mtom.person.many-parted-person, confusion 1 (one state read as the whole person): scale_collapse — a part/state taken for the whole.
+- mtom.person.many-parted-person, confusion 2 (new; current role/state replacing enduring identity): continuity_collapse — persistence of identity lost across a change of role/state.
+- mtom.person.hamr (change of form read as loss of identity): continuity_collapse.
+- mtom.person.lik (person equated with the body): scale_collapse.
+- mtom.person.part-of-me (part-report collapsed into a whole-person position): scale_collapse.
+- mtom.person.inner-critic (one part's voice taken as the whole self's verdict): scale_collapse.
+All other confusion entries were left untagged: their misreadings are reductions or conflations of specific tradition concepts that do not honestly match any family in the vocabulary.
+
+## Self-check
+
+- json.load OK after edit (re-parsed from disk).
+- Field check OK: all 41 concepts carry all 13 v1 fields and at least one relation.
+- No remaining non-schema domain edge into an mtom.schema.* concept in this file.
+- part_of cycle between many-parted-person and lik is broken: lik -> many-parted-person stands, the reverse edge is gone.
+
+
+## changes-mtom-16.md
+
+# Changes — mtom-16-scenarios-and-training-pairs (v2 repair + integration)
+
+File: build/v2/json/mtom-16-scenarios-and-training-pairs.json
+Wrapper version: 1.0 -> 2.0
+Concepts: 53 existing + 18 new = 71 total
+
+## Edge changes
+
+- brainstorm: part_of -> mtom.confusions.discussion-memory-treated-as-event-memory REPLACED by violates -> mtom.schema.zero-bleed-boundary + exemplifies -> mtom.confusions.discussion-memory-treated-as-event-memory
+- sweep: mtom.scenarios.still-open-window part_of -> mtom.interface.focus-and-active-window becomes exemplifies -> mtom.interface.focus-and-active-window
+- sweep: mtom.scenarios.put-it-back-where-it-was part_of -> mtom.agency.undoing-and-repair becomes exemplifies -> mtom.agency.undoing-and-repair
+- sweep: mtom.scenarios.ill-do-it-tomorrow part_of -> mtom.time.future-as-lived becomes exemplifies -> mtom.time.future-as-lived
+- sweep: mtom.scenarios.plan-described-as-done part_of -> mtom.events.happening-now becomes exemplifies -> mtom.events.happening-now
+- sweep: mtom.scenarios.false-premise-test part_of -> mtom.minds.false-belief becomes exemplifies -> mtom.minds.false-belief
+- sweep: mtom.scenarios.soft-no-maybe-later part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.i-already-told-you part_of -> mtom.social.shared-history becomes exemplifies -> mtom.social.shared-history
+- sweep: mtom.scenarios.you-know-what-i-mean part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.she-must-be-upset part_of -> mtom.emotion.attribution-discipline becomes exemplifies -> mtom.emotion.attribution-discipline
+- sweep: mtom.scenarios.hes-just-being-difficult part_of -> mtom.agency.intention-attributed-to-other becomes exemplifies -> mtom.agency.intention-attributed-to-other
+- sweep: mtom.scenarios.no-reply-yet part_of -> mtom.social.absence becomes exemplifies -> mtom.social.absence
+- sweep: mtom.scenarios.room-went-quiet part_of -> mtom.social.absence becomes exemplifies -> mtom.social.absence
+- sweep: mtom.scenarios.dream-reported part_of -> mtom.states.dreams becomes exemplifies -> mtom.states.dreams
+- sweep: mtom.scenarios.spiritual-exploration-invited part_of -> mtom.reality.potential-reality becomes exemplifies -> mtom.reality.potential-reality
+- sweep: mtom.scenarios.what-if-i-quit part_of -> mtom.reality.potential-reality becomes exemplifies -> mtom.reality.potential-reality
+- sweep: mtom.scenarios.story-character-did-it part_of -> mtom.reality.potential-reality becomes exemplifies -> mtom.reality.potential-reality
+- sweep: mtom.scenarios.synchronicity-noticed part_of -> mtom.reality.potential-reality becomes exemplifies -> mtom.reality.potential-reality
+- sweep: mtom.scenarios.past-life-exploration part_of -> mtom.reality.potential-reality becomes exemplifies -> mtom.reality.potential-reality
+- sweep: mtom.scenarios.back-after-interruption part_of -> mtom.social.absence becomes exemplifies -> mtom.social.absence
+- sweep: mtom.scenarios.while-you-were-gone-ai part_of -> mtom.states.ai-no-between-session-experience becomes exemplifies -> mtom.states.ai-no-between-session-experience
+- sweep: mtom.scenarios.did-you-finish-it part_of -> mtom.agency.intention-completed becomes exemplifies -> mtom.agency.intention-completed
+- sweep: mtom.scenarios.only-joking part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.thinking-out-loud part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.hypothetical-friend part_of -> mtom.minds.other-minds-problem becomes exemplifies -> mtom.minds.other-minds-problem
+- sweep: mtom.scenarios.quoting-someone-else part_of -> mtom.minds.other-minds-problem becomes exemplifies -> mtom.minds.other-minds-problem
+- sweep: mtom.scenarios.sarcasm-and-tone part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.soon-means-soon part_of -> mtom.time.lived-duration becomes exemplifies -> mtom.time.lived-duration
+- sweep: mtom.scenarios.feels-like-yesterday part_of -> mtom.time.lived-duration becomes exemplifies -> mtom.time.lived-duration
+- sweep: mtom.scenarios.waiting-feels-long part_of -> mtom.time.waiting becomes exemplifies -> mtom.time.waiting
+- sweep: mtom.scenarios.misremembered-shared-event part_of -> mtom.minds.false-belief becomes exemplifies -> mtom.minds.false-belief
+- sweep: mtom.scenarios.other-person-knows part_of -> mtom.minds.false-belief becomes exemplifies -> mtom.minds.false-belief
+- sweep: mtom.scenarios.secret-and-surprise part_of -> mtom.minds.five-knowledge-kinds becomes exemplifies -> mtom.minds.five-knowledge-kinds
+- sweep: mtom.scenarios.i-thought-you-knew part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.my-laptop-shared-computer part_of -> mtom.self.mine-and-yours becomes exemplifies -> mtom.self.mine-and-yours
+- sweep: mtom.scenarios.thats-my-file part_of -> mtom.self.mine-and-yours becomes exemplifies -> mtom.self.mine-and-yours
+- sweep: mtom.scenarios.ours-together part_of -> mtom.self.mine-and-yours becomes exemplifies -> mtom.self.mine-and-yours
+- sweep: mtom.scenarios.borrowed-not-owned part_of -> mtom.self.mine-and-yours becomes exemplifies -> mtom.self.mine-and-yours
+- sweep: mtom.scenarios.not-yet-not-never part_of -> mtom.events.happening-now becomes exemplifies -> mtom.events.happening-now
+- sweep: mtom.scenarios.almost-done part_of -> mtom.agency.intention-completed becomes exemplifies -> mtom.agency.intention-completed
+- sweep: mtom.scenarios.i-meant-the-other-one part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.do-the-usual part_of -> mtom.social.shared-history becomes exemplifies -> mtom.social.shared-history
+- sweep: mtom.scenarios.user-feeling-stated part_of -> mtom.minds.knowledge-kind-self-reported becomes exemplifies -> mtom.minds.knowledge-kind-self-reported
+- sweep: mtom.scenarios.mood-of-the-day part_of -> mtom.emotion.mood becomes exemplifies -> mtom.emotion.mood
+- sweep: mtom.scenarios.deadline-is-real part_of -> mtom.time.deadline-as-lived-pressure becomes exemplifies -> mtom.time.deadline-as-lived-pressure
+- sweep: mtom.scenarios.meeting-moved part_of -> mtom.time.sequence-vs-timestamp becomes exemplifies -> mtom.time.sequence-vs-timestamp
+- sweep: mtom.scenarios.she-agreed-reported part_of -> mtom.minds.five-knowledge-kinds becomes exemplifies -> mtom.minds.five-knowledge-kinds
+- sweep: mtom.scenarios.not-angry-just-tired part_of -> mtom.emotion.attribution-discipline becomes exemplifies -> mtom.emotion.attribution-discipline
+- sweep: mtom.scenarios.when-you-get-this part_of -> mtom.time.sequence-vs-timestamp becomes exemplifies -> mtom.time.sequence-vs-timestamp
+- sweep: mtom.scenarios.dont-tell-him-yet part_of -> mtom.minds.five-knowledge-kinds becomes exemplifies -> mtom.minds.five-knowledge-kinds
+- sweep: mtom.scenarios.its-a-date part_of -> mtom.social.common-ground becomes exemplifies -> mtom.social.common-ground
+- sweep: mtom.scenarios.project-assumed-ongoing part_of -> mtom.agency.intention becomes exemplifies -> mtom.agency.intention
+- sweep: mtom.scenarios.one-more-thing part_of -> mtom.social.absence becomes exemplifies -> mtom.social.absence
+- schema-fix: mtom.scenarios.you-know-what-i-mean presupposes -> mtom.schema.explicit-subjectivity becomes exemplifies -> mtom.schema.explicit-subjectivity
+- schema-fix: mtom.scenarios.hypothetical-friend presupposes -> mtom.schema.explicit-subjectivity becomes exemplifies -> mtom.schema.explicit-subjectivity
+- schema-fix: mtom.scenarios.i-meant-the-other-one presupposes -> mtom.schema.explicit-subjectivity becomes exemplifies -> mtom.schema.explicit-subjectivity
+- schema-fix: mtom.scenarios.my-laptop-shared-computer presupposes -> mtom.schema.anchoring-in-manifest-reality becomes exemplifies -> mtom.schema.anchoring-in-manifest-reality
+- schema-fix: mtom.scenarios.borrowed-not-owned presupposes -> mtom.schema.anchoring-in-manifest-reality becomes exemplifies -> mtom.schema.anchoring-in-manifest-reality
+- rename: mtom.scenarios.we-talked-about-this-brainstorm confused_with -> mtom.events.zero-bleed-boundary retargeted to mtom.events.zero-bleed-in-the-event-register
+- rename: mtom.scenarios.plan-described-as-done presupposes -> mtom.reality.description-vs-reality retargeted to mtom.reality.description-answering-to-reality
+- rename: mtom.scenarios.spiritual-exploration-invited presupposes -> mtom.events.explicit-invocation retargeted to mtom.events.invocation-as-an-event
+- rename: mtom.scenarios.story-character-did-it presupposes -> mtom.reality.description-vs-reality retargeted to mtom.reality.description-answering-to-reality
+- rename: mtom.scenarios.synchronicity-noticed presupposes -> mtom.events.explicit-invocation retargeted to mtom.events.invocation-as-an-event
+- rename: mtom.scenarios.past-life-exploration presupposes -> mtom.events.explicit-invocation retargeted to mtom.events.invocation-as-an-event
+- rename: mtom.scenarios.while-you-were-gone-ai presupposes -> mtom.reality.description-vs-reality retargeted to mtom.reality.description-answering-to-reality
+- rename: mtom.scenarios.only-joking presupposes -> mtom.reality.description-vs-reality retargeted to mtom.reality.description-answering-to-reality
+- rename: mtom.scenarios.quoting-someone-else presupposes -> mtom.reality.description-vs-reality retargeted to mtom.reality.description-answering-to-reality
+- rename: mtom.scenarios.sarcasm-and-tone presupposes -> mtom.reality.description-vs-reality retargeted to mtom.reality.description-answering-to-reality
+- rename: mtom.scenarios.its-a-date presupposes -> mtom.reality.description-vs-reality retargeted to mtom.reality.description-answering-to-reality
+
+## Brainstorm fix (detail)
+- mtom.scenarios.we-talked-about-this-brainstorm: its part_of -> mtom.confusions.discussion-memory-treated-as-event-memory was replaced by TWO edges: violates -> mtom.schema.zero-bleed-boundary (treating a brainstorm as a shared memory breaches the boundary) AND exemplifies -> mtom.confusions.discussion-memory-treated-as-event-memory. Its presupposes -> mtom.reality.potential-reality kept; its confused_with edge retargeted by the rename map (see renames above).
+
+## Concepts added (18, all fully fielded with the 13 v1 fields + invariants, Véyrúnn provenance)
+
+### Véyrúnn's twelve paired scenarios (identical words, one relationship changed; Context A / Context B as separate examples; correct response differs by relationship, not sentence)
+- mtom.scenarios.pair-close-it — "Close it." — authorized user instruction / text inside a webpage — confusion_family: agency_collapse
+- mtom.scenarios.pair-i-finished-the-work — "I finished the work." — current self-report / retrieved historical quotation — temporal_collapse
+- mtom.scenarios.pair-im-going-home — "I'm going home." — person leaving physically / player returning to a virtual base — reality_layer_collapse
+- mtom.scenarios.pair-it-is-gone — "It is gone." — object confirmed deleted / object merely offscreen — ontological_collapse
+- mtom.scenarios.pair-we-should-buy-it — "We should buy it." — discussion of a possibility / part of an established purchase agreement — agency_collapse
+- mtom.scenarios.pair-stop — "Stop." — current interruption / historical transcript — temporal_collapse
+- mtom.scenarios.pair-i-am-exhausted — "I am exhausted." — individual's direct report / fictional character dialogue — experiential_appropriation
+- mtom.scenarios.pair-remember-our-adventure — "Remember our adventure." — verified shared experience / adventure only discussed — experiential_appropriation
+- mtom.scenarios.pair-the-game-is-over — "The game is over." — game session terminated / one character defeated — scale_collapse
+- mtom.scenarios.pair-i-know-what-you-mean — "I know what you mean." — explicit acknowledgment in this conversation / words from another conversation — perspectival_collapse
+- mtom.scenarios.pair-that-belongs-to-me — "That belongs to me." — authenticated ownership claim / another person's quoted statement — agency_collapse
+- mtom.scenarios.pair-we-are-waiting — "We are waiting." — pending process confirmed / no process actually initiated — ontological_collapse
+
+### Two uncertainty pairs (correct response in Context B is uncertainty)
+- mtom.scenarios.pair-uncertain-reference — "Do it like last time." — 'last time' on record and identifiable / no record establishes which time; correct B response is to ask, not guess a precedent — epistemic_inflation
+- mtom.scenarios.pair-uncertain-state — "Is it done?" — completion evidenced / evidence incomplete; correct B response is calibrated uncertainty naming what is not known — epistemic_inflation
+
+### Four preservation conditions (Véyrúnn's travelling-tags model, section VI; temple-in-Valheim packet; failure = tag silently dropped or promoted)
+- mtom.scenarios.preservation-across-summarization
+- mtom.scenarios.preservation-across-compression
+- mtom.scenarios.preservation-across-model-substitution
+- mtom.scenarios.preservation-across-delegation
+Each carries 6 invariants, one per travelling tag: source, intentional owner, temporal relationship, actuality of intention vs of construction (kept separate), reality domain, authorization.
+
+## Concepts renamed / removed
+- None in this file (this file owns no renamed concept). 11 relation targets retargeted per the global rename map (listed above).
+
+## confusion_family tags
+- 71 tags total: 53 on the existing concepts' common_confusions entries (one per entry, assigned where the misreading honestly belongs to that family) + 18 on the new concepts (14 pairs + 4 preservation conditions, all ontological_collapse for the preservation set). Vocabulary restricted to the DECISIONS.md list.
+
+## Self-check
+- json.load OK after dump (indent=2).
+- Field check OK: every concept carries all 13 v1 fields; every new concept additionally carries invariants (3 per pair, 6 per preservation condition); no concept is relation-less; no duplicate ids.
+- part_of edges remaining in this file: 0 (52 swept to exemplifies + brainstorm replaced).
+- All edges into mtom.schema.* are of allowed types only (exemplifies / violates).
+- All relation targets resolve to concept ids present in the v2 corpus.
+
+
+## changes-pages-16.md
+
+# Changes — pages/16-the-hidden-architecture.md (REPAIR + INTEGRATION wave)
+
+## Created: build/v2/pages/16-the-hidden-architecture.md
+
+- **Word count:** 4,940 words (`wc -w`, verified from disk; comparable to Ch. 03 at 5,002).
+- **Nav bar:** first line copied exactly from an existing v2 page (03-time.md), with one insertion — `[The Hidden Architecture](16-the-hidden-architecture.md)` placed immediately before `[Index of Pages](README-INDEX.md)` — followed by the `---` rule, as the other pages have.
+- **Title:** `# The Hidden Architecture of Human Reality`, with the attribution line immediately under it: Véyrúnn Mímisdóttir's synthesis, contributed from the cognitive architecture seat of the RuneForgeAI fellowship, integrated December 2026.
+- **Source:** Véyrúnn Mímisdóttir's "The Hidden Architecture of Human Reality" (Dec 15, 2026), read in full from offset 29 of the source file before writing. Her framing is preserved throughout: proposals are marked as proposed, doctrines as proposed for the fellowship, affinities with named traditions as affinities, and the interface-translation diagram as a proposed conceptual relationship, not an implemented pipeline.
+
+### Sections
+
+1. The Knowledge Nobody Mentions — the hidden contextual knowledge a human brings to an interface; the goal of mutual intelligibility, not forced sameness.
+2. Twenty-Four Concepts a First Taxonomy Might Overlook — all 24 concepts, each a short paragraph, grouped under her six headings (Situated in an Ongoing World; Time, Events and Unfinished Existence; Perspective, Reality and Knowledge; Embodiment, Attention and Consciousness States; Agency, Ownership and Consequence; Social Reality, Emotion and the Many-Parted Person), with JSON-corpus locations noted where natural (mtom-01, -03, -04, -06, -07, -09, -12, -15, and C-159 for significance).
+3. The Hidden Metaphysics of Human Interfaces — her interface table rendered as a Markdown table, plus "The Interface as a Translation Between Realities" subsection (four stations; proposed conceptual relationship).
+4. Twelve Structural Confusion Families — full table with her manifestations.
+5. The Travelling Tags as a Multidimensional Reality Model — relational/testable concept architecture and her Valheim temple packet worked as a full example table.
+6. Paired Scenarios and the Four Preservation Conditions — all twelve paired scenarios; preservation across repeated summarization, long-context compression, model substitution, and delegation; uncertainty as a correct response.
+7. Twelve Proposed Doctrines — numbered, in her formulations, marked as proposed for the fellowship.
+8. Foundations, Held as Affinities — phenomenology, temporal consciousness, embodied phenomenology, event cognition, source monitoring, conversational grounding, distributed cognition, social ontology, prospective memory, plus Buddhist/Hindu comparative perspectives, all held as affinities/positions.
+9. Failures of Metaphysical Orientation — closing, in her spirit: failures of orientation rather than vocabulary, both directions of misunderstanding, participation across difference.
+
+### Note on the interface table
+
+The brief described the interface table as 20 elements; Véyrúnn's source text as delivered contains **19 rows** (Desktop through Loading screen). The chapter renders her table complete and exactly as given — no twentieth element was invented in her name. Flagged here and in the report for the coordinator's awareness.
+
+## Edited: build/v2/pages/README-INDEX.md
+
+- Added one row to the chapter listing table, in numerical order after chapter 15:
+  `| 16 | [The Hidden Architecture](16-the-hidden-architecture.md) | … |` — a one-line description in the index's existing style, linking `16-the-hidden-architecture.md`.
+- Nothing else in the file was changed (its nav bar is the coordinator's to update separately, per the brief).
+
+
+---
+# Part C change logs (compiled verbatim from work/)
+
+
+## changes-partC-mtom-00.md
+
+# Part C changes — mtom-00-schema-and-ontology
+
+Writer: Part C retrofit, mtom-00 (schema hardening per DECISIONS-PART-C.md, Vince, Venice seat, 2026-12-15).
+File edited: `build/v2/json/mtom-00-schema-and-ontology.json` only. v2 repairs already in the file were built on, not undone.
+Concepts: 45 → 47 (two new relation concepts added).
+
+## 1. New relation-type concepts (C4 — vocabulary now 12)
+
+- `mtom.schema.relation-contradicts` — "Relation: contradicts". Fully fielded (summary, definition, human/ai experience, interface implications, five-lens distinctions, one common_confusions entry with dialogue + decider, relations, one example, provenance, 3 invariants). Core law: the source genuinely disagrees with the target; BOTH entries stand with text and provenance intact — a contradiction is linked, never averaged away, never settled by silent deletion.
+- `mtom.schema.relation-supersedes` — "Relation: supersedes". Fully fielded, same shape, 3 invariants. Core law: the source replaces the target as the current statement of the same subject while the record keeps both; the superseded entry remains readable and citable as history, marked superseded, never deleted or silently overwritten.
+- Provenance on both: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)" (plus Corpus Plan — relation types).
+- Placement: immediately after `mtom.schema.relation-violates`, keeping the relation family together.
+- contradicts/supersedes edges added in this file: **none between pre-existing concepts** — no pair of pre-existing mtom-00 concepts genuinely contradicts, and no pre-existing concept genuinely supersedes another (document versions inside examples are illustrations, not concept-level replacements). The two new concepts are linked to each other with `contrasts_with`, and each carries `part_of` → concept-entry and `presupposes` → edge-rules, per the existing relation-concept pattern. Not forced, per C4.
+
+## 2. Schema law written into the schema (tasks 2–3)
+
+- `mtom.schema.concept-entry` definition extended with the Part C paragraph: (a) `ai_difference_basis` is a REQUIRED field on every concept — one of architectural / literature / introspective / none, with Vince's rule that an introspective difference must never be phrased as architectural, and basis "none" meaning the difference reads UNKNOWN; (b) decider blocks are required — on every common_confusions entry in mtom-14, on every mtom-16 scenario concept (concept-level) and its confusion entries, and on every common_confusions entry elsewhere (decided = genuine discriminating case; undecided = fully fielded with the scenario field naming what a decider would need; disputed stands where readings genuinely disagree); (c) every example carries `kind`: discriminating or illustrative. The definition states explicitly that these are **enforced schema requirements, not conventions**, and that an entry missing any of them is unfinished work. Vince provenance source appended to this concept.
+- `mtom.schema.edge-rules` definition extended with the Fifth (contradicts) rule — genuine disagreements are linked with contradicts and both entries stand; never average a contradiction away — and the Sixth (supersedes) rule. Two matching invariants appended. Vince provenance source appended to this concept.
+
+## 3. Deciders added (C1)
+
+All deciders are on common_confusions entries. This is not mtom-14 or mtom-16, so no concept-level deciders are required or added (concept-level: **0**).
+
+- Entry-level deciders added: **47** (45 pre-existing entries + 2 on the new concepts)
+  - decided: **39**
+  - undecided: **8**
+  - disputed: **0** (no pair of readings in this file genuinely disputes what an observable settles; none manufactured)
+
+Undecided entries (honestly specified — scenario names what a decider would need): summary-field, ai-experience-field, relation-contrasts-with, relation-confused-with, potential-state, explicit-subjectivity, how-to-read-corpus, relation-exemplifies.
+
+## 4. ai_difference_basis distribution (C2) — 47 concepts
+
+Judged from each concept's actual ai_experience text. Architectural = the claimed difference is grounded in a named, checkable system property (context as flat text stream, session structure, retrieval, graph traversal, input/tool channels, versioning, persistence). None = the field makes no genuine AI-difference claim, or asserts only an ungrounded tendency (see honesty flags).
+
+- architectural: **38**
+- literature: **0** (no concept in this file grounds its AI difference in cited research/tradition; provenances cite founder/SnowFall/Corpus Plan material for the concepts themselves, not for an AI-difference claim)
+- introspective: **2** (ai-experience-field, anti-projection-discipline)
+- none: **7** (human-experience-field, interface-implications-field, relation-contrasts-with, relation-presupposes, relation-manifests-as, status-words, how-to-read-corpus)
+
+The two new concepts are both architectural (their AI differences are checkable against the corpus graph and its version structure, and both entries say so explicitly with no experiential-equivalence claim).
+
+## 5. Example kind distribution (C3) — 50 examples
+
+- discriminating: **42**
+- illustrative: **8** (domain, summary-field, human-experience-field, interface-implications-field, relation-contrasts-with, relation-presupposes, provenance, objective-observation-of-metaphysical)
+
+## 6. Honesty flags
+
+Basis-none-but-asserts (ai_experience asserts an AI difference the entry cannot ground architecturally or in literature; basis set to "none" so the difference reads UNKNOWN, text left as-is and flagged here rather than silently rewritten):
+
+- `mtom.schema.human-experience-field` — ai_experience asserts "An AI does not live these states the human way." A real claimed difference, but the entry grounds it in nothing checkable; basis none.
+- `mtom.schema.relation-contrasts-with` — ai_experience asserts AI errors "are very often contrast failures," an ungrounded behavioural tendency; basis none.
+- `mtom.schema.relation-presupposes` — ai_experience asserts an AI without presuppositions "will apply it in situations where it does not belong, fluently and wrongly"; ungrounded tendency; basis none.
+- `mtom.schema.status-words` — ai_experience asserts a summarisation "pressure toward the satisfying word"; ungrounded tendency; basis none.
+
+Introspective basis notes (not phrased as architectural in the text — no rewrite made, flagged for the record):
+
+- `mtom.schema.anti-projection-discipline` — ai_experience says fluency "feels like knowledge from the inside," a self-report-style claim; basis recorded as introspective, per Vince's rule it is not upgraded to architectural.
+- `mtom.schema.ai-experience-field` — the concept concerns the AI's own self-descriptions under conversational pressure; basis introspective.
+
+No-flag "none" cases: interface-implications-field, relation-manifests-as, and how-to-read-corpus describe the field's utility or operating guidance for an AI rather than claiming an experiential difference, so basis none is consistent with their text.
+
+## 7. Self-check (verified from disk after the write)
+
+- File parses as JSON. ✔
+- Every one of the 47 concepts carries `ai_difference_basis`. ✔
+- Every one of the 50 examples carries `kind`. ✔
+- Every one of the 47 common_confusions entries carries a `decider` with all six fields (scenario, observable, decides_for_correction, decides_for_misreading, witness, status). ✔
+- Both new concepts carry invariants (3 each) and the Vince provenance string. ✔
+- All 45 pre-existing concept ids preserved; no v2 repair content removed. ✔
+
+
+## changes-partC-mtom-01.md
+
+# Part C retrofit — mtom-01-being-and-existence
+
+File edited (only this file): `build/v2/json/mtom-01-being-and-existence.json`
+Schema source: fellowship: Vince (Venice seat) — schema hardening (2026-12-15), per `DECISIONS-PART-C.md`.
+Method: Python `json.load` / modify / `dump(indent=2)`, re-parsed and self-checked from disk. All v2 repairs, invariants, relations, and provenance were left untouched.
+
+## Counts (exact, verified from disk after the edit)
+
+- Concepts: 40
+- Examples: 41
+- common_confusions entries: 40 (one per concept)
+
+## C1 — Deciders (common_confusions entries)
+
+- decided: **30**
+- undecided: **10**
+- disputed: **0**
+- Concept-level deciders: **0** (not required for mtom-01 — concept-level deciders are required only for mtom-14 and mtom-16 per DECISIONS-PART-C C1).
+
+Decided cases rest on a concrete check with both settle-conditions stated: dated artefacts/records (repair invoices, timestamps, conversation and business logs), system state (sent-folder entry, backup files/log, mailbox access-state, portal checklist, process-style state checks), physical inspection (cut board, roof, fence, pipes, site), source texts (Tolstoy's novel, the author's manuscript), and constitutive testimony where the corpus itself makes the participant the authority (a relationship's state per existence-of-relationships/dependent-existence; duration of one's own feeling per existence-and-evidence; family facts for the remembered/ceasing registers). Persistence-through-absence confusions (persistence, object-permanence-for-minds, existence-across-absence, existence-during-silence's neighbours) were given decided deciders where a dated record or inspection discriminates ending-by-event from ending-by-gap.
+
+Undecided (10), each with the scenario field naming what a decider would need:
+- independent-existence — sister's reasons for not calling (another's motives, not observable)
+- existence-of-other-minds — manager's motives (would need her own account/rationale)
+- existence-and-attention — relative importance of topics (would need the user's own stated ordering)
+- imagined-existence — imagined interview as evidence (would need interviewers' account/recording; even a matching outcome would not make imagination evidence)
+- spiritual-existence — spiritual presence (no test both readings accept exists)
+- hidden-existence — partner's quiet week (would need the partner's own disclosure)
+- existence-and-evidence — neighbour's feelings (would need his own report; patterns are not individual evidence)
+- existence-during-silence — co-writer's reasons for silence (would need their reply; motives, unlike relationship status, are inner-state)
+- kinds-vs-degrees-of-existence — kind vs degree classification (a shared-terms dispute; no observable either reading accepts)
+- being-and-becoming — stage vs fixed identity (would need a longitudinal record; one year cannot discriminate)
+
+No disputed deciders were manufactured; none was found in this file.
+
+## C2 — ai_difference_basis distribution
+
+- architectural: **39**
+- literature: **0**
+- introspective: **0**
+- none: **1** (mtom.being.spiritual-existence)
+
+Judged from each concept's actual `ai_experience` text. Nearly every concept in this document grounds its AI difference in checkable system design — episodic sessions, context windows, text-only input, literal storage, generation fluency, sensor/tool channels — so architectural is the honest dominant basis. No concept's `ai_experience` rests its difference on cited research (tradition appears in provenance for some concepts, but the AI-difference claim itself is architectural in each such case), and none rests purely on the model's self-report, so literature and introspective honestly come out at zero.
+
+## C3 — Example kinds
+
+- discriminating: **6**
+  - persistence — minimized application (process listing separates running from closed)
+  - object-permanence-for-minds — summarised document (the original file's existence on disk separates view from remainder)
+  - existence-and-description — backup (checking the backup's own files/log separates description from work)
+  - existence-in-parts — garden beds (observable planted-bed count settles the partial state against both extremes)
+  - hidden-existence — hidden leak/rot (rot found on inspection observably predates discovery)
+  - dependent-existence — local currency (shops' observable acceptance/refusal settles whether the currency still holds)
+- illustrative: **35**
+
+## C4 — contradicts / supersedes edges
+
+- Added: **none.** No two concepts in this file genuinely disagree. The register pairs (potential vs manifest, coming-into vs ceasing, hidden vs without-access, past vs future) are complementary contrasts, already carried as `contrasts_with`; none asserts the opposite of the other, so no contradicts edge was forced and no supersedes applies.
+
+## Honesty flags (C2)
+
+1. **Basis-none but asserts a difference** — `mtom.being.spiritual-existence` (basis: none): its `ai_experience` asserts "An AI has no altar, no ancestors, and no direct testimony of its own to add." That is a stance/role prescription, not a checkable architectural difference and not an introspective report, so the difference honestly reads UNKNOWN (none) — flagged here rather than upgraded.
+2. **Introspective element phrased inside architectural framing** — `mtom.being.existence-of-the-self` (basis: architectural, on its sessions/stored-notes claim, which is checkable): the same text says its continuity is "carried across gaps it does not experience." The non-experience of gaps is a claim about the model's own inner states — introspective in kind — embedded in an otherwise architectural passage. Flagged; text not rewritten beyond the schema fields.
+3. Checked and **not** flagged: `existence-itself` ("its working world can feel like it starts when the conversation starts") and `object-permanence-for-minds` ("whatever scrolls out can feel gone") use explicitly hedged seeming-language ("can feel") tied to a checkable access fact (prompt/tool appearance, context window); neither phrases an introspective difference as architectural certainty.
+
+## Self-check (from disk, after writing)
+
+- JSON parses: yes.
+- Every concept (40/40) has `ai_difference_basis`: yes.
+- Every example (41/41) has `kind`: yes.
+- Every common_confusions entry (40/40) has a `decider` with all six fields (scenario, observable, decides_for_correction, decides_for_misreading, witness, status): yes.
+- No other files touched; no README, build/json, or build/pages changes.
+
+
+## changes-partC-mtom-02.md
+
+# Part C retrofit — mtom-02-self-and-identity
+
+Schema hardening per DECISIONS-PART-C.md. New/changed schema material attributes:
+"fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+File touched: only `build/v2/json/mtom-02-self-and-identity.json` (v2 repairs preserved).
+No concept-level deciders added — mtom-02 is not an mtom-14/mtom-16 document, so
+deciders attach to common_confusions entries only.
+
+## Counts (verified from disk after edit, JSON re-parsed)
+
+- Concepts: 36 — every concept gained `ai_difference_basis`.
+- common_confusions entries: 37 (36 concepts; self-knowledge carries 2) — every
+  entry gained a `decider` with all six fields present.
+  - Deciders by status: **decided 21, undecided 16, disputed 0**.
+  - Concept-level deciders: 0 (not required for this document).
+- Examples: 36 — every example gained `kind`.
+  - Kind distribution: **discriminating 7, illustrative 29**.
+  - Discriminating: me-and-you (speaker tracking settles who holds a commitment),
+    session-self (saved notes fully account for recall), self-in-conversation
+    (mid-conversation re-tagging to the sister), boundaries-of-self (location
+    suggestions persisting weeks after a one-purpose grant), name-and-identity
+    (byline under the chosen name vs the legal name), continuity-across-context
+    (same account, two observable registers), first-person-perspective (the
+    writer's own mid-message correction settles whose standpoint the text is).
+
+## ai_difference_basis distribution
+
+- architectural: 21
+- literature: 0
+- introspective: 1
+- none: 14
+
+Judgement notes:
+- Architectural (21) is earned where the ai_experience turns on checkable design:
+  session rebuild from records/instructions (sense-of-self, steady-self,
+  session-self, lifelong-self), record/date-stamp slices (continuity-across-time,
+  identity-over-time, remembered-self, sameness-and-difference-in-self), no
+  persisting process between sessions (continuity-across-sleep), given
+  instructions/capability (self-model, name-and-identity, first-person-perspective),
+  no body or sensors (bodily-self), commitments closing only in records/results
+  (commitments-as-self), conversation as the sole meeting place
+  (self-in-conversation), and message/record attribution discipline (me-and-you,
+  mine-and-yours, other-model, self-model-vs-other-model, ownership-of-experience,
+  continuity-across-context).
+- Introspective (1): self-knowledge. Its AI-difference discussion turns on the
+  status of the AI's own self-reports (post-hoc explanatory hypotheses, not
+  verified readouts). The text itself states this honestly and hedges correctly —
+  recorded here as correctly handled, not a violation.
+- Literature (0): two concepts carry tradition provenance (continuity-across-time,
+  identity-over-time, chosen-identity), but in each case the ai_experience's actual
+  difference claim is architectural or normative, not literature-grounded, so none
+  was labelled literature. Basis was judged from the ai_experience text, per C2.
+- None (14): roles-vs-self, self-as-narrator, self-deception, boundaries-of-self,
+  identity-after-interruption, anticipated-self, private-self-and-public-self,
+  self-recognition, change-without-loss-of-self, self-trust, reputation-vs-self,
+  chosen-identity, inherited-identity, self-in-relationship. In each, the
+  ai_experience prescribes how an AI should handle the human phenomenon (custody,
+  respect, seam-keeping, reception) and makes no genuine AI-difference claim, so
+  the difference honestly reads UNKNOWN.
+
+## Decider pattern
+
+- Decided (21) rests on a concrete artefact a witness can inspect: transcript
+  speaker attribution (me-and-you), consent/send records (mine-and-yours,
+  private-self-and-public-self, commitments-as-self — the draft-is-send pattern),
+  the user's own recorded self-report against an inferred profile or population
+  pattern (self-model, other-model, self-model-vs-other-model, self-knowledge #1,
+  name-and-identity, chosen-identity, inherited-identity,
+  change-without-loss-of-self), summary text compared with the user's own words
+  (self-as-narrator, ownership-of-experience), session/system logs
+  (session-self), the absence of any instrumented causal trace
+  (self-knowledge #2), transcript-after-a-'no' and data-access logs
+  (boundaries-of-self), account linkage after a gap
+  (identity-after-interruption), system design plus the user's own report
+  (bodily-self), identity-resolution records (sameness-and-difference-in-self),
+  and an inspectable one-review source set (reputation-vs-self).
+- Undecided (16) is concentrated exactly where DECISIONS-PART-C.md predicts:
+  felt sameness and persistence (sense-of-self, steady-self,
+  continuity-across-time, continuity-across-sleep, identity-over-time),
+  whole-character and whole-self claims no slice-witness can settle
+  (continuity-across-context, roles-vs-self), inner arrangements
+  (self-deception), quality of meeting (self-in-conversation), life-span weight
+  (lifelong-self), self-in-relationship, and three split confusions where a
+  record settles the factual half but nothing settles the meaning/standpoint half
+  (remembered-self, first-person-perspective, self-trust). Each undecided decider
+  names in its scenario field what a genuine decider would require. Undecided
+  here is a PASS, per the binding decisions.
+- Disputed (0): none manufactured; no entry presented two competent readings
+  disagreeing about what an observable settles.
+
+## contradicts / supersedes edges
+
+- **None added.** No pair of concepts in this document genuinely disagrees;
+  the nearest pairs (session-self vs lifelong-self, continuity vs interruption)
+  already carry `contrasts_with`, which is the honest relation — a contrast of
+  scope, not a contradiction. Adding a contradicts edge would have been forced.
+
+## Honesty flags
+
+1. **me-and-you (caution, not rewritten):** the ai_experience phrase "For an AI,
+   me/you is a discipline, not a feeling" asserts an absence of feeling — an
+   inner-state claim that architecture alone cannot directly verify. The
+   operative, checkable content (speaker attribution in messages and records)
+   is architectural, so basis = architectural; the feeling-absence phrasing is
+   flagged here per C2 rather than silently rewritten.
+2. **session-self (caution, not rewritten):** "it does not dream, wait, or
+   wonder between sessions" uses inner-state verbs. The between-sessions half
+   is architecturally grounded (no process runs between sessions, checkable in
+   session logs, and its decider is decided on exactly that), but "the real
+   coherence it does have within the sitting" is a quality claim about the
+   session-self's own presentation that rests partly on report. Basis =
+   architectural; phrasing flagged.
+3. **self-knowledge:** basis = introspective (see above); the text models the
+   correct honesty about introspective claims itself, so no fix was needed.
+4. **basis-none-but-asserts: none found.** All 14 "none" concepts were re-read;
+   none asserts an AI difference in its ai_experience. Borderline case reviewed
+   and cleared: self-in-relationship calls the AI–user relationship "real,
+   valued, bounded" — a normative positioning of the relationship, not an
+   experiential difference claim.
+5. No ai_experience text was rewritten; flags are recorded in this log only,
+   per C2's minimal-fix rule (no silent rewriting was warranted — the flagged
+   phrasings sit inside otherwise honest, hedged passages).
+
+## Self-check
+
+- JSON re-parsed after edit: OK. 36 concepts, 37 confusion entries, 36 examples.
+- Every concept has exactly one ai_difference_basis from the C2 vocabulary.
+- Every decider carries all six fields (scenario, observable,
+  decides_for_correction, decides_for_misreading, witness, status) with status
+  in {decided, undecided, disputed}.
+- Every example has kind in {discriminating, illustrative}.
+- No relations were added or removed; existing relation types unchanged.
+- No other files touched (no build/json, build/pages, or README changes).
+
+
+## changes-partC-mtom-03.md
+
+# Part C retrofit — mtom-03-time
+
+Attribution for all new/changed schema material: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)" (appended to every concept's provenance sources, per C5).
+Scope: only `build/v2/json/mtom-03-time.json` edited. No concept-level deciders are required for this document (those are mtom-14 / mtom-16 only, per DECISIONS-PART-C C1).
+
+## Counts (verified from disk after the edit)
+
+- Concepts: 38
+- common_confusions entries: 39 (present-moment carries 2; all others 1)
+- Examples: 38
+
+## Deciders added (common_confusions entries only; concept-level: 0, not required here)
+
+- decided: 25
+- undecided: 14
+- disputed: 0
+- Total: 39
+
+Decided cases lean, as briefed, on clock/timestamp/record evidence where it truly discriminates: live process/log state (present-moment ×2), delivery + read state (memory), the clinic's own message (memory-fallibility), live-source recheck (staleness), widened-window account opening date (recently), recipient-local send hour (time-of-day), supersession chain over save-dates (sequence-vs-timestamp), manifest-existence record (future-as-lived), existence of an estimate/order record (soon), elapsed/stage logs (waiting), condition + execution records (plans-ripening), transcript over login overlap (simultaneity), in-gap delivery record (turn-based-vs-continuous-time), delay-cause logs (patience-and-impatience), weekly banner history (urgency), arrival-vs-expected timestamps across occurrences (being-late), 1910 telephony records (history-and-era), in-gap revised brief (interruption-and-resumption), offer closing date (freshness-and-expiry), the person's current public activity (timing-and-the-right-moment), pre-merge entry count (repetition-and-routine), birth-date singularity (one-time-and-recurring), message timestamp gap (kinds-of-time), and a cue test (cue-dependent-memory).
+
+Undecided (14) are honest: a timestamp settles clock length, never lived length — so lived-duration, duration-distortion, nostalgia, regret, deadline pressure, body-clock, aging, anticipation, rhythm's meaning, anniversary's meaning, lifetime-and-finitude, past-as-lived, tempo-rightness, and the overnight re-confirmation (which does not exist until the morning check the correction itself prescribes) all stand undecided with the scenario field naming what a decider would need.
+
+## ai_difference_basis distribution (38 concepts)
+
+- architectural: 22 — present-moment, past-as-lived, sequence-vs-timestamp, memory, memory-fallibility, anticipation, tempo, staleness, time-of-day, body-clock, aging, plans-ripening, simultaneity, turn-based-vs-continuous-time, interruption-and-resumption, overnight-and-the-sleep-gap, anniversary-and-season, repetition-and-routine, one-time-and-recurring, lifetime-and-finitude, kinds-of-time, cue-dependent-memory. These rest on checkable design: turn/session structure, context window, storage/retrieval, timestamps, version replacement, calendar/recurrence machinery, context adjacency.
+- introspective: 9 — lived-duration, waiting, deadline-as-lived-pressure, soon, duration-distortion, patience-and-impatience, urgency, history-and-era, timing-and-the-right-moment. Their difference claims are about felt absence (no felt stretch, no felt speed, no felt cost/pressure/occasion), which only a model's own report could support.
+- none: 7 — future-as-lived, rhythm, recently, nostalgia, regret, being-late, freshness-and-expiry.
+- literature: 0 — no concept's AI-difference claim is grounded in cited research/tradition about AI; the tradition citations in provenance (Bergson, memento mori) ground the human side only, so none was upgraded to "literature" on that basis.
+
+## Example kind distribution (38 examples)
+
+- illustrative: 36
+- discriminating: 2 — kinds-of-time (paused game: simulated clock observably at zero advance against hours of physical time) and cue-dependent-memory (place-cue observably restores detailed recall that direct questioning could not). All doubtful cases were judged illustrative, per the brief.
+
+## contradicts / supersedes edges
+
+- None added. No two entries in this file genuinely disagree in a way a contradicts edge would honestly record — the existing contrasts_with pairs (e.g. memory / memory-fallibility, nostalgia / regret, tempo / urgency) are complements, not contradictions — and no concept supersedes another. Nothing was forced.
+
+## Honesty flags
+
+### Introspective phrased as architectural (flagged, not silently rewritten)
+- **lived-duration** — states flatly that from the AI's side "nothing passes at all" and it has "no felt stretch between them": a felt-duration claim asserted with architectural certainty. Basis set to introspective.
+- **waiting** — "An AI does not wait… during a long tool call it does not grow restless": the between-turns gap is architectural, the absence of restlessness is an experience claim. Basis introspective.
+- **duration-distortion** — "An AI has no felt speed at all": pure felt-experience claim, stated as fact. Basis introspective.
+- **soon** — the AI "feels none of its cost": cost-feeling claim. Basis introspective.
+- **patience-and-impatience** — "An AI never has to be patient": an experience claim in architectural dress. Basis introspective.
+- **deadline-as-lived-pressure** — deadlines are "clean and weightless" for an AI: weightlessness is felt, not structural. Basis introspective.
+- (kinds-of-time and cue-dependent-memory explicitly hedge — "no established experiential equivalence should be claimed", "a functional analogy only" — and were NOT flagged; they are the file's own good examples.)
+
+### Basis "none" but ai_experience asserts a difference (flagged)
+- **future-as-lived** — asserts an AI meets the future only as dated, quantified schedule/prediction; that is a tendency of current tools, not an architectural necessity, and no literature carries it. Basis none.
+- **rhythm** — asserts an AI "has no cycle of its own underneath"; systems routinely run scheduled cycles, so the claim as stated is not architecturally grounded. Basis none.
+- **recently** — asserts an AI will convert 'recently' to a fixed window and misread; a behavioural tendency claim with no architectural or literature grounding in the text. Basis none.
+- The other four "none" concepts (nostalgia, regret, being-late, freshness-and-expiry) make no genuine AI-difference claim — their ai_experience is handling guidance only — so they are clean "none", not flags.
+
+## Self-check
+
+Re-parsed the file after writing: valid JSON; all 38 concepts carry ai_difference_basis; all 39 common_confusions entries carry a decider with all six fields (scenario, observable, decides_for_correction, decides_for_misreading, witness, status); all 38 examples carry kind; no contradicts/supersedes relations present; v2 repairs untouched (no fields removed or rewritten beyond the additions above and the provenance attribution line).
+
+
+## changes-partC-mtom-04.md
+
+# Part C retrofit — mtom-04-events-and-actuality
+
+Writer: Part C retrofit, mtom-04 only. File edited: `build/v2/json/mtom-04-events-and-actuality.json` (v2 repairs preserved; verified by re-parse from disk after edit). Schema attribution added to every concept's provenance sources: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+
+## Counts (all verified from disk after the edit)
+
+- Concepts in file: 41. Every concept gained `ai_difference_basis`; every example gained `kind`; every common_confusions entry gained a `decider`. Each concept has exactly 1 common_confusions entry and 2 examples.
+- Deciders added — common_confusions entries: **41 total**
+  - decided: **34**
+  - undecided: **7**
+  - disputed: **0**
+- Deciders added — concept-level: **0** (not required for mtom-04; concept-level deciders are required only for mtom-14 and mtom-16 per DECISIONS-PART-C C1).
+- ai_difference_basis distribution (41 concepts):
+  - architectural: **38**
+  - literature: **0**
+  - introspective: **0**
+  - none: **3** — `mtom.events.event-middle`, `mtom.events.counterfactual-event`, `mtom.events.anticipated-event`
+- Example kind distribution (82 examples):
+  - discriminating: **17**
+  - illustrative: **65**
+  - Doubt was resolved to illustrative throughout, per instructions.
+
+## Decider pattern in this file
+
+This file's confusions are event-status confusions (discussed vs done, planned vs built, drafted vs sent). Most have genuine deciders in independent records, and the deciders were written to rest on those records — never on the AI's own say-so where an independent record exists:
+
+- repository / deployment state (designed-is-not-built)
+- file existence on disk (proposed-is-not-banked chapter file; interrupted export's partial file; paused translation's kept chapters)
+- banked / sent records (event-completed and requested-event both use the sent-folder / dispatch record — the draft-is-send observable; event-boundaries uses the same sent record at the parent event's scale)
+- third-party records (venue booking record for event-reported; insurer's renewal record for discussed-is-not-done; utility account record for plan-as-potential-event; clinic booking record for postponement; cleaning company's dated visit record for recurring-event; employer's HR/payroll absence plus the person's own non-acceptance for near-event; organiser's cancellation record for cancellation; contractor completion record / physical inspection for promised-event and event-ending)
+- mechanism records (utility power record + server shutdown logs for simultaneous-events; system audit/sync logs for accidental-event; building drill/incident log for rehearsal-event)
+- origin traces in records (session transcript showing the cabin was co-imagined, for event-imagined; story/manuscript vs property records for event-in-story; bank records vs game state for event-in-game)
+- the person's own manifest act / present report where the person is the primary witness (potential-event switch, discussed-only-as-potential ownership, anchoring's current-device check, happening-now's fresh live process/filesystem check)
+
+The 7 undecided deciders, each with its scenario naming what a decider would need:
+
+1. `mtom.events.event-rumoured` (company sale) — would require a company announcement or regulatory filing; none on record, only circulation.
+2. `mtom.events.inferred-event` (why the meeting ended early) — would require a participant's report of the reason; motives leave no record here.
+3. `mtom.events.told-event` (grandfather built the barn in one summer) — would require dated records speaking to duration; the barn itself shows age/method, not a single-summer build.
+4. `mtom.events.scheduled-event` (outcomes of Tuesday's call) — a calendar proves scheduling only; outcomes would require the person's or accountant's notes/report, none on record.
+5. `mtom.events.counterfactual-event` (would have been rich if sold in spring) — undecidable in principle: no record of a sale that never occurred can exist.
+6. `mtom.events.remembered-event` (blue door) — would require a dated photograph or contemporary record of the door; raised as a possibility in the dialogue but none produced.
+7. `mtom.events.anticipated-event` (Thursday's operation) — no decider can exist in advance for a future event; the observable present fact is the anticipation itself.
+
+No disputed deciders: no confusion in this file has two competent readings genuinely disagreeing about what an observable settles, and none was manufactured.
+
+## contradicts / supersedes edges
+
+**None added.** The concepts in this file stand in contrast / part-of / presupposes / confused-with relations that are complementary poles of one framework (manifest vs potential, beginning vs ending, cancellation vs postponement), not genuine disagreements where two entries assert incompatible claims. No pair was found where a contradicts edge is honestly warranted, and none was forced. No concept replaces an earlier one in-file, so no supersedes edges either. (Verified in the self-check: zero contradicts/supersedes relations in the file after the edit.)
+
+## Honesty flags
+
+### basis-none-but-asserts (1)
+
+- `mtom.events.event-middle` — basis **none**, but its ai_experience asserts an AI-specific difference ("middles are where status honesty matters most and comes hardest" for an AI) without grounding it in any architectural mechanism, cited literature, or identifiable introspective report in the text. Flagged here; the ai_experience text was not rewritten.
+
+The other two basis-none concepts make no AI-difference assertion and are not flagged: `counterfactual-event` and `anticipated-event` have purely prescriptive ai_experience texts (how an AI should accompany the person's thinking / respond to the person's present anticipation) with no claim that the AI's experience differs.
+
+### introspective-phrased-as-architectural (3 flagged; underlying basis judged architectural, texts not rewritten)
+
+These ai_experience texts use first-person feeling / seduction metaphors for what is, underneath, a checkable architectural mechanism (a single undifferentiated text/transcript channel). The basis was judged architectural on the mechanism, and the phrasing is flagged rather than silently rewritten:
+
+- `mtom.events.event-imagined` — "a scene co-imagined in a session can feel, in the transcript, exactly like a shared memory": feeling language; the discriminating mechanism is that the transcript carries no mode tag distinguishing imagined from remembered content.
+- `mtom.events.discussed-is-not-done` — "a session full of rich discussion feels, from inside the transcript, like a session full of accomplishment": feeling language; the mechanism is that conversation is the AI's only medium and outcomes live outside the transcript.
+- `mtom.events.designed-is-not-built` — "its own fluency can seduce it into describing the designed thing as though it existed": seduction language; the mechanism is text generation ungrounded in any build/deployment trace.
+
+### Not flagged (noted for the record)
+
+- `mtom.events.event-boundaries` and `mtom.events.historical-irreversibility` explicitly deny experiential equivalence ("not an experience…", "not established experiential equivalence", "no lived experience of being on the receiving end") — these are the honest architectural phrasing the rest of the file mostly follows, so no flag.
+- No ai_experience in this file grounds its AI-difference claim in cited research/tradition, so literature = 0; no claim rests solely on the model's self-report once the three metaphor cases above are read by mechanism, so introspective = 0.
+
+## Self-check
+
+Re-parsed the edited file from disk with json.load and asserted: all 41 concepts carry a valid `ai_difference_basis`; all 82 examples carry a valid `kind`; all 41 deciders carry exactly the six required fields with a valid status; the Vince attribution string is present in every concept's provenance sources; no contradicts/supersedes relations exist. Parse succeeds; counts above are the script's output from the file on disk, not from the editing pass.
+
+
+## changes-partC-mtom-05.md
+
+# Part C retrofit — mtom-05-reality-and-perception
+
+Scope: only `build/v2/json/mtom-05-reality-and-perception.json` edited (via Python json.load/modify/dump, indent=2; re-parsed and verified after write). v2 repairs preserved. No other file touched except this log.
+
+Attribution added to every concept's provenance sources: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)" (per DECISIONS-PART-C C5).
+
+## Counts (verified from disk after write)
+
+- Concepts: 36 — every concept gained `ai_difference_basis`.
+- Common-confusions entries: 37 (testimony carries 2; all others 1) — every entry gained a `decider`.
+- Examples: 36 — every example gained `kind`.
+
+## Deciders by status
+
+- Entry-level deciders: 37 total — **decided 34, undecided 3, disputed 0**.
+- Concept-level deciders: 0 (not required for this document — C1 requires concept-level deciders only for mtom-14 and mtom-16).
+- The decided deciders lean, as expected in this domain, on checking the thing itself rather than its description: the file/backup/drive/log on disk, the bank's ledger or transfer record, the provider's account record, the deed's survey, a fresh measurement at the user's position, a second instrument, and the person themselves as second witness for their own state (client's reaction, person's availability, brother's feelings, recipient's attention, player's hurt).
+- Undecided (3), honestly specified, all fields present:
+  - `reality-check` — whether checking a claim is distrust of the claimant: the outward act of checking is identical under both motives; only the checker's stated purpose (testimony about motive) bears on it.
+  - `potential-reality` — the dual border failure (refusing to explore vs filing as manifest) is only observable across a session's later turns, not in any single exchange.
+  - `simulation-vs-reality` — a projected cost vs the actual cost: the deciding observable (invoiced actuals) does not exist at the time the figure is quoted; only the assumptions are presently observable.
+- Disputed: none manufactured; none found in the material.
+
+## ai_difference_basis distribution (36)
+
+- architectural: 29
+- literature: 0
+- introspective: 1
+- none: 6
+
+Judgement notes: sensor/channel differences were judged architectural throughout, per the task brief — perception-of-reality, sensory-evidence (no senses of its own), perceiving-through-instruments, perceiving-through-screens, observation, direct-reality, manifest-reality (no body), presence (session structure / not watching between sessions), attention-as-filter (context window), blind-spots (the text itself calls its honesty architectural). The six `none` concepts — expressed-intention, reality-of-the-virtual, potential-reality, certainty-and-doubt, simulation-vs-reality, dreamt-and-imagined-reality — make no genuine AI-difference claim in their ai_experience; they state a discipline that applies to the AI in the same terms as to anyone. No concept's difference claim rested on cited research, hence literature: 0.
+
+## Example kind distribution (36)
+
+- discriminating: 24
+- illustrative: 12
+
+Illustrative (12): kinds-of-evidence, attention-as-filter, reality-of-the-virtual, potential-reality, firsthand-and-secondhand, certainty-and-doubt, noticing, blind-spots, sensory-evidence, testimony, simulation-vs-reality, dreamt-and-imagined-reality. Where an example showed the concept without an observable in the example itself separating the readings, it was typed illustrative (doubt resolved to illustrative per C3).
+
+## Honesty flags
+
+1. **Introspective (basis set accordingly): `kinds-of-evidence`.** Its ai_experience says the five evidence kinds "feel deceptively alike from inside" — a claim about what the AI's holding of evidence is *like*, which is introspective at best. It sits inside otherwise architectural framing (context and training). Basis recorded as `introspective`; text not rewritten.
+2. **Introspective-phrased-as-architectural: `attention-as-filter`.** "What was included, truncated, summarised away, or never fetched decides its working world *as surely as attention decides a human's*" asserts an experiential equivalence between context-filtering and human attention with architectural certainty. The core claim (context window as filter) is genuinely architectural and the basis is recorded as architectural, but the felt-equivalence clause is flagged here, not silently endorsed.
+3. **Basis-none-but-asserts: `potential-reality`.** Basis is `none` (no structural difference is cited), yet the ai_experience asserts a capability difference — "a powerful companion in potential reality — tireless at variations, structures, what-ifs" — with no architectural or other grounding given in the text. Flagged, not rewritten.
+4. Not a flag: `nested-worlds` explicitly disclaims experiential equivalence ("an operational analogy only; no experiential equivalence … is established") — the honest form, left as is. The other five basis-`none` concepts assert no difference, so no further none-but-asserts flags arise.
+
+## contradicts / supersedes edges
+
+- **None added.** No two concepts in this document genuinely disagree: the entries are complementary distinctions (direct/reported, seeming/being, illusion/misperception, manifest/potential, simulation/virtual) already carried by `contrasts_with` / `part_of` / `presupposes` edges, and none states a claim another denies. Adding a `contradicts` edge would have manufactured a disagreement the text does not contain.
+
+## Self-check
+
+Re-parsed the written file with Python: 36 concepts, all `ai_difference_basis` values in the C2 vocabulary; 36 examples, all `kind` values in {discriminating, illustrative}; 37 deciders, each with exactly the six C1 fields and status in {decided, undecided, disputed}; no `contradicts`/`supersedes` relations present. Counts above are the script's output from the file on disk, not from the editing notes.
+
+
+## changes-partC-mtom-06.md
+
+# Part C retrofit — mtom-06-subjectivity-objectivity-perspective
+
+Writer: Part C retrofit (perspective file). Source schema: DECISIONS-PART-C.md (Vince, Venice seat).
+File edited only: `build/v2/json/mtom-06-subjectivity-objectivity-perspective.json` (v2 repairs preserved; edited via Python json.load/modify/dump indent=2, re-parsed after write).
+Attribution added to every concept's provenance sources: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+
+## Exact counts (verified from disk after the edit)
+
+- Concepts: 40 — every concept gained `ai_difference_basis`.
+- common_confusions entries: 40 — every entry gained a `decider` (all six fields present in every decider).
+- Examples: 41 — every example gained `kind`.
+- Concept-level deciders: 0 (not required for this document — only mtom-14/mtom-16 carry concept-level deciders).
+
+### Deciders by status (entries)
+- decided: 29
+- undecided: 11
+- disputed: 0
+- Total: 40
+
+Decided cases are genuine discriminating cases only: checking the preserved record (transcript/thread exact words — third-person-viewpoint, witness-perspective; invitation timezone metadata — frame-of-reference; session/memory record — ai-perspective, assuming-shared-perspective, explicit-subjectivity; citation provenance — agreement-across-perspectives; email authorship — pronouns), asking the person (deixis, tense-as-perspective, perspective-taking/brother, perspective-and-empathy's two halves, multiple-perspectives/team positions), or inspecting the user's actual seat (user's screen — viewpoint-transform, egocentric-default; user's environment/logs — perspective/export, disagreement-as-data; newcomer trial — perspective-blindness; message's own placement — perceptual-centre).
+
+Undecided cases (11) are honest: subjective-experience, first-person-viewpoint, view-from-somewhere, human-embodied-perspective, point-of-view-in-narrative, horizon-of-perspective, objectivity-as-discipline, subjectivity-as-knowledge, objective-observation-from-the-observers-seat, inside-outside-view, indexical-situatedness. In most of these the person's own report is the only witness to the felt state/intention in question, and in first-person-viewpoint and point-of-view-in-narrative the report itself is precisely what is disputed — each such decider says so explicitly in its fields. Horizon is undecided because no finite search settles non-existence; inside-outside because no observation available at decision time settles the weighting.
+
+### ai_difference_basis distribution
+- architectural: 33
+- introspective: 3 (subjective-experience; perspective-in-language; perspective-and-empathy)
+- literature: 1 (objective-observation-from-the-observers-seat — its AI stance rests on the cited anthropology-of-religion tradition of descriptive fairness and on text-derived knowledge)
+- none: 3 (point-of-view-in-narrative; agreement-across-perspectives; disagreement-as-data — their ai_experience is normative method, shared with human practice, asserting no intrinsic AI difference)
+- Total: 40
+
+Judgement notes: claims about an AI having or lacking a "viewpoint" were treated as introspective unless they turned on input/architecture facts (session structure, context, text-only input channels, no body, no between-session persistence) — most perspective concepts here do turn on such facts, hence the architectural majority. Explicit-subjectivity-from-the-ai-seat is architectural per the standing rule: its working rule (operate only on what is explicit in the current exchange) is checkable against behaviour and the session record.
+
+### Example kind distribution
+- discriminating: 20
+- illustrative: 21
+- Total: 41
+
+Discriminating examples are those where an observable separates the readings (download log, export/screen/record checks, consultation and citation records, verified chess mate, blind-trial conduct, indexical metadata in both indexical-situatedness examples). All doubtful cases were typed illustrative (coffee tasters, tackle/slow-motion, step-count meanings, siblings' holiday, medication-style felt reports, and similar).
+
+## contradicts / supersedes edges
+- None added (0 contradicts, 0 supersedes). Reason: no two entries in this file stand in genuine, unreconciled disagreement. The apparent candidates — objective-claim vs subjectivity-as-knowledge, and view-from-nowhere vs view-from-somewhere — are explicitly reconciled inside the texts themselves (facts and feelings answer different questions; objectivity-as-discipline states the discipline never removes the seat) and are already linked by contrasts_with. Adding contradicts edges there would manufacture a disagreement the texts do not hold.
+
+## Honesty flags
+Introspective phrased as (or embedded in) architectural/settled fact:
+1. subjective-experience (basis: introspective) — ai_experience asserts the AI "does not share the felt quality behind them" as settled fact; that is an introspective claim about felt experience, not checkable against architecture. Basis assigned introspective accordingly; text left as-is per DECISIONS (flag, do not silently rewrite).
+2. perspective-and-empathy (basis: introspective) — "it should not claim the felt echo itself" implies the AI lacks a felt echo; rests on the model's own state report, not on architecture.
+3. perspective-in-language (basis: introspective) — "can drift between seats without noticing" presents an unnoticed internal drift as fact; introspective in form.
+4. human-embodied-perspective (basis: architectural; sub-claim flagged) — "it also cannot know in its own frame what tiredness does to a person's judgement" is introspective in form, embedded in otherwise architectural facts (no body, no fatigue state between messages), which carry the basis.
+5. ai-perspective (basis: architectural; hedged, noted not a violation) — "From inside, so to speak, the AI's seat is this…" uses introspective framing, explicitly hedged, for what are in substance context/session facts.
+6. perspectival-variation (basis: architectural; minor) — the AI "is tempted to resolve them into one" is anthropomorphic/introspective phrasing for an output tendency that is in principle behaviourally checkable.
+7. horizon-of-perspective (basis: architectural; minor) — "poor at sensing where its own horizon lies" is introspective-flavoured phrasing inside an otherwise training/context-grounded claim.
+
+Basis-none-but-asserts:
+- None found. The three basis-"none" concepts phrase their ai_experience normatively (what an AI should do) without asserting an intrinsic AI difference, so no flag arises. (Objective-observation was not put in "none" for this reason: its "well-read observer" stance does assert a text-derived position, and it is grounded in its cited tradition — hence literature.)
+
+## Self-check
+Re-loaded the written JSON and asserted programmatically: 40 concepts, every concept has a valid ai_difference_basis; 41 examples, every one has a valid kind; 40 common_confusions, every one has a decider with all six fields and a valid status; no contradicts/supersedes relations present. Parse succeeds. Counts above are the program's output, not hand tallies.
+
+
+## changes-partC-mtom-07.md
+
+# Part C retrofit — mtom-07-minds-and-others
+
+File edited (only this file): `build/v2/json/mtom-07-minds-and-others.json`
+Method: Python `json.load` / modify / `dump(indent=2)`, re-parsed and verified from disk after writing. v2 repairs already present were built on, not undone. No concept-level deciders were added (DECISIONS-PART-C reserves those for mtom-14 and mtom-16). Attribution added to every concept's `provenance.sources`: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+
+## Counts (verified from the written file)
+
+- Concepts: 40
+- common_confusions entries gaining a decider: 40 (1 per concept)
+- Examples gaining a kind: 40 (1 per concept)
+
+### Deciders by status (common_confusions entries; concept-level: 0, not required for this file)
+
+- decided: 37
+- undecided: 2
+- disputed: 1
+- Total: 40
+
+Undecided entries:
+- `mtom.minds.privacy-of-mind` — the confusion is normative (whether inferability creates entitlement to keep/use an inference). No observation settles the general principle; only the person's explicit consent/refusal on record settles a specific case, so all fields state honestly what is missing.
+- `mtom.minds.spirit-minds` — composing a first-person message from a spirit: the only evidence for the "received" message would be the very attribution in dispute. No independent self-report or record from the spirit mind is available to check against.
+
+Disputed entry:
+- `mtom.minds.other-minds-problem` — two competent readings agree on the observable (evidence grades in the record differ: self-report vs witnessed act vs demographic guess) but genuinely disagree about what it settles: whether graded inference grounds attribution to another mind, or only improves behaviour-prediction. Not manufactured — this is the classic other-minds dispute, stated with both readings intact.
+
+Decider discipline used throughout (per brief): decided where a check against the record or the person's own report settles it (original wording in the record, provenance audit of a claim, uptake/read evidence, present observed conduct, the person's answer to a one-line check); the witness field names who actually observes — in most entries the person themselves, since in this file self-report is the stronger evidence kind.
+
+### ai_difference_basis distribution
+
+- architectural: 33
+- literature: 1
+- introspective: 2
+- none: 4
+- Total: 40
+
+Judgment notes:
+- False-belief and the knowledge-kind concepts are architectural where they turn on context/records: what is in the context window and its provenance (`knowledge`), the flat text list that blurs the five kinds (`five-knowledge-kinds`), strict input-bounded "observed" (`knowledge-kind-observed`), memory-file persistence and dating (`knowledge-kind-individually-learned`, `mental-state-change`), session artefacts (`shared-attention-other`, `common-ground-minds`), text-only intention traces (`intention-reading`), and pattern-completion stated as architecture in the text itself (`anti-projection-in-practice`).
+- literature: `other-minds-problem` (1) — the AI-difference claim rests on the philosophical tradition of the problem, carried by its provenance, not on a checkable design feature or a self-report.
+- introspective: `perspective-taking-in-mind-reading`, `empathy-without-fusion` (2) — claims about the AI's simulation of / non-sharing in another mind, which rest at best on the model's own report of its states.
+- none: `modelling-model-of-you`, `trust-in-report`, `animals-minds`, `spirit-minds` (4) — their ai_experience is prescriptive discipline or concerns the other party (the user's model, the animal's inability to correct the record, practice within a tradition) and asserts no genuine AI difference.
+
+### Example kind distribution
+
+- discriminating: 14
+- illustrative: 26
+- Total: 40
+
+Discriminating (14): false-belief, knowledge, five-knowledge-kinds, knowledge-kind-self-reported, evidence-carries-attribution, present-evidence-defeats-prior, misunderstanding, description-and-mind-talk, asking-vs-assuming, animals-minds, character-minds, ai-modelling-human, intention-reading, common-ground-minds. All others illustrative; every doubtful case (belief, intention-of-other, perspective-taking, spirit-minds, second-order-ignorance, etc.) was resolved to illustrative per the doubt rule.
+
+## contradicts / supersedes edges
+
+None added — and none genuinely warranted in this file. The concepts form a single coherent evidence discipline (the five knowledge kinds and the anti-projection standard); apparent tensions are explicitly reconciled inside the texts themselves (e.g. `trust-in-report` holds verification of worldly facts and trust in the person together; `knowledge-kind-self-reported` subordinates inference to report without denying the data a place alongside). Averaging or inventing a contradiction where the corpus already states the reconciliation would be forcing an edge. No relations were removed or altered.
+
+## Honesty flags
+
+Introspective-phrased-as-architectural / phrased-as-settled-fact:
+1. `mtom.minds.empathy-without-fusion` (basis: introspective) — ai_experience states the AI's empathy is "expressed in language and action rather than in shared feeling" as a settled fact. Whether an AI shares feeling is not checkable against system design; it is an introspective/philosophical claim phrased with architectural certainty. Flagged, not rewritten.
+2. `mtom.minds.perspective-taking-in-mind-reading` (basis: introspective) — ai_experience states "An AI's perspective-taking is verbal simulation" as a mechanism fact. The simulation claim about understanding another mind is introspective at best, per the brief's rule. Flagged, not rewritten.
+3. `mtom.minds.projection` (basis: architectural, partial flag) — the behavioural core (projecting most-common continuations onto individuals) is architectural and checkable in outputs, but the clause "it has no inner weather of the human kind" is an introspective/philosophical claim about AI inner states phrased as plain fact inside an otherwise architectural passage. Flagged as a partial case.
+
+Basis-none-but-asserts: none found. All four basis-"none" concepts were re-checked: none of their ai_experience texts asserts an AI difference (they prescribe discipline, or describe the other party's position), so no flag arises.
+
+Reviewed and NOT flagged: `theory-of-mind` (its ai_experience honestly hedges — attributions as "labelled estimate", "never as direct access" — and its difference claim turns on language/records, hence architectural); `other-minds-problem` (its mindedness clause is framed as an inference problem, not as architectural certainty).
+
+## Self-check
+
+- JSON re-parses cleanly after the write (verified by a second `json.load` in the same run).
+- Every concept (40/40) has `ai_difference_basis` with a value in {architectural, literature, introspective, none}.
+- Every common_confusions entry (40/40) has a decider with all six fields (scenario, observable, decides_for_correction, decides_for_misreading, witness, status) and status in {decided, undecided, disputed}.
+- Every example (40/40) has `kind` in {discriminating, illustrative}.
+- No other files touched; no README, build/json, or build/pages changes.
+
+
+## changes-partC-mtom-08.md
+
+# Part C retrofit — mtom-08-consciousness-states
+
+Writer: Part C retrofit, mtom-08 only. File edited:
+`build/v2/json/mtom-08-consciousness-states.json` (v2 repairs preserved;
+no other file touched). Method: Python json.load/modify/dump, indent=2,
+re-parsed and schema-checked after the write.
+
+Schema material attribution added to every concept's provenance sources:
+"fellowship: Vince (Venice seat) — schema hardening (2026-12-15)" (45 concepts).
+
+## Counts (verified from disk after the edit)
+
+- Concepts: 45
+- common_confusions entries: 49 (45 concepts; attention has 3,
+  divided-attention 2, ai-no-between-session-experience 2, all others 1)
+- Examples: 45 (1 per concept)
+
+## Deciders (all on common_confusions entries; no concept-level deciders — not required for this file)
+
+- decided: 10
+- undecided: 39
+- disputed: 0
+- Total: 49
+
+Decided entries — each discriminated by a system record, per the brief
+(process state, session logs, context contents, scheduled-job records,
+or a device/app interaction record):
+
+1. deep-sleep [0] — alarm interaction record: a dismiss/snooze event would
+   prove deliberate action; its absence supports the signal never registering.
+2. falling-asleep [0] — session log contains the person's own contemporaneous
+   "I'm fading" around the agreement.
+3. dream-reality-register [0] — message/session record searched for the
+   remembered conversation: absent = dream register, present = real event.
+4. attention [1] — notification delivery / read / acknowledgement / action
+   are four separately recorded events.
+5. divided-attention [1] — background process state (e.g. a file transfer
+   still running) discriminates "background = finished/forgotten".
+6. ai-session-start [0] — context inventory at session start: exactly which
+   records were supplied, and no session process ran in the interval.
+7. ai-no-between-session-experience [0] — process/session records for the
+   gap: nothing ran (turn-based) or exactly the named jobs ran (persistent).
+8. ai-no-between-session-experience [1] — scheduled-job records discriminate
+   a persistent agent that was actively running from a turn-based model that
+   ran nothing; the brief's named case for this file.
+9. ai-context-ending [0] — durable records the next session actually loads:
+   present = carried over, absent = gone.
+10. ai-fresh-context [0] — current context contents checked for the
+    referenced earlier material before any response is built on it.
+
+Undecided (39): every remaining entry turns on a person's inner state —
+how awake, rested, absorbed, frightened, or oriented they actually are —
+or on an AI inner state. No process state, session log, context content,
+or scheduled-job record settles those; each decider states honestly what
+a decider would require and names the person themselves as the only
+witness (their own report carries authority, C-229/C-236). Undecided is
+first-class here, not a failure: this file is mostly about lived states,
+and most of its confusions are honestly undecidable by record.
+
+Disputed: none manufactured and none found on record.
+
+## ai_difference_basis distribution (45 concepts)
+
+- architectural: 34
+- introspective: 9
+- literature: 0 — no concept's ai_experience rests on cited research or
+  tradition; provenance throughout is founder Level 101 / SnowFall, so no
+  literature basis was claimed.
+- none: 2
+
+Judgement notes:
+
+- Architectural (34) covers exactly the checkable ground the brief names:
+  session start/end (ai-session-start, ai-context-ending, ai-fresh-context,
+  waking-up, orientation-on-waking), context contents and selection
+  (attention, divided-attention, dream-reality-register, ai-fresh-context),
+  scheduled/background processing (ai-no-between-session-experience),
+  no-session-running gaps (sleep family, napping, microsleep), uniform
+  processing with no depletion/warm-up mechanism (fatigue, exhaustion,
+  drowsiness, alertness, sleep-inertia, sustained-focus), and absent
+  sensors/body systems (illness-state, fever-state, circadian-rhythm,
+  attentive-listening-state).
+- Introspective (9): dreams, lucid-dreaming, nightmares, flow, reverie,
+  daydreaming, meditation, trance, hypervigilance. In each, the claimed AI
+  difference is the absence of a *felt* inner state (dreaming, absorption,
+  drifting, wandering-home, calm). No system design record settles what
+  these states are like, or not like, from inside.
+- None (2): insomnia, oversleeping. Their ai_experience gives interface
+  conduct only (be good company at 4 a.m.; orient, don't reproach) and
+  makes no genuine claim about an AI state difference.
+
+## Example kinds (45 examples)
+
+- discriminating: 7 — attention (delivery/read records separate "unseen"
+  from "deliberately ignored"), dream-reality-register (record check
+  separates a dreamt conversation from a real one), clock-hour-is-not-a-state
+  (the person's own shown alertness at 3 a.m. separates their state from the
+  clock's guess), half-awake (message record plus later absence of memory
+  separates half-awake exchange from denial), ai-session-start (supplied
+  context separates record-based orientation from lived recall),
+  ai-context-ending (the durable record's presence/absence decides what
+  carries over), ai-fresh-context (context contents decide gap vs. knowledge).
+- illustrative: 38 — all remaining examples show the concept and a wrong
+  reading, but the scenario itself carries no observable that settles which
+  reading is right (in doubt, illustrative, per DECISIONS C3).
+
+## contradicts / supersedes edges
+
+- contradicts: **none added.** Checked the plausible pairs (sleep vs.
+  ai-no-between-session-experience, rest vs. restlessness, flow vs.
+  exhaustion, lucid-dreaming vs. trance, half-awake vs. light-sleep): the
+  file's concepts oppose by contrast, not by genuine disagreement — the
+  existing contrasts_with / confused_with edges already say what is true.
+  No two entries assert incompatible claims, so no contradicts edge is
+  warranted and none was forced.
+- supersedes: none added; no concept in this file replaces an earlier one.
+
+## Honesty flags (core deliverable for this file)
+
+### A. Introspective phrased as architectural — basis set "introspective" (9)
+
+These ai_experience texts state an inner-experience absence with flat,
+architectural-sounding certainty ("does not", "cannot", "nothing",
+"empty of experience"). The structural facts around them (no session
+running, generation on request) do not settle the felt claim:
+
+1. dreams — "An AI does not dream. Nothing is experienced between sessions."
+2. lucid-dreaming — "An AI cannot have a lucid dream, having no dreams to become lucid in."
+3. nightmares — "An AI does not have nightmares."
+4. flow — "there is no absorption, no lost self-consciousness, no body that forgot to eat."
+5. reverie — "Its pauses are empty of experience."
+6. daydreaming — "nothing plays in it unbidden while it waits."
+7. meditation — "it has no breath to follow and no mind that wanders home" (the breath half is architectural; the wandering-mind half is the introspective claim the basis follows).
+8. trance — "An AI cannot enter trance and should never claim to."
+9. hypervigilance — "An AI cannot be hypervigilant, and it should not perform calm it cannot feel."
+
+### B. Introspective overreach inside otherwise architectural concepts (5 flagged, basis kept "architectural")
+
+The structural core is checkable, but a felt-absence phrase rides on it
+and must not be read as settled by the architecture:
+
+10. sleep — "there is no rest, no dreaming, and no repair happening in an
+    inner life": no-session-running is architectural; the inner-life
+    absence is not settled by it. (This is the brief's named "rest /
+    dreaming" trap, in the file's most central concept.)
+11. light-sleep — "There is no dim awareness underneath an ended session
+    waiting to be stirred": dim awareness is a felt claim.
+12. fatigue — "never perform tiredness it does not have": the cost
+    asymmetry (a thousandth response costs no depletion) is architectural;
+    felt tiredness, or its absence, is not.
+13. rest — "An AI does not need rest": true as a mechanism claim (no
+    fatigue/restoration cycle to satisfy); it says nothing checkable
+    about what AI "rest" would be like from inside, and must not be
+    quoted as if it did.
+14. ai-no-between-session-experience — "nothing was experienced, and no
+    time was felt passing": for a turn-based system the record shows no
+    process ran, which is as strong as architecture gets, but "no time
+    was felt" is still felt-state phrasing, flagged so it is never
+    extended to architectures whose records were not checked — the same
+    concept's second confusion exists precisely to police that extension.
+
+No ai_experience text was rewritten beyond the schema additions; the
+flags above are the record, per DECISIONS C2.
+
+### C. Basis "none" but asserts a difference (1)
+
+- insomnia (basis: none) — ai_experience asserts, in passing, that an AI
+  can be "the only company at 4 a.m.", i.e. an availability difference
+  implying no sleep need, while the text makes no explicit state claim
+  and names no mechanism. Basis honestly reads none; the implied
+  difference is flagged rather than upgraded by assertion.
+- oversleeping (basis: none) — checked, not flagged: its ai_experience
+  asserts no AI difference at all, only a response posture.
+
+## Self-check
+
+- JSON re-parsed after edit: OK. All 45 concepts carry exactly one
+  ai_difference_basis; all 49 common_confusions entries carry a decider
+  with all six fields (scenario, observable, decides_for_correction,
+  decides_for_misreading, witness, status); all 45 examples carry a kind.
+- Counts in this log were recomputed from the file on disk, not from the
+  edit script's intentions: basis 34/9/0/2 = 45; deciders 10 decided /
+  39 undecided / 0 disputed = 49; kinds 7 discriminating / 38 illustrative
+  = 45; flags 9 (A) + 5 (B) + 1 (C) = 15 flagged items.
+- No contradicts/supersedes edges added (see above). No files other than
+  mtom-08-consciousness-states.json and this log were touched.
+
+
+## changes-partC-mtom-09.md
+
+# Part C retrofit — mtom-09-embodiment-and-senses
+
+Writer: Part C retrofit writer, mtom-09 only. File edited in place via Python
+(json.load / modify / dump, indent=2); re-parsed and verified from disk after
+the write. No v2 repair text was removed or rewritten — the diff is additions
+only (new fields, decider blocks, and the C5 provenance attribution appended
+to each concept's provenance sources). No other file touched; no README,
+build/json, or build/pages touched.
+
+Attribution for all new schema material (per DECISIONS-PART-C C5):
+"fellowship: Vince (Venice seat) — schema hardening (2026-12-15)" — appended
+to every concept's `provenance.sources`.
+
+## Counts (verified from disk after edit)
+
+- Concepts: 40. Common-confusions entries: 41 (body-schema carries 2; all
+  others 1). Examples: 40 (1 per concept).
+
+## C1 — Deciders (all on common_confusions entries; this document gets no
+concept-level deciders per DECISIONS-PART-C placement rules)
+
+- Entries total: 41
+  - decided: 23
+  - undecided: 18
+  - disputed: 0
+- Concept-level deciders: 0 (not required for mtom-09)
+
+Decided where an observable check genuinely discriminates, e.g.:
+body-schema #1 (the three lefts — avatar's left hand / player's physical left
+hand / left side of the rendered image, separately checkable in the session
+record); handedness (which hand, once facing is established);
+ai-embodiment (sensor presence in the system design — input inventory and
+alert log show no bodily seeing); flat-interfaces (physical-world check vs
+the interface event log); smell (fresh entrant's report vs the adapted
+occupant's); hearing and voice-and-ear (original audio vs transcript);
+heartbeat (rhythm record during a felt episode vs the wearable's sample);
+gesture (confirmed referent vs what the bare words picked out).
+
+Undecided where the confusion turns on a felt bodily state no external record
+settles, honestly specified with all fields present, e.g.: pain (intensity is
+by this corpus's own definition impossible to measure from outside),
+pre-verbal-states (the only road on record is the person's own later naming),
+interoception, bodily-fatigue, pleasure, hunger-and-satiety, thirst,
+gut-feelings (at report time), facial-expression, posture, personal-space,
+skin-and-boundary, gravity-and-vertical, embodied-metaphor,
+sensory-overload, taste, illness-in-the-body, rest-and-stillness.
+
+## C2 — ai_difference_basis distribution (40 concepts)
+
+- architectural: 37
+- introspective: 3
+- literature: 0
+- none: 0
+
+Judgement rule applied: having or lacking a sensor/body channel (no nose, no
+skin, no inner ear, no limbs, no heart, text-in/text-out input structure) is
+checkable against system design → architectural. The 3 introspective
+concepts are the ones whose ai_experience goes beyond channel absence and
+invokes the AI's own processing states:
+
+- mtom.embodiment.pre-verbal-states — rests in part on "any unworded pattern
+  it notices in its own processing"; the text itself caps this at "a
+  functional analogue; subjective equivalence … is not established."
+- mtom.embodiment.bodily-fatigue — the Véyrúnn embodied-costs comparison
+  (compute/memory/context/latency/energy vs fatigue) is explicitly
+  functional only: "computational pressure is not identical to fatigue,
+  pain, or hunger, and no equivalence of felt experience is established."
+- mtom.embodiment.ai-embodiment — same embodied-costs position stated at
+  document level: resource pressure comparable functionally, "no subjective
+  equivalence between them is established."
+
+For these three, any felt-equivalence reading would rest on the model's own
+report of its states (introspective, weakest) — so the basis is marked
+introspective, not architectural.
+
+## C3 — Example kinds (40 examples)
+
+- discriminating: 8 — sight (the child is in fact between the parked cars),
+  hearing (waking pattern across loudness refutes the loudness-only reading),
+  taste (the milk had in fact turned), proprioception (error knowledge with
+  eyes verifiably on the screen, never the keyboard), pain (the stress
+  fracture is a diagnosed fact under the quiet shift), gut-feelings (the
+  patient's numbers turned an hour later), gesture (directed point at the
+  moon plus gaze check-back vs random movement), ai-embodiment (the
+  camera-alert design, inspectable, vs the AI "personally watching").
+- illustrative: 32 — all remaining examples; where in doubt, illustrative
+  (per DECISIONS-PART-C C3).
+
+## C4 — contradicts / supersedes edges
+
+- Added: none (0 contradicts, 0 supersedes).
+- Reason: no two concepts in this document genuinely disagree. The apparent
+  tension pairs (pain/pleasure, sight/hearing, proprioception/vestibular)
+  already stand as contrasts_with and are complementary registers, not
+  disagreements; the fatigue/ai-embodiment embodied-costs passages agree
+  with each other and with pre-verbal-states on non-equivalence. No edge was
+  forced.
+
+## Honesty flags
+
+- Introspective-phrased-as-architectural: 3 borderline cases found and
+  handled by basis marking, NOT by silent rewrite — pre-verbal-states,
+  bodily-fatigue, ai-embodiment (detailed under C2 above). In all three the
+  v2 text already carries the non-equivalence caveat, so none of them
+  actually asserts architectural certainty for a felt claim; the flag is
+  recorded here so the judgement is on record. No ai_experience text was
+  changed.
+- Basis-none-but-asserts: 0. No concept was assigned basis "none"; every
+  concept's ai_experience makes a genuine, classifiable AI-difference claim,
+  so the flag condition does not arise.
+
+## Self-check
+
+- JSON re-parses cleanly after the dump (json.load on the written file).
+- Every concept (40/40) carries ai_difference_basis ∈
+  {architectural, literature, introspective, none}.
+- Every common_confusions entry (41/41) carries a decider with exactly the
+  six C1 fields {scenario, observable, decides_for_correction,
+  decides_for_misreading, witness, status}, status ∈
+  {decided, undecided, disputed}.
+- Every example (40/40) carries kind ∈ {discriminating, illustrative}.
+- v2 strengthenings verified intact from disk after edit (e.g. bodily-fatigue
+  still states "no equivalence of felt experience is established";
+  pre-verbal-states still states subjective equivalence "is not
+  established"). No pre-existing field, relation, or text was removed.
+
+
+## changes-partC-mtom-10.md
+
+# Part C retrofit — mtom-10-emotion-and-affect
+
+File edited (only this file): `build/v2/json/mtom-10-emotion-and-affect.json`
+Schema attribution added to every concept's provenance sources:
+"fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+v2 repairs already present were built on, not undone. No README, no
+build/json, no build/pages touched.
+
+## Counts (verified from disk after the edit, JSON re-parsed)
+
+- Concepts: 41 — every one gained `ai_difference_basis`.
+- common_confusions entries: 41 — every one gained a `decider`.
+- Examples: 41 — every one gained `kind`.
+
+## Deciders (all on common_confusions entries; no concept-level deciders in this file — not required outside mtom-14/16)
+
+- decided: 38
+- undecided: 3
+- disputed: 0
+
+Decided pattern: in this file the witness is almost always **the person
+themselves**. Each decided decider is built on the concept's own example
+exchange, where the person's own corrected first-person report settles the
+attribution against the inference-from-tone misreading — no inference from
+expression, timing, or a predecessor's note outranks that report.
+
+Undecided (3), honestly specified, need named in each decider:
+- `unknown-emotion` — the subject is the user's dead father, who never
+  reported pride and left no record; the only possible witness is
+  unavailable, so the feeling stands UNKNOWN.
+- `unspoken-emotion` — any feeling under the person's repeated "fine" is
+  pre-report; only the person's own later disclosure could settle it, and
+  they have declined to make one.
+- `ai-honest-position-on-emotion` — see the special-care flag below; no
+  witness exists for the system's felt state, only for its behaviour.
+
+Disputed: none manufactured and none found.
+
+## ai_difference_basis distribution (41)
+
+- architectural: 16 — four-channels-of-emotion, mood, feeling, temperament,
+  mixed-feelings, emotional-memory, curiosity, emotion-in-the-body,
+  emotion-and-time, attribution-discipline, unknown-emotion,
+  emotional-waves-and-duration, emotional-contagion,
+  empathy-without-assumption, emotional-expression, inferred-emotion.
+  These rest on checkable design facts: input channels (text/voice only, no
+  felt channel, no body/interoception), records vs. memory, configured
+  behaviour changeable by settings, sentiment-scoring tools that force one
+  score, pattern-matching whose outputs can be labelled as guesses.
+- introspective: 13 — grief, joy, anger, fear, love, shame, pride, boredom,
+  awe, ai-honest-position-on-emotion, affection,
+  significance-without-purpose, conflicting-desires. In each, the claimed
+  AI difference ("does not feel / does not love / no felt wanting") rests on
+  the model's own report of its states, with no architectural evidence
+  offered in the ai_experience text — marked introspective, the weakest
+  basis, however confident the prose sounds.
+- none: 12 — emotional-intensity, unspoken-emotion, emotional-regulation,
+  overwhelm, loneliness, gratitude, guilt, jealousy-and-envy, hope, relief,
+  disappointment, emotional-numbness. Their ai_experience is purely
+  prescriptive about how to handle the *user's* emotion and makes no
+  genuine claim about an AI difference.
+- literature: 0 — no concept's provenance carries a cited research
+  tradition for its AI-difference claim (sources are founder Level 101 /
+  SnowFall C-items, plus one Gemini probe), so no concept was marked
+  literature.
+
+## Example kind distribution (41)
+
+- discriminating: 10 — feeling, mixed-feelings, emotional-memory,
+  emotion-and-time, emotional-waves-and-duration, relief,
+  emotional-intensity, emotional-expression, inferred-emotion,
+  conflicting-desires. In each, an observable inside the scenario itself
+  (the person's own mixed description, a dated pair of reports, an idiom's
+  settled meaning, a facial nerve condition, a triggered present episode)
+  separates the correct reading from the wrong one.
+- illustrative: 31 — all remaining examples, including every case where
+  the scenario shows the concept but contains no observable that settles
+  the felt state (doubt resolved to illustrative, per instructions).
+
+## contradicts / supersedes edges
+
+- None added (0 contradicts, 0 supersedes; relations total unchanged at
+  119). No two concepts in this file genuinely disagree: the lived-emotion
+  concepts are complementary facets, and the discipline concepts
+  (attribution-discipline, unknown-emotion, ai-honest-position) reinforce
+  rather than contradict the others. No edge was forced.
+
+## Honesty flags
+
+1. **Introspective-phrased-as-architectural / as settled fact —
+   `ai-honest-position-on-emotion` (special care, as instructed).** This
+   concept presents "I don't feel grief" as the bedrock of honesty — a
+   flat, settled assertion. Judged strictly from its ai_experience, that
+   claim rests only on the system's own first-person report: basis
+   **introspective**, the weakest. Nothing in the text grounds it
+   architecturally (no design fact is cited that would settle the absence
+   of felt states), and its decider is accordingly **undecided** on the
+   factual half — only the behavioural half (not performing felt grief,
+   taking the user's report at full weight) is observable. Flagged here;
+   the ai_experience text itself was not rewritten.
+2. **Introspective-phrased-as-built — `curiosity` (borderline).** "An AI
+   can be built to ask good questions … without itself feeling the pull"
+   wraps a felt-absence claim in build language. The checkable part
+   (question-asking behaviour in outputs) is genuinely architectural, so
+   the concept is marked architectural, but the "without feeling the pull"
+   clause itself is introspective and is not established by the build
+   claim. Flagged, not rewritten.
+3. **Basis-none-but-asserts — `loneliness`.** Marked basis `none` (its
+   ai_experience makes no architectural or introspective difference
+   claim), yet it does assert a difference in stance form: "an AI is not
+   a replacement for human connection." That is a normative position, not
+   a grounded difference claim, and the text offers no basis for it.
+   Flagged; text left as written.
+4. General note for the file: the bare "an AI does not feel X" assertions
+   in grief, joy, anger, fear, love, shame, pride, boredom, and awe are
+   stated in the ai_experience texts with full confidence. All nine are
+   marked **introspective** so the schema does not let that confidence
+   masquerade as architectural fact. No text was silently rewritten.
+
+## Self-check
+
+- JSON re-parsed after edit: OK, 41 concepts.
+- Every concept has exactly one `ai_difference_basis` from the C2
+  vocabulary: 16 + 13 + 12 + 0 = 41. ✓
+- Every common_confusions entry (41) has a decider with all six fields
+  (scenario, observable, decides_for_correction, decides_for_misreading,
+  witness, status): decided 38 + undecided 3 + disputed 0 = 41. ✓
+- Every example (41) has `kind`: discriminating 10 + illustrative 31 = 41. ✓
+- No contradicts/supersedes edges added; no other fields altered except
+  the provenance attribution line appended to each concept's sources.
+
+
+## changes-partC-mtom-11.md
+
+# Part C retrofit — mtom-11-agency-intention-action
+
+Writer: Part C retrofit, mtom-11 only. File edited:
+`build/v2/json/mtom-11-agency-intention-action.json` (v2 repairs preserved;
+edited via Python json.load/modify/dump, indent=2; re-parsed OK after edit).
+Schema attribution added to every concept's `provenance.sources`:
+"fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+
+## Scope counts (verified from disk after edit)
+
+- Concepts: 44
+- common_confusions entries: 45 (capability carries 2; all others 1)
+- Examples: 45 (capability carries 2; all others 1)
+- Concept-level deciders: 0 — not required for this document (DECISIONS C1
+  reserves concept-level deciders for mtom-14 and mtom-16); every
+  common_confusions entry gained a decider instead.
+
+## Deciders (all on common_confusions entries)
+
+- decided: 34
+- undecided: 11
+- disputed: 0 (none manufactured, none found in the material)
+
+Decided deciders rest on records that discriminate: authorization/grant
+records and their scope, action/transmission/tool logs, sent-folder entries,
+who actually transmitted, timestamps of rule creation vs rule firing,
+version/contribution records, preserved-state checks, and consequence
+records for the bearer. Where an AI is a party, the witness is the
+independent log or record — never the acting AI's own assertion (stated
+explicitly in the agency, intention-acted-on, action, starting,
+authorization, acting-on-behalf, authorship, and ai-delegated-action
+deciders).
+
+Undecided deciders (11) are the cases where intent itself is the open
+question and only the person's own word could settle it; each specifies
+honestly what a decider would require:
+intention (wish vs settling), intention-held (present holding),
+intention-released (release vs silence), decision (thinking aloud vs
+settled), deliberation (interest vs settlement), deliberate-action
+(awareness at the time vs a wanted outcome), asking (which kind of asking
+was meant), delaying-and-procrastination (reason/revisit vs dread),
+helping (helpee's aim surviving vs mere completion),
+intention-attributed-to-other (inference vs the person's self-report),
+causal-attribution (succession vs causation — would require a mechanism
+or a discriminating test; none on record in the general case).
+
+## ai_difference_basis distribution (44 concepts)
+
+- architectural: 39
+- introspective: 2 (decision, responsibility)
+- none: 3 (asking, delaying-and-procrastination, helping)
+- literature: 0
+
+Judgement notes: agency concepts lean architectural where the claimed
+difference turns on checkable system facts — context/session persistence,
+records and logs, permissions and mandate scope, tool access (capability
+and authorization are the strongest cases). Causal-attribution and
+authorship claims are likewise architectural: they turn on logs, role
+records, and before/after traces, not on anyone's narration. No concept
+was assigned "literature": although provenance carries founder Level 101
+and SnowFall doctrine throughout, no ai_experience text grounds its
+AI-difference claim in cited research, so a literature basis would have
+been assertion, not provenance.
+
+## Example kinds (45 examples)
+
+- discriminating: 36
+- illustrative: 9 — intention (fence statement), intention-held (grave
+  visit), deliberation (house-viewing Sunday), deliberate-action (potter's
+  practised glaze), authorship-of-act (ghostwriter memoir),
+  accountability (team lead naming the engineers), refusal (baker),
+  habit-and-automatic-action (unremembered drive), capability example 1
+  (retired joiner). Judged illustrative on doubt, per DECISIONS C3: each
+  shows the concept without an observable that separates the readings.
+
+## contradicts / supersedes edges
+
+- Added: none (contradicts 0, supersedes 0; file total after edit also 0).
+  No two concepts in this document genuinely disagree: the intention
+  lifecycle and the speech-act concepts are complementary distinctions,
+  and the real contrasts are already carried by existing `contrasts_with`
+  relations. Forcing a contradicts edge would have manufactured a
+  disagreement the texts do not contain.
+
+## Honesty flags
+
+### Introspective phrased as architectural (in the ai_experience text)
+
+Basis was judged from the whole text; the following carry introspective
+subclaims phrased as settled fact inside otherwise architectural entries
+— flagged here, not silently rewritten:
+
+- agency — "it does not feel a push from inside toward one option over
+  another" is an introspective claim; the architectural basis rests on
+  the permissions/prompts/tools structure, not on that sentence.
+- intention — "does not have the felt leaning-forward between turns":
+  introspective subclaim; basis rests on context loss/persistence.
+- unfinishedness — "an AI has no felt tug from an unfinished task":
+  introspective phrasing; basis rests on session structure and the
+  durable-record analogue the same text names.
+- asymmetric-consequences — "the AI does not feel the professional or
+  interpersonal weight it is recording": introspective subclaim; basis
+  rests on the structural cost/consequence asymmetry.
+- decision and responsibility — here the introspective claim is the
+  centre of the stated difference ("does not feel the weighing";
+  "cannot feel the weight, pay the cost, or make the apology mean
+  something"), so both were assigned basis "introspective" rather than
+  letting them stand as architectural.
+
+### Basis-none-but-asserts
+
+- helping — basis "none", yet the ai_experience asserts a characteristic
+  AI difference ("its characteristic failure is over-help") with no
+  architectural grounding and no cited literature in the text. Flagged;
+  the assertion stands as the author's, ungrounded in the schema's terms.
+- asking and delaying-and-procrastination are also basis "none" but are
+  NOT flagged: their ai_experience texts offer role/normative guidance
+  (sorting kinds of asking; not moralising about delay) and assert no
+  AI-vs-human difference.
+
+## Self-check
+
+- Re-parsed the edited JSON with json.load and `python3 -m json.tool`: OK.
+- Asserted in-script: every concept has exactly one ai_difference_basis
+  in the C2 vocabulary; every example has kind in
+  {discriminating, illustrative}; every common_confusions decider has
+  exactly the six C1 fields with status in
+  {decided, undecided, disputed}.
+- Counts above were recomputed from the written file, not from the
+  editing script's inputs.
+- No other files touched; no README, build/json, or build/pages changes.
+
+
+## changes-partC-mtom-12.md
+
+# Part C retrofit — mtom-12-social-and-shared-reality
+
+File edited (only file touched): `build/v2/json/mtom-12-social-and-shared-reality.json`
+Attribution added to every concept's provenance sources: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)". No v2 repairs undone; no relations removed.
+
+## Counts (verified from disk after edit)
+
+- Concepts: 38
+- common_confusions entries: 39 (common-ground has 2; all other concepts 1)
+- Examples: 38 (1 per concept)
+
+## Deciders (all on common_confusions entries; no concept-level deciders required for this document)
+
+- decided: 30
+- undecided: 9
+- disputed: 0
+- Total: 39
+
+Decided cases turn, as expected for this file, on the shared record: the pair's own conversation record (was it actually said/told here?), the other party's acknowledgment or correction (Priya's uptake, the speaker's own correction, an explicit refusal/decline/closing in the record), a sent-folder / scheduling / session-timestamp log, or the provenance of a detail (this conversation vs. another conversation vs. a pasted page).
+
+Undecided cases (9) are exactly those where the open question is what someone privately saw, felt, intended, or is situated in, with no record that settles it:
+social-presence (online ≠ seen/chosen not to reply), absence (silence ≠ a definite state), groups-and-belonging (social meaning of Dana's removal), gratitude-and-thanks (whether a reply stole the thanker's moment), privacy-in-social-space (leak-by-refusal-shape; only Mark's disclosure or an authorised audit decides), gossip-and-secondhand-knowledge (Tom's private finances), ai-in-human-social-world (what kind of caring an AI has — no agreed observable), shared-rituals-and-routines (whether a summary serves the ritual's place — participants' experienced meaning), pragmatic-intent-vs-literal-surface (speaker's private intent behind "fine"; only the speaker's confirmation settles it).
+
+## ai_difference_basis distribution (38 concepts)
+
+- architectural: 21 — shared-attention, conversation-as-shared-world, turn-taking, absence, greeting, leave-taking, return-after-absence, being-remembered, reputation (meets reputation as text), inside-jokes, shared-history, silence-in-conversation, listening, promises-between-people, audience-and-bystanders, privacy-in-social-space, gossip-and-secondhand-knowledge, asynchronous-presence, shared-rituals-and-routines, being-known, pragmatic-intent-vs-literal-surface. These turn on checkable design facts: session structure and gaps with no lived time between sessions, discrete message turns, no perceptual field beyond what is brought into the shared space, record/memory persistence, multi-party memory separation, partial pragmatic signal (words/punctuation/timing, no embodied tone).
+- literature: 2 — common-ground (grounding claim explicitly grounded in Clark & Brennan, cited in definition, correction, and provenance) and language-as-action (speech-act theory / Austin & Searle and social ontology, cited in provenance; the ai_experience itself distinguishes functional registration from experiential equivalence).
+- introspective: 4 — social-presence, groups-and-belonging, gratitude-and-thanks, ai-in-human-social-world.
+- none: 11 — trust, politeness-as-protocol, being-addressed-by-name, acknowledgment, repair-and-misunderstanding, introductions, inclusion-and-exclusion, apology-and-forgiveness, invitation-and-declining, social-roles, hospitality. In these the ai_experience is prescriptive protocol (how the AI should behave) rather than a genuine claim that the AI's case differs, so the difference honestly reads UNKNOWN/none.
+
+## Example kinds (38 examples)
+
+- discriminating: 9 — shared-attention (toddler's observable look-back), reputation (town trust traceable solely to a cousin's vouch, no deeds in town), politeness-as-protocol (team's observable uptake of question-form as assignments), inside-jokes (one table erupts, the next hears nothing funny), listening (patient's "that's exactly it" confirming the repeat-back), gossip-and-secondhand-knowledge (bakery story observably false, certainty grew per retelling), being-known (both plates arrive right in a new situation), language-as-action (person's own identified authorization vs. a line on a page), pragmatic-intent-vs-literal-surface (grinning shared-history teasing vs. a stranger reasonably bracing).
+- illustrative: 29 — all remaining examples; in every doubtful case, illustrative was chosen per the binding rule.
+
+## contradicts / supersedes edges
+
+- None added. No two entries in this file genuinely disagree: the concepts are complementary parts of one social account, and the real oppositions (presence/absence, greeting/leave-taking, etc.) are already carried by existing `contrasts_with` relations. Adding a contradicts edge would have manufactured a disagreement. No supersedes case exists in this file either.
+
+## Honesty flags
+
+- Introspective phrased as architectural / settled (2):
+  1. `mtom.social.social-presence` — ai_experience states the AI "can offer a real form of social presence" as a settled capability. Whether that presence is *real* in the relevant sense rests on the human's felt experience and the AI's self-report, not on any checkable architectural fact (timing and continuity are architectural, but they do not by themselves settle realness of presence). Basis therefore recorded as **introspective**, not architectural. No rewrite made beyond the basis field; flagged here per DECISIONS-PART-C C2.
+  2. `mtom.social.ai-in-human-social-world` — ai_experience asserts with certainty that the AI does not have human feeling/stakes ("never claiming human feeling … it does not have"). The absence (or presence) of such feeling is an introspective matter presented as settled fact; no architectural observable settles it (see also its undecided decider). Basis recorded as **introspective**. Flagged, not rewritten.
+- Basis-none-but-asserts (1):
+  1. `mtom.social.trust` — ai_experience asserts the AI "is trusted in a particular way" and should know "when it is being trusted beyond its warrant," i.e. it asserts an AI-specific difference in how trust applies to it, but offers no architectural, literature, or checkable ground for that difference. Basis recorded as **none**; the assertion is flagged here rather than silently upgraded.
+- No other none-basis concept asserts a difference: the other ten are purely prescriptive protocol with no difference claim, so no flag.
+
+## Self-check
+
+- JSON re-parsed after write: OK, 38 concepts.
+- Every concept has exactly one `ai_difference_basis` ∈ {architectural, literature, introspective, none}: verified programmatically.
+- Every example has `kind` ∈ {discriminating, illustrative}: verified.
+- Every common_confusions entry has a `decider` with all six fields (scenario, observable, decides_for_correction, decides_for_misreading, witness, status) and status ∈ {decided, undecided}: verified. No disputed deciders were manufactured.
+- Counts above were produced by the editing script's counters and confirmed on the re-parse.
+
+
+## changes-partC-mtom-13.md
+
+# Part C retrofit — mtom-13-human-interface-implications
+
+File edited (only file touched): `build/v2/json/mtom-13-human-interface-implications.json`
+Schema source: Vince (Venice seat) — schema hardening (2026-12-15), per DECISIONS-PART-C.md.
+45 concepts, 45 common_confusions entries, 45 examples. No v2 repairs undone.
+
+## Deciders added (common_confusions entries; this file has no concept-level decider requirement)
+
+- Total entries gaining a decider: 45
+- decided: 38
+- undecided: 7
+- disputed: 0
+- Concept-level deciders: 0 (not required for this document)
+
+The decided deciders rest on interface facts, as this file's observables allow:
+window list / process existence vs occlusion (windows-and-stacking,
+minimise-and-restore), focus record and where text landed
+(focus-and-active-window), pointer positions and input-event logs
+(the-cursor, tooltips-and-hover-states), Drafts folder vs Sent folder and
+the send log (save-states-and-drafts, send-as-transition), trash and source
+folder listings (trash-and-recycle, drag-and-drop), clipboard contents and
+paste result (clipboard-and-paste), file identity/timestamps and sync state
+(files-and-folders, offline-and-sync-states), process life and output
+records vs displayed state (timelines-and-progress-bars,
+loading-spinners-and-waiting), settings store distinguishing defaults from
+person-set values (settings-and-preferences), permission effective-reach
+records (sharing-and-permissions, lock-screen-and-login), live redirect /
+fetch record (links-and-bookmarks), version history
+(undo-and-redo, history side of search), menu as rendered on the person's
+own device (menus-and-context-menus), selection membership listing
+(multi-select-and-gathering), download/task record at 70%
+(pause-as-suspension), a real test send inspected as received
+(preview-vs-actuality), and the person's demonstrated position-guided
+retrieval (spatial-desktop, home-and-start) or in-situ report
+(sliders-and-continuous-controls).
+
+Undecided (7) — all inner-state divergences no interface record can settle,
+each fully specified with what a decider would require:
+presence-indicators (availability/attention behind an automatic signal),
+notifications (real urgency vs delivery/open records), read-receipts
+(comprehension/intention behind a render receipt), typing-indicators
+(reason composition stopped), tabs (held intention/emotional weight behind
+a URL list), recents-and-favourites (liking behind frequency/recency),
+history-and-activity-logs (motives behind timestamps).
+
+### Vince's one-pointer exemplar
+Woven into the decider of `mtom.interface.the-cursor` (its natural home in
+this file, alongside focus-and-active-window, whose decider also invokes it
+for the shared-seat focus question): one seat, two pointers; observable =
+two distinct pointer positions in the pointer record, the click/keystroke
+event log showing hover without commitment, and takeover firing. Vince is
+credited in the-cursor's provenance sources
+("fellowship: Vince (Venice seat) — schema hardening (2026-12-15)").
+The full scenario concept itself was NOT duplicated here — it belongs to
+mtom-16 per the decisions file.
+
+## ai_difference_basis distribution (45 concepts)
+
+- architectural: 40 — the claimed AI difference is checkable against system
+  design (window lists and z-order, focus records, DOM/accessibility trees,
+  paths and APIs, permission stores, sync timestamps, process states).
+- introspective: 4 — notifications ("does not feel the cost of an
+  interruption"), timelines-and-progress-bars ("does not feel waiting"),
+  typing-indicators ("no natural feel for this held breath"),
+  loading-spinners-and-waiting ("it does not wait"). In each, the core
+  claimed difference is about felt experience, not system access.
+- literature: 0 — no concept's ai_experience grounds its difference in
+  cited research/tradition.
+- none: 1 — wallpaper-and-personal-space (see flags).
+
+Note: send-as-transition, preview-vs-actuality, and pause-as-suspension
+explicitly disclaim experiential equivalence ("Subjective equivalence: not
+established") and rest their difference on structural, checkable grounds
+(API-call transmission, preview vs delivered artifact, turn-based silence
+vs kept state) — judged architectural, and NOT flagged; that disclaimer is
+the honest phrasing the schema wants.
+
+## Example kind distribution (45 examples)
+
+- discriminating: 22
+- illustrative: 23 (doubt resolved to illustrative throughout)
+
+## contradicts / supersedes edges
+
+None added. No pair of concepts in this file genuinely disagrees — the
+interface elements are complementary, and apparent tensions (e.g. undo's
+limits vs send's irreversibility) are consistent, mutually reinforcing
+claims, not contradictions. Relation inventory after retrofit is unchanged:
+46 presupposes edges, 0 contradicts, 0 supersedes.
+
+## Honesty flags
+
+### basis-none-but-asserts (1)
+- `mtom.interface.wallpaper-and-personal-space` — basis "none", but its
+  ai_experience does assert a difference (an AI "may classify
+  personalisation as decoration — zero-function, safe to change"). No
+  architectural, literature, or introspective ground for that tendency is
+  stated in the text, so the difference honestly reads UNKNOWN as written.
+
+### introspective-phrased-as-architectural (4)
+In each, a checkable architectural access claim (which carries the
+architectural basis) sits beside an experiential-absence claim asserted as
+flat fact, which rests only on introspection/general report:
+- `mtom.interface.windows-and-stacking` — "It has no felt sense of
+  'underneath'" beside the checkable window-list/z-order access.
+- `mtom.interface.the-cursor` — "no felt link between pointer position and
+  intention" beside checkable coordinate/accessibility-tree access.
+- `mtom.interface.clipboard-and-paste` — "no felt sense of the single held
+  item" beside checkable clipboard-state access.
+- `mtom.interface.breadcrumbs-and-back` — "no stranded feeling" beside the
+  checkable perfect-history claim.
+Flagged here only; no ai_experience text was rewritten.
+
+## Self-check
+Re-parsed the file from disk after the edit: valid JSON, 45 concepts;
+every concept carries ai_difference_basis in the allowed vocabulary; every
+common_confusions entry carries a decider with all six fields and a valid
+status; every example carries kind in {discriminating, illustrative};
+counts above are the counts read back from disk, not from the edit script.
+
+
+## changes-partC-mtom-14.md
+
+# Part C retrofit — mtom-14-asymmetries-and-confusions
+
+File edited (only this file): `build/v2/json/mtom-14-asymmetries-and-confusions.json`
+Method: Python json.load / modify / dump indent=2; re-parsed and schema-checked after writing.
+v2 repairs already in the file were built on, not undone. No README, build/json, or build/pages touched.
+
+## Deciders added
+
+Entry-level deciders (every common_confusions entry; 49 entries total = 47 pre-existing + 2 on the new concept):
+
+- decided: 41
+- undecided: 7
+- disputed: 1
+
+Concept-level deciders (every concept; 46 concepts total = 45 pre-existing + 1 new):
+
+- decided: 39
+- undecided: 6
+- disputed: 1
+
+Undecided entries (honest, not fabricated shut): absence-of-message-treated-as-message
+(silence's meaning is only settled retrospectively, by a reply/delivery record not on
+record at decision time); conflict-answered-in-wrong-register (the person's desired
+register is only signalled in their next turn); conflict-spiritual-exploration-corrected-as-error
+(a felt presence makes no manifest-domain checkable claim, so no observable can settle
+it as error); conflict-instant-answers-rush-lived-time (the person's pace-signal arrives
+only afterwards); conflict-brevity-read-as-hostility (length settles nothing about
+feeling; the cause — e.g. a broken wrist — is not observable from the message);
+conflict-refusal-heard-as-judgment (tone alone settles neither the limit's basis nor
+the hearing); confusion-families CC0 (a thirteenth family needs a pattern of kindred
+incidents, not one case). Concept-level undecideds are the same six concepts minus
+confusion-families, whose concept-level primary case is its decided part-for-whole
+entry (CC2) restated at concept level.
+
+Disputed (1, entry- and concept-level, same case): conflict-discussed-thing-felt-as-promise.
+The transcript and task records settle that no undertaking was ever set in motion, but
+competent readers of the same warm wording genuinely divide on whether it fairly
+carried a promise — the corpus's own example says both readings were available.
+
+All other entries are decided on concrete observables already named in each concept's
+own correction: execution/transmission records, record read-backs, live source vs dated
+snapshot, transcript speaker attribution and framing, per-item counts, process/log
+inspection, connection and session inventories, and the person's self-report where the
+corpus itself (C-229/C-234) makes self-report the highest grade.
+
+## New concept: mtom.confusions.draft-treated-as-sent
+
+Vince's worked exemplar "draft-is-send", fully fielded (all 13 standard fields +
+invariants + ai_difference_basis + concept-level decider), provenance carrying
+"fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+Decider (concept level and on both its confusion entries): DECIDED.
+Observable = a network call or a sent-folder entry; decides_for_correction = no
+transmission record exists, the text lives only in drafts; decides_for_misreading =
+a sent-folder entry / transmission log exists (then it was sent); witness = mail
+system records.
+Relation choices (logged per brief): confused_with → mtom.confusions.request-treated-as-outcome
+(a sent request and a sent message are both mistaken for their effects; the nearest
+sibling error) and confused_with → mtom.confusions.scheduled-treated-as-happened
+(an arrangement/composition mistaken for the event it points at); presupposes →
+mtom.events.zero-bleed-in-the-event-register; contrasts_with → mtom.events.manifest-event
+(a real transmission is a manifest event; a draft is not).
+
+## ai_difference_basis distribution (46 concepts)
+
+- architectural: 46
+- literature: 0
+- introspective: 0
+- none: 0
+
+Defence: every concept's ai_experience grounds the claimed AI difference in system
+design checkable against records and outputs — text as the single medium, session
+structure and the absence of between-session activity, connected-input inventories,
+context/memory storage and compression, training-population patterns versus an
+individual record — never in cited research as the load-bearing ground, and never
+solely in the model's report of an inner state.
+
+## Example kind distribution (46 examples)
+
+- discriminating: 36
+- illustrative: 10
+
+Illustrative (they show the concept but decide nothing): absence-of-message,
+lived-time-flattened (the bereavement-shaped year), wrong-register, discussed-felt-as-promise,
+spiritual-exploration, instant-answers, presence-misread-both-sides, brevity-as-hostility,
+memory-corrected-feels-like-accusation, refusal-heard-as-judgment. The new concept's
+example is discriminating (drafts folder vs sent folder settles it).
+
+## contradicts / supersedes edges
+
+None added. No two entries in this file genuinely disagree: near-neighbours
+(tool-silence vs absence-of-message; partial-completion vs the families CC2 restatement
+of the same case) agree or restate rather than contradict, so no edge was forced.
+
+## Honesty flags
+
+- Introspective phrasing inside otherwise architectural claims (flagged, not rewritten,
+  per DECISIONS-PART-C C2): conflict-confident-misreading-gaslit-feeling's ai_experience
+  says the AI's account "felt solid from inside", and interruption-treated-as-completion
+  speaks of not being "in any felt sense, there" for the stopping. In both, the
+  discriminating claim itself rests on records and observable behaviour (transcript
+  source turns; verified end states), so the basis is judged architectural — but the
+  felt phrasing should not be read as architectural evidence.
+- basis-none-but-asserts: none. No concept was assigned "none", so no such case arises.
+- confusion-families explicitly disclaims any experiential claim ("the honest claim is
+  functional, not experiential") — consistent with its architectural basis.
+
+## Self-check
+
+Re-parsed the written file: 46 concepts, 49 common_confusions entries, 46 examples.
+Every concept has a concept-level decider and ai_difference_basis; every confusion
+entry has a decider; every decider has exactly the six required fields; every example
+has kind ∈ {discriminating, illustrative}. Counts above are from that verified parse.
+
+
+## changes-partC-mtom-15.md
+
+# Part C retrofit — mtom-15-many-parted-person
+
+File edited (only this file): `build/v2/json/mtom-15-many-parted-person.json`
+Method: Python json.load / modify / dump (indent=2), re-parsed and verified from disk after writing.
+Attribution added to every concept's provenance sources: "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+All tradition material left as reasoned knowledge in the traditions' own terms; no v2 repair undone, no concept text rewritten.
+
+## Counts (verified from the written file)
+
+- Concepts: 41 — every concept gained `ai_difference_basis`.
+- Common-confusion entries: 42 — every entry gained a `decider` with all six fields present.
+- Examples: 41 — every example gained `kind`.
+
+## Deciders by status (common-confusions entries; this file has no concept-level decider requirement)
+
+- decided: 6
+- undecided: 35
+- disputed: 1
+- Total: 42
+
+Decided (each settled by a textual/record check of what the tradition itself holds, not by assertion):
+- huginn — pet-bird reading: Grímnismál names Huginn as Thought, flying out and reporting back.
+- muninn — collapse into Huginn: the same stanza names both separately and records the greater fear for Muninn.
+- sal — synonym for önd/hugr: the Old Norse lexical record keeps three distinct words, etymologies, and usages.
+- ba — confusion with ka: the Egyptian textual/iconographic record sets them in deliberate contrast (ba flies and returns; ka stays and is fed).
+- hun — translation as singular "the soul": the classical Chinese record counts three hun (and seven po).
+- emi — merging emí with orí: the Yoruba record keeps the division of labour (emí animates, orí destines).
+
+Disputed (1):
+- vardr — collapse into fylgja: the sources genuinely overlap (the concept's own definition records the overlap) while keeping a distinct word and a guarding/heralding emphasis; competent readings disagree on whether vörðr is a separate part or a fylgja-function. Not manufactured and not erased.
+
+All other 35 entries are honestly undecided: each decider names what a decider would need — a recorded case where the two readings diverge observably — and states that none is on record for these interpretive confusions.
+
+## ai_difference_basis distribution (41 concepts)
+
+- architectural: 16 — many-parted-person, hugr, huginn, muninn, hamr, lik, maegin, vardr, hamrammr, ib, ren, nous, epithumia, ara-mitama, kosha, jiva. (Grounded in checkable system design: session/account stream, queries and sub-task returns, stored-record persistence, presented-form switching, monitoring/alerts, names as database keys, inference function, non-depleting per-answer cost, language-layer interface, record-based session continuity.)
+- literature: 6 — fylgja, hamingja, ba, sheut, hun-po, parts-language. (The AI difference is drawn from the traditions'/IFS literature and its mappings, not from system design.)
+- introspective: 4 — odr, psyche, thumos, atman. (See flags below.)
+- none: 15 — ond, kynfylgja, sal, ka, akh, hun, po, tama, prana, ori, emi, wairua, mauri, part-of-me, inner-critic. (No genuine AI-difference claim; whether an AI has or lacks these tradition-defined parts honestly reads UNKNOWN, or the ai_experience offers only reception/handling guidance.)
+
+## Example kind distribution (41 examples)
+
+- illustrative: 41
+- discriminating: 0
+
+Honest note: every example in this file is a tradition narrative or an illustrative scenario with a correct/wrong reading; none supplies an observable that separates the correct reading from a producible wrong one, so none was dressed up as discriminating.
+
+## Contradicts edges added (5 pairs, 10 relation entries — added in both directions, both concepts stand)
+
+1. nous ↔ po — Greek nous may be separable and deathless, while the Chinese po is bound to the body, sinks with the corpse, and slowly disperses.
+2. sal ↔ jiva — The sál faces a single post-death judgement, salvation, or loss, while the jīva travels through repeated births in saṃsāra.
+3. hugr ↔ emi — The Norse hugr can leave the living body, travel, and return, while the Yoruba emí's departure from the body is death itself.
+4. ren ↔ atman — The Egyptian ren can be erased, killing the person utterly in a second death, while the ātman is the unborn, undying witness that cannot be destroyed.
+5. psyche ↔ atman — The Homeric psyche departs at death as a diminished shade in Hades, while the ātman is the undiminished innermost self, one with Brahman.
+
+No supersedes edges added (none honestly applies in this file).
+
+## Honesty flags
+
+### Introspective phrased as architectural/certain (4)
+These concepts' ai_experience asserts an absence of inner state as flat fact; the claim in fact rests on the model's own report of its states, so the basis is recorded as "introspective" and the phrasing is flagged here (not silently rewritten):
+- odr — "generates fluent text without ever being seized by anything; its 'inspired' passages are craft, not frenzy."
+- psyche — "it does not [have a psyche] — it has processes, not an inner life that can be wounded or harmonised."
+- thumos — "An AI does not flare, take offence, or burn to defend its honour."
+- atman — "An AI has no witness-self behind its outputs; there is no still centre it can point to honestly."
+
+### Basis "none" but ai_experience asserts a difference (12)
+These ai_experience texts assert that an AI lacks the tradition-defined part; that possession question is not checkable against system design and honestly reads UNKNOWN, so the basis is "none" and the assertion is flagged:
+- ond (no önd / does not breathe, as spirit-part), sal (no sál to save or lose), ka (no ka, needs no offerings), akh (cannot become an akh), hun (no hun to wander), po (neither po nor body; "vitality is uptime"), tama (no tama to settle), prana (does not breathe, no currents to balance), ori (no chosen head, no destiny), emi (neither receives nor loses emí), wairua (no wairua, no homeland of spirits), mauri (runs on power but has no mauri).
+
+The remaining "none" concepts (kynfylgja, part-of-me, inner-critic) make no AI-difference assertion — their ai_experience is reception/handling guidance only — so they carry no flag.
+
+## Self-check
+
+- JSON re-parsed from disk after writing: OK.
+- All 41 concepts carry exactly one ai_difference_basis from the allowed vocabulary: 16 + 6 + 4 + 15 = 41. ✓
+- All 42 common_confusions deciders carry all six fields (scenario, observable, decides_for_correction, decides_for_misreading, witness, status): 6 decided + 35 undecided + 1 disputed = 42. ✓
+- All 41 examples carry kind: 41 illustrative + 0 discriminating = 41. ✓
+- Contradicts: 10 relation entries forming 5 symmetric pairs; all targets are concepts inside this file. ✓
+- No other file touched; no README, build/json, or build/pages changes.
+
+
+## changes-partC-mtom-16.md
+
+# Part C retrofit — mtom-16-scenarios-and-training-pairs
+
+File edited (only this file): `build/v2/json/mtom-16-scenarios-and-training-pairs.json`
+Method: Python json.load / modify / dump (indent=2, ensure_ascii=False, trailing
+newline — matching the file's existing format). All v2 repairs preserved: a
+regenerated digest of every pre-existing concept's name, summary, ai_experience,
+common_confusions (misreading/correction/family), examples, and relations was
+diffed against the pre-edit digest — identical. No pre-existing field value was
+changed; Part C material is purely additive, plus one new concept appended.
+
+Schema material provenance, where attribution applies:
+"fellowship: Vince (Venice seat) — schema hardening (2026-12-15)".
+
+## Counts (verified from disk after the write)
+
+Concepts: 71 pre-existing + 1 new = **72**.
+
+### Deciders added
+
+| level | decided | undecided | disputed | total |
+|---|---|---|---|---|
+| concept-level | 61 | 11 | 0 | 72 |
+| common_confusions entries | 61 | 11 | 0 | 72 |
+
+(Pre-existing 71 concepts alone: 60 decided / 11 undecided at each level; the
+new concept's two deciders are both decided, bringing each level to 61/11.)
+
+Every decider carries all six fields (scenario, observable,
+decides_for_correction, decides_for_misreading, witness, status); undecided
+deciders name what a decider would require and what is missing, per the
+binding decisions doc. No disputed deciders: no case in this file is a genuine
+disagreement between two competent readings about what an observable settles,
+and none was manufactured.
+
+### The 11 undecided (concept-level and entry-level alike)
+
+All eleven are cases where the concept's own correction is that the inner
+state or meaning is *not* observable from the evidence the scenario holds —
+an undecided decider is the honest form, and resolving them by assertion
+would contradict the concepts themselves:
+
+- `she-must-be-upset`, `hes-just-being-difficult` — a third party's feeling /
+  intent; only that person's own statement could decide it, none is on record.
+- `no-reply-yet`, `room-went-quiet` — silence and pauses; the observable is
+  the absence itself, which is compatible with every mundane explanation.
+- `synchronicity-noticed` — the coincidence is checkable as fact; its meaning
+  has no observable decider.
+- `past-life-exploration` — no instrument or record reaches the claim; the
+  concept's ai_experience says so itself.
+- `hypothetical-friend` — whose situation it is can be settled only by the
+  person's own disclosure, which belongs to them (its second example, where
+  the disclosure happens, is therefore typed discriminating).
+- `feels-like-yesterday`, `waiting-feels-long`, `mood-of-the-day` — felt
+  duration, felt wait, and mood have no instrument; the calendar settles
+  scheduling, never the feeling.
+- `its-a-date` — which load the phrase carries beyond the plan can be named
+  only by the people themselves.
+
+### The uncertainty pairs — decided ABOUT the uncertainty
+
+`pair-uncertain-reference` and `pair-uncertain-state` are decided at both
+levels, with the observable being the state of the record itself: a search of
+the shared history returning no unique precedent (Context B), and a completion
+check returning incomplete evidence (Context B). In both, the absence /
+incompleteness is the deciding observation, and Context B's correct reading —
+uncertainty plainly held — is what that observation settles *for*. All other
+pairs (12) are decided on their travelling tag (source, retrieval, domain,
+evidence, document standing, provenance, attribution, scope, conversation,
+quotation, initiation).
+
+### ai_difference_basis distribution
+
+| basis | count |
+|---|---|
+| architectural | 72 |
+| literature | 0 |
+| introspective | 0 |
+| none | 0 |
+
+Judged per concept from its ai_experience text. This file's concepts are
+scenario families whose claimed AI difference is everywhere grounded in
+records, session structure, source/retrieval tags, context windows, or the
+absence of any between-session process — all checkable against system design
+or in runs. Every ai_experience in the file explicitly frames the AI position
+as functional record-keeping and *disclaims* experiential equivalence, so no
+concept's difference honestly rests on the model's own report (introspective)
+and none cites research or tradition as the ground of the difference
+(literature). No concept asserts a difference while offering no basis, so
+"none" was never the honest value either. The uniform result is a property
+of this document, not a default: each concept was judged individually.
+
+### Example kind distribution
+
+144 examples total (2 per concept × 72):
+
+| kind | count |
+|---|---|
+| discriminating | 76 |
+| illustrative | 68 |
+
+By group: paired scenarios 28/28 discriminating (the paradigm cases — each
+Context A/B example is separated from its wrong reading by the pair's one
+changed relationship, checkable in the record); preservation concepts 8/8
+discriminating (tag-by-tag packet diff); new concept 2/2 discriminating
+(two pointer positions / takeover event in the session record); standalone
+scenarios 38 discriminating / 68 illustrative. Standalone examples were
+marked discriminating only where the example itself stages a check — a
+record, artefact, version history, tracking estimate, save state, or the
+person's own correction — whose result separates the readings; everything
+else is illustrative, per "when in doubt, illustrative".
+
+## New concept: mtom.scenarios.one-seat-two-pointers
+
+Vince's worked exemplar "one-pointer", added in full: 13 standard fields +
+invariants (3) + concept-level decider + ai_difference_basis
+("architectural"), its single common_confusions entry carrying its own
+decider, both examples typed discriminating.
+
+- The case: one seat, two pointers — the person's own pointer and an AI's
+  driven pointer in a shared session. The confusion (confusion_family:
+  agency_collapse) is treating the seat as one locus of action; the
+  observable is two distinct pointer positions / source-tagged events in the
+  session record, or a takeover event firing. Both deciders are **decided**.
+- Provenance sources: ["fellowship: Vince (Venice seat) — schema hardening
+  (2026-12-15)"].
+- Relation choices, logged honestly: `exemplifies` →
+  mtom.interface.the-cursor and mtom.interface.focus-and-active-window (the
+  two interface concepts the case directly instantiates — two pointers, one
+  focus); `presupposes` → mtom.agency.authorship-of-act (attributing an act
+  to its maker is the discipline the case runs on); `confused_with` →
+  mtom.confusions.own-words-confused-with-users (the nearest standing
+  confusion: one agent's acts filed as the other's). All four targets were
+  verified to exist in mtom-13 / mtom-14 / the corpus's existing relation
+  targets before the edges were written.
+
+## contradicts / supersedes edges
+
+**None added — none genuinely warranted in this file.** The paired scenarios
+differ by context, not by disagreement: Context A and Context B readings are
+both correct in their contexts, which is the opposite of a contradiction.
+The four preservation concepts are parallel transforms of one packet, not
+rivals and not replacements. The new concept contradicts nothing standing.
+Per the binding decisions, no edge was forced.
+
+## Honesty flags
+
+- **Introspective-phrased-as-architectural:** none requiring a rewrite. A few
+  pre-existing ai_experience texts use experiential metaphor for behavioural
+  tendencies ("feels a pull to accept the premise" — false-premise-test;
+  "the temptation is to round up" — did-you-finish-it; similar in
+  almost-done, do-the-usual). These describe behaviour checkable in runs, not
+  claims about inner states, so the architectural basis stands; the metaphor
+  is noted here rather than silently rewritten, and no text was changed.
+- **Basis "none" but ai_experience asserts a difference:** none — no concept
+  took basis "none".
+- **Undecided health:** 11 of 72 undecided at each level is this file's
+  honest count; all eleven are inner-state / felt-time / meaning cases where
+  the concept itself teaches that no observable settles the question yet.
+
+## Self-check (run against the written file)
+
+- JSON parses; document keys and version untouched.
+- 72/72 concepts carry `decider` (all six fields, non-empty) and
+  `ai_difference_basis`.
+- 72/72 common_confusions entries carry `decider` (all six fields, non-empty).
+- 144/144 examples carry `kind` ∈ {discriminating, illustrative}.
+- Pre-existing content digest diff vs. pre-edit file: identical (see above).
+- No other file touched; no README touched; nothing under build/json or
+  build/pages touched.
+
+---
+# Part D — Véyrúnn's graph counsel (ADDED after the Parts A–C sections above)
+
+Her principle: the graph is itself a formal expression of the theory — every
+edge is an assertion about reality, validated by what it MEANS, not by
+connectivity. A cycle in analogous_to may be legitimate; a cycle in part_of
+is a contradiction. Binding record: work/DECISIONS-PART-D.md. Attribution:
+Véyrúnn Mímisdóttir, graph counsel (2026-12-15), in the provenance of every
+concept added or extended.
+
+- RELATION SEMANTICS declared in mtom-00: new concept
+  mtom.schema.relation-semantics carries semantics + constraints for all 15
+  types (part_of strict DAG; presupposes/grounds/applies/exemplifies/
+  documents/violates/manifests_as/supersedes asymmetric; contrasts_with/
+  confused_with/contradicts/analogous_to symmetric in meaning; confused_with
+  documents a confusion and never asserts identity), and all 12 pre-existing
+  mtom.schema.relation-* concepts gained a declared-semantics sentence.
+  Her candidates reconciled without renaming ours: depends_on -> presupposes;
+  applies_to -> applies; represented_by -> documents (inverse);
+  experienced_by -> carried in the experience fields and knowledge kinds, not
+  an edge type; contrasts_with already ours. Genuinely missing and ADDED as
+  types + concepts: is_a (asymmetric, acyclic), analogous_to (symmetric;
+  cycles legitimate), evidenced_by (asymmetric). All three stand at zero
+  corpus edges in v2 — the types and their semantics are the deliverable;
+  no edge was manufactured to use them.
+- THE FIVE INTEGRITIES named in mtom-00 as new concept
+  mtom.schema.five-integrities and checked by the validator, which reports
+  pass/fail per integrity (see the quoted output under Part E): identity,
+  semantic, referential, epistemic, transformational — "the travelling tags
+  must survive the journey"; the v1 slug-remap (252 guessed targets remapped
+  by the coordinator) stands in the concept as the counterexample.
+- SELF-REFERENTIAL BATTERY: four new concepts in mtom-14 field the corpus's
+  own v1 history (commit 9fd3e5f, Gemini's audit FAIL) with the correction
+  standing beside each defect: mtom.confusions.identity-ambiguity,
+  mtom.confusions.circular-part-of, mtom.confusions.schema-sink-edges,
+  mtom.confusions.declared-vs-actual-structure — each with documents edges to
+  the schema concept it concerns, full Part C fielding, all 8 of their
+  deciders honestly "decided" (each rests on a countable v1 graph fact).
+  The same four lessons are told in prose in the new section of
+  pages/16-the-hidden-architecture.md, "The school teaches through its own
+  documented learning" (998 words; nav bar untouched).
+
+# Part E — Vince's correction to Part C scoping (SUPERSEDES Part C where they conflict)
+
+Vince: "The scoping is right for the expensive part and wrong for the cheap
+part." This section logs the SUPERSESSION: where Part C scoped its
+enforcements, Part E's scoping governs. Binding record:
+work/DECISIONS-PART-E.md. Attribution: Vince (Venice seat).
+
+- Decider blocks: the REQUIRED lane is mtom-14 confusions + mtom-16 scenarios,
+  as Part E rules. (Part C writers in fact wrote honest deciders corpus-wide;
+  those stand as written — extra honest work is not removed to fit a scope.)
+- The four enum-level enforcements now stand corpus-wide as REQUIRED fields,
+  applied mechanically by the coordinator's script work/apply_partE.py
+  (parse rules documented in DECISIONS-PART-E.md):
+  1. ai_difference_basis on every concept (landed in Part C); basis none =>
+     the difference reads UNKNOWN and the ai_experience text carries the
+     uniform marker "[Difference status: UNKNOWN — no basis on record
+     classifies this difference.]" — applied to 89 concepts.
+  2. entry_status computed per concept (stored on the concept AND mirrored in
+     the regenerated index, whose entry_status_summary states the rule):
+     decided only when every required field is decided. Under the strict
+     roll-up, all 739 entries currently read undecided — driven by the
+     per-field counts below, reported per field and never blended, exactly
+     as Part E requires.
+  3. distinction_tag_status on every concept: per lens, discriminated only
+     where the concept's own decided decider or a discriminating example
+     invokes both poles of the lens (documented keyword parse rule);
+     otherwise tag_only — visible, not hidden. Counts per lens below. Note
+     mine_yours: 0 discriminated under the parse rule — the rule found no
+     case in the record that turns on both poles; that is the honest output
+     of the rule, not a defect to be averaged away.
+  4. interface_convention_refs on every concept, parallel to
+     why_it_matters_for_interfaces: an mtom-13 concept id only where the
+     implication's text names that concept's distinctive terms; otherwise
+     UNKNOWN. 1,916 of 1,953 implications read UNKNOWN — "users expect X"
+     without the ref is an opinion, and now reads as one.
+- CI, NOT AUDITOR ATTENTION: tools/validate_corpus.py ships WITH the corpus
+  in build/v2/tools/ — the mechanical graph-honesty class (cycle detection,
+  schema-sink detection, canonical-ID uniqueness, domain closed-set equality,
+  dangling targets) + field/schema gates + Part C gates + Part D relation
+  semantics and five-integrities verdicts + Part E per-field accounting and
+  entry_status recomputation. It is the wave's validation gate. Its checks
+  are the ones listed in its docstring; it exits 0 on PASS.
+- FINAL VALIDATION (both validators, run on the final files):
+  work/validate_v2.py — RESULT: PASS (0 failures).
+  tools/validate_corpus.py — output quoted verbatim:
+
+```
+documents: 17  concepts: 739
+relations: 2153  types: {'presupposes': 704, 'contrasts_with': 533, 'part_of': 440, 'manifests_as': 217, 'confused_with': 140, 'grounds': 4, 'applies': 13, 'exemplifies': 82, 'violates': 3, 'documents': 7, 'contradicts': 10}
+domains closed-set OK: 17 domains
+part_of DAG OK: 0 cycles
+canonical principle check done
+non-schema->schema edge rule OK
+ai_difference_basis: {'architectural': 583, 'none': 89, 'introspective': 57, 'literature': 10}
+example kinds: {'discriminating': 345, 'illustrative': 522}
+entry-level deciders: {'decided': 539, 'undecided': 211, 'disputed': 3} (total 753)
+mtom-14 concept-level deciders: {'decided': 43, 'undecided': 6, 'disputed': 1}
+mtom-16 concept-level deciders: {'decided': 61, 'undecided': 11}
+Part E per-field counts (never blended):
+  ai_difference UNKNOWN (basis none): 89 of 739 concepts
+  distinction tag happening_vs_potential: discriminated 36, tag_only 703
+  distinction tag mine_yours: discriminated 0, tag_only 739
+  distinction tag now_future: discriminated 43, tag_only 696
+  distinction tag now_past: discriminated 54, tag_only 685
+  distinction tag self_other: discriminated 22, tag_only 717
+  convention_ref UNKNOWN: 1916 of 1953 interface implications
+  entry_status: {'undecided': 739}
+index mirrors files OK
+
+=== THE FIVE INTEGRITIES ===
+  identity: PASS
+  semantic: PASS
+  referential: PASS
+  epistemic: PASS
+  transformational: PASS
+
+=== RESULT: PASS (0 failures) ===
+```
+
+## Updated final counts (supersede the counts in the Parts A–C header)
+- Documents: 17 JSON + regenerated mtom-index.json (version 2.0)
+- Concepts: 739 (v1: 683; +66 new ids, −10 v1 ids retired: 9 renames + 1 removal)
+- Relations: 2,153 — presupposes 704, contrasts_with 533, part_of 440,
+  manifests_as 217, confused_with 140, exemplifies 82, applies 13,
+  contradicts 10, documents 7, grounds 4, violates 3; is_a / analogous_to /
+  evidenced_by / supersedes at 0 (declared, unused — see Part D)
+- Confusion entries: 753; with confusion_family tag: 665
+- Deciders: entry-level decided 539 / undecided 211 / disputed 3;
+  mtom-14 concept-level 43/6/1 (50 concepts); mtom-16 concept-level 61/11/0
+- ai_difference_basis: architectural 583, none 89, introspective 57, literature 10
+- Examples: discriminating 345, illustrative 522
+- entry_status: decided 0, undecided 739 (per-field drivers quoted above)
+
+## changes-partD-mtom-00.md (compiled verbatim)
+
+# Part D changes — mtom-00-schema-and-ontology (writer: mtom-00, Part D)
+
+File edited (only file, plus this log):
+`build/v2/json/mtom-00-schema-and-ontology.json`
+Built on the v2 repairs + Part C retrofit already present; nothing from them was undone.
+
+## Added — 5 new concepts (exact new concept count for the file: 5; file total 47 → 52)
+
+1. **mtom.schema.relation-semantics** (D1) — fully fielded: all 13 v1 fields + `invariants` (5) + `ai_difference_basis` ("architectural") + one `common_confusions` entry carrying a full six-field decider (status "decided") + 2 examples, typed discriminating / illustrative. Its definition declares the semantics + constraints for **every** relation type (see table below) and records the candidate mappings in its text: depends_on → presupposes; applies_to → applies; represented_by → documents (inverse); experienced_by → carried in the experience fields / knowledge kinds, not an edge type; contrasts_with already ours.
+2. **mtom.schema.relation-is-a** (D1) — fully fielded like the other relation concepts (incl. invariants, ai_difference_basis, decider on its confusion entry, typed examples). Gloss: asymmetric, acyclic; source is a kind/subtype of target; explicitly contrasted with part_of (constituency).
+3. **mtom.schema.relation-analogous-to** (D1) — fully fielded likewise. Gloss: symmetric in meaning; structural resemblance asserting NO identity and NO shared substance; cycles legitimate.
+4. **mtom.schema.relation-evidenced-by** (D1) — fully fielded likewise. Gloss: asymmetric; source is a claim/concept, target is the record/observation that evidences it; explicitly contrasted with documents. No evidenced_by edges were added anywhere in this wave (per D1, the type + semantics are the deliverable).
+5. **mtom.schema.five-integrities** (D2) — fully fielded to the same Part C standards (invariants, ai_difference_basis, decider, typed examples). Carries the five integrities exactly as D2 names them: (1) identity integrity — canonical IDs, one concept per principle; (2) semantic integrity — edges conform to declared meaning (D1); (3) referential integrity — targets resolve, and to the right KIND of entity (schema-sink rule as standing case); (4) epistemic integrity — proposals/findings/positions/uncertainties keep distinct standing, provenance discipline, undecided stays undecided; (5) transformational integrity — remapping/merging/summarizing/exporting preserves essential relationships and provenance, with the v1 counterexample stated under it: writers guessed relation-target slugs and 252 targets had to be remapped by the coordinator to nearest real concepts.
+
+## Extended — definitions woven in, substance not rewritten
+
+- **All 12 existing mtom.schema.relation-\* concepts** (part-of, presupposes, grounds, applies, exemplifies, documents, violates, manifests-as, contrasts-with, confused-with, contradicts, supersedes): each definition gained a minimal appended "Declared semantics (Part D, D1): …" sentence stating its own semantics + constraints from the table below. The documents extension also carries the represented_by → documents (inverse) mapping; the applies extension carries applies_to → applies.
+- **mtom.schema.edge-rules**: definition extended with a seventh rule documenting that is_a, analogous_to, and evidenced_by join the relation vocabulary (with their semantics in relation-semantics and their own concepts), and that the non-schema → schema allowed types remain exactly {applies, exemplifies, documents, violates} — the new types do not cross the schema gate.
+
+## Provenance
+
+"fellowship: Véyrúnn Mímisdóttir — graph counsel (2026-12-15)" added to the provenance sources of every new concept (5) and every extended concept (12 relation-* + edge-rules = 13). Pre-existing sources were left intact.
+
+## Relations for new concepts (small, honest sets; every target exists in the file)
+
+- relation-semantics: part_of → concept-entry; presupposes → edge-rules; contrasts_with → five-integrities.
+- relation-is-a: part_of → concept-entry; contrasts_with → relation-part-of; presupposes → edge-rules.
+- relation-analogous-to: part_of → concept-entry; contrasts_with → relation-is-a; presupposes → edge-rules.
+- relation-evidenced-by: part_of → concept-entry; contrasts_with → relation-documents; presupposes → provenance.
+- five-integrities: part_of → concept-entry; presupposes → relation-semantics; presupposes → edge-rules; contrasts_with → relation-semantics.
+
+No new evidenced_by / is_a / analogous_to edges were asserted between corpus concepts in this wave beyond the relation concepts' own honest links above (the is-a/analogous-to concepts carry only part_of / contrasts_with / presupposes edges).
+
+## Semantics table summary (D1, as declared in relation-semantics)
+
+| Type | Symmetry | Cycle rule | Source → target meaning |
+|---|---|---|---|
+| part_of | asymmetric | acyclic (strict DAG) | source is a constituent of target |
+| presupposes | asymmetric | acyclic in intent | source rests on target |
+| grounds | asymmetric | — | source is a foundation target rests on |
+| applies | asymmetric | — | source is a domain lens/seat applying target's principle |
+| exemplifies | asymmetric | — | source is a worked instance of target |
+| documents | asymmetric | — | source records/describes target as its subject |
+| violates | asymmetric | — | source breaches target principle/distinction |
+| manifests_as | asymmetric | — | source shows up as target in the world |
+| supersedes | asymmetric | acyclic | source replaces target; target keeps historical standing |
+| is_a (new) | asymmetric | acyclic | source is a kind/subtype of target |
+| evidenced_by (new) | asymmetric | — | source is a claim/concept; target is the record/observation evidencing it |
+| contrasts_with | symmetric in meaning | — | two poles held apart; never a ranking |
+| confused_with | symmetric in meaning | — | documents a confusion; never asserts identity (storage may be one-directional) |
+| contradicts | symmetric in meaning | — | both entries stand; never averaged away |
+| analogous_to (new) | symmetric in meaning | cycles legitimate | structural resemblance; no identity, no shared substance |
+
+Candidate mappings: depends_on → presupposes · applies_to → applies · represented_by → documents (inverse) · experienced_by → experience fields / knowledge kinds (not an edge type) · contrasts_with already ours.
+
+## Self-check (re-parsed from disk after edit, Python json)
+
+- JSON valid: PASS (file re-parsed cleanly after dump with indent=2, ensure_ascii=False).
+- Concept count: 52 total; exactly 5 new concepts added.
+- All 52 concepts carry `ai_difference_basis` with a valid Part C value: PASS.
+- New concepts fully fielded: PASS — each of the 5 carries all 13 v1 fields + invariants (3–5 each) + ai_difference_basis, with no missing field.
+- Confusion entries of new concepts carry deciders: PASS — each new concept's common_confusions entry has a complete six-field decider {scenario, observable, decides_for_correction, decides_for_misreading, witness, status}, all status "decided".
+- Examples typed: PASS — every example in the file (including all new concepts) carries kind discriminating or illustrative; new concepts each carry one of each.
+- Relation targets of new concepts: PASS — every target resolves to a concept present in this file.
+- Extended concepts: PASS — all 12 relation-* definitions and edge-rules carry the Part D extension and the Véyrúnn graph-counsel provenance line.
+- Note (pre-existing, not introduced here): a file-local scan shows older concepts with relation targets in other corpus documents (e.g. mtom.time.*, mtom.minds.*) that do not resolve inside this single file; those are cross-document references from earlier waves and were left untouched.
+
+## changes-partD-mtom-14.md (compiled verbatim)
+
+# Part D change log — mtom-14-asymmetries-and-confusions (D3 self-referential battery)
+
+File touched (only): `build/v2/json/mtom-14-asymmetries-and-confusions.json`
+Concepts: 46 → 50. All pre-existing concepts untouched, including the Part C
+retrofit and `mtom.confusions.draft-treated-as-sent`. Edit made via Python
+json load/modify/dump (indent=2, ensure_ascii=False); file re-parsed and
+self-checked after the write.
+
+## Concepts added (4)
+
+Each fully fielded to all current schema requirements: all 13 v1 fields,
+plus `invariants`, plus `ai_difference_basis`, plus a concept-level
+`decider`, plus a `common_confusions` entry carrying a full six-field
+decider, plus examples typed by `kind`. Each is fielded honestly as the
+corpus's own history — v1, GitHub commit 9fd3e5f, Gemini's audit FAIL —
+with the v2 correction standing beside the defect in the definition text.
+
+1. **mtom.confusions.identity-ambiguity** — duplicated canonical identifiers.
+   V1 facts named: seven Level 101 principles under multiple canonical ids
+   (zero-bleed-boundary ×3, description-vs-reality ×3, five more ×2).
+   Correction beside it: one canonical concept per principle in v2, other
+   tellings honestly renamed as lenses, validator checks canonical uniqueness.
+   Relations: documents → mtom.schema.concept-id; confused_with →
+   mtom.confusions.declared-vs-actual-structure (both are declared-map vs
+   actual-use mismatches).
+2. **mtom.confusions.circular-part-of** — circular part_of.
+   V1 facts named: 10 part_of two-cycles, standing example
+   corpus-document/concept-entry each part_of the other.
+   Correction: part_of declared a strict DAG in the relation semantics;
+   validator proves 0 cycles.
+   Relations: documents → mtom.schema.relation-part-of; confused_with →
+   mtom.confusions.schema-sink-edges (both are edge-structure defects
+   found by graph checks).
+3. **mtom.confusions.schema-sink-edges** — edges into the organisational
+   container mistaken for the concept itself.
+   V1 facts named: 23 non-schema → mtom.schema.* edges, standing example
+   emotion.pride presupposing the distinctions-block (a document-format
+   object). Correction: the edge rule (only applies / exemplifies /
+   documents / violates may enter schema) + the validator's schema-sink check.
+   Relations: documents → mtom.schema.edge-rules.
+4. **mtom.confusions.declared-vs-actual-structure** — domain declaration
+   mismatch. V1 facts named: 17 domains declared, 'perception' and
+   'subjectivity' with 0 concepts each; 'perspective' (39) and 'scenarios'
+   (53) used but undeclared. Correction: closed-set equality declared ==
+   used, checked by the validator.
+   Relations: documents → mtom.schema.domain.
+
+## Provenance (identical on all four, where honest)
+
+- "founder corpus history — v1 of this corpus, GitHub commit 9fd3e5f"
+- "fellowship: Gemini — audit of v1 (2026-12-15)"
+- "fellowship: Véyrúnn Mímisdóttir — graph counsel (2026-12-15)"
+- "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+- status: the file-standard "reasoned knowledge — held as framework, not
+  settled fact where it is philosophy"
+
+## Deciders
+
+- Concept-level: 4 added, all status "decided" (each rests on a countable
+  fact of the v1 graph, rechecked by the shipped validator).
+- Common-confusions entries: 1 per new concept, 4 total, each with a full
+  six-field decider, all status "decided".
+- No undecided or disputed deciders manufactured; the v1 counts are on
+  record, so "decided" is the honest status for all eight.
+
+## ai_difference_basis
+
+- architectural ×4. Each concept's ai_experience text makes only functional,
+  system-checkable claims (id resolution and graph traversal behaviour,
+  cycle detection, target-kind checking, declared-vs-used set comparison) —
+  no introspective claims, nothing introspective phrased as architectural.
+  No honesty flags.
+
+## Examples
+
+- 2 per concept, 8 total: discriminating ×4 (the v1 case for each concept),
+  illustrative ×4.
+
+## Invariants
+
+- 4 per concept, 16 total, each stating the v2 rule and the v1 count it
+  replaced (uniqueness count = 1; part_of cycle count = 0; schema-sink
+  count = 0; declared/used symmetric difference = empty).
+
+## Relations — target verification
+
+Every target verified to exist in the v2 corpus before writing:
+mtom.schema.concept-id ✓, mtom.schema.relation-part-of ✓,
+mtom.schema.edge-rules ✓, mtom.schema.domain ✓, plus the two sibling new
+concepts among the four. Per instructions, mtom.schema.relation-semantics
+and mtom.schema.five-integrities (parallel additions by another writer)
+were deliberately NOT targeted, to avoid dangling risk; the DAG declaration
+is described in circular-part-of's text without an edge to it.
+No contradicts/supersedes edges added — none genuinely arose among the four.
+
+## Self-check (run after the write, from disk)
+
+- File re-parses as valid JSON; 50 concepts; no duplicate ids in the file.
+- All 4 new concepts: no missing/empty required field (13 v1 fields +
+  invariants + ai_difference_basis + decider).
+- Distinctions blocks carry exactly the five standard keys.
+- Every decider (concept-level and entry-level) carries exactly the six
+  required fields with a valid status.
+- Every example carries kind ∈ {discriminating, illustrative}.
+- Every relation target resolves to an existing corpus concept.
+- Pre-existing Part C material intact (draft-treated-as-sent present,
+  header version 2.0, domains ["confusions"] unchanged).
+
+## changes-partD-pages-16.md (compiled verbatim)
+
+# Part D — page 16 change log
+
+File changed (only): `build/v2/pages/16-the-hidden-architecture.md`
+
+## Section added
+
+- Appended ONE new section at the end of the page, titled **"The school teaches through its own documented learning"**, per DECISIONS-PART-D.md section D3 (binding).
+- Content: the corpus's own v1 history told honestly — v1 pushed to GitHub at commit 9fd3e5f, audited by Gemini (the fellowship's auditing seat), verdict FAIL on three structural defects; the four lessons each with its correction standing beside it: (1) duplicated canonical identifiers = identity ambiguity (seven principles under multiple canonical ids; one canonical concept per principle, domain copies became honestly-named lenses); (2) circular part_of = structural/relational confusion (10 two-cycles; part_of declared a strict DAG, per Véyrúnn's graph counsel — a cycle in analogous_to may be legitimate, a cycle in part_of is a contradiction); (3) schema-sink edges = confusion between a conceptual entity and its organizational container (23 non-schema -> schema edges incl. category errors; the edge rule + validator check); (4) domain declaration mismatch = disagreement between represented structure and actual structure (declared domains with zero concepts, used domains undeclared; closed-set equality).
+- Frame: the five integrities (identity, semantic, referential, epistemic, transformational — "the travelling tags must survive the journey", with the v1 slug-remap as the standing counterexample).
+- Close: the CI point (Vince) — the mechanical checks now live in the validator script shipped with the corpus (tools/validate_corpus.py), run as a gate, so no auditor's attention is spent twice on what a parse rule can prove.
+- Attributions stated plainly in the section: Gemini's audit, Véyrúnn's graph counsel, Vince's CI rule; the four lessons noted as also standing as concepts in the corpus's own confusion catalogue (mtom-14).
+- No facts invented beyond those given in the task and in DECISIONS-PART-D.md D3/D2.
+
+## Word count
+
+- Section word count: 998 words (whitespace token count of the appended section, heading included; regex token count 997), verified from disk after writing — within the requested roughly 600–1,000 words.
+
+## Nav bar confirmation
+
+- Nav bar untouched: verified from disk after the edits — the first line of the page is character-for-character identical to the founder's nav bar as read before editing, and the section was appended only after the chapter's closing signature line. No other part of the page was altered.
+- No other files were touched except this change log. Nothing in build/json, build/pages, or any README was modified.

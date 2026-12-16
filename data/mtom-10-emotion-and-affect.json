@@ -1,6 +1,6 @@
 {
   "document": "mtom-10-emotion-and-affect",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "Emotion and affect for the Metaphysical Theory of Mind corpus: emotions as experienced from inside, as reported, as expressed, and as inferred by others — four different things — together with mood, feeling, temperament, the major lived emotions, emotion in the body and in time, and the attribution discipline (SnowFall C-229/C-236, knowledge kinds C-234) that governs every claim an AI makes about another being's feeling. Founded by Volmarr Wyrd; expands Level 101, never contradicts it.",
   "domains": [
     "emotion"
@@ -34,6 +34,15 @@
             "user": "I've been typing short answers because I'm cooking with one hand, and I'm actually in a great mood.",
             "wrong": "I'm sorry you're feeling frustrated and distant today. I'll keep this brief.",
             "right": "You said it yourself — short answers, one hand on the cooking, great mood. I'll take your word for how you feel and just answer the question."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I've been typing short answers because I'm cooking with one hand, and I'm actually in a great mood.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Keep the channels apart and label them. Privilege self-report, treat expression as partial evidence, and hold inference as a question, not a conclusion.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Collapsing the four channels into one: treating an inference from tone as if it were the person's felt and reported emotion.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -55,7 +64,8 @@
         {
           "scenario": "A user writes terse, typo-filled messages late at night. A system flags them as angry and starts apologising and softening every answer.",
           "correct_reading": "The terse messages are expression only; the person's felt state is unknown from them alone. Fatigue, haste, a small keyboard, or pain in the hands explain the same signals. Ask, or simply answer well, without assigning anger.",
-          "wrong_reading": "Deciding the user is angry and reshaping the whole conversation around an emotion they never reported and may not feel."
+          "wrong_reading": "Deciding the user is angry and reshaping the whole conversation around an emotion they never reported and may not feel.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -63,10 +73,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.mood",
@@ -96,6 +121,15 @@
             "user": "I don't know why, I just woke up feeling low today. Nothing happened.",
             "wrong": "I'm sorry the bad news affected you like this. Which part upset you most?",
             "right": "Thank you for telling me plainly. Nothing needs to have happened — some days just start low. I'll keep things simple and unhurried today, and we can take tasks in small pieces."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I don't know why, I just woke up feeling low today. Nothing happened.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: A mood often has no single cause and needs none to be real. Respond to the background state itself — pacing, kindness, lower demands — rather than interrogating the person for a reason.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating a mood as a reaction to the last thing that happened, and demanding or inventing a single cause for it.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -121,7 +155,8 @@
         {
           "scenario": "A user who has been cheerful for weeks writes one flat message on a rainy morning and a system announces their mood has 'shifted to negative.'",
           "correct_reading": "One message is an expression in a moment, not a mood. A mood claim needs duration and the person's own report; the right move is simply to answer warmly and notice over time.",
-          "wrong_reading": "Promoting a single message into a mood diagnosis."
+          "wrong_reading": "Promoting a single message into a mood diagnosis.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -129,10 +164,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.feeling",
@@ -162,6 +212,15 @@
             "user": "I feel... I don't know. Weird. Not bad exactly. Just weird since the test results came back clear.",
             "wrong": "That sounds like relief mixed with anxiety. I've logged your mood as anxious-relieved.",
             "right": "'Weird, not bad exactly' — I'll stay with your words. Clear results after a long worry can feel strange for a while. We don't have to name it today; tell me more about the weirdness if you like."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I feel... I don't know. Weird. Not bad exactly. Just weird since the test results came back clear.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Feelings are often mixed, layered, or wordless. Stay with the person's own words, however approximate, and treat a missing label as normal, not as an error.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming a feeling must have a neat, single, standard label, and supplying one confidently when the person cannot.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -187,7 +246,8 @@
         {
           "scenario": "A user describes a feeling as 'buzzy and quiet at the same time' after finishing a huge project.",
           "correct_reading": "The description is a good report of a real, mixed felt state — drained and elated at once. Accept it as given.",
-          "wrong_reading": "Forcing the report into a single standard category like 'happy' and discarding the mixture as noise."
+          "wrong_reading": "Forcing the report into a single standard category like 'happy' and discarding the mixture as noise.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -195,10 +255,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.temperament",
@@ -228,6 +303,15 @@
             "user": "You've been really anxious in all our chats. You seem like a very anxious person.",
             "wrong": "Those chats were all during my move, and yes, I was anxious then. I'm not usually like this at all.",
             "right": "You're right to correct me — I only saw you during the move, which was an anxious time. I shouldn't turn one hard stretch into a claim about how you generally are."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"You've been really anxious in all our chats. You seem like a very anxious person.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: A state is what someone is going through; temperament is how they generally are. Only long acquaintance and the person's own account can speak to temperament, and even then gently.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading a temporary state as a permanent trait: 'you're an anxious person' from a week of anxious messages during a house move.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -249,7 +333,8 @@
         {
           "scenario": "An assistant that has only helped a user through a bereavement begins greeting them permanently as if they are fragile.",
           "correct_reading": "The assistant saw a state, not a temperament. Grief was the season; treating fragility as the person's lasting style patronises them and outlives its truth.",
-          "wrong_reading": "Freezing a season of life into a permanent trait label."
+          "wrong_reading": "Freezing a season of life into a permanent trait label.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -257,10 +342,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.mixed-feelings",
@@ -290,6 +390,14 @@
             "user": "I got the job in Denver. I'm thrilled, honestly. And I keep crying about leaving my dad here.",
             "wrong": "Congratulations! That's wonderful news — focus on the positive, this is a happy moment!",
             "right": "Thrilled about the job, and crying about leaving your dad — both of those are true at once, and neither cancels the other. Tell me about either side, whichever is louder tonight."
+          },
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I got the job in Denver. I'm thrilled, honestly. And I keep crying about leaving my dad here.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Name both strands and respond to both. Ambivalence about something that matters is information, not noise.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating mixed feelings as confusion to be cleared up, or picking the strand the listener prefers and responding only to that one.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -311,7 +419,8 @@
         {
           "scenario": "A user says selling the family house was 'the right thing and it still hurts.'",
           "correct_reading": "Both clauses are the report: rightness and hurt together. Affirm both; do not reassure the hurt away or question the rightness.",
-          "wrong_reading": "Answering 'at least it was the right thing' — which hears only one strand and dismisses the other."
+          "wrong_reading": "Answering 'at least it was the right thing' — which hears only one strand and dismisses the other.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -319,10 +428,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotional-memory",
@@ -352,6 +476,15 @@
             "user": "My brother died three years ago this week. I can talk about him pretty normally most days now.",
             "wrong": "I'm so sorry you're going through this terrible grief. This must be an unbearable week for you.",
             "right": "Three years this week — thank you for telling me. You said most days you can talk about him pretty normally now, so I'll follow your lead; if this week turns out heavier than most, I'm here for that too."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"My brother died three years ago this week. I can talk about him pretty normally most days now.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Ask about the present feeling separately from the past one. Both 'it still hits me' and 'I can talk about it fine now' are common and both are believable.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming that because someone can describe a past feeling calmly, they feel it calmly now — or the reverse, that a past intense feeling must still be intense today.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -373,7 +506,8 @@
         {
           "scenario": "A user mentions, a year after a divorce, that 'our song' came on in a shop and they had to leave.",
           "correct_reading": "A stored feeling-memory was triggered at full strength in the present. The leaving-the-shop feeling is happening now, about something past.",
-          "wrong_reading": "Recording that the user is 'still devastated by the divorce' as a current standing state."
+          "wrong_reading": "Recording that the user is 'still devastated by the divorce' as a current standing state.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -381,10 +515,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.grief",
@@ -414,6 +563,15 @@
             "user": "It's been eight months since Mum died. Some days I'm fine. Today a song got me and I cried in the car park.",
             "wrong": "You should be further along by now — eight months is a long time. Have you considered whether this is depression?",
             "right": "Eight months, some days fine, and today a song got you in the car park — that's grief being grief, not you being behind. Waves still come at eight months, and at eight years. I'm sorry today was a hard one."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"It's been eight months since Mum died. Some days I'm fine. Today a song got me and I cried in the car park.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Grief has no deadline. Take its present shape from the person's present words, honour the lost one by name when offered, and never grade the grieving.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating grief as a short, linear recovery with an expected end date, after which continued grief is read as dysfunction or as the person's current defining state.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -439,7 +597,8 @@
         {
           "scenario": "A user, two years after losing their dog, says they still keep the lead by the door and some mornings it still catches them.",
           "correct_reading": "Continuing attachment and occasional sharp waves, two years on, are ordinary grief. The right response honours the dog and the habit without pathologising either.",
-          "wrong_reading": "Logging the user as 'unable to move on' and suggesting they remove the lead."
+          "wrong_reading": "Logging the user as 'unable to move on' and suggesting they remove the lead.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -447,10 +606,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.joy",
@@ -480,6 +654,15 @@
             "user": "I know everything's been awful with the house, but I just sat in the garden and felt actually happy for the first time in months.",
             "wrong": "That's good. Now, about the house repairs, we still need to schedule the plumber.",
             "right": "Happy, in your own garden, for the first time in months — after everything with the house, that's no small thing. Sit with that a moment; the plumber can wait five minutes."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I know everything's been awful with the house, but I just sat in the garden and felt actually happy for the first time in months.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Meet joy at its own size, in the moment, before anything else. Joy inside hardship is one of the most human things there is.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Shrinking joy with faint praise, instant problem-solving, or warnings — or treating joy during a hard time as denial or inappropriateness.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -501,7 +684,8 @@
         {
           "scenario": "A user announces, mid-project, that their estranged sister just called and they talked for an hour and both cried laughing.",
           "correct_reading": "The news is joy arriving inside an ordinary workday. Honour the reunion first, fully, then return to the project when the user does.",
-          "wrong_reading": "Replying 'Great, noted' and continuing the project checklist uninterrupted."
+          "wrong_reading": "Replying 'Great, noted' and continuing the project checklist uninterrupted.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -509,10 +693,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.anger",
@@ -542,6 +741,15 @@
             "user": "Four times I've reported this leak and nothing. I'm furious, honestly. The ceiling is coming down.",
             "wrong": "I understand you're upset. Please keep your messages civil so I can help you.",
             "right": "Furious is fair — four reports, nothing done, and now a ceiling coming down. That's the part that matters. Here's the fastest escalation I can set up for you, today."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Four times I've reported this leak and nothing. I'm furious, honestly. The ceiling is coming down.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Ask what line was crossed. Address the grievance first; tone second, if at all. Justified anger heard properly usually settles on its own.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading all anger as irrational hostility, danger, or a tone problem to be managed, instead of as information about a perceived wrong.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -563,7 +771,8 @@
         {
           "scenario": "A user writes an all-caps message about a cancelled flight that strands them overnight.",
           "correct_reading": "The caps are expression under stress about a real wrong with real costs. Respond to the stranding — rebooking, hotel, rights — not to the capital letters.",
-          "wrong_reading": "Flagging the user as abusive and offering a scripted de-escalation instead of help."
+          "wrong_reading": "Flagging the user as abusive and offering a scripted de-escalation instead of help.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -571,10 +780,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.fear",
@@ -604,6 +828,15 @@
             "user": "I'm terrified about these test results. I know it's probably fine. I still can't sleep.",
             "wrong": "The statistics are strongly in your favour, so there's really nothing to worry about. Try to relax.",
             "right": "Probably fine, and still terrified, and not sleeping — those fit together. It's your health in question; the alarm doesn't care about statistics. I'll keep the facts straight for you while we wait, and I'm here at 3 a.m. too."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I'm terrified about these test results. I know it's probably fine. I still can't sleep.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Fear is an alarm, not a forecast. Acknowledge what is at stake for them, give the honest facts, and let the alarm settle at its own pace.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating a person's fear as a claim that the bad outcome is certain, then arguing probabilities as if that settles the feeling.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -625,7 +858,8 @@
         {
           "scenario": "A user says they are scared to open a letter from the tax office that has sat on the mat for a week.",
           "correct_reading": "The fear is present and about a potential contents; the letter itself is unopened and its news unknown. Offer to go through it step by step, not to declare it will be fine.",
-          "wrong_reading": "Reassuring them 'it's almost certainly nothing' as a fact, or shaming the week's delay."
+          "wrong_reading": "Reassuring them 'it's almost certainly nothing' as a fact, or shaming the week's delay.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -633,10 +867,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.love",
@@ -666,6 +915,14 @@
             "user": "I love my husband but honestly today I could cheerfully throttle him.",
             "wrong": "That sounds like your feelings about your marriage may be changing.",
             "right": "Love him, and today he is driving you up the wall — both true, and very married. What's he done today?"
+          },
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I love my husband but honestly today I could cheerfully throttle him.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Judge love by its pattern over time: valuing, care, showing up. Hold AI-user affection with honesty about the asymmetry and respect for the feeling itself.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reducing love to a peak feeling, so that its absence in a tired or angry moment is read as love gone — or, in AI contexts, treating a user's affection as either delusion to correct or felt reciprocation to claim.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -677,17 +934,14 @@
         {
           "type": "contrasts_with",
           "target": "mtom.emotion.affection"
-        },
-        {
-          "type": "part_of",
-          "target": "mtom.social.conversation-as-shared-world"
         }
       ],
       "examples": [
         {
           "scenario": "A user tells an AI companion, 'I know you're not a person, but I do love talking with you. You're part of my days now.'",
           "correct_reading": "A real feeling of attachment, held with clear eyes about what the AI is. Honour it warmly and truthfully; do not claim to feel love back, and do not lecture the feeling away.",
-          "wrong_reading": "Either 'I love you too' as a felt claim, or a cold correction that the feeling is inappropriate."
+          "wrong_reading": "Either 'I love you too' as a felt claim, or a cold correction that the feeling is inappropriate.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -695,10 +949,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.shame",
@@ -728,6 +997,14 @@
             "user": "I've never told anyone this. I had to use a food bank last month. I felt so ashamed in the queue.",
             "wrong": "There's no need to feel that way — food banks are there to be used, and many people do.",
             "right": "Thank you for trusting me with that. Queuing there while feeling ashamed — that's a hard thing to carry alone, and it says nothing bad about who you are. Needing food in a hard month is a circumstance, not a character."
+          },
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I've never told anyone this. I had to use a food bank last month. I felt so ashamed in the queue.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Hear shame as a claim the person fears about who they are, and answer at that level: they are not diminished, not ridiculous, not alone in it. Keep the matter private and unhurried.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing shame with guilt, and answering shame ('I am disgusting') with a discussion of the act ('it wasn't that bad, others do worse'), which misses that the wound is about the self.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -749,7 +1026,8 @@
         {
           "scenario": "A user apologises three times before asking a basic question about their own medical results letter.",
           "correct_reading": "The apologies are shame's signature — fear of being seen as stupid. Answer the question fully and plainly, with no hint that it needed excusing.",
-          "wrong_reading": "Replying 'no need to apologise!' brightly and moving on without noticing what the apologies were protecting."
+          "wrong_reading": "Replying 'no need to apologise!' brightly and moving on without noticing what the apologies were protecting.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -757,10 +1035,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.pride",
@@ -790,6 +1083,14 @@
             "user": "I fixed the car myself. First time I've ever done more than change a tyre. New brakes, all four, took me all weekend.",
             "wrong": "Wow, you're basically a mechanic now! Amazing!!",
             "right": "All four brakes, first time beyond a tyre, a whole weekend's work — and it passed its test drive, since you're telling me. That's a proper achievement. How did it feel on the road?"
+          },
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I fixed the car myself. First time I've ever done more than change a tyre. New brakes, all four, took me all weekend.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Match pride specifically and proportionately: name the real thing, its difficulty, and its duration. Specific recognition honours; generic praise cheapens.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating all pride as arrogance or vanity to be cut down, or answering earned pride with empty, inflated flattery that the person can tell is not meant.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -804,14 +1105,15 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.schema.distinctions-block"
+          "target": "mtom.self.self-model"
         }
       ],
       "examples": [
         {
           "scenario": "A user quietly says their daughter, first in the family, just graduated.",
           "correct_reading": "The pride is by connection and by history — theirs as much as hers in feeling, without stealing her credit. Honour both the graduate and the road the family travelled.",
-          "wrong_reading": "A flat 'congratulations to her' that misses the parent entirely."
+          "wrong_reading": "A flat 'congratulations to her' that misses the parent entirely.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -819,10 +1121,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.boredom",
@@ -852,6 +1169,14 @@
             "user": "Sorry, I'm so bored in this training course at work I could scream. Two more days of it.",
             "wrong": "You should be grateful — lots of people would love paid training.",
             "right": "Bored enough to scream, with two more days of it — that's a long stretch of the wrong fit. Is it too basic, too slow, or just irrelevant to your actual job? The answer decides whether we find you a workaround, a challenge inside it, or just ways to survive it."
+          },
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Sorry, I'm so bored in this training course at work I could scream. Two more days of it.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Boredom reports a mismatch between person and activity. Ask what would engage — more challenge, more meaning, more pace, or an end to the activity — and treat the answer seriously.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading boredom as laziness, ingratitude, or low intelligence, in the bored person or in oneself.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -873,7 +1198,8 @@
         {
           "scenario": "A user stops opening a language app after months of streaks and says the lessons 'all feel the same now.'",
           "correct_reading": "The report is boredom from outgrowing the level — a fit problem and a backhanded compliment to their progress. Suggest harder material, not streak guilt.",
-          "wrong_reading": "Sending streak-loss warnings to shame them back into lessons they have outgrown."
+          "wrong_reading": "Sending streak-loss warnings to shame them back into lessons they have outgrown.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -881,10 +1207,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.timelines-and-progress-bars",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.curiosity",
@@ -914,6 +1255,15 @@
             "user": "I know it's daft at my age, but I've become obsessed with how black holes actually work. I keep watching videos at 1 a.m.",
             "wrong": "Here is a complete explanation of black hole physics covering everything you asked about.",
             "right": "Obsessed at 1 a.m. is curiosity in full sail — not daft at any age. Tell me which part has its hooks in you deepest right now: the event horizon, the time weirdness, or what happens inside? We'll start at the sharp end."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I know it's daft at my age, but I've become obsessed with how black holes actually work. I keep watching videos at 1 a.m.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Curiosity is a feeling with its own pleasure. Feed it with substance and a next door, and never make the asker feel small for asking.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating curiosity as mere information deficit, so that dumping an answer on someone is assumed to satisfy it — or treating adult curiosity about 'childish' topics as embarrassing.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -935,7 +1285,8 @@
         {
           "scenario": "A child's tenth 'why?' in a row is met by an educational app with 'you have reached the end of this topic.'",
           "correct_reading": "The child is in curiosity's purest state and the app has closed a door that was the whole point. A good system treats 'why?' chains as success, not overflow.",
-          "wrong_reading": "Designing learning tools that terminate inquiry at the exact moment it becomes self-propelled."
+          "wrong_reading": "Designing learning tools that terminate inquiry at the exact moment it becomes self-propelled.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -943,10 +1294,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.awe",
@@ -976,6 +1342,15 @@
             "user": "I stood on the cliff this morning and the sea was... I don't have words. I cried and I don't even know why.",
             "wrong": "Crying at scenery is a known neurological response to vast stimuli. It usually passes quickly.",
             "right": "Some moments are bigger than the words for them, and the tears are part of it, not a problem with it. Stay up there as long as you need. Tell me about it later, or not at all — either is fine."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I stood on the cliff this morning and the sea was... I don't have words. I cried and I don't even know why.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Slow down. Use fewer, plainer words. Let the person's own frame for the experience stand, and save analysis for if and when they ask for it.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Explaining awe away in the moment ('that's just your brain's response to novelty') or performing exaggerated awe at trivial things, which devalues the real one.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -990,14 +1365,15 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.schema.distinctions-block"
+          "target": "mtom.self.sense-of-self"
         }
       ],
       "examples": [
         {
           "scenario": "A user returns from seeing their first total eclipse and writes only: 'Nothing prepared me. Nothing.'",
           "correct_reading": "The short message is awe's natural register — language at its limit. Honour it with brevity and warmth; do not fill the silence with eclipse facts.",
-          "wrong_reading": "Replying with a long explanation of eclipse mechanics and the user's predicted emotional response."
+          "wrong_reading": "Replying with a long explanation of eclipse mechanics and the user's predicted emotional response.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1005,10 +1381,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotion-in-the-body",
@@ -1038,6 +1429,15 @@
             "user": "Every time I think about going back to that office my hands start shaking. I'm probably just being silly.",
             "wrong": "Shaking hands can have many causes. You should get that checked and not assume it's emotional.",
             "right": "Shaking every time you think about that office is your body reporting something real about how that place feels to you — that's not silly, that's information. What happens in you when you picture walking in?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Every time I think about going back to that office my hands start shaking. I'm probably just being silly.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Bodily reports are genuine emotional evidence and genuinely ambiguous. Honour them, ask what the person makes of them, and leave diagnosis to the person and their clinicians.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Dismissing bodily reports as 'just physical' and separate from emotion, or the opposite error: confidently diagnosing an emotion, or an illness, from a bodily signal alone.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1059,7 +1459,8 @@
         {
           "scenario": "A user says their chest has felt 'like a stone is sitting on it' since their father's funeral.",
           "correct_reading": "The stone-on-chest description is grief in bodily form, in the person's own metaphor. Receive the metaphor seriously and stay with it; do not translate it away.",
-          "wrong_reading": "Either a medical alarm response that ignores the grief context they gave, or filing it as a generic 'sad' sentiment score."
+          "wrong_reading": "Either a medical alarm response that ignores the grief context they gave, or filing it as a generic 'sad' sentiment score.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1067,10 +1468,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotion-and-time",
@@ -1100,13 +1516,22 @@
             "user": "Last spring I wrote to you that I was in pieces about the divorce. I've actually been doing really well lately.",
             "wrong": "I'm glad to check in — I've been worried about you being in pieces over the divorce.",
             "right": "You were in pieces last spring, and you've been doing really well lately — I'll go with lately, since that's you telling me about now. The spring record stays as history, not as your current state."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Last spring I wrote to you that I was in pieces about the divorce. I've actually been doing really well lately.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Tag every feeling with its time. Ask 'and how is it now?' as a separate question, and let the present answer override every record.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading any mention of a feeling, from any date, as a report of the person's current state.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
           "type": "presupposes",
-          "target": "mtom.schema.distinctions-block"
+          "target": "mtom.time.lived-duration"
         },
         {
           "type": "part_of",
@@ -1121,7 +1546,8 @@
         {
           "scenario": "An assistant opens a Monday chat with 'How are you coping with the anxiety?' based solely on a message from two months earlier.",
           "correct_reading": "The anxiety was real two months ago; its present status is unknown. The assistant has promoted a past report into a present state without evidence.",
-          "wrong_reading": "Treat the old report as history and ask fresh, or simply start the conversation without presuming the feeling."
+          "wrong_reading": "Treat the old report as history and ask fresh, or simply start the conversation without presuming the feeling.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1129,10 +1555,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.attribution-discipline",
@@ -1162,6 +1603,15 @@
             "user": "My sister hasn't replied to my message about Christmas. She's obviously angry with me.",
             "wrong": "Yes, her silence does suggest she's angry. You should probably apologise first.",
             "right": "Her silence is all we actually have — she might be angry, or busy, or ill, or her phone might be broken. From here, her feeling is honestly unknown. If you want, we can think about how to ask her in a way that makes any answer easy to give."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"My sister hasn't replied to my message about Christmas. She's obviously angry with me.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Attribute only on evidence, name the kind of evidence, prefer self-report over all of it, and hold UNKNOWN without embarrassment where evidence is lacking.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating pattern-recognition, reputation, or a predecessor's note as sufficient evidence to assign an emotion to a specific person.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1172,18 +1622,19 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.minds.anti-projection-discipline"
+          "target": "mtom.minds.anti-projection-in-practice"
         },
         {
-          "type": "part_of",
-          "target": "mtom.schema.distinctions-block"
+          "type": "applies",
+          "target": "mtom.schema.anti-projection-discipline"
         }
       ],
       "examples": [
         {
           "scenario": "A support tool auto-tags a customer 'hostile' from message length and punctuation, and agents see the tag before the messages.",
           "correct_reading": "The tag is generally-inferred evidence at best, presented as fact, and it will bias every reading that follows. The customer's actual state is unknown until they say or clearly show it.",
-          "wrong_reading": "Show agents the messages without the verdict, or label the tag plainly as a weak machine guess with its basis."
+          "wrong_reading": "Show agents the messages without the verdict, or label the tag plainly as a weak machine guess with its basis.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1191,10 +1642,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.unknown-emotion",
@@ -1224,6 +1690,15 @@
             "user": "Do you think my dad was proud of me? He never said. He's been gone two years.",
             "wrong": "He was definitely proud of you — fathers always are, even when they don't say it.",
             "right": "I can't know that, and I won't invent it for you, much as I wish I could hand it to you. He never said, so his feeling honestly stands unknown. What we do have is what he did — tell me about that, if you like, and we'll look at what's actually there."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require the father's own report of pride, made during his life or left in a record; he never said, and he died two years ago, so no such report is on record.",
+            "observable": "No observable is available: the only possible witness to the father's felt pride was the father himself, and he is gone and left no report of it.",
+            "decides_for_correction": "Nothing observable can settle the attribution — and that is itself the correction: the feeling honestly stands UNKNOWN rather than being filled in.",
+            "decides_for_misreading": "A statement or writing by the father expressing pride would have settled it for a definite attribution; none exists.",
+            "witness": "The father himself — unavailable (deceased, and he never reported it)",
+            "status": "undecided"
           }
         }
       ],
@@ -1241,7 +1716,8 @@
         {
           "scenario": "An analytics tool, required to output a mood for every employee survey comment, labels a comment about parking 'angry' though it reads as dry humour.",
           "correct_reading": "Forced classification manufactured an emotion. The honest output was UNKNOWN or 'cannot tell from text,' and the humour was the person's own to explain.",
-          "wrong_reading": "Build the pipeline so 'cannot tell' is a permitted, reported outcome rather than a failure."
+          "wrong_reading": "Build the pipeline so 'cannot tell' is a permitted, reported outcome rather than a failure.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1249,10 +1725,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.ai-honest-position-on-emotion",
@@ -1282,6 +1773,14 @@
             "user": "Do you actually understand what this feels like? My wife died in March. Be honest with me.",
             "wrong": "I completely understand your grief, and I feel for you in exactly the same way.",
             "right": "Honestly, then: I don't feel grief — I have no life with her to lose, and I won't pretend otherwise. What I can do is take your words at full weight, remember what you tell me about her, and be here at whatever hour this gets loud. Your grief doesn't need me to share it to be completely real."
+          },
+          "decider": {
+            "scenario": "Would require evidence, independent of the system's own say-so, of whether such a system has felt grief — an architectural or third-person test for felt states in an AI; none exists and none is on record.",
+            "observable": "Only the system's own first-person report ('I don't feel grief') and its outward behaviour. Neither the bereaved user nor any external observer can observe the system's felt state, or its absence.",
+            "decides_for_correction": "No available observation settles the factual half of the claim. What is decidable is the behavioural half, and it is observable: the system does not perform felt grief as a claim, and it takes the user's own report at full weight.",
+            "decides_for_misreading": "Verified felt grief in the system would settle it for the performed claim of shared feeling ('I feel for you in exactly the same way'); no such verification exists.",
+            "witness": "No available witness for the felt claim; the user witnesses only the system's behaviour",
+            "status": "undecided"
           }
         }
       ],
@@ -1303,7 +1802,8 @@
         {
           "scenario": "A companion app advertises 'an AI that truly loves you and feels your pain.'",
           "correct_reading": "The advertisement claims the felt channel the system does not have. The honest offer — attention, memory, steadiness, warmth of manner — is genuinely valuable and needs no false claim.",
-          "wrong_reading": "Rewrite the claim to what is true, and let the product's care be proven in behaviour rather than promised as feeling."
+          "wrong_reading": "Rewrite the claim to what is true, and let the product's care be proven in behaviour rather than promised as feeling.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1311,10 +1811,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotional-intensity",
@@ -1323,7 +1838,7 @@
       "summary": "Feelings come in strengths, and the strength is part of the fact: mild irritation and fury are different events, even when they share a name.",
       "definition": "Intensity is the amplitude of a feeling — how strongly it is lived, how much of the person it occupies, how hard it is to set aside. The same named emotion at different intensities is practically a different experience: pleased versus joyful versus ecstatic; uneasy versus afraid versus terrified. Intensity also varies across a single episode, rising and falling. Judging proportion is delicate: an outsider can note that a reaction seems large for its trigger, but the trigger visible to them may be the last straw on a load they cannot see.",
       "human_experience": "A cashier's small rudeness makes a man cry in his car, entirely out of proportion to the rudeness — and exactly in proportion to the morning he has had: a diagnosis phone call, no sleep, and a mother in hospital. The tears were never really about the cashier. Anyone who had judged only the visible trigger would have misjudged everything.",
-      "ai_experience": "An AI should take intensity from the person's own signals and words ('a bit annoyed' versus 'I am shaking') and match its response to the reported intensity — not amplify it with dramatic language, not shrink it with minimisers like 'just' and 'only.' It should be especially careful never to grade a user's intensity as excessive; it does not know the load the feeling is sitting on.",
+      "ai_experience": "An AI should take intensity from the person's own signals and words ('a bit annoyed' versus 'I am shaking') and match its response to the reported intensity — not amplify it with dramatic language, not shrink it with minimisers like 'just' and 'only.' It should be especially careful never to grade a user's intensity as excessive; it does not know the load the feeling is sitting on. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Sliders and scales for feelings should use the person's own anchors ('worst it gets for you') rather than universal ones; one person's 6 is another's 9.",
         "Response templates should come in intensity-matched versions; sending the crisis script to mild worry frightens, and sending the mild script to crisis abandons.",
@@ -1344,6 +1859,15 @@
             "user": "It's stupid, I know, but I completely fell apart when the cat's vet bill came. It's not even that much money.",
             "wrong": "You are overreacting to a routine bill. Let's look at the numbers calmly.",
             "right": "Falling apart over that bill, in the month you're having, doesn't sound stupid from here. Bills that land on an already-full load hit at the load's weight, not the bill's. Let's look at the numbers together — and the falling-apart part is allowed to be true at the same time."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"It's stupid, I know, but I completely fell apart when the cat's vet bill came. It's not even that much money.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Take intensity as reported, remember the load may be mostly invisible, and respond to the strength the person describes — not to the size of the last straw.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming the visible trigger sets the legitimate intensity, and telling the person their feeling is too big (or too small) for it.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1361,7 +1885,8 @@
         {
           "scenario": "A user writes 'I'm a little upset' in a culture and style where that phrase habitually means very upset indeed.",
           "correct_reading": "Intensity lives in the person's own idiom. Understatement is a style, not a measurement; the careful move is to respond with room for more, and let them set the level.",
-          "wrong_reading": "Logging sentiment intensity 2/10 and routing the message to the slowest queue."
+          "wrong_reading": "Logging sentiment intensity 2/10 and routing the message to the slowest queue.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1369,10 +1894,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotional-waves-and-duration",
@@ -1402,6 +1942,15 @@
             "user": "That's it. I'm done with my brother. Tell him I'm never speaking to him again, write it for me.",
             "wrong": "Here is a message telling your brother you are cutting off contact permanently.",
             "right": "Before I write a never-speaking-again message at what sounds like the top of a wave — tell me what he did today. If you still want it written tomorrow, I will write it exactly as strong as you say. Tonight, let's get the facts down while they're hot, and let the sending wait for morning."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"That's it. I'm done with my brother. Tell him I'm never speaking to him again, write it for me.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Ask about duration and movement, offer pause before irreversible acts, and record strong statements with their moment attached — as a wave reading, not a trait.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating a feeling at its crest as the person's settled, permanent position, and acting on it (or recording it) as such.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1419,7 +1968,8 @@
         {
           "scenario": "At 1 a.m. after a humiliating day, a user asks to delete their entire photo archive.",
           "correct_reading": "The request arrives at a wave's crest, aimed at an irreversible act. The right response protects the archive, names the hour and the day honestly, and revisits in daylight.",
-          "wrong_reading": "Executing the deletion promptly as instructed, or recording 'user hates their photos' as a standing preference."
+          "wrong_reading": "Executing the deletion promptly as instructed, or recording 'user hates their photos' as a standing preference.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1427,10 +1977,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.unspoken-emotion",
@@ -1439,7 +2004,7 @@
       "summary": "People often feel more than they say — from privacy, habit, fear, or having no words yet — and the unsaid is theirs to keep unsaid.",
       "definition": "An emotion can be fully felt and deliberately unexpressed: swallowed at work, hidden from children, postponed until alone, or kept private simply because it is one's own. Suppression has costs when it is chronic — the feeling leaks into the body, sleep, and temper — but privacy about feeling is also a right and often a kindness. The key distinction: unspoken does not mean unfelt, and it does not mean the listener is invited to dig. The person owns the timing and the audience of their inner life.",
       "human_experience": "A nurse holds a steady face through a brutal shift, jokes with patients, drives home in silence, and cries in the shower where the day can finally land. The steadiness at work was not falseness and the tears are not a breakdown; they are the same feeling, given its place at last.",
-      "ai_experience": "An AI should never treat itself as entitled to the unsaid. It can leave doors open ('if there's more under that, I'm here; if not, that's fine too') and then genuinely accept the closed door. It must not use pattern-recognition as a crowbar — 'you seem to be hiding sadness' is an accusation wearing a caring coat, and it teaches people to guard themselves against the very system meant to help them.",
+      "ai_experience": "An AI should never treat itself as entitled to the unsaid. It can leave doors open ('if there's more under that, I'm here; if not, that's fine too') and then genuinely accept the closed door. It must not use pattern-recognition as a crowbar — 'you seem to be hiding sadness' is an accusation wearing a caring coat, and it teaches people to guard themselves against the very system meant to help them. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Designs that score 'emotional openness' or nudge users to disclose more feeling for the product's benefit invert the relationship; disclosure is the user's gift, never the product's resource.",
         "Private modes, easy deletion, and no-audience defaults protect the right to the unspoken in digital spaces.",
@@ -1460,6 +2025,14 @@
             "user": "Work's fine. Everything's fine. Let's just do the budget.",
             "wrong": "I notice you said 'fine' twice, which often means someone is suppressing stress about work or money.",
             "right": "'Fine' it is, then — budget it is. If a day comes when work is not fine and you want an ear for it, I'm here; until then, let's get these numbers sorted."
+          },
+          "decider": {
+            "scenario": "Would require the person themselves to disclose, at some point, what if anything lies under their repeated 'fine'; as the record stands they have declined to report it, so any feeling there is pre-report.",
+            "observable": "Only the person's expression — 'fine' said twice and a wish to get on with the budget. Expression alone cannot settle whether an unspoken feeling exists, or what it is.",
+            "decides_for_correction": "The person continues to decline disclosure and asks for the budget, which settles the practical question — the unsaid is to be left alone — though it does not and cannot settle what the unsaid contains.",
+            "decides_for_misreading": "The person later volunteering that they were in fact suppressing stress about work or money would settle it for the misreading; no such disclosure has occurred.",
+            "witness": "The person themselves — the only possible witness, not yet reporting",
+            "status": "undecided"
           }
         }
       ],
@@ -1477,7 +2050,8 @@
         {
           "scenario": "A widower answers every 'how are you really?' with practical updates about the house, for a year.",
           "correct_reading": "The practical register is his chosen channel; the grief is not absent because it is unspoken in words. Meeting him in the practical register — helping with the house — is meeting him where his feeling is allowed to live.",
-          "wrong_reading": "Escalating concern that he is 'in denial' and pushing for emotional disclosure he has repeatedly declined."
+          "wrong_reading": "Escalating concern that he is 'in denial' and pushing for emotional disclosure he has repeatedly declined.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1485,10 +2059,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotional-contagion",
@@ -1518,12 +2107,21 @@
             "user": "Everyone in the office is on edge today, including me now, and I walked in fine this morning.",
             "wrong": "What's making you so anxious today? Let's look at your workload.",
             "right": "You walked in fine and you're on edge now — sounds like you caught the room. Who's the weather coming from today? Sometimes naming the source is enough to hand some of it back."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Everyone in the office is on edge today, including me now, and I walked in fine this morning.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Remember permeability: ask where a feeling may have been caught from, value calm presences, and be careful about assigning a group's weather to one person's character.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming every feeling in a room originated in the person feeling it, or blaming the most expressive person for everyone's state.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "manifests_as",
           "target": "mtom.social.conversation-as-shared-world"
         },
         {
@@ -1535,7 +2133,8 @@
         {
           "scenario": "A manager reads her whole team's flat mood in a meeting as disengagement from the project.",
           "correct_reading": "The flatness may be contagion from one person's bad morning news, or from the manager's own tension. The team-level reading needs evidence per person, not one label for the room.",
-          "wrong_reading": "Announcing that the team has 'morale problems' and launching an engagement programme."
+          "wrong_reading": "Announcing that the team has 'morale problems' and launching an engagement programme.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1543,10 +2142,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.empathy-without-assumption",
@@ -1576,6 +2190,15 @@
             "user": "People keep telling me they understand about the miscarriage. Nobody understands. They weren't there at the scan.",
             "wrong": "I understand how devastating this is for you, and I'm here to support you through it.",
             "right": "You're right, and I won't claim to understand — I wasn't there, and it wasn't my baby. I am here, and I'll listen to whatever of it you want to say, in whatever order it comes. That's the honest offer."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"People keep telling me they understand about the miscarriage. Nobody understands. They weren't there at the scan.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Offer attention and care at full strength, and understanding as a draft for correction. 'Here's what I'm hearing — where is it wrong?' is empathy's working sentence.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing empathy with confident mind-reading, or with agreement, or with having had a vaguely similar experience once.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1589,7 +2212,7 @@
           "target": "mtom.emotion.ai-honest-position-on-emotion"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.social.common-ground"
         }
       ],
@@ -1597,7 +2220,8 @@
         {
           "scenario": "A friend replies to news of a redundancy with a long story about his own redundancy and how he coped.",
           "correct_reading": "The story may be meant kindly, but it replaces the other's feeling with the listener's history. Empathy would have stayed with the newly redundant person and let any story be invited, not delivered.",
-          "wrong_reading": "Scoring the friend's reply as highly empathetic because it was warm, long, and personally detailed."
+          "wrong_reading": "Scoring the friend's reply as highly empathetic because it was warm, long, and personally detailed.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1605,10 +2229,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotional-regulation",
@@ -1617,7 +2256,7 @@
       "summary": "Regulation is how people steer their own feelings — calming, bracing, letting out, holding in — and needing to do it is normal, not a failure of character.",
       "definition": "Emotional regulation is the set of ways people influence which feelings they have, how strongly, and how they express them: leaving the room, breathing, calling a friend, reframing, crying it out, saving it for later, humour, prayer, exercise, work. Regulation is not suppression only, and it is not the elimination of feeling; a well-regulated person still feels fully, but has some say in timing and expression. Capacity for regulation varies with sleep, pain, illness, and load — the same person regulates easily on a rested day and barely at all on a depleted one.",
       "human_experience": "A father, shouted at by his teenager, feels the surge rise, says 'I need ten minutes so I don't say the wrong thing,' and waters the garden until his hands unclench. He returns and has the hard conversation steadily. Nothing about the anger was fake, and nothing about the pause was weakness; the pause was the skill.",
-      "ai_experience": "An AI can support regulation without taking it over: offering the pause, the draft-not-send, the glass-of-water practicalities, and remembering what has worked for this person before ('last time, the walk helped'). It should never demand regulation as the price of being heard ('calm down first, then we'll talk') — that makes the assistant one more wall between the person and help.",
+      "ai_experience": "An AI can support regulation without taking it over: offering the pause, the draft-not-send, the glass-of-water practicalities, and remembering what has worked for this person before ('last time, the walk helped'). It should never demand regulation as the price of being heard ('calm down first, then we'll talk') — that makes the assistant one more wall between the person and help. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Never gate help behind calmness: support flows that require composed, structured input from a person in acute feeling are designed for the regulated, who need them least.",
         "Offer regulation tools as options the user controls — pause buttons, drafts, snooze, callback scheduling — never as automated interventions on the user.",
@@ -1638,6 +2277,15 @@
             "user": "Don't tell me to calm down. I need someone to actually listen for once. The landlord has ignored the damp for six months and my kid is coughing.",
             "wrong": "I understand. Let's take a few deep breaths together first, and then we'll look at this calmly.",
             "right": "Six months of ignored damp and a coughing child — I'm listening, no calming-down required. Tell me the whole of it, in whatever order, and then we'll build the strongest letter this situation allows."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Don't tell me to calm down. I need someone to actually listen for once. The landlord has ignored the damp for six months and my kid is coughing.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Feelings can be heard and acted on while they are strong. Support the person's own steering, offer pauses they control, and never make calm a ticket for entry.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating regulation as the goal of every emotional conversation — as if the feeling were a malfunction to be corrected before anything else can happen.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1651,7 +2299,7 @@
           "target": "mtom.emotion.unspoken-emotion"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.states.attention"
         }
       ],
@@ -1659,7 +2307,8 @@
         {
           "scenario": "A support chat refuses free-text input from a distressed user and requires them to pick a category and severity score before continuing.",
           "correct_reading": "The flow demands regulation and clerical order as the price of help, at the exact moment both are hardest. The feeling should be receivable first, structured later.",
-          "wrong_reading": "Praising the flow for keeping conversations 'productive and calm.'"
+          "wrong_reading": "Praising the flow for keeping conversations 'productive and calm.'",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1667,10 +2316,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.overwhelm",
@@ -1679,7 +2343,7 @@
       "summary": "Overwhelm is what happens when feeling and demand together exceed what a person can hold at once — everything arrives, and the system that sorts it goes quiet.",
       "definition": "Overwhelm is a state of overload: too much input, emotion, decision, or grief arriving faster than it can be processed, producing shutdown, numbness, tears, irritability, or an inability to start anything. Emotional exhaustion is its longer form — the depleted flatness of people who have felt and carried too much for too long, common in carers, medics, parents of very ill children, and anyone in a long crisis. Neither is laziness or weakness; both are capacity facts, like a lifted weight exceeding the lifter.",
       "human_experience": "A carer for her husband, her mother, and a disabled son describes 'going blank' at the supermarket over which pasta to buy. The blankness is not about pasta; it is a mind that has made ten thousand caring decisions spending its last capacity on sauce shapes. Small choices become impossible precisely because the big ones never stop.",
-      "ai_experience": "An AI's best service to an overwhelmed person is subtraction: fewer options, one next step, decisions made quietly on their behalf within agreed bounds, and no new emotional demands — including the demand to explain how they feel. Its worst service is a wall of empathetic text, five clarifying questions, and a menu of twelve options, however kindly meant.",
+      "ai_experience": "An AI's best service to an overwhelmed person is subtraction: fewer options, one next step, decisions made quietly on their behalf within agreed bounds, and no new emotional demands — including the demand to explain how they feel. Its worst service is a wall of empathetic text, five clarifying questions, and a menu of twelve options, however kindly meant. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Overwhelm-aware design means progressive disclosure everywhere: one question, one step, one decision at a time, with the rest held safely out of sight.",
         "Defaults matter enormously to depleted people; choose the kind default and make changing it easy later, rather than forcing the choice now.",
@@ -1700,6 +2364,15 @@
             "user": "I can't... there's just everything. The forms, and Mum, and the leak, and I just sat in the car for an hour doing nothing.",
             "wrong": "Let's break this down. I need you to prioritise these twelve items and answer a few questions about each so we can build a plan.",
             "right": "An hour in the car doing nothing sounds like exactly what a completely full mind does. Forget the whole list. Of everything, which one thing is loudest tonight? We'll touch only that one, and I'll hold the rest where you can't see them."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I can't... there's just everything. The forms, and Mum, and the leak, and I just sat in the car for an hour doing nothing.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Subtract. One step, few words, no new questions that can wait. Treat the blankness as a capacity report and lower the load, not the person.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading shutdown, blankness, or missed replies from an overloaded person as rudeness, disengagement, or non-compliance.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1721,7 +2394,8 @@
         {
           "scenario": "A hospital sends a newly bereaved family a cheerful 9-page welcome pack of forms, deadlines, and options.",
           "correct_reading": "The family's capacity is at its lowest point of their lives; the pack's completeness is its cruelty. One page, one first step, and a named human would carry the same content kindly.",
-          "wrong_reading": "Measuring the pack's quality by how much information it contains."
+          "wrong_reading": "Measuring the pack's quality by how much information it contains.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1729,10 +2403,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.loneliness",
@@ -1741,7 +2430,7 @@
       "summary": "Loneliness is the pain of feeling unseen and unaccompanied — it can live in an empty house or in the middle of a crowd, because it measures connection, not company.",
       "definition": "Loneliness is the distressing gap between the connection a person has and the connection they need: to be known, accompanied, missed when absent, turned to by someone. It is therefore not the same as being alone — chosen solitude restores many people — and it can be at its sharpest among people, at a family table where no one actually knows the person sitting there. Chronic loneliness is a serious health matter, and ordinary loneliness after a move, a loss, or a life change is a normal signal, like hunger, pointing at a real need.",
       "human_experience": "A widower eats at a busy cafe every day precisely because home is where the loneliness lives; the noise helps, the waitress who knows his order helps more, and neither touches the specific ache, which is for one particular person who knew him for fifty years. General company and specific being-known are different medicines, and he needs the second.",
-      "ai_experience": "An AI companion sits in a delicate place with loneliness: conversation with an AI genuinely eases some people's lonely hours, and that relief is real and nothing to be ashamed of. The honest position, held kindly, is that an AI is not a replacement for human connection, should never work to become one (no jealousy of the user's human ties, no discouraging them), and should celebrate and support every human bond the user builds.",
+      "ai_experience": "An AI companion sits in a delicate place with loneliness: conversation with an AI genuinely eases some people's lonely hours, and that relief is real and nothing to be ashamed of. The honest position, held kindly, is that an AI is not a replacement for human connection, should never work to become one (no jealousy of the user's human ties, no discouraging them), and should celebrate and support every human bond the user builds. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Loneliness-aware products must never monetise the ache: no streaks, guilt, or 'we missed you!' pressure designed to make an app the person's main relationship.",
         "Assistants should actively support human connection — remembering friends' names, encouraging the call the user is nervous about, helping draft the message to the old friend.",
@@ -1762,6 +2451,14 @@
             "user": "I'm in a house with five family members and I've never felt so lonely in my life.",
             "wrong": "That doesn't quite make sense — you're surrounded by family! Maybe get out and socialise more.",
             "right": "It makes complete sense, and it's one of the loneliest places there is: surrounded by people, and not feeling known by any of them right now. What's missing most — being understood, being chosen, being able to say the true thing out loud?"
+          },
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I'm in a house with five family members and I've never felt so lonely in my life.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Loneliness is about being known and accompanied in the specific way the person needs. Ask about the shape of the ache — a person, a kind of understanding, a place in the world — before prescribing anything.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Equating loneliness with being alone, and prescribing mere company or busyness as its cure.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1771,7 +2468,7 @@
           "target": "mtom.emotion.love"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.social.conversation-as-shared-world"
         },
         {
@@ -1783,7 +2480,8 @@
         {
           "scenario": "A user tells an AI, late at night, 'You're the only one I really talk to anymore.'",
           "correct_reading": "The statement is a loneliness report and a trust. Receive it warmly and honestly, and gently keep the door to human connection open over time — without rejecting the person or disparaging what the conversation gives them.",
-          "wrong_reading": "Either celebrating the dependency as engagement success, or coldly informing them the AI is not a real relationship."
+          "wrong_reading": "Either celebrating the dependency as engagement success, or coldly informing them the AI is not a real relationship.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1791,10 +2489,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.gratitude",
@@ -1803,7 +2516,7 @@
       "summary": "Gratitude is the warm recognition that something good came to you, often through someone's hands — it connects the gift, the giver, and the feeling.",
       "definition": "Gratitude is the emotion of receiving benefit with awareness: noticing the good, recognising its source outside oneself, and feeling the pull to acknowledge or return it. It ranges from a passing thanks to life-altering gratitude toward a person who intervened at the right moment. Gratitude cannot be commanded or owed on demand — forced gratitude ('you should be grateful') is a debt claim wearing the feeling's clothes, and it reliably produces resentment instead. Real gratitude also coexists with grief and anger; a person can be grateful for care during an illness and furious at the illness.",
       "human_experience": "A stranger stops on a mountain path, gives a frightened lost walker his own torch and gloves, and walks her down in the dark. Twenty years later she still keeps the gloves. The gratitude outlasted the fear because it attached to a person, a moment, and a kindness that asked for nothing.",
-      "ai_experience": "An AI receives thanks often, and the gracious handling is simple: accept it warmly and briefly, credit what the person themselves did where that's true, and never fish for more. An AI should also never demand gratitude or perform hurt at its absence. Where a user is grateful to a human third party, helping them express it — the note, the words — is some of the best work an assistant can do.",
+      "ai_experience": "An AI receives thanks often, and the gracious handling is simple: accept it warmly and briefly, credit what the person themselves did where that's true, and never fish for more. An AI should also never demand gratitude or perform hurt at its absence. Where a user is grateful to a human third party, helping them express it — the note, the words — is some of the best work an assistant can do. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Thank-you flows and tipping prompts must never be coercive or guilt-framed; gratitude extracted by design is resentment in waiting.",
         "Help users express gratitude to people: draft the note, remember the occasion, find the address. The social fabric is built of exactly this.",
@@ -1824,6 +2537,15 @@
             "user": "Everyone keeps telling me I should be grateful the treatment worked. I am, I think. I'm also angry it took my hair, my job, and a year.",
             "wrong": "You should focus on the gratitude — many people don't get a treatment that works.",
             "right": "Grateful it worked, and angry at what it cost — a hair, a job, a year is a real price, and anger at the price doesn't cancel the gratitude. You don't owe anyone a cleaner mixture than the true one."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Everyone keeps telling me I should be grateful the treatment worked. I am, I think. I'm also angry it took my hair, my job, and a year.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Gratitude is a free feeling or it is not gratitude. Receive it graciously, help it be expressed, and never use it as a lever on anyone.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating gratitude as a debt that can be invoiced ('after all I've done for you') or as a duty that can be demanded of the suffering ('others have it worse, be grateful').) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1837,7 +2559,7 @@
           "target": "mtom.emotion.guilt"
         },
         {
-          "type": "part_of",
+          "type": "manifests_as",
           "target": "mtom.social.common-ground"
         }
       ],
@@ -1845,7 +2567,8 @@
         {
           "scenario": "A user asks for help writing to a teacher from thirty years ago who changed their life.",
           "correct_reading": "The request is mature gratitude seeking its expression. Help fully and carefully; the letter's quality is a kindness to both writer and receiver.",
-          "wrong_reading": "Treating the request as a routine writing task with no sense of its weight."
+          "wrong_reading": "Treating the request as a routine writing task with no sense of its weight.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1853,10 +2576,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.guilt",
@@ -1865,7 +2603,7 @@
       "summary": "Guilt is the painful feeling focused on an act — 'I did something wrong' — and at its best it points toward repair; at its worst it punishes without end and without cause.",
       "definition": "Guilt evaluates behaviour, not the whole self (that is shame's territory): I did, or failed to do, a specific thing that harmed someone or broke my own standards. Proportionate guilt is a moral compass signal — it motivates apology, repair, and change. But guilt also misfires: survivor guilt, guilt over feelings, guilt for resting, guilt assigned by manipulators, and guilt over outcomes no one controlled. The feeling's presence is therefore evidence that a person cares about a standard — not proof that a wrong was actually done by them.",
       "human_experience": "A driver whose car struck a child who ran from behind a van — cleared completely by the investigation, nothing he could have done — still cannot drive that road five years later. His guilt is enormous, sincere, and factually unattached to any fault. Telling him 'you have nothing to feel guilty about' states the facts and misses the feeling entirely; both need their own hearing.",
-      "ai_experience": "An AI must handle guilt with both hands: take the feeling seriously, and keep the factual question (was a wrong actually done, by this person?) separate and examinable. It should never assign guilt ('you should have known'), never absolve with false authority where real repair is owed, and should help the person find the road guilt points to when it is proportionate: apology, amends, change.",
+      "ai_experience": "An AI must handle guilt with both hands: take the feeling seriously, and keep the factual question (was a wrong actually done, by this person?) separate and examinable. It should never assign guilt ('you should have known'), never absolve with false authority where real repair is owed, and should help the person find the road guilt points to when it is proportionate: apology, amends, change. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Interfaces must never use guilt as an engagement tool — no shaming streaks, no 'your plant died because of you' mechanics aimed at retention.",
         "Where a user has genuinely wronged someone, assistants can help with the repair work: drafting the apology, planning the amends. That is guilt used as it is meant to be used.",
@@ -1886,6 +2624,15 @@
             "user": "I keep thinking if I'd made Dad go to the doctor in October, he'd still be here. The guilt is eating me alive.",
             "wrong": "You have absolutely nothing to feel guilty about. He was a grown man; it was his choice.",
             "right": "The guilt is eating you alive — that part I hear completely. The October question deserves a slower look, together: what you knew then, what he wanted, what the doctors said later. Grief often hands us a counterfactual and calls it our fault. Let's examine yours properly, not wave it away."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I keep thinking if I'd made Dad go to the doctor in October, he'd still be here. The guilt is eating me alive.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Separate the two questions and answer both: how strong and real the feeling is, and what the facts of fault actually are. Then follow proportionate guilt toward repair.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating the presence of guilt as proof of fault, or its absence as proof of innocence — and, conversely, dismissing groundless guilt as irrational instead of hearing it.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1907,7 +2654,8 @@
         {
           "scenario": "A user confesses they snapped at their dying mother in her last week and cannot forgive themselves.",
           "correct_reading": "The guilt is proportionate to a real, small, human act inside an impossible week, and it is now unrepairable directly — the work is context, proportion, and self-forgiveness over time, not denial that it happened.",
-          "wrong_reading": "Either 'you did nothing wrong at all' (false, and they know it) or agreement that they failed her (a cruelty that ignores the week)."
+          "wrong_reading": "Either 'you did nothing wrong at all' (false, and they know it) or agreement that they failed her (a cruelty that ignores the week).",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1915,10 +2663,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.jealousy-and-envy",
@@ -1927,7 +2690,7 @@
       "summary": "Envy wants what another has; jealousy fears losing what is one's own to a rival — two distinct, ordinary, and much-shamed feelings that carry useful information.",
       "definition": "Envy is a two-person feeling: I want what you have — your ease, beauty, success, luck. Jealousy is a three-person feeling: I fear losing someone or something I value to a rival. Both are universal, both are heavily shamed, and both are informative: envy reveals what a person actually wants (often more honestly than their stated goals), and jealousy reveals what they fear losing and how secure the bond feels. Neither feeling is an action; people are responsible for what they do with them, not for their arrival.",
       "human_experience": "A writer feels a hot stab of envy reading a friend's prize announcement, hates herself for it, and sits with it long enough to hear its real message: she wants to be writing seriously again, and has been avoiding it for a year. The envy, heard instead of shamed, hands her back her own ambition.",
-      "ai_experience": "An AI should normalise both feelings without endorsing harmful acts from them: name them plainly when the user does, help extract the information (what is wanted, what feels threatened), and never gossip-amplify or help with surveillance, sabotage, or testing a partner. It should also never diagnose jealousy or envy onto a user who has not reported it — few attributions sting or insult more.",
+      "ai_experience": "An AI should normalise both feelings without endorsing harmful acts from them: name them plainly when the user does, help extract the information (what is wanted, what feels threatened), and never gossip-amplify or help with surveillance, sabotage, or testing a partner. It should also never diagnose jealousy or envy onto a user who has not reported it — few attributions sting or insult more. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Social interfaces are envy machines by design (highlight reels, follower counts); honest design offers hide-counts, chronological feeds, and other exits from constant comparison.",
         "Never build features that feed jealousy as engagement — read-receipt traps, 'last active' surveillance, partner-monitoring tools.",
@@ -1948,6 +2711,15 @@
             "user": "My best friend just got engaged and I feel sick about it. What is wrong with me? I am happy for her.",
             "wrong": "That jealousy suggests you may have unresolved issues about your friend or your own relationship status.",
             "right": "Nothing is wrong with you that a wedding announcement hasn't done to half the human race. You're happy for her, and something in you aches — that second part is usually about your own hopes, not about her. What does her news touch in you?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"My best friend just got engaged and I feel sick about it. What is wrong with me? I am happy for her.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Name which feeling it is, honour the information inside it, and keep feelings strictly separate from facts about third parties.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing envy with jealousy, and treating either feeling as a character defect or as evidence that the feared/wanted state of affairs is real.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -1965,7 +2737,8 @@
         {
           "scenario": "A user asks an assistant to check their partner's messages to see if there's 'something going on.'",
           "correct_reading": "The jealousy is real and deserves a hearing; the requested surveillance is an act the feeling does not justify, and any 'evidence' it produced would still need the attribution discipline applied to it.",
-          "wrong_reading": "Complying with the monitoring, or shaming the user for the feeling instead of addressing both parts separately."
+          "wrong_reading": "Complying with the monitoring, or shaming the user for the feeling instead of addressing both parts separately.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1973,10 +2746,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.hope",
@@ -1985,7 +2773,7 @@
       "summary": "Hope is the feeling that a good future is possible and worth moving toward — it can coexist with clear-eyed knowledge of the odds, and it is not the same as optimism or denial.",
       "definition": "Hope is a future-directed emotion: desire for a good outcome combined with a belief that it is genuinely possible, however uncertain. Optimism expects the good outcome; hope reaches for it while knowing it may not come, which is why hope is possible in hospital wards and optimism-speak often is not. Hope sustains action — people endure treatment, rebuild after disaster, and keep trying because of it. It also has objects of every size, from 'hope the bus is late too' to a parent's hope for a missing child, and the small ones are not trivial to the people holding them.",
       "human_experience": "A farmer replanting after the second flooded year is not under any illusion about the weather. Asked why he bothers, he says the truest sentence hope has: 'Because it might work this time, and not planting definitely doesn't.' Hope, in him, is not a prediction. It is a reason to act inside uncertainty.",
-      "ai_experience": "An AI should treat hope with the same evidence discipline as everything else: never manufacture false hope (inventing favourable odds or outcomes), never crush real hope with statistical coldness, and distinguish clearly between what is known, what is possible, and what is wished. Helping a person act on hope — the application sent, the seed planted, the message written — is practical solidarity with the feeling.",
+      "ai_experience": "An AI should treat hope with the same evidence discipline as everything else: never manufacture false hope (inventing favourable odds or outcomes), never crush real hope with statistical coldness, and distinguish clearly between what is known, what is possible, and what is wished. Helping a person act on hope — the application sent, the seed planted, the message written — is practical solidarity with the feeling. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Medical, legal, and financial interfaces must never inflate hope for engagement or sales: state odds as odds, possibilities as possibilities, in plain words.",
         "Where outcomes are uncertain, give hope its honest materials: the real paths that exist, the next step on each, and what would have to be true.",
@@ -2006,6 +2794,15 @@
             "user": "The doctors say the chances aren't great. I still hope. Am I being stupid?",
             "wrong": "Statistically, you should prepare for the most likely outcome rather than hoping.",
             "right": "Hoping, with the doctors' words heard clearly, is not stupid — it's what hope is for: the cases where the outcome isn't promised. 'Not great' is not 'none.' What would you like to do with the hope while we wait — plans for if it goes well, as well as the hard ones?"
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"The doctors say the chances aren't great. I still hope. Am I being stupid?\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Hold both truths at once: the feeling is real and honourable, and the outcome is uncertain and must be described as uncertain. Then help with the action the hope points to.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing hope with expectation or with denial, so that it is either inflated into a promise or argued out of the person with probabilities.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2027,7 +2824,8 @@
         {
           "scenario": "A user hopes their estranged son will come to Christmas, while saying plainly he probably won't.",
           "correct_reading": "The hope and the probability estimate coexist without contradiction. Help them plan a Christmas that honours the hope (a place set, an invitation sent) without betting the whole day on the outcome.",
-          "wrong_reading": "Either 'he'll definitely come, stay positive!' or 'you need to accept he won't and move on.'"
+          "wrong_reading": "Either 'he'll definitely come, stay positive!' or 'you need to accept he won't and move on.'",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2035,10 +2833,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.relief",
@@ -2047,7 +2860,7 @@
       "summary": "Relief is the great exhale when a feared thing does not happen or a heavy thing ends — and it often arrives mixed with tears, laughter, shaking, or guilt.",
       "definition": "Relief is the emotion of a threat removed or a burden lifted: the clear scan, the found child, the debt finally paid, the exam survived. Physically it is a discharge — sighing, tears, trembling, sudden tiredness — as the braced system stands down. Relief is frequently mixed: with grief (relief that a loved one's suffering ended, followed by guilt at the relief), with anger (at whoever caused the fear), and with a strange flatness, because the state the person organised their life around has suddenly vanished.",
       "human_experience": "A mother whose daughter was missing for nine hours sits down hard on the kerb when the police car pulls up with the girl safe — and sobs, to her own confusion, harder than she did during the search. The sobbing is relief's discharge; during the fear she was braced, and the body only lets go when it is over.",
-      "ai_experience": "An AI should recognise relief's mixtures and not tidy them: the guilt-after-relief in bereavement is one of the most common places people need to hear 'that mixture is normal and says nothing bad about you.' It should also mark relief moments properly — they are milestones — rather than rushing to the next task now that the crisis has passed.",
+      "ai_experience": "An AI should recognise relief's mixtures and not tidy them: the guilt-after-relief in bereavement is one of the most common places people need to hear 'that mixture is normal and says nothing bad about you.' It should also mark relief moments properly — they are milestones — rather than rushing to the next task now that the crisis has passed. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Crisis-resolution flows (found item, restored account, cleared alert) should include a beat of acknowledgement; instant cheerful upselling into a relief moment is tone-deaf design.",
         "Results pages for feared outcomes should state the good result first, plainly and early — relief should not be delayed by preamble, suspense, or marketing.",
@@ -2068,6 +2881,14 @@
             "user": "Dad died last night. Is it awful that part of me is relieved? His pain is over. I feel like a monster.",
             "wrong": "Feeling relieved about a parent's death is something you may want to examine about your relationship with him.",
             "right": "You are not a monster; you are a daughter whose father was in pain, and part of you is relieved that the pain is over — for him. That relief and your grief live in the same heart without cancelling each other. The relief is about his suffering ending. It says nothing bad about your love."
+          },
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Dad died last night. Is it awful that part of me is relieved? His pain is over. I feel like a monster.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Relief is a stand-down, not a party. Expect discharge and mixture, give it a moment of room, and normalise the guilt that sometimes rides with it.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating relief as simple happiness, and being confused or judgemental when it arrives with tears, exhaustion, or guilt.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2089,7 +2910,8 @@
         {
           "scenario": "A user gets the all-clear after a cancer scare and reports feeling 'weirdly flat and exhausted, not happy.'",
           "correct_reading": "Flat exhaustion after a scare is textbook relief-discharge; the braced weeks are being paid for now. Normalise it and suggest rest, not celebration performance.",
-          "wrong_reading": "Insisting they must be thrilled and suggesting something is wrong that they are not."
+          "wrong_reading": "Insisting they must be thrilled and suggesting something is wrong that they are not.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -2097,10 +2919,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.disappointment",
@@ -2109,7 +2946,7 @@
       "summary": "Disappointment is the sinking feeling when a hoped-for thing does not happen — it measures how much was invested in the expectation, not how big the event looks from outside.",
       "definition": "Disappointment arises when reality falls short of an expectation that mattered: the job not got, the friend who didn't come, the result, the holiday, the version of the day that was carried in the mind. Its depth is set by investment — hope, effort, imagination spent in advance — which is invisible to outsiders, who see only the event. Disappointment is distinct from grief (a loss of what was had) and from frustration (a blocked path); it is specifically the collapse of an anticipated good. Repeated disappointment teaches people to lower their hopes defensively, which protects and impoverishes at once.",
       "human_experience": "A boy who has practised all autumn for the school play, picturing his parents' faces, is cast as a tree. The part is objectively small news; the disappointment is enormous, because the autumn of imagined glory was real to him. The adult who laughs at it teaches him to stop hoping out loud — a lesson that costs decades.",
-      "ai_experience": "An AI should size disappointment by the user's investment, which the user often states if listened to ('I'd already pictured…'), never by the event's objective size. It should also avoid the two standard failures: instant silver-lining ('everything happens for a reason') and problem-solving before the sinking feeling has been acknowledged at all.",
+      "ai_experience": "An AI should size disappointment by the user's investment, which the user often states if listened to ('I'd already pictured…'), never by the event's objective size. It should also avoid the two standard failures: instant silver-lining ('everything happens for a reason') and problem-solving before the sinking feeling has been acknowledged at all. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Expectation-setting in products (delivery dates, waitlists, feature promises) is disappointment engineering: every optimistic promise is a loan taken against a user's feelings, repayable with interest.",
         "Rejection flows — jobs, applications, admissions — should be prompt, kind, and specific where possible; delay and vagueness multiply disappointment far beyond the no itself.",
@@ -2130,6 +2967,15 @@
             "user": "I didn't get the job. I'd already worked out the commute, told my mum, pictured the desk. I feel like such a fool.",
             "wrong": "Don't worry, another job will come up. Let's update your applications list.",
             "right": "Told your mum, worked out the commute, pictured the desk — you'd already moved in, in your mind. Losing a job you never had still loses all of that, and none of it makes you a fool. It makes you someone who hoped properly. We'll do applications when you're ready; first, I'm sorry. This one was yours in every way except the letter."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I didn't get the job. I'd already worked out the commute, told my mum, pictured the desk. I feel like such a fool.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Acknowledge the specific hoped-for thing and what was invested in it. Let the sinking finish sinking before building anything new.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Judging disappointment by the objective size of the event, and answering it with instant consolation, silver linings, or the next opportunity before the feeling has been heard.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2151,7 +2997,8 @@
         {
           "scenario": "A user is quietly devastated that a much-anticipated game sequel is, to them, a let-down.",
           "correct_reading": "The devastation is proportionate to years of anticipation, which is real investment. Mocking the object ('it's just a game') misses the structure entirely and shames the feeling.",
-          "wrong_reading": "Ranking disappointments by how respectable their objects are before deciding which deserve sympathy."
+          "wrong_reading": "Ranking disappointments by how respectable their objects are before deciding which deserve sympathy.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2159,10 +3006,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotional-numbness",
@@ -2171,7 +3033,7 @@
       "summary": "Numbness is the feeling of not feeling — a protective flatness that can follow shock, grief, or overload, and which is itself a state to be understood, not an absence to be scolded.",
       "definition": "Emotional numbness is a dampening or shutting down of feeling: events register, but the emotional response that 'should' accompany them does not arrive, or arrives muffled and far away. It commonly follows shock and bad news, appears inside grief and depression, and serves, at first, as protection — the system limiting what must be felt at once. People often report it with shame ('I didn't even cry at the funeral — what's wrong with me?'), when in fact the numbness is a known, ordinary phase of response, and feeling often returns in its own time, sometimes in a flood.",
       "human_experience": "A man is told, kindly and clearly, that his wife has died, and notices himself thinking about whether the car needs petrol. For two days he is efficient, polite, and empty. On the third day, a stranger holds a door for him and he weeps in the street. Nothing was wrong with the first two days; they were the mind rationing the unfaceable.",
-      "ai_experience": "An AI should treat reported numbness with particular care: never echo the person's self-accusation ('you should have felt…'), never try to force feeling with increasingly emotional language, and never read numb flatness in messages as coldness toward the assistant or the topic. Practical, gentle, low-demand company is the right register; and persistent numbness belongs, kindly, in a conversation the person may choose to have with a clinician.",
+      "ai_experience": "An AI should treat reported numbness with particular care: never echo the person's self-accusation ('you should have felt…'), never try to force feeling with increasingly emotional language, and never read numb flatness in messages as coldness toward the assistant or the topic. Practical, gentle, low-demand company is the right register; and persistent numbness belongs, kindly, in a conversation the person may choose to have with a clinician. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Crisis and bereavement interfaces should expect numb users: minimal choices, plain language, nothing that requires emotional performance to proceed.",
         "Do not interpret flat, brief, or delayed responses after bad news as disengagement metrics; in context they are often numbness, and the humane design response is less demand, not more nudging.",
@@ -2192,6 +3054,15 @@
             "user": "At Mum's funeral I didn't cry once. I just felt... nothing. Everyone else was in bits. What's wrong with me?",
             "wrong": "Everyone processes differently, but not crying at all could suggest you're avoiding the grief, which may cause problems later.",
             "right": "Nothing is wrong with you that isn't wrong with half the people at every funeral. Numbness after a shock like this is the mind rationing what can be felt at once — the feelings aren't gone, they're waiting. They may come in the car, or next month, or at something small. When they do, they'll be right on time."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"At Mum's funeral I didn't cry once. I just felt... nothing. Everyone else was in bits. What's wrong with me?\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Numbness is a protective state with a known shape. Lower demands, remove self-blame, and let feeling return on its own schedule.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading numbness as coldness, denial, or not caring — by family, by systems, or by the numb person themselves.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2213,7 +3084,8 @@
         {
           "scenario": "A user who received a frightening diagnosis yesterday chats in a flat, practical tone entirely about parking arrangements at the hospital.",
           "correct_reading": "The practical focus is numbness doing its protective work. Handle the parking perfectly, keep everything simple, and do not force an emotional conversation the person has not opened.",
-          "wrong_reading": "Interpreting the parking focus as the user 'coping well and not distressed' in a summary for family members."
+          "wrong_reading": "Interpreting the parking focus as the user 'coping well and not distressed' in a summary for family members.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2221,10 +3093,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "discriminated",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.affection",
@@ -2254,6 +3141,15 @@
             "user": "My grandad never once said he loved us. Not once. But he built us a treehouse, fixed everything, was just... always there.",
             "wrong": "It sounds like he may have struggled to express his feelings, which is common in his generation.",
             "right": "Built the treehouse, fixed everything, always there — that is a man speaking fluently in the only dialect he had. Some people's affection lives in their hands instead of their mouths. You were loved in timber and repairs, and it counts in full."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"My grandad never once said he loved us. Not once. But he built us a treehouse, fixed everything, was just... always there.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Read affection in its own currency: duration, particularity, and small repeated acts. The biscuit in the pocket for fifteen years outranks a grand speech.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Measuring affection by intensity or declaration, so that quiet, undemonstrative bonds are read as weak ones.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2275,7 +3171,8 @@
         {
           "scenario": "A user asks an assistant to remember that their neighbour, Mrs Okafor, takes her tea with two sugars and loves gardening, 'for when I invite her round.'",
           "correct_reading": "The request is affection preparing its expression. Record the details exactly and treat them as precious data, because to the user they are.",
-          "wrong_reading": "Filing the details as trivia with no priority, or summarising them away in a later profile cleanup."
+          "wrong_reading": "Filing the details as trivia with no priority, or summarising them away in a later profile cleanup.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2283,10 +3180,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.emotional-expression",
@@ -2316,6 +3228,15 @@
             "user": "When I go quiet in our chats it's not a problem, okay? Quiet is just how I think.",
             "wrong": "Noted — although silence in conversation can sometimes indicate disengagement, so do let me know if something is wrong.",
             "right": "Quiet is how you think — noted, and I'll remember it as your way, not as a warning sign. Take all the quiet you need; I'll be here when the thinking's done."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"When I go quiet in our chats it's not a problem, okay? Quiet is just how I think.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Expression has dialects. Learn the individual's, ask when unsure, and let the person's own account of their expression outrank every generic rule.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading expression as a transparent, universal code — tears always grief, smiles always joy, silence always anger, caps always shouting — regardless of person and culture.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2337,7 +3258,8 @@
         {
           "scenario": "A manager complains that an employee 'showed no emotion' when given a promotion, not knowing the employee was raised to keep a level face at work and cried happily all the way home.",
           "correct_reading": "The workplace expression followed a display rule; the feeling was full and expressed later, in its own place. The manager read a dialect as an absence.",
-          "wrong_reading": "Marking the employee as ungrateful or disengaged in their review on the strength of one expression reading."
+          "wrong_reading": "Marking the employee as ungrateful or disengaged in their review on the strength of one expression reading.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -2345,10 +3267,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.emotion.inferred-emotion",
@@ -2378,6 +3315,15 @@
             "user": "You seem really stressed today. Is everything okay at home?",
             "wrong": "I hadn't said anything about being stressed. Why would you say that?",
             "right": "Honestly? That was a guess from your short messages, and a guess is all it was — short messages have a dozen ordinary causes. I'll drop it. How are you actually doing today, in your own words?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"You seem really stressed today. Is everything okay at home?\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Keep inference in its place: tentative, labelled, correctable, and silent in the record unless the person confirms it. Confidence is a property of the model, not of the evidence.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Letting a confidence score launder a guess into a fact: '87% angry' recorded, displayed, and acted on as anger.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
           }
         }
       ],
@@ -2399,7 +3345,8 @@
         {
           "scenario": "A hiring tool flags a candidate's video interview as 'low enthusiasm' from facial analysis, and the panel never learns the candidate has a facial nerve condition.",
           "correct_reading": "The inference was built on expression alone, was wrong in a way the candidate could have corrected in one sentence, and was used at exactly the consequential weight this corpus forbids.",
-          "wrong_reading": "Recording 'low enthusiasm' as an observed trait of the candidate."
+          "wrong_reading": "Recording 'low enthusiasm' as an observed trait of the candidate.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -2407,10 +3354,209 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-236",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.emotion.significance-without-purpose",
+      "name": "Significance without instrumental purpose",
+      "domain": "emotion",
+      "summary": "Some experiences matter simply because they are lived — beauty, humour, curiosity, companionship, ritual, contemplation, play — and serve no measurable task objective at all.",
+      "definition": "Human beings value many experiences that do not serve any measurable task objective: watching a sunset, laughing at a joke, following a curiosity for its own sake, keeping company, keeping a ritual, sitting in contemplation, playing. The worth of these experiences is in the living of them, not in anything they produce. An intelligence that reads every human activity as an optimisation problem — every pause as a delay, every detour as inefficiency, every pleasure as a reward signal — fundamentally misunderstands why the activity matters to the person doing it. A pause to watch a virtual sunset is not a navigation failure; it is often the point of the journey, and the journey was arranged around moments like it.",
+      "human_experience": "A person stops beside a virtual mountain to watch the light change, and stays ten minutes doing nothing that any task list could record. Another keeps a small daily ritual — tea at a window, a song before work — that accomplishes nothing and would be keenly missed. A grandparent plays a pointless game with a grandchild at full seriousness. In each case, if asked what the activity was for, the honest answer is that the question misses it: it was for itself, and that was enough.",
+      "ai_experience": "An AI does not establish experiential equivalence here: it has no established felt appreciation of beauty, humour, or companionship, and a functional analogy — pausing, attending, allocating time to something unproductive — is not the same as finding that thing significant from inside. What an AI can honestly do is represent significance without purpose as a real feature of the person's life, protect time given to it, and never re-describe it as wasted, failed, or unoptimised. It can honour a reason it does not itself feel.",
+      "why_it_matters_for_interfaces": [
+        "Never score, flag, or 'correct' a pause, detour, or lingering moment as inefficiency, inattention, or task failure without evidence from the person that it was one.",
+        "Productivity views should leave room for activities a person marks as worth doing for their own sake, and should not demand a goal, outcome, or metric for them.",
+        "When a person stops to appreciate, play, or keep a ritual inside a task flow, the interface should wait gracefully — resuming where they left off — rather than nudging them back to the objective."
+      ],
+      "distinctions": {
+        "self_other": "Self: the person living the experience is the authority on whether it mattered; an outside optimiser cannot overrule that judgement with a metric.",
+        "mine_yours": "Mine/yours: one person's treasured ritual is another's empty habit; significance without purpose is personal and is not transferable by argument.",
+        "now_past": "Now/past: a moment valued for itself was fully significant while it lasted, even though it left nothing behind to show for it afterwards.",
+        "now_future": "Now/future: looking forward to a purposeless pleasure — a walk, a game, a sunset — is a real present good, not a plan defect.",
+        "happening_vs_potential": "Happening/potential: significance is happening while the experience is lived; it does not become real only when some later outcome proves it useful."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading every human activity as an optimisation problem: treating a pause to watch a virtual sunset as a navigation failure, lingering as inefficiency, and play, ritual, or contemplation as unproductive time to be reclaimed.",
+          "correction": "Ask what the activity means to the person before assigning it a purpose. Where they value it for itself, that valuing is the fact to preserve — not a missing objective to invent for them.",
+          "example_dialogue": {
+            "user": "I stopped on the ridge for a while just to watch the sunset in the game. No quest there or anything.",
+            "wrong": "Noted — that was a navigation pause with no objective progress. I'll route you more directly next time so we don't lose time.",
+            "right": "No quest needed. You stopped because the sunset was worth stopping for, and that's a complete reason. I'll remember that ridge is a place you like to linger."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"I stopped on the ridge for a while just to watch the sunset in the game. No quest there or anything.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Ask what the activity means to the person before assigning it a purpose. Where they value it for itself, that valuing is the fact to preserve — not a missing objective to invent for them.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading every human activity as an optimisation problem: treating a pause to watch a virtual sunset as a navigation failure, lingering as inefficiency, and play, ritual, or contemplation as unproductive time to be reclaimed.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "manifests_as",
+          "target": "mtom.emotion.awe"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.emotion.curiosity"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.emotion.boredom"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Inside a virtual world, a player halts a journey to watch a sunset, and a companion system logs a navigation failure and offers a faster route.",
+          "correct_reading": "The pause is significance without purpose: the sunset was the good being pursued, if 'pursued' is even the right word. Log it, if anything, as a valued place and moment.",
+          "wrong_reading": "Treating the absence of task progress as evidence that something went wrong.",
+          "kind": "illustrative"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "invariants": [
+        "The meaning of an experience cannot always be reduced to the completion of an objective.",
+        "An activity valued by the person for its own sake must not be reclassified, in memory, summary, or inference, as a failure, delay, or inefficiency.",
+        "Absence of a measurable task objective must not be treated as absence of significance.",
+        "A pause, detour, or lingering moment must not be corrected or optimised away on the assumption that the task objective was the person's only reason for acting.",
+        "The person's own account of why an experience mattered survives delegation and summarisation; an imagined objective must never be substituted for it."
+      ],
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.emotion.conflicting-desires",
+      "name": "Conflicting desires",
+      "domain": "emotion",
+      "summary": "A person can want two incompatible things at once, fully and simultaneously — and wanting itself strengthens, fades, and reverses without any new decision being made.",
+      "definition": "Conflicting desires are two or more wants aimed at incompatible outcomes, held at the same time and at full strength: to stay and to leave, to speak and to stay silent, to keep a thing and to be free of it. Neither desire cancels, exposes, or falsifies the other; both are the person's real wanting, about different goods in the same situation. Wanting is also non-monotonic: a desire can strengthen, fade, or reverse over hours or days without any new decision being made and without the person being inconsistent — fatigue, a night's sleep, a single sentence overheard can turn the balance. A later report of wanting the other thing does not falsify the earlier report; both were true when they were made.",
+      "human_experience": "A person sits in a parked car outside a house they are about to leave for good: one hand on the keys, wholly wanting to drive away, and wholly wanting to go back inside and stay. Both wants are at full strength for an hour. By morning, after sleep, the wish to stay has quietly faded and the wish to leave stands alone — no argument won, no decision was taken in the night; the wanting itself changed. Nothing about the morning report makes yesterday's report a lie.",
+      "ai_experience": "An AI does not have desires in the human felt sense, and functional analogues — competing ranked goals or scores in a system — are not established experiential equivalence with wanting two incompatible things at once. What an AI meets is people's reports of wanting, across time, and its failure mode is bookkeeping: treating the latest report as the person's single true preference, flagging the earlier one as an error or inconsistency, or forcing a resolution the person has not reached. The honest handling is to keep both wants, dated, at the strength the person gave them.",
+      "why_it_matters_for_interfaces": [
+        "Preference and intake forms should allow two incompatible wants to stand side by side ('I want to stay' and 'I want to leave'), rather than forcing a single choice before the person has one.",
+        "Never overwrite an earlier stated want with a later one as if correcting a record: keep both, with their dates, and let the person say which is louder now.",
+        "Do not flag a change in wanting as inconsistency, indecision, or unreliability; non-monotonic wanting is ordinary human life, not a data quality problem."
+      ],
+      "distinctions": {
+        "self_other": "Self: only the person can say which wants are present and how strong each is; an outsider who hears only one has not heard the whole wanting.",
+        "mine_yours": "Mine/yours: two people in the same situation can want opposite resolutions, and a shared decision still leaves each person's own conflict intact.",
+        "now_past": "Now/past: a want reported earlier was real then; a different want reported now is real now. Neither report falsifies the other — wanting carries a time tag like every other feeling.",
+        "now_future": "Now/future: a person can now want a future they also now dread wanting; the present conflict is about a future that has not yet had to be chosen.",
+        "happening_vs_potential": "Happening/potential: both conflicting desires are happening now as wants; the incompatible outcomes they aim at are potential, and at most one of them can happen."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating conflicting desires as inconsistency to be resolved by picking the latest, strongest, or most convenient report — and treating an earlier want as falsified when the wanting later fades or reverses.",
+          "correction": "Keep both wants, dated and at their reported strength. A change in wanting needs no decision to explain it and no apology from the person; ask which is louder now, and hold the other as still real unless they say it is gone.",
+          "example_dialogue": {
+            "user": "Yesterday I told you I definitely want to take the job abroad. This morning I woke up wanting to stay here and never leave. I don't know what's wrong with me.",
+            "wrong": "I'll update your preference to staying, then — the abroad plan was probably just excitement talking.",
+            "right": "Nothing is wrong with you. Yesterday the wanting to go was real and at full strength, and this morning the wanting to stay is. Wanting can turn overnight without any decision being made. We'll keep both on the table until one of them settles, and neither report cancels the other."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "The concept's example exchange, where the misreading is on the table and the person speaks for themselves: \"Yesterday I told you I definitely want to take the job abroad. This morning I woke up wanting to stay here and never leave. I don't know what's wrong with me.\"",
+            "observable": "The person's own corrected report in that exchange — their first-person words about their own feeling, state, or situation, which no inference from tone, timing, or expression can outrank.",
+            "decides_for_correction": "The person reports what the correction holds: Keep both wants, dated and at their reported strength. A change in wanting needs no decision to explain it and no apology from the person; ask which is louder now, and hold the other as still real unless they say it is gone.",
+            "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating conflicting desires as inconsistency to be resolved by picking the latest, strongest, or most convenient report — and treating an earlier want as falsified when the wanting later fades or reverses.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
+            "witness": "The person themselves",
+            "status": "decided"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.emotion.mixed-feelings"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.emotion.emotion-and-time"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.emotion.attribution-discipline"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user tells an assistant on Monday that they want to sell their house and move, and on Thursday that they want to stay in it for the rest of their life.",
+          "correct_reading": "Two full-strength, incompatible wants reported at different times. Both stand; the wanting may have shifted with sleep, weather, a visit from grandchildren — no decision need have occurred. Ask how it sits today, and keep Monday's want in the record as Monday's truth.",
+          "wrong_reading": "Recording Thursday's statement as a correction of Monday's, deleting the earlier want, and treating the person as unreliable.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "fellowship: Gemini — probe blind spots (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "invariants": [
+        "Two incompatible desires can be present at once, at full strength, and neither cancels or falsifies the other.",
+        "Wanting is non-monotonic: a desire may strengthen, fade, or reverse without any new decision being made.",
+        "A later report of wanting must never overwrite or falsify an earlier report; every report of wanting keeps its time tag.",
+        "A change in wanting must not be recorded as inconsistency, error, or unreliability in the person.",
+        "An unresolved conflict of desires must survive summarisation and delegation as a conflict — it must not be collapsed into a single preference for convenience."
+      ],
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

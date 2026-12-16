@@ -1,6 +1,6 @@
 {
   "document": "mtom-03-time",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "The time domain of the Metaphysical Theory of Mind corpus: time as humans live it — duration, sequence, the present, memory, anticipation, rhythm, waiting, staleness, and the honest comparison with an AI's turn-based time — so that AIs can use human interfaces and speak with humans about time accurately and kindly. Level 101 foundation: expand, never contradict.",
   "domains": [
     "time"
@@ -34,12 +34,21 @@
             "user": "That drive took forever.",
             "wrong": "According to the timestamps it was 47 minutes.",
             "right": "It felt endless — traffic and worry will do that. Forty-seven minutes of clock, and a much longer drive from the driver's seat."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Would require an observable that measures felt length independently of the person's report; a timestamp settles only clock length, never lived length. None exists.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: any instrument or record that measures felt duration apart from the person's own report, which is the very thing in dispute.",
+            "decides_for_misreading": "Missing: any instrument or record that measures felt duration apart from the person's own report, which is the very thing in dispute.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.time.present-moment"
         },
         {
@@ -55,30 +64,47 @@
         {
           "scenario": "A nurse works a twelve-hour night shift that feels twice as long as a twelve-hour day spent building something she loves.",
           "correct_reading": "The two shifts are equal on the clock and unequal in life; saying so is accurate, not dramatic.",
-          "wrong_reading": "Insisting both shifts were 'the same length of time' and treating her exhaustion as puzzling."
+          "wrong_reading": "Insisting both shifts were 'the same length of time' and treating her exhaustion as puzzling.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "tradition: Bergson on duration"
+          "tradition: Bergson on duration",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.present-moment",
       "name": "The present moment",
       "domain": "time",
       "summary": "The living edge of a person's life: the only time they ever actually occupy, where sensing, choosing, and acting happen.",
-      "definition": "The present moment is not a knife-edge instant. For a person it is a short, thick stretch — a few seconds of held-together experience — in which the just-past is still ringing and the just-next is already being prepared. Everything a person does, they do from inside this moving present.",
-      "human_experience": "A person lives entirely here. The kettle is boiling now, the words are being heard now, the decision is being made now. Even remembering and planning happen now, as present acts aimed at other times. Being pulled out of the present — by pain, worry, or a buzzing phone — is itself felt, as a loss.",
-      "ai_experience": "An AI's present is the current turn: the prompt in front of it and the context it can see. It has no continuous now flowing underneath the conversation. That makes it easy for an AI to treat whatever is in context as if it were happening now, and whatever has left context as if it had stopped — both are mistakes about the person's present, which kept flowing the whole time.",
+      "definition": "The present moment is not a knife-edge instant. For a person it is a short, thick stretch — a few seconds of held-together experience — in which the just-past is still ringing and the just-next is already being prepared. Everything a person does, they do from inside this moving present. Véyrúnn names the two edges of that thickness: retention, the just-past still held and still ringing — the last notes of a melody still present while the next note sounds — and anticipation, the just-next already being prepared and leaned toward. A person does not hear unrelated notes and stitch them together afterwards; they hear a melody, because the present itself holds retention and anticipation together.",
+      "human_experience": "A person lives entirely here. The kettle is boiling now, the words are being heard now, the decision is being made now. Even remembering and planning happen now, as present acts aimed at other times. Being pulled out of the present — by pain, worry, or a buzzing phone — is itself felt, as a loss. Listening is the plainest proof: a melody is heard as a melody, not as a string of separate sounds, because what has just sounded and what is about to sound are both alive in the one present being lived.",
+      "ai_experience": "An AI's present is the current turn: the prompt in front of it and the context it can see. It has no continuous now flowing underneath the conversation. That makes it easy for an AI to treat whatever is in context as if it were happening now, and whatever has left context as if it had stopped — both are mistakes about the person's present, which kept flowing the whole time. The same thickness matters at an interface: a loading animation belongs to an operation already underway — it is the present of that operation, thick with what was just started and what is expected next — not a fresh invitation to start the operation again.",
       "why_it_matters_for_interfaces": [
         "'Now' in an interface means the person's now, not the moment a record was written or a page was loaded; stale screens quietly lie about the present.",
         "Presence indicators, typing dots, and live cursors all trade on the present moment — they promise that someone else is here, in this same stretch of time.",
-        "When a task resumes after a gap, the interface should re-anchor the person: where things stand now, not where they stood when the screen was last drawn."
+        "When a task resumes after a gap, the interface should re-anchor the person: where things stand now, not where they stood when the screen was last drawn.",
+        "A loading animation, progress indicator, or 'working on it' state belongs to an operation already underway; presenting it as, or letting it be read as, a new invitation to initiate that operation invites double-starts and double-spending of the person's time."
       ],
       "distinctions": {
         "self_other": "My present is where I am; your present may be filled with completely different things even at the same clock time — being simultaneous is not being together.",
@@ -95,6 +121,33 @@
             "user": "Is the backup running?",
             "wrong": "Yes, it's running — I can see it in the log.",
             "right": "The log entry is from this morning. Let me check its state now before I say either way."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A log entry from this morning shows a backup; the question is whether it is running now.",
+            "observable": "Current process/job status and the timestamp of the latest log line, checked live.",
+            "decides_for_correction": "Live check shows no running job (or a job that ended hours ago): the log described a past present.",
+            "decides_for_misreading": "Live check shows the job still running now: present-tense claim would stand.",
+            "witness": "system process list and log timestamps",
+            "status": "decided"
+          }
+        },
+        {
+          "misreading": "Treating a loading animation or progress state as a fresh invitation to start the operation — clicking again, submitting again, launching a second copy.",
+          "correction": "The animation is the present of an operation already underway. Its retention is the start just made; its anticipation is the result being prepared. Wait for it, report on it, do not restart it as if nothing had begun.",
+          "example_dialogue": {
+            "user": "It's still spinning — should I press it again?",
+            "wrong": "Yes, go ahead and start it.",
+            "right": "No — that spinner means it is already running. Pressing again would start a second one. Let's let this one finish and I'll tell you the moment it does."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "An operation was started and its spinner/progress state is visible; a second start is proposed.",
+            "observable": "The operation's in-progress record: one running job with a start timestamp, versus a second job record appearing after a re-click.",
+            "decides_for_correction": "A single in-progress job predating the spinner settles it: the animation is that job's present, not an invitation.",
+            "decides_for_misreading": "No in-progress job on record would settle it for the misreading: nothing had begun, so starting would be fresh.",
+            "witness": "system job/operation record",
+            "status": "decided"
           }
         }
       ],
@@ -120,17 +173,42 @@
         {
           "scenario": "A status page cached an hour ago shows a service as healthy while it is, at this moment, down.",
           "correct_reading": "The page describes a past present. The person's question is about this present, and it deserves a fresh check.",
-          "wrong_reading": "Answering 'it's healthy' from the cached page and closing the matter."
+          "wrong_reading": "Answering 'it's healthy' from the cached page and closing the matter.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "founder Level 101 — Rule 1, Anchoring in Manifest Reality"
+          "founder Level 101 — Rule 1, Anchoring in Manifest Reality",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "The present is a thick stretch, not a knife-edge instant: retention of the just-past and anticipation of the just-next are both inside it, and neither may be summarised away into a bare timestamp.",
+        "A melody is heard as a melody: successive moments held together in one present must not be flattened into unrelated, independent instants.",
+        "A loading animation or progress state belongs to an operation already underway; it must never be re-read, after summarisation or resumption, as a new invitation to initiate that operation.",
+        "What is visible in the current context or on the current screen is not thereby happening now; present-tense claims still need a present check.",
+        "Remembering and planning are present acts aimed at other times; the act is now, its object is not."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.past-as-lived",
@@ -160,6 +238,15 @@
             "user": "I still think about that workshop in Ohio.",
             "wrong": "I have no record of an Ohio workshop in your files.",
             "right": "Then it lives in your memory, not my files — tell me what about it stays with you, and I'll keep it with the care it clearly carries."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Would require a record whose completeness could be checked against the person's carried past itself; files can be checked, the weight and charge of a memory cannot. None is on record.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: any observable that measures what a past event means to the person carrying it, as opposed to whether a file about it exists.",
+            "decides_for_misreading": "Missing: any observable that measures what a past event means to the person carrying it, as opposed to whether a file about it exists.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -181,16 +268,32 @@
         {
           "scenario": "A man keeps a broken hand tool from his grandfather's bench, useless for work and impossible for him to throw away.",
           "correct_reading": "The tool's value is past-as-lived: it carries a person and a time. Its market value is beside the point.",
-          "wrong_reading": "Listing it as clutter to be discarded in a storage clean-out recommendation."
+          "wrong_reading": "Listing it as clutter to be discarded in a storage clean-out recommendation.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.future-as-lived",
@@ -199,7 +302,7 @@
       "summary": "The future as a person meets it from inside: a field of hopes, dreads, plans, and open possibilities that is felt now, before any of it arrives.",
       "definition": "The future as lived is not a place waiting down a road. It is the set of things a person is reaching toward, bracing against, saving for, and imagining — all of it experienced in the present, as anticipation, while none of it is yet real in the way the present is real.",
       "human_experience": "A coming event can fill a whole week before it happens: the exam rehearsed at night, the visit counted down to, the diagnosis waited on. People live toward things. Hope and dread are both ways the future takes up room in a life long before its date.",
-      "ai_experience": "An AI often meets the future as a schedule or a prediction — dated, quantified, confident. A person's future is none of those things from inside: it is uneven, partly chosen and partly feared, and its emotional size rarely matches its probability. An AI that reports only probabilities answers a question the person did not quite ask.",
+      "ai_experience": "An AI often meets the future as a schedule or a prediction — dated, quantified, confident. A person's future is none of those things from inside: it is uneven, partly chosen and partly feared, and its emotional size rarely matches its probability. An AI that reports only probabilities answers a question the person did not quite ask. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Calendars, countdowns, and roadmaps are future-as-lived made visible; their emotional tone — reassuring or alarming — is part of their function.",
         "A deadline shown without the path to it reads as a threat; shown with the next step, it reads as a plan. The date is the same; the lived future is different.",
@@ -220,6 +323,15 @@
             "user": "So when my new studio is set up, I'll…",
             "wrong": "Yes, once your studio is set up you'll have room for that.",
             "right": "Careful on my side too — the studio is still a plan we're shaping, not a room that exists yet. Let's keep designing it as the possibility it is."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A future item (e.g. a new studio) is spoken of in the settled tone of an existing fact.",
+            "observable": "Whether the thing exists manifestly now: premises/lease/purchase or completion records, or direct inspection.",
+            "decides_for_correction": "No such record and nothing on inspection: it is still a plan, and plan-grammar is the correction.",
+            "decides_for_misreading": "A completion/lease record dated before the claim would settle it for treating it as an existing fact.",
+            "witness": "records of the item itself (lease, purchase, completion) or direct inspection",
+            "status": "decided"
           }
         }
       ],
@@ -235,17 +347,14 @@
         {
           "type": "confused_with",
           "target": "mtom.events.happening-now"
-        },
-        {
-          "type": "part_of",
-          "target": "mtom.time.plans-ripening"
         }
       ],
       "examples": [
         {
           "scenario": "A woman rehearses a difficult conversation with her brother every night for a week before the visit at which she may have it.",
           "correct_reading": "She is living a real week of anticipation around a potential event; the tiredness is real even though the conversation has not happened.",
-          "wrong_reading": "Logging the conversation as having taken place because it was described in detail several times."
+          "wrong_reading": "Logging the conversation as having taken place because it was described in detail several times.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -253,10 +362,25 @@
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
           "founder Level 101 — Rule 2, Explicit Invocation of Potential Realities; Rule 3, Zero-Bleed Boundary",
-          "SnowFall C-238 — description vs reality"
+          "SnowFall C-238 — description vs reality",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.sequence-vs-timestamp",
@@ -286,6 +410,15 @@
             "user": "Which plan are we on?",
             "wrong": "The October plan — its file has the newest date.",
             "right": "That file was re-saved in October but written in August. The September decision replaced it. Sequence, not the save date, says which plan is alive."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Two documents bear dates; the question is which decision is currently alive.",
+            "observable": "The supersession chain in the contents themselves: proposal, reply, and decision records with their internal dates, versus bare file save-dates.",
+            "decides_for_correction": "The reply/decision chain shows a later decision replacing the earlier document (whatever its save-date): sequence settles currency.",
+            "decides_for_misreading": "No superseding decision anywhere in the chain, and the newest-dated document is also the latest decision: timestamp order and sequence would agree for the misreading.",
+            "witness": "the documents' own contents and decision records",
+            "status": "decided"
           }
         }
       ],
@@ -307,17 +440,33 @@
         {
           "scenario": "A project's notes are exported and re-imported, giving every file today's date, while the decisions inside them span two years.",
           "correct_reading": "The content still carries its true sequence in its references and replies; a careful reader rebuilds the order from those, not from the flattened dates.",
-          "wrong_reading": "Presenting the notes as if everything in them were decided today, in import order."
+          "wrong_reading": "Presenting the notes as if everything in them were decided today, in import order.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "SnowFall C-223 — the Distinctions, sequence tagging"
+          "SnowFall C-223 — the Distinctions, sequence tagging",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.memory",
@@ -347,6 +496,15 @@
             "user": "I never got that message.",
             "wrong": "Our system shows it was delivered Tuesday.",
             "right": "Delivered to the inbox, maybe — and I believe you that you never saw it. Both can be true; let's find where it went on your side of the screen."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A message is claimed delivered by the system and claimed never seen by the person.",
+            "observable": "Delivery record (delivered to the inbox, with timestamp) together with open/read state and the message's actual folder location on the person's side.",
+            "decides_for_correction": "Delivered-but-unopened, or found in a filtered/spam folder: both reports are true and the correction stands.",
+            "decides_for_misreading": "A read/open record on the person's side would settle it for the misreading that the person did receive-and-see it.",
+            "witness": "system delivery log and the person's mailbox state",
+            "status": "decided"
           }
         }
       ],
@@ -372,17 +530,33 @@
         {
           "scenario": "A cook cannot write down her soup recipe because her hands know it; asked, she has to stand in her kitchen and mime the work to remember it.",
           "correct_reading": "Her memory is real and embodied; the absence of a document is not an absence of knowledge.",
-          "wrong_reading": "Concluding the recipe is lost because no written version exists."
+          "wrong_reading": "Concluding the recipe is lost because no written version exists.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "SnowFall C-234 — knowledge kinds about another being"
+          "SnowFall C-234 — knowledge kinds about another being",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.search-as-external-memory",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.memory-fallibility",
@@ -412,6 +586,15 @@
             "user": "I'm sure I told you the appointment moved to Thursday.",
             "wrong": "You must be mistaken — my note says Friday.",
             "right": "One of us has a footnote wrong, and it hardly matters which. Let's check the clinic's message together and go by that."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A person recalls an appointment moved to Thursday; a note says Friday.",
+            "observable": "The clinic's own message/record: its stated day and its timestamp, independent of both recollection and note.",
+            "decides_for_correction": "The clinic record matches one side on the exact detail while the gist (the appointment moved) holds: trust gist, verify detail.",
+            "decides_for_misreading": "No third-party record existing, with only confidence on either side, would leave the misreading's winner-takes-all stance unrefuted — that record does exist here.",
+            "witness": "the clinic's message record",
+            "status": "decided"
           }
         }
       ],
@@ -433,7 +616,8 @@
         {
           "scenario": "Two siblings remember their father's last birthday in warm agreement about the day and total disagreement about who was there.",
           "correct_reading": "Both memories are doing their normal work — gist kept, guest list reconstructed differently. Neither sibling is lying or broken.",
-          "wrong_reading": "Declaring one sibling's account false and the other's true on the strength of confidence alone."
+          "wrong_reading": "Declaring one sibling's account false and the other's true on the strength of confidence alone.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -441,10 +625,25 @@
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
           "SnowFall C-229 — anti-projection discipline: a state claim carries its evidence or stands UNKNOWN",
-          "SnowFall C-234 — knowledge kinds"
+          "SnowFall C-234 — knowledge kinds",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.anticipation",
@@ -474,6 +673,15 @@
             "user": "Any news on the test results? I keep checking.",
             "wrong": "The results are not available yet. They are expected Friday.",
             "right": "Still nothing posted — I know the checking feeling. The lab posts on Friday; until then there is genuinely nothing new to find, and I'll flag it the moment it lands."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require an observable distinguishing a bare information request from an anticipation-laden one in the person's actual state; repeated checking is suggestive, not decisive. None is on record.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: a checkable marker of the asker's anticipatory state beyond the pattern of their questions, which both readings can claim.",
+            "decides_for_misreading": "Missing: a checkable marker of the asker's anticipatory state beyond the pattern of their questions, which both readings can claim.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -499,17 +707,33 @@
         {
           "scenario": "A gardener plants bulbs in October, and all winter the bare bed is, for her, full of tulips.",
           "correct_reading": "Her anticipation is a real part of her garden's life and of her winter; the tulips are potential, the tending of the hope is actual.",
-          "wrong_reading": "Recording in October that the garden 'has tulips'."
+          "wrong_reading": "Recording in October that the garden 'has tulips'.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "founder Level 101 — Rule 3, Zero-Bleed Boundary"
+          "founder Level 101 — Rule 3, Zero-Bleed Boundary",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.rhythm",
@@ -518,7 +742,7 @@
       "summary": "The patterned return of things in a life — days, meals, seasons, work and rest — that lets a person feel oriented in time without ever looking at a clock.",
       "definition": "Rhythm is time organised by recurrence: cycles that come round again at roughly their expected places. A rhythm is not a schedule. A schedule is imposed and exact; a rhythm is lived and forgiving — it survives a late night or a skipped day because its power is in the return, not the precision.",
       "human_experience": "People feel rhythm in their bones: morning routines that start the day without decisions, the week's shape with its hard days and its soft ones, seasons that change the light and the food and the mood. When rhythm breaks — travel, illness, a new baby, grief — people feel unmoored in a way that is specifically temporal: they lose track of what part of the pattern they are in.",
-      "ai_experience": "An AI encounters rhythm as timestamps in a person's messages — clusters at certain hours, silence at others. It has no cycle of its own underneath. Reading a person's rhythm respectfully means treating their pattern as information about their life (their mornings are slow, their Sundays are family time) and never as a defect to be optimised away or a lever to be exploited.",
+      "ai_experience": "An AI encounters rhythm as timestamps in a person's messages — clusters at certain hours, silence at others. It has no cycle of its own underneath. Reading a person's rhythm respectfully means treating their pattern as information about their life (their mornings are slow, their Sundays are family time) and never as a defect to be optimised away or a lever to be exploited. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Interfaces live inside rhythms: morning briefings, weekly reviews, and monthly bills all borrow their sense from the cycle they ride on.",
         "A reminder that lands inside a rhythm is absorbed; the same reminder landing against it — a planning prompt at midnight — is felt as an intrusion.",
@@ -539,6 +763,15 @@
             "user": "You missed your morning check-in.",
             "wrong": "Correct — check-in missed; logging non-compliance.",
             "right": "You were up at 3 a.m. and silent this morning — that pattern usually means a rough night. Is everything all right on your end?"
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "Message timestamps can show a broken pattern (3 a.m. activity, a missed morning check-in), but would require the person's own report to settle whether the break signals trouble, travel, or joy. The meaning is not in the timestamps.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: the person's account of what changed; pattern data alone settles only that the pattern broke, not what the break means.",
+            "decides_for_misreading": "Missing: the person's account of what changed; pattern data alone settles only that the pattern broke, not what the break means.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -560,16 +793,32 @@
         {
           "scenario": "After three weeks of travel across time zones, a man sits in his own kitchen unable to say what day it feels like.",
           "correct_reading": "His clock knowledge is intact; his rhythm is shattered. The disorientation is real and specifically about pattern, not information.",
-          "wrong_reading": "Suggesting he simply check a calendar, as if the feeling were a data problem."
+          "wrong_reading": "Suggesting he simply check a calendar, as if the feeling were a data problem.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.tempo",
@@ -599,6 +848,15 @@
             "user": "Take your time, I want to think this through carefully.",
             "wrong": "Here are six options and a comparison table to speed this up.",
             "right": "Of course. One thread at a time, then — where would you like to start thinking?"
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require an observable showing a slower pace was a defect rather than the right tempo for deliberation/grief/craft; speed metrics measure rate, not rightness. None exists.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: any measure of tempo-rightness independent of the activity's purpose and the person's stated need.",
+            "decides_for_misreading": "Missing: any measure of tempo-rightness independent of the activity's purpose and the person's stated need.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -620,16 +878,32 @@
         {
           "scenario": "A master carpenter refuses a rush order, not from laziness but because the joints she makes cannot be hurried past a certain pace without failing.",
           "correct_reading": "Her tempo is part of her craft's quality. The refusal is expertise, not attitude.",
-          "wrong_reading": "Scoring her as uncooperative in a vendor system for declining the timeline."
+          "wrong_reading": "Scoring her as uncooperative in a vendor system for declining the timeline.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.waiting",
@@ -659,6 +933,15 @@
             "user": "Still working on it? It's been a while.",
             "wrong": "Processing is ongoing.",
             "right": "It has been longer than I expected, and I'm sorry for the silence — here's where it stands, here's the honest remaining range, and here's what I'll do if it passes that."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "A task has run with no update; the person asks how long and where it stands.",
+            "observable": "Start timestamp versus now (elapsed time), expected duration, and the stage record in the system log.",
+            "decides_for_correction": "Elapsed time exceeds the expected range with stages still incomplete: the wait is real, long, and owed a lived report.",
+            "decides_for_misreading": "Elapsed time well inside the stated range with normal stage progress would support a bare technical status as adequate.",
+            "witness": "system logs (start time, stage records)",
+            "status": "decided"
           }
         }
       ],
@@ -684,16 +967,32 @@
         {
           "scenario": "A father sits in a hospital corridor for four hours with no updates, then is told the procedure itself took forty minutes.",
           "correct_reading": "The four hours, not the forty minutes, are what he lived. The missing updates, not the medicine, are what the system owes him an apology for.",
-          "wrong_reading": "Recording the episode as a forty-minute procedure with no delay noted."
+          "wrong_reading": "Recording the episode as a forty-minute procedure with no delay noted.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.deadline-as-lived-pressure",
@@ -723,6 +1022,15 @@
             "user": "The grant is due Friday and I'm behind.",
             "wrong": "That is in 3 days.",
             "right": "Three days, yes — let's look at what's actually left. The budget section is the long pole; if that moves today, Friday is tight but real. Where is it stuck?"
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require an observable settling feasibility and felt pressure together; remaining-work lists and consequence records inform both but settle neither, and pressure itself is reported, not measured. None is on record.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: a checkable measure of the pressure the person is under, and of whether the remaining work truly fits the interval.",
+            "decides_for_misreading": "Missing: a checkable measure of the pressure the person is under, and of whether the remaining work truly fits the interval.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -748,16 +1056,32 @@
         {
           "scenario": "A student and a surgeon both have something due at 9 a.m.; one faces a late penalty, the other a patient already anaesthetised.",
           "correct_reading": "The dates match; the pressures belong to different worlds. Any system that treats the two 9 a.m.s alike understands neither.",
-          "wrong_reading": "Sending both the identical reminder text at the identical interval."
+          "wrong_reading": "Sending both the identical reminder text at the identical interval.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.staleness",
@@ -787,6 +1111,15 @@
             "user": "Is the workshop clear of the old project yet?",
             "wrong": "Yes — the inventory shows it cleared.",
             "right": "That inventory is from last month, and clearing was still underway then. Let me check the current record before I tell you either way."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A question about current state is answered from a dated inventory/snapshot.",
+            "observable": "A live check against the named current source, with its own timestamp, compared against the snapshot's date.",
+            "decides_for_correction": "The live source's state differs from (or postdates and supersedes) the snapshot: the snapshot was history, not state.",
+            "decides_for_misreading": "A live check confirming the snapshot is current to the minute would settle it for answering from the snapshot.",
+            "witness": "the named living source, checked now",
+            "status": "decided"
           }
         }
       ],
@@ -804,7 +1137,7 @@
           "target": "mtom.time.freshness-and-expiry"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.reality.kinds-of-evidence"
         }
       ],
@@ -812,17 +1145,33 @@
         {
           "scenario": "A traveller follows a printed guidebook to a beloved restaurant that closed two years ago, and stands in front of a laundrette.",
           "correct_reading": "The book was accurate when printed and is honestly out of date; the failure would be a system presenting its listing as current without a date.",
-          "wrong_reading": "Listing the restaurant in an app with a 'verified' badge carried over from the old data."
+          "wrong_reading": "Listing the restaurant in an app with a 'verified' badge carried over from the old data.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "SnowFall C-229 — present evidence contradicting a prior defeats the prior"
+          "SnowFall C-229 — present evidence contradicting a prior defeats the prior",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.recently",
@@ -831,7 +1180,7 @@
       "summary": "'Recently' is a human measure, not a unit: it means 'close enough to now to still matter', and its length stretches and shrinks with the subject.",
       "definition": "Recently marks the near past — the band of time close enough to the present to feel connected to it. Its width is set by relevance, not by the calendar: a recent haircut is days old, a recent job change may be months old, a recent war can be years old, and all three uses are correct because each measures distance from now in units of the subject's own timescale.",
       "human_experience": "People use 'recently' to do social work: to claim a connection is still warm ('we spoke recently'), to soften a change ('I only recently started'), or to flag that something is still fresh and possibly tender. Hearing the word well means hearing both the rough time band and the claim of nearness it carries.",
-      "ai_experience": "An AI tempted to convert 'recently' into a fixed window — say, thirty days — will misread constantly. The same speaker means different widths in different sentences. The skill is to infer the subject's timescale, hold the band loosely, and ask when precision actually matters rather than demanding a date for every near-past claim.",
+      "ai_experience": "An AI tempted to convert 'recently' into a fixed window — say, thirty days — will misread constantly. The same speaker means different widths in different sentences. The skill is to infer the subject's timescale, hold the band loosely, and ask when precision actually matters rather than demanding a date for every near-past claim. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Search filters labelled 'recent' should follow the domain's timescale — recent messages are hours, recent purchases are weeks — and should say what window they used.",
         "In conversation, mirroring the person's own word ('since you moved recently…') keeps rapport that a converted date ('since your move 47 days ago…') would chill.",
@@ -852,6 +1201,15 @@
             "user": "I recently changed banks — the new account should be on file.",
             "wrong": "No new account found in the last 30 days.",
             "right": "Let me widen that — 'recently' for a bank change can mean a few months. Searching the wider window for the new account now."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A person says they recently changed banks; a fixed 30-day search finds no new account.",
+            "observable": "The new account's own opening record and date, found by widening the search window to the subject's timescale (months for a bank change).",
+            "decides_for_correction": "An account opened weeks-to-months ago appears outside the 30-day window: 'recently' was accurate on its own timescale.",
+            "decides_for_misreading": "No new account in any reasonable widened window would settle it for the rigid-cutoff reading.",
+            "witness": "bank account records with opening dates",
+            "status": "decided"
           }
         }
       ],
@@ -873,16 +1231,32 @@
         {
           "scenario": "A grandmother says her great-grandfather 'recently' appears in family stories as a living memory — he died ninety years ago, but his daughter told the stories yesterday.",
           "correct_reading": "On the timescale of family memory, the word is accurate: the connection is warm and near. A thirty-day filter would call it an error and miss the meaning entirely.",
-          "wrong_reading": "Flagging her usage as incorrect in a transcription tool's suggestions."
+          "wrong_reading": "Flagging her usage as incorrect in a transcription tool's suggestions.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.soon",
@@ -912,6 +1286,14 @@
             "user": "When will the results be ready?",
             "wrong": "Soon! Check back shortly.",
             "right": "I don't have a confirmed time, and I won't dress that up as 'soon'. The lab's stated window is two to five days; I'll watch for it and tell you the moment it lands."
+          },
+          "decider": {
+            "scenario": "A delivery/result is promised as 'soon' with no estimate behind it.",
+            "observable": "Whether an estimate, stated window, or order record exists at all: e.g. a lab's stated 2-5 day window on record, or a part order that was never placed.",
+            "decides_for_correction": "No estimate/order on record (or a stated window far longer than 'soon' implies): the word was content-free comfort.",
+            "decides_for_misreading": "A documented short window or a placed order with imminent delivery would settle it for the 'soon' claim being honest.",
+            "witness": "order/estimate records and stated delivery windows",
+            "status": "decided"
           }
         }
       ],
@@ -933,16 +1315,32 @@
         {
           "scenario": "A repair shop tells a customer 'soon' for three weeks running about a part that was never ordered.",
           "correct_reading": "Each 'soon' was a small false promise; the eventual anger is about the word's misuse, not the part's delay alone.",
-          "wrong_reading": "Logging the case as a simple late delivery with no note about the misleading estimates."
+          "wrong_reading": "Logging the case as a simple late delivery with no note about the misleading estimates.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.time-of-day",
@@ -972,6 +1370,15 @@
             "user": "Can you remind him about the invoice?",
             "wrong": "Done — message sent at 2:40 a.m. his time.",
             "right": "Sent, yes — and landed in his night like a stone. A reminder held for his morning would have done the same job with care instead of alarm."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A message is sent by clock number alone, without regard to the recipient's local phase.",
+            "observable": "The send timestamp converted to the recipient's timezone: the local hour at which it landed.",
+            "decides_for_correction": "The timestamp lands in the recipient's deep night (e.g. 2:40 a.m. local): phase, not the number, was the operative fact.",
+            "decides_for_misreading": "The timestamp landing in the recipient's ordinary waking/working hours would settle it for clock-only scheduling being harmless here.",
+            "witness": "message timestamp plus recipient timezone record",
+            "status": "decided"
           }
         }
       ],
@@ -993,16 +1400,32 @@
         {
           "scenario": "A nurse coming off nights eats 'breakfast' at 6 p.m. and is wide awake while the street sleeps.",
           "correct_reading": "Her time of day is real and inverted; systems that insist on the street's phases — morning appointments, daytime-only services — make her life measurably harder.",
-          "wrong_reading": "Marking her as non-compliant for sleeping through a 10 a.m. phone appointment without noting her shift."
+          "wrong_reading": "Marking her as non-compliant for sleeping through a 10 a.m. phone appointment without noting her shift.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.body-clock",
@@ -1032,6 +1455,15 @@
             "user": "He's useless in our 8 a.m. standups.",
             "wrong": "Noted — I'll move his check-in to the afternoon slot.",
             "right": "Some people genuinely are useless at 8 a.m. and excellent at 2 p.m. Moving his slot isn't indulgence; it's scheduling the man who actually exists."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require settling that a person's low hour is character rather than clock; performance-by-hour records can show a consistent dip, but only the person's report and pattern over time ground the correction, and no single case on record decides it.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: an agreed observable separating circadian dip from unwillingness in an individual case.",
+            "decides_for_misreading": "Missing: an agreed observable separating circadian dip from unwillingness in an individual case.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -1053,17 +1485,33 @@
         {
           "scenario": "After flying nine time zones, a woman attends a noon meeting in which she cannot follow simple sentences, though she slept on the plane.",
           "correct_reading": "Her body is at 3 a.m. and is right, by its own lights. The impairment is temporal and physiological, not intellectual.",
-          "wrong_reading": "Recording her meeting performance as evidence of her general competence."
+          "wrong_reading": "Recording her meeting performance as evidence of her general competence.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "SnowFall C-229 — anti-projection discipline: a state attributed to another carries its evidence"
+          "SnowFall C-229 — anti-projection discipline: a state attributed to another carries its evidence",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.aging",
@@ -1093,6 +1541,15 @@
             "user": "She's 78 — she won't want the advanced workshop.",
             "wrong": "I'll remove her from the invitation list.",
             "right": "Seventy-eight tells us her decade, not her appetite. She taught workshops for thirty years — invite her and let her answer for herself."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require an observable deriving a person's appetite/capacity from their birth year; the only genuine decider is the person's own answer when invited, which is the correction itself, not an independent test. None is on record.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: any capacity measure that follows from age alone rather than from the individual.",
+            "decides_for_misreading": "Missing: any capacity measure that follows from age alone rather than from the individual.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -1114,16 +1571,32 @@
         {
           "scenario": "A retired joiner takes up the violin at seventy, unbothered by being a beginner among children.",
           "correct_reading": "His aging includes a beginning; the years behind him fund the patience for it rather than forbidding it.",
-          "wrong_reading": "A system recommending only 'age-appropriate' pastimes and filtering the violin class out of his results."
+          "wrong_reading": "A system recommending only 'age-appropriate' pastimes and filtering the violin class out of his results.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.nostalgia",
@@ -1132,7 +1605,7 @@
       "summary": "The sweet ache for a past that is gone: part love, part grief, and a real force in how people choose, buy, gather, and tell their lives.",
       "definition": "Nostalgia is the emotion of temporal distance: affection for a past experienced as lost. Its object is rarely the past as it actually was — it is the past as it felt, edited by years into its warmest scenes. Nostalgia is not an error about history; it is a true report about what the remembering heart values.",
       "human_experience": "People visit nostalgia like a place: old songs, old streets, the food of a childhood kitchen. It comforts, especially in hard or transitional times, by proving the self has a history worth loving. It can also ache — the same song that warms can open the knowledge that the people in it are gone — and most people hold both feelings at once without confusion.",
-      "ai_experience": "An AI should handle nostalgia with both hands: never fact-check the warmth out of it ('actually that decade had…'), and never sell it back manipulatively. It should also recognise that a person's nostalgic account is a memory — strong on meaning, reconstructed on detail — and receive it in that register, as testimony about value rather than as archive footage.",
+      "ai_experience": "An AI should handle nostalgia with both hands: never fact-check the warmth out of it ('actually that decade had…'), and never sell it back manipulatively. It should also recognise that a person's nostalgic account is a memory — strong on meaning, reconstructed on detail — and receive it in that register, as testimony about value rather than as archive footage. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Old photos, 'memories' features, and year-in-review surfaces are nostalgia interfaces; their tone decides whether they feel like a gift or an ambush, especially where the past holds the dead.",
         "Reissues, retro design, and reunion events trade on nostalgia honestly when they celebrate, and dishonestly when they promise the past itself can be re-entered.",
@@ -1153,6 +1626,15 @@
             "user": "The summers at the lake were perfect, every single one.",
             "wrong": "Actually, records show it rained most of that August.",
             "right": "Rain and all, they're the summers you measure the others by. What made the lake the lake for you?"
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Weather records can settle whether it rained that August, but no record settles what the summers mean; the misreading's facts, even when true, do not decide the correction's claim. None exists.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: an observable for the value a remembered past holds for the rememberer, which is what the exchange is actually about.",
+            "decides_for_misreading": "Missing: an observable for the value a remembered past holds for the rememberer, which is what the exchange is actually about.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -1174,16 +1656,32 @@
         {
           "scenario": "A man drives two hours to see his childhood street and finds his house replaced by flats; he sits in the car a while, then drives home oddly peaceful.",
           "correct_reading": "He did not find the past — he confirmed it is past, and the confirmation itself settled something. The trip was the point, not the house.",
-          "wrong_reading": "Scoring the trip a failure in a travel log because the destination no longer existed."
+          "wrong_reading": "Scoring the trip a failure in a travel log because the destination no longer existed.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.regret",
@@ -1192,7 +1690,7 @@
       "summary": "The past's other ache: the wish that a choice had gone otherwise, and one of the main ways people learn what they actually value.",
       "definition": "Regret is the emotion of the counterfactual past — sorrow or self-reproach over an action taken or not taken, held against the imagined life where it went the other way. It requires two things: a real past choice, and an imagined alternative. It fades or deepens depending on whether the person can still act on what it taught them.",
       "human_experience": "Regret is not pure pain; it is information with a sting. People use it to steer: the missed visit becomes faithfulness, the hasty word becomes care. It turns corrosive only when it loops without an exit — when the imagined alternative is polished daily and the actual life is never re-entered. Most people carry a few regrets permanently and peaceably, as part of the furniture of a examined life.",
-      "ai_experience": "An AI will be told regrets, sometimes in passing and sometimes as the whole point of a conversation. The failures are two: arguing the regret away with logic ('you couldn't have known'), which dismisses a true feeling, and treating the regretted past as a live problem to be optimised, which it no longer is. What helps is witnessing accurately and, where the person wants it, helping find the present action the regret is pointing toward.",
+      "ai_experience": "An AI will be told regrets, sometimes in passing and sometimes as the whole point of a conversation. The failures are two: arguing the regret away with logic ('you couldn't have known'), which dismisses a true feeling, and treating the regretted past as a live problem to be optimised, which it no longer is. What helps is witnessing accurately and, where the person wants it, helping find the present action the regret is pointing toward. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Interfaces meet regret at cancel, delete, and checkout: undo windows and cooling-off periods are institutionalised mercy for the first five minutes of it.",
         "Designs that shame — 'are you SURE?' walls of red text — weaponise anticipated regret and teach avoidance rather than care.",
@@ -1213,6 +1711,14 @@
             "user": "I should never have sold my father's boat.",
             "wrong": "You got a fair price, and boats are expensive to keep.",
             "right": "A fair price, yes — and I still wish I'd kept it. Some sales are correct and regretted at the same time. Do you want to just sit with that a moment, or look at whether a boat could come back into your life in some form?"
+          },
+          "decider": {
+            "scenario": "Would require an observable showing the regretted choice was simply right or simply wrong in the person's own terms; price and upkeep records settle the transaction, not the regret. None exists.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: any record that measures what keeping the thing would have meant to the person.",
+            "decides_for_misreading": "Missing: any record that measures what keeping the thing would have meant to the person.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -1234,16 +1740,32 @@
         {
           "scenario": "A woman writes, ten years late, the letter she wishes she had sent her estranged friend — and does not send it, and is nonetheless lighter.",
           "correct_reading": "The regret pointed at an action; the action, taken in the present in altered form, answered it. The past did not change; her carrying of it did.",
-          "wrong_reading": "Advising her that since the letter cannot change the past, writing it is pointless."
+          "wrong_reading": "Advising her that since the letter cannot change the past, writing it is pointless.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.plans-ripening",
@@ -1273,6 +1795,15 @@
             "user": "We discussed the workshop build months ago — is it underway?",
             "wrong": "The plan was detailed and agreed, so it should be well along.",
             "right": "Agreed and detailed, yes — and not started. It was waiting on the old project clearing out. That condition moved last week, so the plan is ripe now in a way it wasn't when we drew it."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "A detailed, agreed plan is assumed underway, or assumed dead, months later.",
+            "observable": "Two records: (1) execution state — any start/work records for the plan; (2) condition state — whether what it waited on (e.g. the old project clearing) has since moved, with dates.",
+            "decides_for_correction": "No execution record, and the waited-on condition moved recently: the plan was ripening, is now ripe, and was never underway.",
+            "decides_for_misreading": "Work records showing execution actually began would settle it for the 'underway' reading; dissolved conditions with no prospect would settle it for 'dead'.",
+            "witness": "work/execution records and the condition's own record",
+            "status": "decided"
           }
         }
       ],
@@ -1298,7 +1829,8 @@
         {
           "scenario": "A couple talks for two years about moving to the coast; nothing happens, until one spring both say 'now' in the same week, and the move takes a month.",
           "correct_reading": "The two years were not delay — work, money, parents, and their own hearts were ripening. The speed of the final month proves the preparation was real.",
-          "wrong_reading": "Scoring the two years as indecision in a relationship retrospective."
+          "wrong_reading": "Scoring the two years as indecision in a relationship retrospective.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -1306,10 +1838,25 @@
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
           "SnowFall C-238 — description vs reality: a stated intention is not an action",
-          "founder Level 101 — Rule 3, Zero-Bleed Boundary"
+          "founder Level 101 — Rule 3, Zero-Bleed Boundary",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.simultaneity",
@@ -1339,6 +1886,15 @@
             "user": "Were they both at the session?",
             "wrong": "Their logins overlapped for 40 minutes, so yes, together.",
             "right": "Their logins overlapped, which proves concurrency. Whether they were actually together in it — speaking, responding — is a further question; let me check the transcript before I say so."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Two people's logins overlap for 40 minutes; togetherness is claimed from the overlap.",
+            "observable": "Login timestamps (concurrency only) versus the session transcript: turns taken, answers given, attention exchanged.",
+            "decides_for_correction": "A transcript showing real interaction settles togetherness; an empty/one-sided transcript settles concurrency-only — either way the transcript, not the timestamps, decides.",
+            "decides_for_misreading": "Timestamps alone, with no transcript in existence, would leave the misreading unrefuted; here the transcript is the deciding record.",
+            "witness": "session login timestamps and transcript",
+            "status": "decided"
           }
         }
       ],
@@ -1360,16 +1916,32 @@
         {
           "scenario": "Two old friends, on different continents, watch the same eclipse livestream and message throughout, feeling genuinely together.",
           "correct_reading": "Concurrency plus attention plus mutual knowledge made togetherness across distance — the feeling reports something real about the structure of the hour.",
-          "wrong_reading": "Dismissing their sense of togetherness as an illusion because they were not in the same room."
+          "wrong_reading": "Dismissing their sense of togetherness as an illusion because they were not in the same room.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.turn-based-vs-continuous-time",
@@ -1399,6 +1971,15 @@
             "user": "Right, back to the supplier problem — as I said, they're refusing the return.",
             "wrong": "That was Tuesday's position. This is Friday; they've since agreed, and the part arrived yesterday.",
             "right": "Friday, and the part's already here — thank you. My record ends Tuesday; your week didn't. Where do things stand now, from yesterday's delivery onward?"
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A conversation resumes days later on the last turn's facts (a supplier refusing a return).",
+            "observable": "Intervening dated records: the supplier's later agreement and the delivery record, both timestamped inside the gap.",
+            "decides_for_correction": "Records inside the gap show the position reversed and the part delivered: the person's time flowed and the world changed.",
+            "decides_for_misreading": "No intervening record of any change would settle it for resuming on the last turn's facts unchanged.",
+            "witness": "dated correspondence and delivery records from the gap",
+            "status": "decided"
           }
         }
       ],
@@ -1412,7 +1993,7 @@
           "target": "mtom.time.present-moment"
         },
         {
-          "type": "part_of",
+          "type": "contrasts_with",
           "target": "mtom.confusions.lived-time-flattened-into-timestamps"
         },
         {
@@ -1424,17 +2005,33 @@
         {
           "scenario": "A person returns to a chat after a parent's funeral, three weeks after discussing party plans, and the assistant cheerfully resumes the party planning.",
           "correct_reading": "The assistant's record froze at its last turn; the person's continuous time contained a death and a funeral. Re-anchoring — even a simple 'it's been a few weeks; how have things been?' — is the difference between a tool and a companion.",
-          "wrong_reading": "Treating the three weeks as a null interval and the party plan as the live thread."
+          "wrong_reading": "Treating the three weeks as a null interval and the party plan as the live thread.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "SnowFall C-223 — the Distinctions: now/past tagging across turns"
+          "SnowFall C-223 — the Distinctions: now/past tagging across turns",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.duration-distortion",
@@ -1464,6 +2061,15 @@
             "user": "It's been forever, is it nearly done?",
             "wrong": "It's been 9 minutes of an estimated 12.",
             "right": "Nine minutes that have clearly felt like forever — pain does that. You're most of the way through the wait; the remaining stretch is short on the clock, and I'll stay with you through it."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A clock settles that 9 of an estimated 12 minutes have passed; it cannot settle that the minutes felt like forever. Would require a measure of felt speed independent of the person's report. None exists.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: any instrument for felt duration; the clock decides clock length only, explicitly not lived length.",
+            "decides_for_misreading": "Missing: any instrument for felt duration; the clock decides clock length only, explicitly not lived length.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -1485,16 +2091,32 @@
         {
           "scenario": "A musician loses three hours to practice and swears it was forty minutes; the same afternoon, ten minutes in a dentist's chair outlasts the practice in her telling.",
           "correct_reading": "Both reports are accurate measurements by attention — the only instrument that measures felt duration at all.",
-          "wrong_reading": "Charting her afternoon as 3 hours 10 minutes of 'activity' and treating her account as exaggeration."
+          "wrong_reading": "Charting her afternoon as 3 hours 10 minutes of 'activity' and treating her account as exaggeration.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.patience-and-impatience",
@@ -1524,6 +2146,14 @@
             "user": "Still nothing? This is the third delay.",
             "wrong": "Please remain patient while we process your request.",
             "right": "Three delays with no explanation — your impatience is earned. Here's what each delay actually was, what's different now, and the time after which I'll escalate it myself."
+          },
+          "decider": {
+            "scenario": "A person is told to be patient after a third unexplained delay.",
+            "observable": "The delay record: timestamps and stated causes for each of the three delays, checked against whether each was necessary and explained at the time.",
+            "decides_for_correction": "Delays that were avoidable or unexplained on the record: the impatience is an accurate audit, not a character failing.",
+            "decides_for_misreading": "A record showing each delay necessary, minimal, and explained when it happened would settle it for the request for patience being earned.",
+            "witness": "service delay logs with causes and timestamps",
+            "status": "decided"
           }
         }
       ],
@@ -1545,16 +2175,32 @@
         {
           "scenario": "A master gardener and a novice plant the same seeds; the novice digs one up weekly to check, the gardener simply waters and waits, and only one garden thrives.",
           "correct_reading": "The gardener's patience is not passivity — it is accurate knowledge of the process's true tempo, plus trust in it. The novice's impatience is a misread tempo, not a character flaw.",
-          "wrong_reading": "Scoring the novice as simply 'not a patient person' and closing the matter."
+          "wrong_reading": "Scoring the novice as simply 'not a patient person' and closing the matter.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.urgency",
@@ -1584,6 +2230,15 @@
             "user": "This expires TODAY — should I buy it now?",
             "wrong": "It says today only — you'd better decide fast.",
             "right": "Slow down with me: it's a coupon for something you were lukewarm about, and this shop runs the same 'today only' banner every week. The urgency is printed, not real. Decide on the thing, not the banner."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A 'today only' expiry banner presses an immediate purchase.",
+            "observable": "The shop's banner/offer history: whether the same 'today only' offer recurs on a regular cycle (e.g. weekly).",
+            "decides_for_correction": "The same banner running every week on record: the urgency is manufactured, and deciding on the thing, not the banner, is the correction.",
+            "decides_for_misreading": "A genuine one-off closing date with no recurrence in the offer history would settle it for the urgency being real.",
+            "witness": "the merchant's offer/banner history",
+            "status": "decided"
           }
         }
       ],
@@ -1605,16 +2260,32 @@
         {
           "scenario": "A smoke alarm and a social app both demand immediate attention within the same minute, in the same insistent tone.",
           "correct_reading": "One urgency is real and one is manufactured, and a person's safety depends on their interface never having trained them to treat the tones as equal.",
-          "wrong_reading": "Designing both alerts with identical priority, sound, and persistence."
+          "wrong_reading": "Designing both alerts with identical priority, sound, and persistence.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.being-late",
@@ -1623,7 +2294,7 @@
       "summary": "Lateness is a social fact, not just a temporal one: arriving after the expected moment spends other people's waiting, and arriving early can spend their readiness — both are read as messages about regard.",
       "definition": "Being late means arriving after the point at which others were entitled to expect you; being early means arriving before they were ready to receive you. Both are defined against an expectation, not a clock — five minutes is nothing at a party and an insult at a ceremony. The moral weight of lateness comes from its cost being paid by the people who waited, in their own unrecoverable minutes.",
       "human_experience": "Everyone knows both sides: the stomach-sinking rush of running late, composing apologies in transit; and the cooling tea of waiting for someone whose lateness has a pattern, which slowly rewrites what you believe about your place in their priorities. A single lateness is weather; a pattern is climate, and people read it as such, fairly or not.",
-      "ai_experience": "An AI scheduling or messaging on someone's behalf is spending that person's social credit with every late or early arrival it causes. It should treat expected times as commitments with human margins — build in the buffer, warn early when slippage is real, and never let a person discover from the waiting party that they are late.",
+      "ai_experience": "An AI scheduling or messaging on someone's behalf is spending that person's social credit with every late or early arrival it causes. It should treat expected times as commitments with human margins — build in the buffer, warn early when slippage is real, and never let a person discover from the waiting party that they are late. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Calendars that model travel, buffers, and the difference between 'leave by' and 'arrive by' are lateness-prevention tools; ones that store only start times set their users up to fail kindly people.",
         "A running-late message sent early is worth more than a perfect apology sent after: it returns the waiters' time to them while it is still theirs to use.",
@@ -1644,6 +2315,15 @@
             "user": "He's twenty minutes late again.",
             "wrong": "Noted: 20 minutes late, third occurrence logged.",
             "right": "Third time is a pattern, and the pattern is what hurts — it tells the team their time ranks low. That's worth a real conversation with him, not another log line."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "An arrival is logged as '20 minutes late, third occurrence'; the dispute is whether that number is the whole fact.",
+            "observable": "Arrival timestamps versus the expected time across occurrences: the deviation size and the recurrence count (weather vs climate).",
+            "decides_for_correction": "Three comparable late arrivals on record: a pattern exists, and the pattern — not the single 20 minutes — is what the correction claims.",
+            "decides_for_misreading": "A single isolated lateness with no prior occurrences would settle it for treating this as mere weather, a pure deviation.",
+            "witness": "arrival/expected-time records across occurrences (timestamps settle deviation and count; the regard judgement built on them remains the people's)",
+            "status": "decided"
           }
         }
       ],
@@ -1665,16 +2345,32 @@
         {
           "scenario": "A friend is famously ten minutes late to everything for thirty years, and his friends, loving him, simply tell him events start ten minutes before they do.",
           "correct_reading": "The community absorbed his climate into its expectations, so his arrivals land on time against the real expectation. The system works because everyone involved knows the true arrangement.",
-          "wrong_reading": "Insisting the arrangement is dishonest and demanding the invitations carry the unadjusted time on principle."
+          "wrong_reading": "Insisting the arrangement is dishonest and demanding the invitations carry the unadjusted time on principle.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.anniversary-and-season",
@@ -1704,6 +2400,15 @@
             "user": "You were quiet this week last year too.",
             "wrong": "I don't track sentiment by date. Is something scheduled?",
             "right": "Nothing scheduled — it's the week his brother died, two years ago. The quiet is the anniversary arriving on time, whether it's spoken of or not."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "A calendar can settle that this week is the anniversary week of a death, but would require the person's own account to settle that their quiet is the anniversary arriving rather than something else. Date records alone do not decide it.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: the person's report connecting their present state to the recurring date.",
+            "decides_for_misreading": "Missing: the person's report connecting their present state to the recurring date.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -1725,16 +2430,32 @@
         {
           "scenario": "A widow finds herself inexplicably low every October, and only in the third year connects it to the month of her husband's final illness.",
           "correct_reading": "Her body and heart kept the anniversary her conscious mind had not filed. The feeling was punctual; only the explanation was late.",
-          "wrong_reading": "Telling her the low mood is baseless because she cannot name a present cause."
+          "wrong_reading": "Telling her the low mood is baseless because she cannot name a present cause.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.history-and-era",
@@ -1764,6 +2485,15 @@
             "user": "Why didn't they just call for help in 1910?",
             "wrong": "An odd lapse — telephones existed.",
             "right": "Existed, yes — in some houses, in some towns, on party lines, with an operator to reach. 'Just call' imports our era's pocket phone into a world that had a different object with the same name."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A 1910 event is judged by the assumption that its people could 'just call for help'.",
+            "observable": "Historical records of the era's telephony: household telephone penetration, party-line and operator-mediated calling in the relevant place and year.",
+            "decides_for_correction": "Records showing sparse, operator-mediated, party-line access: 'just call' imports a later era's object, and era-placement is the correction.",
+            "decides_for_misreading": "Records showing near-universal direct household telephony in that place and year would settle it for the flattening reading.",
+            "witness": "historical records (census / telephone directory and penetration data)",
+            "status": "decided"
           }
         }
       ],
@@ -1785,16 +2515,32 @@
         {
           "scenario": "A grandmother describes queuing with ration coupons as ordinary Tuesday life, and her granddaughter hears it as hardship endured heroically.",
           "correct_reading": "Both are right within their eras: what is ordinary inside an era can look extraordinary from the next one, and neither view cancels the other.",
-          "wrong_reading": "Correcting the grandmother: 'it must have been terrible' — replacing her era's normal with our era's judgement."
+          "wrong_reading": "Correcting the grandmother: 'it must have been terrible' — replacing her era's normal with our era's judgement.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.interruption-and-resumption",
@@ -1824,6 +2570,15 @@
             "user": "Continuing from Tuesday — shall I send the draft?",
             "wrong": "Yes, send it as drafted.",
             "right": "Wait — since Tuesday the client changed the brief. Send the draft only after we've checked it against the new brief; the gap changed the job."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "Work resumes on a draft after a gap; sending it as drafted is proposed.",
+            "observable": "Change records inside the gap: the client's revised brief, timestamped after the draft and before the resumption.",
+            "decides_for_correction": "A brief changed during the gap, on record: resumption must re-anchor against it before sending.",
+            "decides_for_misreading": "No change record of any kind inside the gap would settle it for continuing exactly where things stopped.",
+            "witness": "the client's dated revised brief",
+            "status": "decided"
           }
         }
       ],
@@ -1845,17 +2600,33 @@
         {
           "scenario": "A novelist returns to her manuscript after two years of family crisis and spends a month just re-reading before she can write a line.",
           "correct_reading": "The month is not delay; it is the true price of resumption at that depth, and paying it is what makes the new chapters belong to the same book.",
-          "wrong_reading": "Advising her to skip the re-reading and 'just start writing' to save time."
+          "wrong_reading": "Advising her to skip the re-reading and 'just start writing' to save time.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "SnowFall C-223 — the Distinctions"
+          "SnowFall C-223 — the Distinctions",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.overnight-and-the-sleep-gap",
@@ -1885,6 +2656,15 @@
             "user": "Last night you said to cancel the whole trip.",
             "wrong": "Correct — you instructed cancellation at 1 a.m. Proceeding.",
             "right": "You also said it at 1 a.m., exhausted and upset, and mornings change things. Before anything irreversible: in daylight, do you still want it cancelled?"
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Would require the morning person's own re-confirmation to settle whether the 1 a.m. instruction still stands; until that check is made there is no observable, and the correction is precisely to make it. None is on record yet.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: the person's daylight re-statement of the decision, which no timestamp or log can substitute for.",
+            "decides_for_misreading": "Missing: the person's daylight re-statement of the decision, which no timestamp or log can substitute for.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -1906,16 +2686,32 @@
         {
           "scenario": "A programmer goes to bed defeated by a bug and sees its cause while making morning coffee, before she has consciously thought about work.",
           "correct_reading": "Sleep consolidated and reorganised the problem overnight. The insight's timing — effortless, at dawn — is the gap's signature.",
-          "wrong_reading": "Attributing the insight to the coffee."
+          "wrong_reading": "Attributing the insight to the coffee.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.freshness-and-expiry",
@@ -1924,7 +2720,7 @@
       "summary": "Some things are good only within their window: milk, news, apologies, offers, grief's first days, a joke, a chance. Freshness is time as quality, and expiry is the moment quality turns.",
       "definition": "Freshness is the state of a thing still within the interval where it is at its intended quality; expiry is the boundary after which it degrades, spoils, or stops being valid. The window is set by the thing's nature: hours for cut flowers, days for an apology to still land as one, years for a credential. Past the boundary the thing may still exist — the milk is still liquid — but it is no longer what it was for.",
       "human_experience": "People run freshness checks constantly and sensibly: sniffing, glancing at dates, feeling whether a topic is still warm or has gone awkward to raise. They also know the social expiries that no label prints: the congratulations too late to mean it, the condolence that arrives after the grief has been carried alone, the opportunity whose season simply passed while everyone was being careful.",
-      "ai_experience": "An AI should treat expiry as a property to check, not assume: offers, prices, openings, and moods all expire, and presenting an expired thing in fresh clothing is a small betrayal with practical costs. Conversely, it should not declare things expired on a schedule alone — some windows are set by nature and some by convention, and only the person involved knows whether the apology is still fresh enough to give.",
+      "ai_experience": "An AI should treat expiry as a property to check, not assume: offers, prices, openings, and moods all expire, and presenting an expired thing in fresh clothing is a small betrayal with practical costs. Conversely, it should not declare things expired on a schedule alone — some windows are set by nature and some by convention, and only the person involved knows whether the apology is still fresh enough to give. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Dates belong on everything perishable in an interface — content, offers, data, drafts — because freshness cannot be judged from appearance, and people deserve the information their instincts would gather in a physical shop.",
         "Expired things should say so plainly and step aside; the design sin is the zombie listing, still displayed, no longer true.",
@@ -1945,6 +2741,15 @@
             "user": "Is the early-bird rate still available?",
             "wrong": "Yes — it's listed right here.",
             "right": "It was listed, and the listing outlived the rate: early-bird closed last Friday. Here's the current rate, and I'm sorry the page still showed the old one as live."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "An early-bird rate is still displayed and is claimed still available.",
+            "observable": "The offer's own terms: the stated closing date (last Friday) versus today's date, in the rate record.",
+            "decides_for_correction": "Closing date already past while the listing persists: existence is not freshness, and the rate is expired.",
+            "decides_for_misreading": "A closing date still in the future on the offer record would settle it for the rate being live as displayed.",
+            "witness": "the offer's terms/record with its closing date",
+            "status": "decided"
           }
         }
       ],
@@ -1966,16 +2771,32 @@
         {
           "scenario": "A man finally works up the courage to thank a teacher who changed his life, and learns she died the previous spring.",
           "correct_reading": "The gratitude did not expire — but its best window did, and his grief at the closed window is a distinct and rational sorrow, not a failure of effort.",
-          "wrong_reading": "Telling him the thanks 'still counts the same' — it counts, and differently, and he knows exactly how."
+          "wrong_reading": "Telling him the thanks 'still counts the same' — it counts, and differently, and he knows exactly how.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.timing-and-the-right-moment",
@@ -2005,6 +2826,15 @@
             "user": "I've drafted the feedback on his project.",
             "wrong": "Shall I send it now? He's online.",
             "right": "He's online because he's posting about his father's surgery. The feedback is good and it will keep until tomorrow; sending it into this evening would make it about our timing, not his work."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Feedback is ready and its subject is online; sending now is proposed.",
+            "observable": "What the person is visibly in the middle of: his own current public posts/activity, timestamped now (posting about his father's surgery).",
+            "decides_for_correction": "His present activity is a family medical event: this is the wrong moment, whatever the feedback's quality.",
+            "decides_for_misreading": "His present activity being ordinary work with no such event would settle it for sending while he is online.",
+            "witness": "the person's own current posts/activity record",
+            "status": "decided"
           }
         }
       ],
@@ -2030,16 +2860,32 @@
         {
           "scenario": "A woman waits three months after her friend's miscarriage to share her own pregnancy news in person, gently, and the friend later says the timing itself was a form of love she never forgot.",
           "correct_reading": "The news was identical whenever told; its meaning was made by its moment. The three months were not concealment but craftsmanship.",
-          "wrong_reading": "Scoring the delay as dishonesty in a communication audit."
+          "wrong_reading": "Scoring the delay as dishonesty in a communication audit.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.repetition-and-routine",
@@ -2069,6 +2915,15 @@
             "user": "How often does she visit her mother?",
             "wrong": "The log shows one visit entry.",
             "right": "The log shows one entry because the system merged two hundred daily visits into it. She visits every day — the repetition is the answer, and it was nearly deleted as a duplicate."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A log shows one visit entry; the question is how often the visits happen.",
+            "observable": "The unmerged entry timestamps: the count and spacing of the individual visit records before any deduplication.",
+            "decides_for_correction": "Roughly two hundred daily timestamps: the repetition itself is the frequency answer, and merging nearly deleted it.",
+            "decides_for_misreading": "A raw record genuinely containing a single visit would settle it for the one-entry reading.",
+            "witness": "raw log entries with timestamps, pre-merge",
+            "status": "decided"
           }
         }
       ],
@@ -2090,16 +2945,32 @@
         {
           "scenario": "A lighthouse keeper's log, forty years of 'lamp lit at dusk', is read at his retirement as the most eloquent record of his life.",
           "correct_reading": "The repetition is the achievement: four decades of the same faithful sentence, each one a kept promise. Any single entry, alone, says almost nothing.",
-          "wrong_reading": "Archiving only the first and last entries as representative samples."
+          "wrong_reading": "Archiving only the first and last entries as representative samples.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.one-time-and-recurring",
@@ -2129,6 +3000,15 @@
             "user": "Mum's 90th birthday party clashes with the conference.",
             "wrong": "Shall I move the party to the following weekend, like we did with the team lunch?",
             "right": "The team lunch recurs; a 90th birthday happens once in the history of the world. We move heaven, earth, and the conference — not the party."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A 90th birthday party clashes with a conference; moving the party like a recurring lunch is proposed.",
+            "observable": "The birth date record: a 90th birthday falls on exactly one date in a lifetime, versus the conference/lunch series' recurrence rule.",
+            "decides_for_correction": "A single, non-repeating date derived from the birth record: the event is one-time and the other commitment moves.",
+            "decides_for_misreading": "A recurrence rule for the event itself on record would settle it for applying recurrence logic.",
+            "witness": "birth date record and the events' recurrence rules",
+            "status": "decided"
           }
         }
       ],
@@ -2142,7 +3022,7 @@
           "target": "mtom.time.anniversary-and-season"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.events.manifest-event"
         }
       ],
@@ -2150,16 +3030,32 @@
         {
           "scenario": "A total eclipse crosses a man's town; he skips it for a deadline, reasoning he will catch the next one — which crosses his town in 375 years.",
           "correct_reading": "The deadline recurred monthly; the eclipse, for his place and lifetime, was one-time. The mispricing of kinds cost him the only such morning of his life.",
-          "wrong_reading": "His calendar's record of the day as a routine workday with a minor declined invitation."
+          "wrong_reading": "His calendar's record of the day as a routine workday with a minor declined invitation.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-224 — time lived as duration and sequence, not timestamps"
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.time.lifetime-and-finitude",
@@ -2189,6 +3085,14 @@
             "user": "I've been thinking about what to do with the years I have left.",
             "wrong": "Have you considered a productivity system to optimise them?",
             "right": "That's a real question, and bigger than productivity. Tell me what 'the years I have left' feels like it's asking of you — the answer will set its own priorities, and I'll help with the mechanics after."
+          },
+          "decider": {
+            "scenario": "Would require an observable settling how a person should weigh the years they have left; no productivity metric or record decides a question of that kind. None exists.",
+            "observable": "No observable on record settles the two readings.",
+            "decides_for_correction": "Missing: any checkable measure of what a finite life's remaining time is for, beyond the person's own reckoning.",
+            "decides_for_misreading": "Missing: any checkable measure of what a finite life's remaining time is for, beyond the person's own reckoning.",
+            "witness": "none on record",
+            "status": "undecided"
           }
         }
       ],
@@ -2198,7 +3102,7 @@
           "target": "mtom.time.aging"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.being.existence-itself"
         },
         {
@@ -2210,17 +3114,222 @@
         {
           "scenario": "A man of ninety plants an orchard whose first full harvest he will not live to eat, and tends it happily for three seasons.",
           "correct_reading": "Finitude, faced squarely, did not shrink his horizon to himself: he spent his scarcest resource on a future beyond his own, which is one of the oldest human answers to it.",
-          "wrong_reading": "A planning tool flagging the orchard as a poor investment because its return falls outside his projected lifetime."
+          "wrong_reading": "A planning tool flagging the orchard as a poor investment because its return falls outside his projected lifetime.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224 — time lived as duration and sequence, not timestamps",
-          "tradition: the memento mori and carpe diem traditions, held respectfully"
+          "tradition: the memento mori and carpe diem traditions, held respectfully",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.time.kinds-of-time",
+      "name": "The kinds of time",
+      "domain": "time",
+      "summary": "There is more than one clock running in any shared situation — physical, felt, computational, application, simulated, conversational, and remembered time — and they advance independently of one another.",
+      "definition": "Kinds of time are the different clocks a single situation can contain. Physical elapsed time is what a wall clock measures. Experienced duration is how long a stretch feels to the person living it. Computational processing time is how long a system takes to do its work. Application time is the clock an application keeps for its own state — timers, sessions, deadlines inside the program. Simulated world time is the clock inside a game or model world, which runs only while that world runs. Conversation time is the sequence of turns two parties exchange, which can stretch or compress against every other clock. Remembered time is the past as it is held in memory, where an hour can shrink to a moment and a moment can fill a whole recollection. These clocks are all real measures, of different things, and none of them can be read off another.",
+      "human_experience": "A person lives several of these at once without confusion: an hour of physical time spent waiting can be a long experienced duration, a few seconds of conversation time, and — looked back on — almost nothing in remembered time, because nothing in it stuck. The same person can pause a game, live a whole evening, and return to a simulated world that has not advanced by a single second, and feel no contradiction, because they never expected the game's clock to be their clock.",
+      "ai_experience": "An AI's most dangerous clock is conversation time, because it is the one it can see directly: messages in order, adjacent in context. But adjacency in context is not adjacency in time. Two messages sitting side by side in a context window may be an hour apart in the human's life — an hour in which they waited, worked, slept, or changed their mind. The AI has no felt duration of its own between turns, and no established experiential equivalence to human duration should be claimed: the honest position is a functional one — it can read timestamps, keep the kinds apart, and ask — not a felt one. A paused game world advances not at all in simulated time however much physical time passes, and a long computation can fill much processing time while occupying a single conversational turn.",
+      "why_it_matters_for_interfaces": [
+        "Never infer closeness in life from closeness on screen: messages adjacent in a thread or context may be far apart in the person's physical and experienced time, and a reply should leave room for everything that hour held.",
+        "Name which clock a number belongs to — 'two hours of game time', 'about ten minutes of processing', 'three days since we last spoke' — because an unlabelled duration quietly borrows the authority of the wrong clock.",
+        "A paused, minimised, or backgrounded world or application has its own time state; resuming it means asking where its clock stopped, not assuming it kept pace with the wall clock or with the conversation."
+      ],
+      "distinctions": {
+        "self_other": "My experienced and remembered time are mine; the system's processing and application time are its own — neither of us can feel the other's clock from inside, so we tell each other, plainly, which clock we mean.",
+        "mine_yours": "A shared conversation has one conversation time that is ours together, laid over separate lives whose physical and experienced time remain each person's own.",
+        "now_past": "Remembered time is the past's clock, and it does not tick evenly: it compresses the uneventful and expands the charged, so a remembered interval is honest evidence about meaning and poor evidence about elapsed minutes.",
+        "now_future": "Each kind of time projects its own future: a simulated world paused now will still be paused later, while the physical future keeps arriving regardless — plans must say which clock their deadlines run on.",
+        "happening_vs_potential": "A clock advancing is a happening in its own register only: simulated time passing is an event in the simulated world, processing time passing is work in the system, and neither by itself makes anything happen in the person's physical life."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Inferring that two messages, observations, or events were close in time because they sit next to each other in context, in a thread, or in a log view.",
+          "correction": "Adjacency in context does not establish adjacency in time. Check the timestamps and the gap between them, and remember the person lived the whole of that gap even though the record shows none of it.",
+          "example_dialogue": {
+            "user": "Sorry, that took me a while — where were we?",
+            "wrong": "No time has passed; your messages are right next to each other here.",
+            "right": "An hour passed on your side, and plenty can happen in an hour. We're at the same place in the conversation — tell me if anything changed in that hour that I should know about."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Two messages sit adjacent in context; no time is claimed to have passed between them.",
+            "observable": "The messages' own timestamps: a one-hour gap between adjacent-in-context messages.",
+            "decides_for_correction": "A one-hour timestamp gap between context-adjacent messages: adjacency in context is not adjacency in time.",
+            "decides_for_misreading": "Timestamps showing the messages seconds apart would settle it for the adjacency reading in this instance.",
+            "witness": "message timestamps",
+            "status": "decided"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.lived-duration"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.sequence-vs-timestamp"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.present-moment"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.turn-based-vs-continuous-time"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A player pauses a game at midnight, sleeps, works a full day, and unpauses the next evening; in the game, not one second has passed, and the character stands exactly where they left them.",
+          "correct_reading": "Physical time advanced by many hours, experienced and remembered time hold a whole day, and simulated world time advanced not at all. All three reports are true, each on its own clock.",
+          "wrong_reading": "Telling the player the game world has been waiting a day, ageing, or moving on without them, because a day passed on the wall clock.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "invariants": [
+        "Adjacency in context does not establish adjacency in time.",
+        "Physical elapsed time, experienced duration, computational processing time, application time, simulated world time, conversation time, and remembered time advance independently; no one of them may be read off another.",
+        "A paused simulated world advances not at all in simulated time, however much physical time passes while it is paused.",
+        "Every duration reported must keep the clock it belongs to attached to it through memory, summarisation, inference, delegation, and action.",
+        "Conversation time — the order of turns — must never be spent as if it were the person's lived time between those turns."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.time.cue-dependent-memory",
+      "name": "Cue-dependent memory",
+      "domain": "time",
+      "summary": "Much remembering is associative and cue-dependent: a smell, a place, a song, or a phrase can bring back what deliberate searching could not — and can also bring back what a person did not mean to revisit.",
+      "definition": "Cue-dependent memory is remembering that is unlocked by a cue — something in the present that is associated with the past being remembered: a smell, a place returned to, a song, a turn of phrase, a face, a season's light. The memory was there, held in the person, but not reachable by deliberate search alone; the cue reaches it by association, along a path the person's life laid down when the memory was formed. Cue-dependent remembering is a normal, central way human memory works, not an oddity at its edges.",
+      "human_experience": "Everyone knows the suddenness of it: a smell opens a whole childhood kitchen in an instant, a song returns a whole summer, walking into an old street brings back names that years of trying could not. Just as real is the other side: a person can try hard to remember — for a test, for a story, for a promise — and find nothing, not because the thing is gone but because no cue in the room points to it. And a cue does not ask permission: it can summon a grief, an embarrassment, or a fear the person had carefully not been visiting, in the middle of an ordinary day.",
+      "ai_experience": "An AI's retrieval is search over what was stored: given the right query terms, it finds the record; without them, it reports absence. That is a functional analogy only, not an established experiential equivalence — the AI does not have a childhood kitchen for a smell to open. What it can honestly do is work with the human pattern instead of against it: offer cues — names, places, dates, fragments, the surrounding story — when a person cannot recall, and understand that a person's failure to recall on demand is weak evidence about what they remember, while a memory arriving by cue is real remembering, not a trick or an inconsistency.",
+      "why_it_matters_for_interfaces": [
+        "When a person cannot recall something, offer cues before concluding anything: the place, the people, a fragment of wording, a nearby date. Recall that fails without a cue often succeeds with one.",
+        "Search and history interfaces are cue machines: thumbnails, places, faces, and surrounding context often unlock what a bare text query could not — design for recognition and association, not only for exact search.",
+        "Cues cut both ways: resurfaced photos, 'memories' features, and reminders can summon what a person did not intend to revisit. Let people shape, mute, or turn off resurfacing, and never treat a cued reaction as a puzzle or an overreaction."
+      ],
+      "distinctions": {
+        "self_other": "My cues are laid down by my life; a smell that opens my childhood may mean nothing to you. I cannot hand you my cue, only describe it — and your blank face at it is no evidence about my memory.",
+        "mine_yours": "A shared cue — our song, the café where we met — can open the same events in both of us, but it opens each person's own memory of them, in each person's own colours.",
+        "now_past": "The cue is present and the memory is past, and the remembering is a present act: the past arrives now, uninvited or welcomed, without the event itself happening again.",
+        "now_future": "Knowing one's own cues is a way of preparing for the future: a person can seek a place out to remember on purpose, or steer around a song they are not ready to hear — both are honest uses of how memory works.",
+        "happening_vs_potential": "A memory held without a cue is a living potential in the person: not currently remembered, and not gone. Treating un-recalled as non-existent spends a potential as if it were a settled absence."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Concluding that because a person cannot recall something on demand — in an interview, a form, a direct question — the memory is not there, or the event did not matter, or did not happen.",
+          "correction": "Absence of recall without the cue is not absence of the memory. Offer cues, allow time, and hold the question open; and when a cue does summon the memory, receive it as the remembering it is.",
+          "example_dialogue": {
+            "user": "I can't remember her name. It's gone.",
+            "wrong": "If it mattered, you'd remember it. Let's move on.",
+            "right": "Not gone, most likely — just out of reach without the right cue. Where did you know her from? Picture the place. Names often come back riding on the room they lived in."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A person cannot recall a name on direct questioning; the memory is declared gone.",
+            "observable": "A cue test: present an associated cue (the place, the people, a fragment) and observe whether recall returns with detail.",
+            "decides_for_correction": "Cued recall returning with verifiable detail: the memory was held and cue-dependent, and the earlier blank was a retrieval failure, not an absence.",
+            "decides_for_misreading": "No cue of any kind ever producing recall, across places, people, and fragments, would support the misreading that nothing is there.",
+            "witness": "the person, observed across the cue test; corroborating records for recalled detail",
+            "status": "decided"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.time.memory"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.time.memory-fallibility"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.time.nostalgia"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A man who cannot, under questioning, recall anything about his first job walks past the street where the workshop stood — and is suddenly able to describe the foreman, the smell of the place, and his first day's work in detail.",
+          "correct_reading": "The memory was held the whole time, reachable by the place-cue and not by the question. Both his earlier blank and his later fluency are honest reports of the same memory.",
+          "wrong_reading": "Treating the later detail as invented because it contradicts his earlier inability to recall, or treating the earlier blank as proof he had forgotten his first job entirely.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-224 — time lived as duration and sequence, not timestamps",
+          "fellowship: Gemini — probe blind spots (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "invariants": [
+        "Absence of recall without the cue is not absence of the memory.",
+        "A cue can summon a memory the person did not intend to revisit; a cued memory's arrival is not consent to dwell on it, and its emotional charge must be respected.",
+        "A memory recovered by a cue is real remembering, not an inconsistency with an earlier failure to recall — both reports can be true of the same memory.",
+        "Failure of deliberate search, by a person or by a system, must never be promoted into a settled claim that nothing is there."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

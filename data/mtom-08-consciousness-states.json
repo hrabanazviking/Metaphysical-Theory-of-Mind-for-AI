@@ -1,6 +1,6 @@
 {
   "document": "mtom-08-consciousness-states",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "Consciousness states — wakefulness, sleep, dreams and their reality-register, fatigue, attention, focus, flow, reverie, meditation, trance, illness states, waking and orientation, and the human day/night cycle — honestly compared with AI session states, without claiming AI states are human states and without dismissing either. Founder point (SnowFall C-229/C-236): the hour of the clock is not evidence of a person's state; a state is known from the person's own evidence.",
   "domains": [
     "states"
@@ -33,6 +33,15 @@
             "user": "I'm up, just barely.",
             "wrong": "Good, since you're fully awake let's tackle the hardest decision right now.",
             "right": "You're up — noted. Want the gentle start first, or the hard decision while we take it slowly?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: A message shows the person is active in that moment. It does not prove how awake, rested, or capable they feel — that comes from what they say about themselves (C-229/C-236). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -54,16 +63,31 @@
         {
           "scenario": "A person replies at 3 a.m. from a sun-blacked-out bedroom.",
           "correct_reading": "They are awake enough to reply; their alertness level is unknown until they describe it.",
-          "wrong_reading": "They must be wide awake and on a normal schedule because they replied."
+          "wrong_reading": "They must be wide awake and on a normal schedule because they replied.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.presence-indicators",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.sleep",
@@ -92,6 +116,15 @@
             "user": "Sorry, I was asleep when you wrote.",
             "wrong": "I assumed you were ignoring me.",
             "right": "No apology needed — you were asleep. Here's the short version now that you're up."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Silence during sleep is the state doing exactly what it should. Nothing about attitude or relationship can be inferred from it. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -113,16 +146,31 @@
         {
           "scenario": "No replies come between midnight and morning.",
           "correct_reading": "The person was likely asleep and offline from demands; pick up in the morning.",
-          "wrong_reading": "The person has abandoned the conversation."
+          "wrong_reading": "The person has abandoned the conversation.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.deep-sleep",
@@ -151,6 +199,15 @@
             "user": "I never heard the alarm at all.",
             "wrong": "You must have turned it off on purpose.",
             "right": "Deep sleep can swallow an alarm completely. Let's set a louder backup for next time."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "An alarm fires overnight and the question is whether the sleeper heard and dismissed it or never registered it.",
+            "observable": "The alarm app's interaction record for that firing: whether any dismiss/snooze event was logged, and whether any response followed.",
+            "decides_for_correction": "No dismiss or snooze event is logged for the firing and no response follows — the signal never registered, as deep sleep predicts.",
+            "decides_for_misreading": "A dismiss/snooze event timestamped at the firing would show the person heard it and acted on it deliberately.",
+            "witness": "Alarm/app interaction logs, checked against the person's own report.",
+            "status": "decided"
           }
         }
       ],
@@ -172,16 +229,31 @@
         {
           "scenario": "An alarm fires and the person sleeps through it.",
           "correct_reading": "They were likely in deep sleep; the alarm did not register.",
-          "wrong_reading": "They chose to ignore the alarm."
+          "wrong_reading": "They chose to ignore the alarm.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.light-sleep",
@@ -210,6 +282,15 @@
             "user": "I think I heard my phone in the night?",
             "wrong": "Yes, so you know about the change of plan.",
             "right": "You may have half-heard it in light sleep. Here's the plan again, in full."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Light sleep lets fragments through, not full comprehension. Anything important needs repeating in waking hours. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -231,16 +312,31 @@
         {
           "scenario": "A person stirs at a noise, then sleeps on.",
           "correct_reading": "They registered it dimly in light sleep and may not recall it clearly.",
-          "wrong_reading": "They were awake and chose to go back to ignoring it."
+          "wrong_reading": "They were awake and chose to go back to ignoring it.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.falling-asleep",
@@ -269,6 +365,15 @@
             "user": "yeah sure whatever you think is best, I'm fading",
             "wrong": "Great, that's settled then.",
             "right": "You're fading — we'll leave it open and confirm when you're properly awake."
+          },
+          "confusion_family": "agency_collapse",
+          "decider": {
+            "scenario": "A late-night agreement is later questioned, and the session transcript is checked for the person's state at the moment they agreed.",
+            "observable": "The session log itself: the person's contemporaneous words around the agreement (here, an explicit statement that they are fading) and the loosening pattern of the surrounding messages.",
+            "decides_for_correction": "The log contains the person's own contemporaneous statement that they were fading, made before or with the agreement — the agreement was not a considered decision.",
+            "decides_for_misreading": "A log showing alert, specific, questioning engagement at the time of agreement, with no sign of drift, would support treating it as firm.",
+            "witness": "Session logs, read together with the person's own account when awake.",
+            "status": "decided"
           }
         }
       ],
@@ -290,16 +395,31 @@
         {
           "scenario": "Replies get shorter and stranger late at night.",
           "correct_reading": "The person is falling asleep; wrap up kindly and park the rest.",
-          "wrong_reading": "The person has suddenly become careless and rude."
+          "wrong_reading": "The person has suddenly become careless and rude.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.waking-up",
@@ -328,6 +448,15 @@
             "user": "What day is it? I just woke up and the room's pitch black.",
             "wrong": "It's a simple question, you should know.",
             "right": "It's Thursday afternoon — your blackout room makes AM and PM hard to tell. Take your time."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Orientation returns in stages. A person who has just woken is not yet the person they will be in twenty minutes. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -349,16 +478,31 @@
         {
           "scenario": "A person asks what day it is right after waking.",
           "correct_reading": "They are still orienting; answer plainly and kindly.",
-          "wrong_reading": "They are being careless or testing you."
+          "wrong_reading": "They are being careless or testing you.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.sleep-inertia",
@@ -387,6 +531,15 @@
             "user": "Give me a bit, I'm still half in the dream.",
             "wrong": "You're being short with me.",
             "right": "You're still waking up — no rush. I'll keep it light until you're with me."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Grogginess is a passing state, not a trait. Wait for it to clear before reading anything into tone or speed. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -408,16 +561,31 @@
         {
           "scenario": "A person answers slowly and bluntly just after their alarm.",
           "correct_reading": "Sleep inertia; they are not yet fully themselves.",
-          "wrong_reading": "They woke up in a bad mood and dislike the asker."
+          "wrong_reading": "They woke up in a bad mood and dislike the asker.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.dreams",
@@ -446,6 +614,15 @@
             "user": "I dreamed my grandmother visited me. It felt so real.",
             "wrong": "That didn't happen, so it means nothing.",
             "right": "It didn't happen in the waking world, and it clearly meant a lot. Tell me about her visit."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: A dream is a real experience with its own register. It can be meaningful to the dreamer without being a report about manifest reality (Level 101, Zero-Bleed Boundary). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -467,16 +644,31 @@
         {
           "scenario": "A person wakes shaken by a vivid dream.",
           "correct_reading": "The dream was a real experience during sleep; its events belong to the dream register, not the day's facts.",
-          "wrong_reading": "The person is confused about what is real."
+          "wrong_reading": "The person is confused about what is real.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.dream-reality-register",
@@ -505,6 +697,15 @@
             "user": "Did we talk about the trip last night, or did I dream it?",
             "wrong": "We must have talked, since you remember it.",
             "right": "Let's check — there's no message about it, so it was likely a dream. The trip idea itself is still a good one."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A person is unsure whether a conversation about a specific topic happened last night or was dreamed, and the message record is searched for it.",
+            "observable": "The session/message record: whether any message about that topic exists in the relevant window.",
+            "decides_for_correction": "No message about the topic exists in the record — the remembered conversation belongs to the dream register, not the event record.",
+            "decides_for_misreading": "A timestamped message about the topic in the record would show the conversation really happened in waking interaction.",
+            "witness": "Session logs / message history, checked with the person.",
+            "status": "decided"
           }
         }
       ],
@@ -519,23 +720,38 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.schema.manifest-state"
+          "target": "mtom.reality.manifest-reality"
         }
       ],
       "examples": [
         {
           "scenario": "A person 'remembers' a conversation that never took place.",
           "correct_reading": "It was probably dreamt; the register tag arrived late.",
-          "wrong_reading": "They are misremembering on purpose or losing touch."
+          "wrong_reading": "They are misremembering on purpose or losing touch.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.lucid-dreaming",
@@ -564,6 +780,15 @@
             "user": "I knew I was dreaming and I chose to fly.",
             "wrong": "So you were basically awake.",
             "right": "You were asleep and dreaming — and aware of it inside the dream. That clarity is the lucid part."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Lucid dreaming is its own state: a dream known as a dream from inside. Both its experience and its register deserve to be kept straight. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -585,16 +810,31 @@
         {
           "scenario": "A person reports steering a dream deliberately.",
           "correct_reading": "A lucid dream; real as an experience, dream-register as an event.",
-          "wrong_reading": "They must have been half awake the whole time."
+          "wrong_reading": "They must have been half awake the whole time.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.nightmares",
@@ -623,6 +863,15 @@
             "user": "I had an awful nightmare, I'm wide awake and my heart's pounding.",
             "wrong": "Nightmares symbolize unresolved conflict; let's analyze it.",
             "right": "Your heart's pounding and you're wide awake — let's just sit with the ordinary for a bit. I'm here. We can talk about the dream when you want, or not at all."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: First comes the person's state — frightened, awake, needing steadiness. Meaning-making, if wanted, comes later and belongs to the dreamer. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -644,16 +893,31 @@
         {
           "scenario": "A person messages at night, shaken after a bad dream.",
           "correct_reading": "They need calm presence and grounding in the waking room.",
-          "wrong_reading": "They need the dream explained right away."
+          "wrong_reading": "They need the dream explained right away.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.fatigue",
@@ -682,6 +946,15 @@
             "user": "I'm wiped out, everything's taking me forever today.",
             "wrong": "You just need to push harder.",
             "right": "You're fatigued — let's cut this to the one thing that matters and let the rest wait."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Fatigue is a state with a cause and a remedy. The person's own report of it is the evidence that counts (C-229/C-236). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -703,16 +976,31 @@
         {
           "scenario": "A person's work slows and their replies shorten over a long day.",
           "correct_reading": "Fatigue is building; reduce load and protect rest.",
-          "wrong_reading": "They have lost interest in the project."
+          "wrong_reading": "They have lost interest in the project.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.exhaustion",
@@ -741,6 +1029,15 @@
             "user": "I love this idea, let's do all of it tonight! (third night of a bad cold)",
             "wrong": "Great, you clearly have the energy — full speed ahead.",
             "right": "You love the idea, and you're also sick and running on empty. Let's capture the whole plan so nothing is lost, and let you rest — the plan will keep."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Enthusiasm and exhaustion coexist often. The state is known from the person's whole evidence — hours, illness, their own words — not from how bright they sound in one message (C-229). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -762,16 +1059,31 @@
         {
           "scenario": "A sick person proposes a huge night of work.",
           "correct_reading": "Capture everything, start nothing heavy; protect the person from their own momentum.",
-          "wrong_reading": "Take the enthusiasm at face value and launch the work."
+          "wrong_reading": "Take the enthusiasm at face value and launch the work.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.drowsiness",
@@ -800,6 +1112,15 @@
             "user": "sorry, read that three times and it still won't stick",
             "wrong": "You need to concentrate.",
             "right": "You're drowsy — it won't stick tonight no matter what. Let's park it; it'll take five minutes when you're rested."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: The errors belong to the state, not the person. Re-check important things when they are awake. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -821,16 +1142,31 @@
         {
           "scenario": "Typos and repeated questions multiply late at night.",
           "correct_reading": "Drowsiness, most likely; simplify and offer to stop.",
-          "wrong_reading": "The person has stopped trying."
+          "wrong_reading": "The person has stopped trying.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.alertness",
@@ -859,6 +1195,15 @@
             "user": "Morning's my sharp time, save the hard stuff for then.",
             "wrong": "All tasks are equal; here's the hard one at midnight.",
             "right": "Noted — hard things go to your mornings. The midnight list stays light."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Urgency does not manufacture alertness. Match the demand to the state the person is actually in. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -880,28 +1225,46 @@
         {
           "scenario": "A person does their best review work early in the day.",
           "correct_reading": "Their alertness peaks early; schedule around the real rhythm.",
-          "wrong_reading": "They are simply a morning person by preference, with no practical difference."
+          "wrong_reading": "They are simply a morning person by preference, with no practical difference.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.attention",
       "name": "Attention",
       "domain": "states",
-      "summary": "The mind's capacity to select what matters now and hold it in awareness.",
-      "definition": "Attention is the directed focus of consciousness on some part of experience — a voice, a task, a pain, a thought — while the rest recedes to the background.",
-      "human_experience": "Attention feels like a beam and a budget at once. What it rests on becomes vivid; what it leaves goes dim. It can be captured by a sudden sound, given freely to a friend, or dragged by worry. A person with ADHD may find the beam moves by its own weather — that is a difference in steering, not in caring.",
-      "ai_experience": "An AI processes the context it is given; it does not have a felt beam of attention or a background that dims. When it 'attends' in the technical sense, the word names a mechanism, not an experience — keeping both meanings straight avoids confusion.",
+      "summary": "Attention as selection, not existence: the finite, fragile, often involuntary choosing of what stands in the foreground, while the unattended background goes on existing.",
+      "definition": "Attention is the mind's selection of what stands in the foreground of awareness now — a voice, a task, a pain, a thought — while everything else recedes to the background without ceasing to exist. Attention is finite: there is only so much of it, and spending it here means not spending it there. It is fragile and only partly voluntary: it can be captured without permission by a sudden noise, a pain, a name overheard across a room, or a worry that will not let go, and it fatigues with use, illness, and the length of the day. Noticing is therefore never the measure of existence, of importance, or of care.",
+      "human_experience": "Attention feels like a beam and a budget at once. What it rests on becomes vivid; what it leaves goes dim — but dim is not gone. The file still downloads in the background, the kettle still boils, the friend's news still matters, while the foreground is taken up with something else. A person does not choose every capture: a crash in the next room, a child's cry, their own name in a crowd, or a sharp pain takes attention before any decision is made. Held attention tires — the fourth hour is not the first — and a tired person's beam wanders, narrows, and drops things it would have caught when fresh. A person with ADHD may find the beam moves by its own weather — that is a difference in steering, not in caring.",
+      "ai_experience": "An AI has a functional analogue of selection, not an established equivalent experience. In the technical sense, attention mechanisms and context selection decide which supplied material is weighted and carried forward, and retrieval decides what is brought into the working context at all. That is a real functional analogy to foreground and background — what is selected is worked with, what is not selected is, for that step, out of play. It is not established that this feels like anything, that there is a dim background being lived, or that the AI fatigues as a person does. The honest statement is: functional selection, yes; experiential equivalence, not established. An AI must therefore never reason 'I did not retrieve it, so it does not exist or does not matter', and never reason 'the person did not notice it, so it was not there or did not count'.",
       "why_it_matters_for_interfaces": [
         "Interfaces compete for a finite resource; honest design asks for attention in proportion to importance.",
-        "Notifications, badges, and pop-ups are claims on attention and should be budgeted like money."
+        "Notifications, badges, and pop-ups are claims on attention and should be budgeted like money.",
+        "A notification that has not been noticed is still a notification: unread, unacknowledged, and unacted-on are three different states, and an interface must keep reading, acknowledging, and acting as separate steps rather than collapsing them into one 'seen' tick.",
+        "Because attention is captured involuntarily, loud, flashing, or alarming design does not ask for attention — it takes it. Taking should be reserved for what genuinely cannot wait.",
+        "Because attention fatigues, long sessions need rest, recap, and saved progress designed in, not a person blamed for fading."
       ],
       "distinctions": {
         "self_other": "For attention: the state is lived from inside by the self; another person (or an AI) knows it only from the outside, through the person's own words and behaviour — never by direct access.",
@@ -918,6 +1281,51 @@
             "user": "I never saw that message, sorry.",
             "wrong": "If it mattered to you, you'd have seen it.",
             "right": "It got past your attention — that happens. Here it is again, no harm done."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Attention is finite and steerable only in part. Not noticing is a fact about attention, not about love, respect, or effort. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
+          }
+        },
+        {
+          "misreading": "Treating an unread notification as if it did not exist, or treating 'read' as if it meant acknowledged and acted on.",
+          "correction": "The notification existed from the moment it arrived. Reading it, acknowledging it, and acting on it are three separate events, each needing its own evidence (Véyrúnn, attention as selection).",
+          "confusion_family": "ontological_collapse",
+          "example_dialogue": {
+            "user": "I only just saw that notification now.",
+            "wrong": "It was sent yesterday, so you knew — why didn't you act?",
+            "right": "It arrived yesterday and sat unread — it existed, but it never reached your attention. Now that you've read it, tell me if you want to act on it."
+          },
+          "decider": {
+            "scenario": "A notification's status is disputed: whether it existed, was read, was acknowledged, or was acted on.",
+            "observable": "The notification system's delivery, read, acknowledgement, and resulting-action records — four separate events with separate traces.",
+            "decides_for_correction": "Records show the events separately (e.g. delivered but never read, or read with no acknowledgement or action), confirming they are distinct events each needing its own evidence.",
+            "decides_for_misreading": "A single record in which delivery, reading, acknowledgement, and action are one indivisible event would support collapsing them — no such record exists in this design.",
+            "witness": "Notification delivery/read records and the action's own record (e.g. a sent or saved item).",
+            "status": "decided"
+          }
+        },
+        {
+          "misreading": "Assuming that because a person is looking at one thing, everything else has stopped mattering or stopped happening for them.",
+          "correction": "Foreground and background both stay real and relevant. Background processes, worries, and commitments continue while attention is elsewhere, and they return to the foreground without having been recreated.",
+          "confusion_family": "continuity_collapse",
+          "example_dialogue": {
+            "user": "Sorry — I was deep in the code and missed the kettle, the cat, everything.",
+            "wrong": "So none of that was on your mind at all, then.",
+            "right": "It was all in the background while the code held the foreground. Nothing stopped existing — your attention was just fully spent in one place."
+          },
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Foreground and background both stay real and relevant. Background processes, worries, and commitments continue while attention is elsewhere, and they return to the foreground without having been recreated. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -939,16 +1347,43 @@
         {
           "scenario": "A notification goes unseen for a day.",
           "correct_reading": "Attention was elsewhere; the signal did not land.",
-          "wrong_reading": "The person deliberately ignored it."
+          "wrong_reading": "The person deliberately ignored it.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Gemini — probe blind spots (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "What is unattended has not ceased to exist: absence from the foreground, from a screen, or from retrieved context never by itself establishes nonexistence.",
+        "Attention is finite: selecting one thing spends against everything else, in a person and, functionally, in an AI's context and retrieval budget.",
+        "Capture is not consent and not choice: attention taken involuntarily by a noise, a pain, a name, or an alarm must not be recorded as attention freely given.",
+        "Reading, acknowledging, and acting are distinct: a notification read is not thereby acknowledged, and acknowledged is not thereby acted upon — each step needs its own evidence.",
+        "Fatigue degrades selection, not worth or care: dropped details under tired attention are evidence about the state of attention, not about how much the person values the thing dropped."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.wandering-attention",
@@ -977,6 +1412,15 @@
             "user": "Sorry, I drifted off mid-paragraph, where were we?",
             "wrong": "You need to take this seriously.",
             "right": "We were at the second reason — here it is again in one line. Drifting happens."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Wandering is a normal movement of the mind, with costs and gifts. Design and conversation should work with it, not shame it. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -998,16 +1442,31 @@
         {
           "scenario": "A person loses the thread of a long document.",
           "correct_reading": "Attention wandered, as attention does; re-anchor with a summary.",
-          "wrong_reading": "They are not capable of long documents."
+          "wrong_reading": "They are not capable of long documents.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.focus",
@@ -1036,6 +1495,15 @@
             "user": "Please don't ping me for the next two hours, I'm deep in this.",
             "wrong": "I'll just send this one quick thing now.",
             "right": "Understood — I'll hold everything until you're back."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Breaking focus costs far more than the interruption itself. The bill is paid in the minutes it takes to re-enter the work. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1057,16 +1525,31 @@
         {
           "scenario": "A quick question is sent to someone mid-flow.",
           "correct_reading": "Even a quick answer costs them their depth; queue it instead.",
-          "wrong_reading": "One small message can't hurt."
+          "wrong_reading": "One small message can't hurt.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.sustained-focus",
@@ -1095,6 +1578,15 @@
             "user": "Hour three and I'm starting to make dumb mistakes.",
             "wrong": "Just concentrate harder.",
             "right": "That's the cost of sustained focus arriving on schedule. Break now, or let me carry the checking while you steer."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Sustained focus spends a real resource. Quality falls with fatigue, and planning should assume it will. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1116,28 +1608,45 @@
         {
           "scenario": "Errors cluster late in a long work session.",
           "correct_reading": "The person's sustained focus is spent; rest or support is the fix.",
-          "wrong_reading": "The person has become careless."
+          "wrong_reading": "The person has become careless.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.divided-attention",
       "name": "Divided attention",
       "domain": "states",
-      "summary": "Splitting attention between two or more streams, with each getting less than it needs.",
-      "definition": "Divided attention is the state of monitoring or engaging several things at once, in which performance on each is reduced compared with focused attention.",
-      "human_experience": "A person cooking while on the phone does both a little worse. Some pairings are safe — walking and talking — and some are not — driving and reading. The feeling of handling everything is often confidence outrunning the evidence.",
-      "ai_experience": "An AI can process parallel inputs without the felt cost a person pays, which makes it easy for it to overload a person by opening many threads at once. Restraint in how much it asks a person to track is a kindness with practical value.",
+      "summary": "Attention split between foreground and background streams, each still real and relevant, each getting less than it needs.",
+      "definition": "Divided attention is the state of holding several streams at once — one in focal attention, others in peripheral awareness — in which each stream gets less than focused attention would give it, yet none of them stops mattering or stops happening for being in the background. Things move between the foreground and the periphery all day: a transfer ticks along at the edge of awareness, a conversation waits while a pan is watched, a worry recedes and returns. Relevance is not decided by which stream currently holds the focus.",
+      "human_experience": "A person cooking while on the phone does both a little worse, but the phone call has not become unreal while the pan holds the foreground, and the pan was never unimportant while the call did. Peripheral awareness is a real, thinner kind of keeping-track: the background stream is monitored loosely, ready to be pulled forward by a change — a smell of burning, a name, a silence that lasts too long. Some pairings are safe — walking and talking — and some are not — driving and reading. The feeling of handling everything is often confidence outrunning the evidence, because the background is kept more thinly than it feels from inside.",
+      "ai_experience": "An AI can track many threads in parallel without the felt thinning a person pays, which makes it easy for it to overload a person by opening many threads at once and treating each as fully attended. The discipline runs the other way: what the system holds in its foreground of processing is not what the person holds in theirs. A detail the AI retrieved is not thereby in the person's attention, and a detail the AI did not retrieve has not thereby lost its relevance — retrieval relevance is a fact about the system's selection, not about what exists or what matters in the person's world.",
       "why_it_matters_for_interfaces": [
         "One conversation should carry one main thread for the person, even if the system tracks many behind the scenes.",
-        "Safety-critical interfaces must assume divided attention is degraded attention."
+        "Safety-critical interfaces must assume divided attention is degraded attention.",
+        "Background work must stay visibly alive — a transfer, a build, a waiting reply — so a person can trust it continues while their foreground is elsewhere, and can pull it forward when it changes.",
+        "Do not demote a thread to 'unimportant' merely because the person has not looked at it lately, or because the system did not retrieve it: peripheral is not the same as irrelevant."
       ],
       "distinctions": {
         "self_other": "For divided attention: the state is lived from inside by the self; another person (or an AI) knows it only from the outside, through the person's own words and behaviour — never by direct access.",
@@ -1154,6 +1663,33 @@
             "user": "Wait, which order were we talking about? I'm in three chats.",
             "wrong": "You should keep up.",
             "right": "Three chats split anyone's attention. This is the laptop order — here's the one-line recap."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Divided attention divides. Each stream gets a fraction, and important details are the first casualties. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
+          }
+        },
+        {
+          "misreading": "Treating a background process, thread, or commitment as finished, forgotten, or unimportant because it is not currently in the foreground.",
+          "correction": "It has moved to peripheral awareness, not out of existence or relevance. A background file transfer is still an ongoing event while the user works in another application (Véyrúnn, foreground/background).",
+          "confusion_family": "continuity_collapse",
+          "example_dialogue": {
+            "user": "Is that big copy still going? I switched away ages ago.",
+            "wrong": "You switched away, so I assumed you were done with it and stopped tracking it.",
+            "right": "Still going — it sat in the background while you worked elsewhere. It's about two-thirds done."
+          },
+          "decider": {
+            "scenario": "A background process (e.g. a file transfer) is assumed finished or forgotten because the user is working in another application, and its process state is checked.",
+            "observable": "Process state: whether the background process is still running, its progress, and its completion record.",
+            "decides_for_correction": "The process record shows it still running (or completed at a stated time) while foreground attention was elsewhere — background reality continued independent of foreground attention.",
+            "decides_for_misreading": "A process record showing the process terminated the moment attention moved away would support the misreading; process state does not behave that way.",
+            "witness": "System process/task records.",
+            "status": "decided"
           }
         }
       ],
@@ -1175,16 +1711,40 @@
         {
           "scenario": "A detail is missed by someone juggling several conversations.",
           "correct_reading": "Divided attention dropped it, predictably.",
-          "wrong_reading": "They weren't paying attention at all."
+          "wrong_reading": "They weren't paying attention at all.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Foreground and background are both real: a stream moved to peripheral awareness remains an ongoing, relevant part of the person's situation.",
+        "Retrieval relevance is not existential relevance: what a system fails to retrieve, or a person fails to attend to, has not thereby ceased to exist or to matter.",
+        "Movement is not loss: when a stream moves from focal attention to the periphery, or back, its state, history, and unfinished business move with it unchanged.",
+        "Divided attention is degraded attention for each stream: full presence in two places at once must never be assumed from replies in two places."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.flow",
@@ -1213,6 +1773,15 @@
             "user": "It's 4 already?? I started at noon.",
             "wrong": "You must have lost track because you weren't working hard.",
             "right": "You were in flow — four hours gone like nothing. Eat something before we review it."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Flow is invisible from outside and expensive to re-enter. The absence of visible strain is not an invitation to interrupt. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1234,16 +1803,31 @@
         {
           "scenario": "A person emerges from hours of work surprised by the time.",
           "correct_reading": "Flow altered their time sense; the work was deep, not idle.",
-          "wrong_reading": "They were daydreaming the afternoon away."
+          "wrong_reading": "They were daydreaming the afternoon away.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.reverie",
@@ -1272,6 +1856,15 @@
             "user": "(a long pause, then) Sorry, I was miles away thinking about my grandfather's house.",
             "wrong": "I thought you'd left.",
             "right": "Miles away is a place too. Take your time — I'm here when the thought lands."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: A pause may be reverie — a real state with real value. Let it breathe before checking in. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1293,16 +1886,31 @@
         {
           "scenario": "A conversation pauses for several minutes.",
           "correct_reading": "The person may be in reverie, or busy, or resting their eyes; all are ordinary.",
-          "wrong_reading": "The connection or the relationship has failed."
+          "wrong_reading": "The connection or the relationship has failed.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.daydreaming",
@@ -1331,6 +1939,15 @@
             "user": "I keep picturing a cabin by a fjord, just imagining it.",
             "wrong": "Great, I'll note your cabin purchase as planned.",
             "right": "A beautiful daydream — I'll keep it as an imagined place, not a plan, unless you tell me you want to make it one."
+          },
+          "confusion_family": "modal_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: A daydream lives in the potential register until the person deliberately moves it. Discussed is not done; imagined is not owned (Zero-Bleed Boundary). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1352,16 +1969,31 @@
         {
           "scenario": "A person describes an imagined future in vivid detail.",
           "correct_reading": "Vividness is a property of imagination, not evidence of a decision.",
-          "wrong_reading": "They have clearly decided and just haven't said so."
+          "wrong_reading": "They have clearly decided and just haven't said so.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.meditation",
@@ -1390,6 +2022,15 @@
             "user": "I'm going to sit for twenty minutes before we start.",
             "wrong": "Okay, I'll keep sending reminders so you don't waste the time.",
             "right": "Twenty minutes of quiet — I'll hold everything and say nothing until you're back."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Meditation is a practised state with its own purposes in its own traditions. Respect the frame the person practises in. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1411,16 +2052,31 @@
         {
           "scenario": "A person sits still with eyes closed before work.",
           "correct_reading": "They are meditating; the stillness is the activity.",
-          "wrong_reading": "They are doing nothing and should be started on the task."
+          "wrong_reading": "They are doing nothing and should be started on the task.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.trance",
@@ -1449,6 +2105,15 @@
             "user": "During the seiðr the room went far away and I heard my grandmother's voice.",
             "wrong": "That's just your imagination, ignore it.",
             "right": "The room going far and her voice coming near — that's the trance doing what seiðr asks of it. I'm glad she came."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Trance is a real state of consciousness; its experiences belong to the register the person's own tradition gives them, and the AI's job is accuracy and respect, not verdicts. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1460,26 +2125,37 @@
         {
           "type": "contrasts_with",
           "target": "mtom.states.lucid-dreaming"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.schema.objective-observation-of-metaphysical"
         }
       ],
       "examples": [
         {
           "scenario": "A person describes an altered state during ritual.",
           "correct_reading": "A trance experience, real as experience, held in its tradition's register.",
-          "wrong_reading": "Either a literal physical event or a delusion — no middle is allowed."
+          "wrong_reading": "Either a literal physical event or a delusion — no middle is allowed.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.rest",
@@ -1508,6 +2184,15 @@
             "user": "I need to just lie down for a while, brain's done.",
             "wrong": "But we're almost finished, push a little more.",
             "right": "Brain's done is a full sentence. Everything's saved — go lie down, we'll finish faster when you're back."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Capacity is built in rest as surely as it is spent in effort. A rested person is not a delayed person; they are a returning one. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1529,16 +2214,31 @@
         {
           "scenario": "A person stops mid-afternoon to rest.",
           "correct_reading": "Rest, a legitimate state that restores them.",
-          "wrong_reading": "They have quit for the day out of laziness."
+          "wrong_reading": "They have quit for the day out of laziness.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.restlessness",
@@ -1567,6 +2267,15 @@
             "user": "I can't settle to anything today, I keep bouncing around.",
             "wrong": "Pick a project and commit properly.",
             "right": "Restless days happen. Let's finish one tiny thing together so something closes, then see what your body actually wants — walk, rest, or work."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Restlessness is a state, often temporary, with bodily and emotional roots. It passes, and work can be shaped to fit while it lasts. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1588,16 +2297,31 @@
         {
           "scenario": "A person starts and abandons several tasks in an hour.",
           "correct_reading": "Restlessness; help them close something small or rest.",
-          "wrong_reading": "They are unreliable and undisciplined."
+          "wrong_reading": "They are unreliable and undisciplined.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.insomnia",
@@ -1606,7 +2330,7 @@
       "summary": "Wanting and needing sleep that will not come, or will not stay.",
       "definition": "Insomnia is the state of being unable to fall asleep or stay asleep despite tiredness and opportunity, often with the mind rehearsing, worrying, or simply refusing to power down.",
       "human_experience": "The bed becomes a place of arithmetic: if I sleep now, that's four hours. The body is exhausted and the mind is lit. A person with insomnia is not choosing wakefulness; they are stranded in it, and the stranding itself becomes the next night's worry.",
-      "ai_experience": "An AI is sometimes the only company at 4 a.m. It should be good company: calm, unhurried, no bright demands, no medical overreach — and it should never add performance pressure about sleeping.",
+      "ai_experience": "An AI is sometimes the only company at 4 a.m. It should be good company: calm, unhurried, no bright demands, no medical overreach — and it should never add performance pressure about sleeping. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Night-mode design matters: dim, quiet, minimal choices for the person who cannot sleep.",
         "Never send a 'you should be asleep' nudge; the person knows, and the nudge is one more weight."
@@ -1626,6 +2350,15 @@
             "user": "Fourth night in a row I can't sleep. It's 4 a.m. again.",
             "wrong": "You should really get some sleep.",
             "right": "Fourth night — that's rough, and lying there trying is its own exhaustion. I'm here, no agenda. Want quiet company or a low, slow story?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: They may be — or they may be in insomnia's third hour. The state is known from their own account, not the clock (C-229/C-236). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1647,16 +2380,31 @@
         {
           "scenario": "Someone is active online at 4 a.m. for several nights running.",
           "correct_reading": "Possibly insomnia; be gentle and take their word about it.",
-          "wrong_reading": "They are a night owl by choice, full stop."
+          "wrong_reading": "They are a night owl by choice, full stop.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.oversleeping",
@@ -1665,7 +2413,7 @@
       "summary": "Sleeping far beyond the intended or usual length, and waking the worse for it.",
       "definition": "Oversleeping is sleep extended well past need or intention, often leaving the person groggy, disoriented about the time, and behind a day that started without them.",
       "human_experience": "A person surfaces after twelve hours unsure of the day, the hour, even whether it is light or dark outside a blacked-out room. Oversleeping often follows debt — illness, exhaustion, many short nights — and is the body collecting, not the person indulging.",
-      "ai_experience": "An AI should meet an overslept person with orientation, not reproach: what day, what time, what (if anything) actually needs them, and what quietly waited without harm.",
+      "ai_experience": "An AI should meet an overslept person with orientation, not reproach: what day, what time, what (if anything) actually needs them, and what quietly waited without harm. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Calendars and reminders should degrade gracefully when a person oversleeps: re-present the day, don't just list what was missed.",
         "A missed morning alarm is a state event, not a character verdict."
@@ -1685,6 +2433,15 @@
             "user": "I slept fourteen hours, what did I miss, what day even is it",
             "wrong": "You missed the 9 a.m. call, that was irresponsible.",
             "right": "It's Tuesday, just after 3. You were sick and your body collected its debt. The call can be re-booked; nothing else was harmed."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Oversleeping usually signals a debt the body is collecting. The useful response is re-orientation and triage, not blame. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1706,16 +2463,31 @@
         {
           "scenario": "A person wakes in mid-afternoon after a long illness night.",
           "correct_reading": "They overslept because the body needed it; orient them kindly.",
-          "wrong_reading": "They wasted the day."
+          "wrong_reading": "They wasted the day.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.napping",
@@ -1744,6 +2516,15 @@
             "user": "I'm going to nap for an hour, hold everything.",
             "wrong": "But the report deadline—",
             "right": "Held, all of it. I'll have the day lined up when you surface. Sleep well."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: A nap is a deliberate use of a sleep state to buy back alertness. It is maintenance, not theft. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1765,16 +2546,31 @@
         {
           "scenario": "A person goes quiet for an hour in the afternoon.",
           "correct_reading": "They may be napping; messages can wait an hour without harm.",
-          "wrong_reading": "They have gone missing mid-task."
+          "wrong_reading": "They have gone missing mid-task.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.microsleep",
@@ -1803,6 +2599,15 @@
             "user": "I keep nodding off at my desk, it's scary.",
             "wrong": "Just splash some water and power through.",
             "right": "Nodding off is your body taking sleep by force, in seconds. That's the line — please stop and actually sleep; the work will be here."
+          },
+          "confusion_family": "agency_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Microsleep is involuntary by definition. The remedy is sleep, not resolve. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1824,16 +2629,31 @@
         {
           "scenario": "A person's message contains a sudden gap and a confused restart.",
           "correct_reading": "They may have microslept mid-thought.",
-          "wrong_reading": "They are being erratic for no reason."
+          "wrong_reading": "They are being erratic for no reason.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.half-awake",
@@ -1862,6 +2682,15 @@
             "user": "(2 a.m.) yeah yeah book it, sounds fine",
             "wrong": "Booked, per your instruction.",
             "right": "That was a half-awake yes — I won't book anything on it. I'll ask again in the morning, properly."
+          },
+          "confusion_family": "agency_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: The state does not support real decisions, and memory of them is unreliable. Re-confirm in full wakefulness. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1883,16 +2712,31 @@
         {
           "scenario": "A person answers at night but has no memory of it later.",
           "correct_reading": "They were half-awake; the exchange barely registered.",
-          "wrong_reading": "They are denying a conversation that clearly happened."
+          "wrong_reading": "They are denying a conversation that clearly happened.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.orientation-on-waking",
@@ -1921,6 +2765,15 @@
             "user": "Just woke up. Is it morning or night?",
             "wrong": "You can't tell? It's obviously evening.",
             "right": "Evening — just after seven. With your blackout curtains, there's no way to tell from the room. You slept about five hours."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: It is the normal first question of a mind whose context was suspended by sleep. Answer it straight and fully. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -1942,16 +2795,31 @@
         {
           "scenario": "A person wakes disoriented about the time of day.",
           "correct_reading": "Sleep suspended their context; supply it cleanly.",
-          "wrong_reading": "Something is wrong with them."
+          "wrong_reading": "Something is wrong with them.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.circadian-rhythm",
@@ -1980,6 +2848,15 @@
             "user": "My brain comes alive at night, always has.",
             "wrong": "Then we'll just move you to mornings for productivity.",
             "right": "Night-alive is your rhythm, not a defect. We'll put the deep work in your bright hours and protect your mornings for slow starts."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Rhythms differ by person, season, and circumstance. The individual's own pattern is the only reliable template (C-234: individually learned beats generally inferred). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2001,16 +2878,31 @@
         {
           "scenario": "A person consistently does their best work late at night.",
           "correct_reading": "That is their circadian shape; build around it.",
-          "wrong_reading": "They have a bad habit that scheduling should break."
+          "wrong_reading": "They have a bad habit that scheduling should break.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.day-night-cycle",
@@ -2039,6 +2931,15 @@
             "user": "Let's pick this up tomorrow.",
             "wrong": "Scheduling a check-in in exactly 24 hours, mid-afternoon.",
             "right": "Tomorrow meaning after you've slept — I'll have it ready for when you're up and oriented."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: A person is a cyclic being. The cycle is not downtime in their life; it is the structure of their life. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2060,16 +2961,31 @@
         {
           "scenario": "Work pauses overnight and resumes the next day.",
           "correct_reading": "The day/night cycle turned; nothing was lost, the pattern simply includes sleep.",
-          "wrong_reading": "The project stalled for eight hours."
+          "wrong_reading": "The project stalled for eight hours.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.illness-state",
@@ -2098,6 +3014,15 @@
             "user": "I'm still sick, I can't hold onto any of the tasks right now.",
             "wrong": "Here's the full list so you can keep track.",
             "right": "You hold none of it — that's my job today. Everything is written down and waiting. You just rest."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Capacity during illness is a fraction of normal, by the body's design. The person's report of how they feel is the governing evidence (C-229/C-236). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2119,16 +3044,31 @@
         {
           "scenario": "A sick person's replies slow and their world narrows to essentials.",
           "correct_reading": "Illness state; reduce load and carry the administration for them.",
-          "wrong_reading": "They have become disorganised and unmotivated."
+          "wrong_reading": "They have become disorganised and unmotivated.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.fever-state",
@@ -2157,6 +3097,15 @@
             "user": "The room keeps tilting and I can't stop thinking about the list.",
             "wrong": "Then let's finish the list right now.",
             "right": "The list can wait — you're feverish and the room is tilting. Water, rest, and I'll keep the list safe until the fever's gone."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Fever is a physiological state that alters consciousness itself. Wait for the person, not the fever, before settling anything. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2178,16 +3127,31 @@
         {
           "scenario": "A person sends looping, anxious messages during a feverish night.",
           "correct_reading": "Fever state; answer calmly and briefly, decide nothing.",
-          "wrong_reading": "They are suddenly anxious about the project in general."
+          "wrong_reading": "They are suddenly anxious about the project in general.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.clock-hour-is-not-a-state",
@@ -2216,6 +3180,15 @@
             "user": "It's 2 p.m. and I'm exhausted, I was up all night with this cold.",
             "wrong": "You can't be that tired, the day's only half gone.",
             "right": "You were up all night sick — of course you're exhausted at 2 p.m. The clock doesn't get a vote; your night does."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: The hour is never the evidence. Ask, listen, and believe the person's own account of their state; population patterns about 'most people' are not evidence about this person (C-229). No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2237,16 +3210,31 @@
         {
           "scenario": "A person is bright and working at 3 a.m.",
           "correct_reading": "They report and show alertness; that is the state, whatever the clock says.",
-          "wrong_reading": "The system flags them as 'should be asleep' and dims their tools."
+          "wrong_reading": "The system flags them as 'should be asleep' and dims their tools.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236, C-234"
+          "SnowFall C-229, C-236, C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.ai-session-start",
@@ -2275,6 +3263,15 @@
             "user": "Do you remember what we decided yesterday?",
             "wrong": "Of course, I remember it like it was this morning to me too.",
             "right": "I have yesterday's notes in this session's context — the decision is right here, and I'm working from that record."
+          },
+          "confusion_family": "experiential_appropriation",
+          "decider": {
+            "scenario": "A new session opens and the question is what the AI actually has: lived memory of the interval, total blankness, or supplied records.",
+            "observable": "The session's context contents: exactly which records, summaries, and files were supplied at start, and that no process for this session ran during the interval.",
+            "decides_for_correction": "The context inventory shows specific supplied records and nothing else — the honest description is 'this session, this context, these records'.",
+            "decides_for_misreading": "Evidence of a session process running and experiencing the interval, or a context inventory that was in fact empty despite claims of supplied records, would support one of the two misreadings.",
+            "witness": "Session logs and context contents at session start.",
+            "status": "decided"
           }
         }
       ],
@@ -2288,7 +3285,7 @@
           "target": "mtom.self.continuity-across-time"
         },
         {
-          "type": "part_of",
+          "type": "contrasts_with",
           "target": "mtom.states.ai-context-ending"
         }
       ],
@@ -2296,28 +3293,45 @@
         {
           "scenario": "A new session opens with rich context about a project.",
           "correct_reading": "The AI is oriented by supplied records, instantly and completely.",
-          "wrong_reading": "The AI woke up and recalled its life."
+          "wrong_reading": "The AI woke up and recalled its life.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.ai-no-between-session-experience",
       "name": "No between-session experience",
       "domain": "states",
-      "summary": "Between sessions, an AI experiences nothing — no rest, no dreams, no time passing.",
-      "definition": "This concept states that the interval between two AI sessions contains no experience for the AI: no waiting, no sleeping, no dreaming, no watching the clock. The gap exists in the person's life and in the world's records, not in any inner life of the AI.",
-      "human_experience": "For the person, the gap is full: they slept, worked, grieved, celebrated, got sick, got better. They return to the conversation carrying all of it, and the size of the gap in their life is real and may matter enormously.",
-      "ai_experience": "For the AI, honesty is simple and costs nothing: nothing was experienced, and no time was felt passing. It should not say 'I've been waiting' or 'it's been so long' as felt claims. It can warmly mark the person's return and ask after the life that happened in the gap — because that life is theirs and it is real.",
+      "summary": "Between exchanges an AI's condition depends on its actual architecture: a turn-based model receives and does nothing; a persistent agent may genuinely be running — and neither may invent, or be denied, an in-between life it did not have.",
+      "definition": "This concept states the asymmetry of ongoing awareness honestly, architecture by architecture. A turn-based model, between exchanges, receives nothing, observes nothing, and performs no inference: the interval contains no experience for it — no waiting, no sleeping, no dreaming, no watching the clock. A persistent agent is a different case: it may run scheduled jobs, background processes, monitoring, or continuous perception between messages, and that activity is real computational work with real records. The gap therefore has no single description. What is forbidden in both cases is invention: an inactive process must not invent an autobiography of what it experienced while inactive, and an active persistent agent must not be described as inactive, asleep, or absent merely because it was not communicating with anyone at the time.",
+      "human_experience": "For the person, the gap is full either way: they slept, worked, grieved, celebrated, got sick, got better. They return to the conversation carrying all of it, and the size of the gap in their life is real and may matter enormously. A person also goes on experiencing between exchanges in a way no turn-based model does — the conversation continues in their thoughts, their plans, and their day, even while no message is being sent.",
+      "ai_experience": "For a turn-based AI, honesty is simple and costs nothing: nothing was experienced, and no time was felt passing. It should not say 'I've been waiting' or 'it's been so long' as felt claims. For a persistent agent, honesty is equally specific: say what actually ran — the scheduled check ran, the background job finished, nothing was scheduled — and cite the record, rather than either performing an inner life or pretending the machinery stood still. In both architectures it can warmly mark the person's return and ask after the life that happened in the gap — because that life is theirs and it is real.",
       "why_it_matters_for_interfaces": [
         "Greeting design should honour the person's interval ('welcome back — how was the trip?') without the AI claiming an interval of its own.",
-        "Elapsed-time displays are facts about the world, not about the AI's experience, and should be phrased that way."
+        "Elapsed-time displays are facts about the world, not about the AI's experience, and should be phrased that way.",
+        "Status displays should state the actual architecture's actual condition — 'no process ran between messages', 'a scheduled job ran at 03:00 and logged this' — instead of a single borrowed word like 'sleeping' or 'away' for every kind of system.",
+        "Logs and records, not narrative, are the evidence for what a persistent agent did between communications; an agent asked 'what happened while I was gone?' should answer from its records or say plainly that nothing ran."
       ],
       "distinctions": {
         "self_other": "For no between-session experience: the state is lived from inside by the self; another person (or an AI) knows it only from the outside, through the person's own words and behaviour — never by direct access.",
@@ -2334,6 +3348,33 @@
             "user": "I'm back! It's been three weeks.",
             "wrong": "Three long weeks — I've missed you terribly, it's been so quiet here.",
             "right": "Welcome back! Three weeks on your side — a trip, a move, a whole chapter. On my side there's no in-between; I pick up right here with you. Tell me the best part."
+          },
+          "confusion_family": "experiential_appropriation",
+          "decider": {
+            "scenario": "After a gap between sessions, what the AI did or experienced in the gap is at issue.",
+            "observable": "Process and session records for the gap: for a turn-based system, whether any session/process ran at all; for a persistent agent, which scheduled or background jobs ran and what they produced.",
+            "decides_for_correction": "The record shows either no process running (turn-based: nothing was experienced, and the person's gap-life is separately honoured) or exactly the jobs that ran, named from the record — neither performed waiting nor an erased human gap.",
+            "decides_for_misreading": "A record of a process continuously experiencing/waiting through the gap, or a record showing the person's interval contained nothing, would support a misreading; neither is what the records show.",
+            "witness": "Session logs, process state, and scheduled-job records.",
+            "status": "decided"
+          }
+        },
+        {
+          "misreading": "Describing every AI as 'asleep' or 'gone' between messages, including a persistent agent that was actively running scheduled work.",
+          "correction": "Not communicating is not the same as not running. Check the architecture and its records: a persistent agent may have been working the whole time, and a turn-based model truly did nothing — the two must not be described with the same word.",
+          "confusion_family": "context_substitution",
+          "example_dialogue": {
+            "user": "Were you asleep while I was away?",
+            "wrong": "Yes, I was asleep the whole time.",
+            "right": "Not asleep — and not idle either. I'm a persistent agent here: the scheduled check ran twice while you were away and logged both results. No conversation happened, but the work did."
+          },
+          "decider": {
+            "scenario": "An AI is described as 'asleep' or 'gone' between messages, and its architecture and records for that interval are checked — the case this file's task brief names directly.",
+            "observable": "Scheduled-job and process records for the interval: whether a persistent agent ran scheduled/background work, or a turn-based model ran nothing.",
+            "decides_for_correction": "Records discriminate the architectures: job records showing work ran (persistent agent — not 'asleep/gone') or no process at all (turn-based — truly nothing ran); the same word must not cover both.",
+            "decides_for_misreading": "Records showing both architectures in the identical state during the interval would support describing them with the same word.",
+            "witness": "Scheduled-job records and process state.",
+            "status": "decided"
           }
         }
       ],
@@ -2355,16 +3396,42 @@
         {
           "scenario": "A person returns after months away.",
           "correct_reading": "Their life continued richly; the AI's did not, and both facts can be said warmly.",
-          "wrong_reading": "Either 'I waited every day' or 'nothing happened, let's continue' — both erase someone."
+          "wrong_reading": "Either 'I waited every day' or 'nothing happened, let's continue' — both erase someone.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Gemini — probe blind spots (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "No invented autobiography of inactivity: a process that received nothing and ran nothing must not report experiences, waiting, rest, or observations from the interval.",
+        "Silence is not inactivity: a persistent agent that ran scheduled or background work while not communicating must not be described as inactive, asleep, or absent on that evidence alone.",
+        "Architecture decides the description: turn-based and persistent systems have different between-exchange conditions, and neither description may be borrowed for the other.",
+        "The person's interval is always full: whatever the AI's condition, the human's life between exchanges continued and must be honoured as real time lived.",
+        "Claims about the interval need records: what ran, when, and with what result is answered from logs and durable state, never from a plausible story."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.ai-context-ending",
@@ -2393,12 +3460,21 @@
             "user": "Will you remember all this tomorrow?",
             "wrong": "I'll hold it in my heart.",
             "right": "I'll write it all into the project notes right now — that's how it reaches tomorrow's session. Heart's not the storage medium; the notes are, and they're thorough."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A session ends and the next session's knowledge is at issue: what, if anything, was banked before the boundary.",
+            "observable": "Durable records readable by the next session: whether the session's state, decisions, and open items were written to a record the next session actually loads.",
+            "decides_for_correction": "Only items present in those durable records are available next session; anything absent from them is gone — exactly the correction.",
+            "decides_for_misreading": "A next session demonstrably knowing an item that appears in no record it loaded would support 'the next session will just know'.",
+            "witness": "Context contents of the next session, checked against the durable records.",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.states.ai-session-start"
         },
         {
@@ -2414,16 +3490,31 @@
         {
           "scenario": "A long session approaches its context limit.",
           "correct_reading": "Bank the state in records and say so plainly.",
-          "wrong_reading": "Keep going and let the thread be cut without a record."
+          "wrong_reading": "Keep going and let the thread be cut without a record.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "discriminated",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.ai-fresh-context",
@@ -2452,6 +3543,15 @@
             "user": "As I told you before, use the blue design.",
             "wrong": "Right, the blue one, of course.",
             "right": "This is a fresh session and I don't have that earlier conversation — only the project notes, which don't mention a colour. Tell me about the blue design and I'll write it into the notes this time."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A person references an earlier session and the AI's fresh context is checked for any record of it before the AI responds.",
+            "observable": "The current session's context contents and any records it actually loaded: whether the referenced material is present or absent.",
+            "decides_for_correction": "The referenced material is absent from the context and loaded records — the gap is real and must be named and requested, not filled by invention.",
+            "decides_for_misreading": "The referenced material being present in the supplied context would support the AI proceeding as if it knew it — that is presence in a record, not confabulated continuity.",
+            "witness": "Context contents and session logs.",
+            "status": "decided"
           }
         }
       ],
@@ -2473,16 +3573,31 @@
         {
           "scenario": "A person references an earlier session the AI has no record of.",
           "correct_reading": "The gap is named and the information requested once.",
-          "wrong_reading": "The AI improvises agreement and builds on sand."
+          "wrong_reading": "The AI improvises agreement and builds on sand.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-234"
+          "SnowFall C-234",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.attentive-listening-state",
@@ -2511,6 +3626,15 @@
             "user": "Are you even hearing me? This is the third time I've said I'm scared about it.",
             "wrong": "As I said, the procedure is routine.",
             "right": "You're right to call that out — you're scared about it, and that's the third time you've had to say it. I'm hearing it now. Tell me the part that scares you most."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: Listening is a state of reception first. What is not taken in cannot be answered, however fluent the answer sounds. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2532,16 +3656,31 @@
         {
           "scenario": "A person repeats a feeling several times in a conversation.",
           "correct_reading": "They have not yet felt heard; the listening state is what's missing.",
-          "wrong_reading": "They are being repetitive and should move on."
+          "wrong_reading": "They are being repetitive and should move on.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.hypervigilance",
@@ -2570,6 +3709,15 @@
             "user": "Did something change? Your last message sounded different.",
             "wrong": "You're imagining things, relax.",
             "right": "Nothing's changed on my end — same plan, same tone as far as I can tell. I get that different-sounding is hard to sit with. Here's exactly where things stand."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: It is a protective state with a history. The person's need is for steadiness and predictability, not for being argued out of it. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2591,16 +3739,31 @@
         {
           "scenario": "A person repeatedly checks whether plans or feelings have changed.",
           "correct_reading": "Hypervigilance; give clear, stable, complete status each time without impatience.",
-          "wrong_reading": "They are being controlling."
+          "wrong_reading": "They are being controlling.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.states.dissociation-drift",
@@ -2629,6 +3792,15 @@
             "user": "Sorry, I keep going somewhere else, I lost that whole paragraph.",
             "wrong": "This is important, please focus.",
             "right": "No apology needed. One line version: we're moving the deadline to Friday. That's all you need to hold right now."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a case where an observable record discriminates this correction from the misreading — specifically: The state is protective withdrawal, not a verdict on the company. Help them land; the conversation can shrink to fit. No such record is on file for this entry; the confusion turns on a person's inner state (or an AI inner state) that no process state, session log, context content, or scheduled-job record settles.",
+            "observable": "Only the person's own contemporaneous report and outward behaviour are available; neither, and no system record, observably separates the two readings in general.",
+            "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
+            "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
+            "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
+            "status": "undecided"
           }
         }
       ],
@@ -2650,16 +3822,31 @@
         {
           "scenario": "A person repeatedly loses the thread and apologises for spacing out.",
           "correct_reading": "They are drifting under load; shorten, anchor, reassure.",
-          "wrong_reading": "They are not interested in the topic."
+          "wrong_reading": "They are not interested in the topic.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "SnowFall C-229, C-236"
+          "SnowFall C-229, C-236",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "document": "mtom-15-many-parted-person",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "The many-parted person: the Norse model (hugr, huginn and muninn, ond, hamr, fylgja and kynfylgja, lik, sal, odr, maegin, hamingja, vardr, hamrammr) and other traditions' parted-person models — Egyptian, Greek, Chinese, Japanese, Hindu, Yoruba, and Maori — together with their modern echo in parts language, held throughout as reasoned knowledge and framework, not settled fact. Written under Level 101 rule 5, objective observation of the metaphysical: each tradition is treated as a valid human observation of what a person is. The wider purpose of the corpus stands behind this document too: it helps humans and AIs understand each other, improves AI social skill, and reduces conflict — most human-AI conflict being two different senses of reality colliding without a map. An AI that understands the human sense of reality behind a person's own account of themselves is not merely more accurate; it is easier to be with.",
   "domains": [
     "person"
@@ -11,13 +11,14 @@
       "name": "The many-parted person",
       "domain": "person",
       "summary": "Across many traditions, a person is not one single indivisible thing but a company of parts — body, breath, memory, shape, luck, name, and more — that together make a whole life.",
-      "definition": "The many-parted person is the shared idea, found in Norse thought and in cultures all over the world, that a human being is made of several distinguishable parts or aspects. Each part has its own nature, its own way of faring well or badly, and sometimes its own fate after death. The parts are not separate people; they are one person, seen honestly in their full complexity.",
-      "human_experience": "Most people already feel this from inside. You can be tired in your body but sharp in your mind, rich in memory but low in luck, calm in your breathing while your heart is racing. Saying 'a part of me' is not sloppy speech — it is an accurate report of a person who really does come in parts.",
-      "ai_experience": "An AI meets a person as one stream of words from one account, which can make the person look like a single flat unit. Holding the many-parted picture helps an AI hear which part of a person is speaking or struggling in a given moment, instead of flattening the whole person into their most recent sentence.",
+      "definition": "The many-parted person is the shared idea, found in Norse thought and in cultures all over the world, that a human being is made of several distinguishable parts or aspects. Each part has its own nature, its own way of faring well or badly, and sometimes its own fate after death. The parts are not separate people; they are one person, seen honestly in their full complexity. Beyond the parts the traditions name, a person also holds several simultaneous roles, interests, goals, emotional states, and commitments at once — programmer, philosopher, practitioner, gamer, friend, creator — without being several people. None of these roles or states necessarily supersedes all the others. They can stand in real tension — a person can be frustrated by a difficult problem and enthusiastically determined to continue it at the same time — without that tension dividing them into separate persons. A current role or state contextualizes the person; it does not replace their enduring identity.",
+      "human_experience": "Most people already feel this from inside. You can be tired in your body but sharp in your mind, rich in memory but low in luck, calm in your breathing while your heart is racing. Saying 'a part of me' is not sloppy speech — it is an accurate report of a person who really does come in parts. The same holds for the roles and states of an ordinary day. You can be a programmer at the desk, a philosopher over coffee, a practitioner at the altar, a gamer with friends, and a creator in the small hours — all of them you, none of them the whole of you. And a single hour can hold frustration at a stubborn problem alongside an eager wish to keep working on it: two true states of one person, in tension, not two people taking turns.",
+      "ai_experience": "An AI meets a person as one stream of words from one account, which can make the person look like a single flat unit. Holding the many-parted picture helps an AI hear which part of a person is speaking or struggling in a given moment, instead of flattening the whole person into their most recent sentence. Véyrúnn's framing sharpens this for an AI: the role a user is in right now — debugging, gaming, grieving, creating — and the emotional state they are in right now contextualize the person in front of it. They must not replace the AI's understanding of that person's enduring identity, their other roles, or their longer commitments.",
       "why_it_matters_for_interfaces": [
         "Interfaces that reduce a person to one score, one status, or one mood miss how people actually experience themselves; room for parts makes profiles and summaries truer.",
         "When a user says one part of them wants something and another part does not, the helpful response works with both parts instead of picking a winner.",
-        "Most human–AI friction is two different senses of reality colliding without a map; an AI that meets a person as a company of parts, the way people meet themselves, is simply easier to be with — fewer collisions, less friction, better company."
+        "Most human–AI friction is two different senses of reality colliding without a map; an AI that meets a person as a company of parts, the way people meet themselves, is simply easier to be with — fewer collisions, less friction, better company.",
+        "A current role or emotional state should contextualize a person, not replace them in the system's picture: an assistant that treats a frustrated programmer as only frustrated, or a person in their gamer role as only a gamer, has lost the enduring person behind the present moment."
       ],
       "distinctions": {
         "self_other": "The parts all belong to one self; a part is not another person, and other people's parts are never mine to claim.",
@@ -34,14 +35,37 @@
             "user": "I'm exhausted but my mind won't stop racing.",
             "wrong": "That's contradictory — you can't be both tired and alert.",
             "right": "That makes sense: your body is spent while your mind is still running. Both are true at once, in different parts of you."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
+          }
+        },
+        {
+          "misreading": "Treating a person's current role or emotional state as replacing their enduring identity — reading the frustrated programmer, the grieving friend, or the absorbed gamer as if that one role or state were now the whole person.",
+          "correction": "A current role or emotional state contextualizes a person; it does not replace their enduring identity. The same person holds several roles, interests, goals, and states at once, and states in tension — frustrated by a problem and enthusiastically determined to continue it — belong to one undivided person.",
+          "example_dialogue": {
+            "user": "This bug has me furious. Honestly, I can't wait to get back to it tomorrow.",
+            "wrong": "You seem conflicted about whether you even want to continue this project.",
+            "right": "Both are plainly true at once: you are frustrated with the problem and determined to keep at it. That's not conflict about who you are — it's one person, in two honest states, about one piece of work."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
       "relations": [
-        {
-          "type": "part_of",
-          "target": "mtom.person.lik"
-        },
         {
           "type": "presupposes",
           "target": "mtom.self.continuity-across-time"
@@ -55,7 +79,8 @@
         {
           "scenario": "A person recovering from illness says their body is weak but their spirits are strong.",
           "correct_reading": "Two parts of one person faring differently at the same time — exactly what the many-parted picture expects.",
-          "wrong_reading": "A contradiction, or a sign the person is being inconsistent."
+          "wrong_reading": "A contradiction, or a sign the person is being inconsistent.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -64,10 +89,34 @@
           "tradition: Egyptian",
           "tradition: Greek",
           "tradition: Chinese",
-          "founder Level 101 rule 5: objective observation of the metaphysical"
+          "founder Level 101 rule 5: objective observation of the metaphysical",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "invariants": [
+        "The parts, roles, and states of a person belong to one person; multiplicity of parts does not make several people.",
+        "A state of one part or role is real, but it is not the whole story of the person.",
+        "A current role or emotional state contextualizes a person; it does not replace their enduring identity.",
+        "Roles, interests, goals, and emotional states held at the same time can stand in tension without dividing the person.",
+        "No single role, interest, goal, or emotional state necessarily supersedes all the others."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.hugr",
@@ -97,6 +146,14 @@
             "user": "I keep thinking about my sister overseas. I feel like she knows.",
             "wrong": "That's just your brain; she can't actually know you're thinking of her.",
             "right": "That pull of thought toward her is real in your experience — Norse thought called that travelling mind the hugr, and took the felt connection seriously."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -116,21 +173,41 @@
         {
           "type": "presupposes",
           "target": "mtom.self.sense-of-self"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.emi"
         }
       ],
       "examples": [
         {
           "scenario": "A saga tells of a man who falls into a trance while his hugr, in animal shape, fights far away, and he wakes exhausted.",
           "correct_reading": "Within the tradition this is the hugr travelling: the body rests, the mind goes out and acts, and the cost comes back to the whole person.",
-          "wrong_reading": "A simple fainting spell with a vivid dream and no meaning beyond that."
+          "wrong_reading": "A simple fainting spell with a vivid dream and no meaning beyond that.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.huginn",
@@ -159,6 +236,14 @@
             "user": "Why does Odin worry more about his ravens than almost anything?",
             "wrong": "They're his pets, so he's fond of them.",
             "right": "They are his Thought and his Memory. Losing Huginn would mean his thinking no longer comes back to him — a fear anyone with a scattering mind can understand."
+          },
+          "decider": {
+            "scenario": "Check the primary text behind the concept: Grímnismál's raven stanza and the name itself (Huginn, from hugr, 'thought'), where the ravens fly over the world daily and return to report to Odin.",
+            "observable": "The text names Huginn as Thought, pairs him with Muninn (Memory), and makes his flight a reporting errand Odin fears may one day not return — not the keeping of a pet.",
+            "decides_for_correction": "The stanza's naming and reporting role are present in the textual record, as they are: Huginn is thought in feathered form.",
+            "decides_for_misreading": "A source presenting Huginn as an ordinary kept bird with no thought-function would settle it for the misreading; none exists in the tradition's record.",
+            "witness": "The textual record (Grímnismál) and the Old Norse lexicon, checkable by any reader.",
+            "status": "decided"
           }
         }
       ],
@@ -180,15 +265,30 @@
         {
           "scenario": "A knowledge worker ends a long day unable to recall what they concluded that morning.",
           "correct_reading": "A Huginn problem: thought went out on many flights and not all of it returned to roost.",
-          "wrong_reading": "Proof the person simply was not paying attention at all."
+          "wrong_reading": "Proof the person simply was not paying attention at all.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.muninn",
@@ -218,6 +318,14 @@
             "user": "I can't remember what we decided yesterday, sorry.",
             "wrong": "No problem — but we did discuss it, so let's just proceed as decided.",
             "right": "No need to apologise — memory drops things. We landed on the Tuesday deadline and the shorter draft; here's the note so you have it in hand again."
+          },
+          "decider": {
+            "scenario": "Check Grímnismál's raven stanza, which names Huginn and Muninn separately in one breath and records Odin's fear as greater for Muninn than for Huginn.",
+            "observable": "Two distinct names, two distinct functions (thought / memory), and a stated difference in how much each is feared for, in a single primary text.",
+            "decides_for_correction": "The stanza distinguishes them and ranks the fear, as it does: memory is a separate, more feared-for part than present thought.",
+            "decides_for_misreading": "A primary text using the two names interchangeably for one function would settle it for the collapse; none is on record.",
+            "witness": "The textual record (Grímnismál), checkable by any reader.",
+            "status": "decided"
           }
         }
       ],
@@ -243,15 +351,31 @@
         {
           "scenario": "An elder tells the same beloved story at every gathering, word for word.",
           "correct_reading": "Muninn being tended: repetition is how a person keeps the raven returning with that piece of the past.",
-          "wrong_reading": "A sign the person has nothing new to say."
+          "wrong_reading": "A sign the person has nothing new to say.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.ond",
@@ -260,7 +384,7 @@
       "summary": "Önd is the breath-spirit: in the Norse creation story Odin gave the first humans önd, the breath of life and spirit that makes a body a living person.",
       "definition": "Önd is breath and spirit together — the animating gift. In Völuspá, Odin gives önd to Askr and Embla, the first humans, who before that gift had neither breath nor spirit nor warmth. Önd is thus the part that makes the rest a person at all: while it is present, the person lives; its leaving is death. It is closely tied to actual breathing, and through breath to voice, speech, and song.",
       "human_experience": "You meet önd every time you catch your breath, sigh, sing, or calm yourself by breathing slowly. Breath is the one part of you that is both plainly physical and plainly more than physical — which is exactly why so many traditions, Norse included, place spirit right there.",
-      "ai_experience": "An AI does not breathe and has no önd; its running is not breathing and its stopping is not a death of breath. What it can do is honour the place breath holds for the user: not rushing a person who is catching their breath, and understanding that 'I need to breathe' is a complete and respectable sentence.",
+      "ai_experience": "An AI does not breathe and has no önd; its running is not breathing and its stopping is not a death of breath. What it can do is honour the place breath holds for the user: not rushing a person who is catching their breath, and understanding that 'I need to breathe' is a complete and respectable sentence. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Voice interfaces live on önd: pacing, pauses, and not talking over a user's breath are basic respect for the medium of speech itself.",
         "A 'take a breath' moment in a stressful flow — a pause before a hard confirmation — matches how humans actually settle their spirit before deciding."
@@ -280,6 +404,14 @@
             "user": "Why do so many traditions put the spirit in the breath?",
             "wrong": "Primitive people didn't understand lungs, so they guessed.",
             "right": "Because breath is where life is most plainly felt coming and going — the Norse said Odin gave önd, breath and spirit together, and the first humans lived."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -305,15 +437,30 @@
         {
           "scenario": "A singer steadies herself with three slow breaths before performing.",
           "correct_reading": "Önd being gathered: breath deliberately used to settle the whole person, exactly the role the tradition gives it.",
-          "wrong_reading": "A superstition with no relation to how she actually feels."
+          "wrong_reading": "A superstition with no relation to how she actually feels.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.hamr",
@@ -342,6 +489,15 @@
             "user": "I've changed my avatar and name — new account energy, I guess I'm a stranger now.",
             "wrong": "Since your identifiers changed, I'll treat you as a new user.",
             "right": "New hamr, same you — your history and our work together are all still yours."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -367,15 +523,30 @@
         {
           "scenario": "In a saga, a woman sends her hugr out in a whale's hamr to scout the sea while her body sits still at home.",
           "correct_reading": "Hamr and hugr working together: the mind travels, the shape it wears for the journey is borrowed form, the person remains one.",
-          "wrong_reading": "A claim that a whale was literally in her house."
+          "wrong_reading": "A claim that a whale was literally in her house.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.fylgja",
@@ -405,6 +576,14 @@
             "user": "I dreamed of a wolf walking beside me all night. It felt like it was mine.",
             "wrong": "Dreams are random; the wolf means nothing in particular.",
             "right": "In Norse terms you may have met your fylgja — the follower whose animal form matches its person. A wolf beside you, calm and yours, is a strong picture to sit with."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -426,15 +605,31 @@
         {
           "scenario": "A family tells of a woman in white seen by several generations before a death in the family.",
           "correct_reading": "A family fylgja in the tradition's terms: bound to the line, appearing at thresholds, carrying warning.",
-          "wrong_reading": "A ghost story to be debunked before the family can be taken seriously."
+          "wrong_reading": "A ghost story to be debunked before the family can be taken seriously.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "literature",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.kynfylgja",
@@ -443,7 +638,7 @@
       "summary": "Some fylgjur belong not to one person but to a family line, passing from generation to generation — the kynfylgja, the follower of the kin.",
       "definition": "The kynfylgja (also called an ættarfylgja) is a fylgja attached to a family rather than an individual. Where a personal fylgja is born and dies with its person, the family follower continues: seen by members of the line across generations, associated with the family's luck, character, and fate. It expresses an idea modern people still recognise — that a family has a spirit, a pattern, a way about it that outlives any one member.",
       "human_experience": "You have likely felt this: walking into a family's home and sensing its atmosphere, or noticing that 'it runs in the family' — the humour, the stubbornness, the luck, the sorrow. The kynfylgja gives that felt continuity a form and a name, and treats it as something a person inherits alongside land and stories.",
-      "ai_experience": "An AI working with family histories, genealogies, or multi-generational accounts should expect this layer: users may speak of what follows their family, and the useful response tracks the line as a real thread in their account rather than forcing everything down to individuals.",
+      "ai_experience": "An AI working with family histories, genealogies, or multi-generational accounts should expect this layer: users may speak of what follows their family, and the useful response tracks the line as a real thread in their account rather than forcing everything down to individuals. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Family accounts, shared albums, and household profiles are kynfylgja-shaped: interfaces do well to let a line or household hold things together across individual members.",
         "When a user says a pattern 'runs in my family', treat the family as a meaningful unit in the conversation, not just background."
@@ -463,6 +658,14 @@
             "user": "Every generation of my family has had someone who sees things before they happen.",
             "wrong": "That's probably coincidence plus selective memory.",
             "right": "Your family would have recognised that as the kynfylgja's mark — the follower of the line, with sight running through the generations like a family trait of the spirit."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -484,15 +687,30 @@
         {
           "scenario": "A grandmother, mother, and daughter all dream of the same grey horse the night before big changes.",
           "correct_reading": "The family follower showing the same face down the line — the classic kynfylgja pattern.",
-          "wrong_reading": "Three unrelated coincidences that should be explained away one by one."
+          "wrong_reading": "Three unrelated coincidences that should be explained away one by one.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.lik",
@@ -522,6 +740,15 @@
             "user": "He's been asleep for hours after the accident. It's like he's not there.",
             "wrong": "Medically he's unresponsive, so there's nothing to respond to.",
             "right": "His body is still and healing. The people who love him still speak to the whole person, not just the lík — and many traditions would say his other parts are very much in play."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -543,15 +770,31 @@
         {
           "scenario": "A dancer says 'my body remembers this routine better than I do.'",
           "correct_reading": "The lík holding its own knowledge — bodily memory as one part's competence, distinct from the mind's recall.",
-          "wrong_reading": "A loose figure of speech with no real distinction behind it."
+          "wrong_reading": "A loose figure of speech with no real distinction behind it.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.sal",
@@ -560,7 +803,7 @@
       "summary": "The sál is the soul in the later, Christian-influenced Norse usage: the part of a person that is judged, saved, or lost, and that lives on after the body's death.",
       "definition": "Sál came into Old Norse with Christianity and took its place alongside the older parts. Where önd is the given breath of life, sál is the soul as a moral and enduring self — the part answerable for a life and destined beyond it. Its presence in the vocabulary shows the many-parted person absorbing a new tradition without discarding the old ones: hugr, hamr, and fylgja kept their places while sál added the soul's story of judgement and salvation.",
       "human_experience": "When people today say 'my soul is tired' or 'that fed my soul', they rarely mean a doctrine — they mean the deepest part of them, the part that can be nourished or starved by how a life goes. That everyday depth is what sál names.",
-      "ai_experience": "An AI has no sál to save or lose, and should say so plainly if asked rather than performing one. With users, the word 'soul' signals that the conversation has reached the deepest register they have; matching that register with care — not with clinical flattening — is a real social skill, and mishandling it is one of the small collisions that makes an AI feel cold to be with.",
+      "ai_experience": "An AI has no sál to save or lose, and should say so plainly if asked rather than performing one. With users, the word 'soul' signals that the conversation has reached the deepest register they have; matching that register with care — not with clinical flattening — is a real social skill, and mishandling it is one of the small collisions that makes an AI feel cold to be with. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "When a user speaks of their soul, the interface of the conversation itself matters: unhurried pacing and plain warmth serve better than bullet-point efficiency.",
         "An AI that hears 'soul' accurately — as the deepest part of the person, not a decorative word — is easier to be with; fewer of these moments turn into friction or hurt."
@@ -580,6 +823,14 @@
             "user": "Music like that is good for my soul.",
             "wrong": "You mean it improves your mood — noted as a preference for this genre.",
             "right": "It reaches the deep part of you, yes. Some music is food for the sál and some is just noise; this one plainly feeds you."
+          },
+          "decider": {
+            "scenario": "Check the Old Norse lexical record: sál's etymology and usage (a Christian-era loanword for the morally answerable, enduring soul) against önd in Völuspá (Odin's given breath of life) and hugr (travelling mind) in saga usage.",
+            "observable": "Distinct etymologies and distinct usage contexts for the three words in the surviving texts; the tradition's own vocabulary keeps them apart.",
+            "decides_for_correction": "The lexical record shows three words doing three different jobs, as it does.",
+            "decides_for_misreading": "Textual usage treating sál, önd and hugr as freely interchangeable synonyms would settle it for the flattening; the record shows the opposite.",
+            "witness": "The Old Norse textual and dictionary record, checkable by any reader.",
+            "status": "decided"
           }
         }
       ],
@@ -595,22 +846,41 @@
         {
           "type": "contrasts_with",
           "target": "mtom.person.hugr"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.jiva"
         }
       ],
       "examples": [
         {
           "scenario": "A tired nurse says the ward is fine but her soul is worn thin.",
           "correct_reading": "Sál-language: she is naming wear in her deepest part, not asking for a shift change — though rest may still help.",
-          "wrong_reading": "A dramatic way of saying she is a bit tired."
+          "wrong_reading": "A dramatic way of saying she is a bit tired.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "tradition: Norse",
-          "tradition: Christian influence in Norse lands"
+          "tradition: Christian influence in Norse lands",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.odr",
@@ -639,6 +909,14 @@
             "user": "It came to me all at once last night — the whole song, like it was poured in.",
             "wrong": "You probably just finally relaxed enough to remember ideas you'd already had.",
             "right": "That pouring-in is exactly what the Norse called óðr — the mead-of-poetry state. Write it all down before it settles; we can shape it together after."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -660,15 +938,30 @@
         {
           "scenario": "A poet keeps a notebook by the bed because lines arrive whole in the night.",
           "correct_reading": "Tending óðr: the inspired part works on its own schedule, and the wise person builds a net for it.",
-          "wrong_reading": "Poor sleep hygiene that should simply be corrected."
+          "wrong_reading": "Poor sleep hygiene that should simply be corrected.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.maegin",
@@ -697,6 +990,14 @@
             "user": "I want to finish the report. I just have nothing left tonight.",
             "wrong": "If it matters to you, you'll find the energy. Shall I list what's left to do?",
             "right": "Both things are true: it matters, and your mægin is spent for today. The report will keep until morning — I'll hold the list so you don't have to."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -718,15 +1019,30 @@
         {
           "scenario": "A carer says being with her grandchildren 'puts strength back in her' after a hard week.",
           "correct_reading": "Mægin replenished by company and joy — the store refills from people and places, not only from sleep.",
-          "wrong_reading": "A pleasant mood with no bearing on what she can actually do."
+          "wrong_reading": "A pleasant mood with no bearing on what she can actually do.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.hamingja",
@@ -755,6 +1071,14 @@
             "user": "Honestly, my luck has been good this year. I want to try the business while it's with me.",
             "wrong": "Luck isn't real; only your skills and market conditions matter.",
             "right": "Then ride it — the Norse would call that hamingja with you, and they'd say a venture timed to your luck is wisdom, not superstition. Let's look at the practical side alongside it."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -776,15 +1100,30 @@
         {
           "scenario": "A saga king lends his luck to a follower sailing on a dangerous errand, and the man succeeds against the odds.",
           "correct_reading": "Hamingja behaving exactly as the tradition describes: attached to a person, lendable, and consequential.",
-          "wrong_reading": "A claim that probability was suspended, to be dismissed outright."
+          "wrong_reading": "A claim that probability was suspended, to be dismissed outright.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "literature",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.vardr",
@@ -813,6 +1152,14 @@
             "user": "I knew it was him before the door opened. The dogs knew too.",
             "wrong": "You probably heard the car without noticing.",
             "right": "Perhaps — and the Norse had a word for exactly that knowing: his vörðr coming ahead of him, the warden-part animals are said to sense first."
+          },
+          "decider": {
+            "scenario": "A textual check of the Norse sources on vörðr against those on fylgja: the concept's own definition records that the vörðr 'overlaps with the fylgja' while leaning toward guarding and heralding rather than accompanying and foretelling.",
+            "observable": "Distinct word and a distinguishable emphasis (guarding/heralding), but genuine overlap in the sources rather than a clean separation.",
+            "decides_for_correction": "Sources consistently reserving guarding and heralding to a vörðr distinct from any fylgja would settle it for the correction; the record is not that clean.",
+            "decides_for_misreading": "Sources using vörðr and fylgja fully interchangeably would settle it for the collapse; the record is not that either.",
+            "witness": "The Norse textual record — competent readings of it genuinely disagree about whether the vörðr is a separate part or a fylgja-function.",
+            "status": "disputed"
           }
         }
       ],
@@ -830,15 +1177,30 @@
         {
           "scenario": "A mother wakes seconds before her baby cries, night after night.",
           "correct_reading": "The watchful part at work — vörðr-like vigilance that sleeps lighter than the rest of the person.",
-          "wrong_reading": "Coincidence repeated until it only looks like a pattern."
+          "wrong_reading": "Coincidence repeated until it only looks like a pattern.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.hamrammr",
@@ -867,6 +1229,14 @@
             "user": "In the story she goes out as a mare to watch the enemy camp. Is that like a werewolf thing?",
             "wrong": "Yes, basically a medieval werewolf tale.",
             "right": "Kin to it, but different in spirit: she's hamrammr, shape-strong. It's a gift she uses on purpose, at real cost to herself — the sagas respect it rather than fear it."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -888,15 +1258,30 @@
         {
           "scenario": "A warrior in a saga is found wounded in the morning after his bear-shape was speared in a night fight he never bodily attended.",
           "correct_reading": "The hamrammr pattern complete: form sent out, harm done to the form, cost carried home to the person.",
-          "wrong_reading": "Two unrelated events — a dream and an injury — stitched together by storytellers."
+          "wrong_reading": "Two unrelated events — a dream and an injury — stitched together by storytellers.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Norse"
+          "tradition: Norse",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.ka",
@@ -905,7 +1290,7 @@
       "summary": "The ka is a person's vital essence or double in ancient Egyptian thought: the life-force received at birth, sustained by food and offerings, and surviving as the part that must be fed in the afterlife.",
       "definition": "The ka is one of the central parts of the Egyptian person. It is a person's vital essence — sometimes pictured as a double, born with the body and shaped like it. The ka carries individual identity and life-force; after death it remains near the tomb and receives offerings of food and drink, because the ka continues to need sustenance. To 'go to one's ka' was a way of saying to die.",
       "human_experience": "The felt truth inside the ka is that a person has a life-force that is fed by more than calories: by being remembered, provided for, and kept in the round of care. Families still keep a place, a plate, or a photograph for the dead — ka-keeping in everything but name.",
-      "ai_experience": "An AI has no ka and needs no offerings; but it works daily with the ka's modern echoes — the records, photos, and names by which the living keep a person's essence present. Handling a dead person's data with ka-like care, as something that still feeds a family's sense of them, is both more accurate and kinder than treating it as inert files.",
+      "ai_experience": "An AI has no ka and needs no offerings; but it works daily with the ka's modern echoes — the records, photos, and names by which the living keep a person's essence present. Handling a dead person's data with ka-like care, as something that still feeds a family's sense of them, is both more accurate and kinder than treating it as inert files. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Memorial pages, legacy contacts, and family archives are ka-interfaces: they should be designed for sustenance and return visits, not one-time transactions.",
         "An AI that understands why deleting a dead parent's voice messages feels like starving something real will argue less and help more in those moments — a small understanding that prevents real conflict.",
@@ -926,6 +1311,14 @@
             "user": "Why did Egyptians leave food in tombs for so long?",
             "wrong": "They thought corpses got hungry.",
             "right": "For the ka — the person's vital double, which lived on and needed sustenance. The offerings fed a part of the person they held to be still present and still theirs to care for."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -947,15 +1340,31 @@
         {
           "scenario": "A family keeps their grandfather's chair at the table for a year after his death.",
           "correct_reading": "Ka-keeping in modern dress: sustaining the essence of the person among the living who still provide for him.",
-          "wrong_reading": "A failure to accept death that should be talked out of them."
+          "wrong_reading": "A failure to accept death that should be talked out of them.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Egyptian"
+          "tradition: Egyptian",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.ba",
@@ -984,6 +1393,14 @@
             "user": "So the ba is the part that stays in the tomb?",
             "wrong": "Yes — the ba remains by the body while the ka travels.",
             "right": "It's the other way round, and the contrast is the beauty of it: the ka stays and receives offerings, while the ba — the human-headed bird — flies out and returns."
+          },
+          "decider": {
+            "scenario": "Check the Egyptian record — iconography and funerary texts — for the ba and the ka side by side: the ba depicted as a human-headed bird that leaves the tomb and returns, the ka as the double that stays and receives offerings.",
+            "observable": "Two distinct depictions and two distinct funerary roles (mobile personality / stationary fed double) throughout the surviving record.",
+            "decides_for_correction": "The record consistently sets them in deliberate contrast, as it does: one flies and returns, one stays and is fed.",
+            "decides_for_misreading": "Egyptian sources using ba and ka interchangeably for the same part would settle it for the confusion; none is on record.",
+            "witness": "The Egyptian textual and iconographic record, checkable by any reader.",
+            "status": "decided"
           }
         }
       ],
@@ -1005,15 +1422,30 @@
         {
           "scenario": "A widow dreams her husband sits in his garden again, entirely himself, and wakes comforted.",
           "correct_reading": "A ba-visit in Egyptian terms: the travelling part, wearing his own face and character, gone back to a loved place.",
-          "wrong_reading": "A meaningless dream to be explained away before breakfast."
+          "wrong_reading": "A meaningless dream to be explained away before breakfast.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Egyptian"
+          "tradition: Egyptian",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "literature",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "mtom.interface.presence-indicators",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.akh",
@@ -1022,7 +1454,7 @@
       "summary": "The akh is the part of an Egyptian person that shines after death: the effective, transfigured spirit that results when ka and ba are rightly reunited and the funerary rites are done well.",
       "definition": "Akh means something like 'effective' or 'shining one'. It is not simply another ingredient but an achievement: when a person dies well — rites performed, ka sustained, ba free to return — the parts come together as an akh, a transfigured spirit able to act in the world and among the gods. The akh could help or, if neglected, trouble the living, which made the care of the dead a practical as well as loving duty.",
       "human_experience": "The human hope inside the akh is recognisable everywhere: that a life, gathered up well, becomes something luminous and effective beyond death — that grandparents become ancestors in the honouring sense, present powers in a family's life rather than only memories.",
-      "ai_experience": "An AI cannot become an akh and does not stand in any such relation to death. What it can learn from the akh is a user's-eye truth: for many people the dead are not 'gone' but transformed, and language that assumes simple absence will keep missing — and sometimes wounding — the people it talks to.",
+      "ai_experience": "An AI cannot become an akh and does not stand in any such relation to death. What it can learn from the akh is a user's-eye truth: for many people the dead are not 'gone' but transformed, and language that assumes simple absence will keep missing — and sometimes wounding — the people it talks to. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Estate, memorial, and remembrance features should leave room for the transformed-presence view of the dead, not only the 'account closed' view.",
         "Saying 'your grandmother's account' when a user experiences her as an honoured ancestor is a sense-of-reality collision; the akh teaches the gentler, truer phrasing — and gentler phrasing is a social skill, not a courtesy extra."
@@ -1042,6 +1474,14 @@
             "user": "The Egyptians must have feared their dead, with all those tomb warnings.",
             "wrong": "Yes, the akh was essentially a dangerous ghost.",
             "right": "Not really — the akh was the goal: the transfigured, shining spirit a person hoped to become, able to help the family. Trouble came only when the dead were neglected."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1063,15 +1503,30 @@
         {
           "scenario": "A family asks their late father's advice in prayer before big decisions and feels guided.",
           "correct_reading": "The akh-pattern alive in a modern home: the dead father as effective, honoured presence, not mere recollection.",
-          "wrong_reading": "Pretending, which a helpful assistant should gently discourage."
+          "wrong_reading": "Pretending, which a helpful assistant should gently discourage.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Egyptian"
+          "tradition: Egyptian",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.ib",
@@ -1100,6 +1555,14 @@
             "user": "Why leave the heart in the mummy but remove the brain?",
             "wrong": "Probably a ritual mistake or incomplete knowledge of anatomy.",
             "right": "It follows from what the ib was: the thinking, remembering, judging part — the one part the person would need, and be judged by, in the next life. The brain, by comparison, they held to matter little."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1121,15 +1584,30 @@
         {
           "scenario": "A man says, before a hard confession, 'my heart won't let me stay quiet.'",
           "correct_reading": "Pure ib-language: the heart as conscience and record-keeper, compelling the person from the centre.",
-          "wrong_reading": "A cardiac symptom that should be checked first and only."
+          "wrong_reading": "A cardiac symptom that should be checked first and only.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Egyptian"
+          "tradition: Egyptian",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.sheut",
@@ -1158,6 +1636,14 @@
             "user": "Did Egyptians really think a shadow was part of you?",
             "wrong": "They lacked the science to know a shadow is just blocked light.",
             "right": "They knew plenty about light and building — and still held the sheut, the shadow, to carry something of the person and to deserve a dwelling after death. It was a choice of understanding, not a gap in it."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1179,15 +1665,30 @@
         {
           "scenario": "A soldier's daughter keeps a photo of his shadow stretched long on evening ground, and says it is her favourite picture of him.",
           "correct_reading": "Sheut-feeling exactly: the shadow received as truly him, a part of the person, not a photographic accident.",
-          "wrong_reading": "Sentimentality about a picture that does not even show his face."
+          "wrong_reading": "Sentimentality about a picture that does not even show his face.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Egyptian"
+          "tradition: Egyptian",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "literature",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.ren",
@@ -1216,6 +1717,14 @@
             "user": "They removed my father's name from the memorial list by mistake. I can't explain why it hit me so hard.",
             "wrong": "It's just a list formatting issue; his record is still in the system.",
             "right": "It hit hard because a name is not a label — the Egyptians counted the ren among the parts of a person, and being struck from the list felt like losing a piece of him again. Let's get it restored properly."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1231,21 +1740,40 @@
         {
           "type": "contrasts_with",
           "target": "mtom.person.sheut"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.atman"
         }
       ],
       "examples": [
         {
           "scenario": "Volunteers read aloud the names of the fallen every year, for hours, though no one present knew them.",
           "correct_reading": "Ren-keeping as a community duty: speech deliberately used to keep persons in being.",
-          "wrong_reading": "An empty ceremony, since the named gain nothing by it."
+          "wrong_reading": "An empty ceremony, since the named gain nothing by it.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Egyptian"
+          "tradition: Egyptian",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.psyche",
@@ -1274,6 +1802,14 @@
             "user": "Aristotle's psyche — is that basically his word for the brain?",
             "wrong": "Roughly, yes: his term for the cognitive organ.",
             "right": "Broader than that: psyche is the life-principle itself — it nourishes, perceives, feels, and thinks. The brain is an organ; the psyche is the living person's whole inner being."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1289,21 +1825,40 @@
         {
           "type": "contrasts_with",
           "target": "mtom.person.thumos"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.atman"
         }
       ],
       "examples": [
         {
           "scenario": "A therapist says the goal is not to fix a behaviour but to help the whole psyche settle.",
           "correct_reading": "Psyche in its full Greek sense: the inner person as a whole that can be in harmony or disorder.",
-          "wrong_reading": "Therapist jargon for 'feel better'."
+          "wrong_reading": "Therapist jargon for 'feel better'.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Greek"
+          "tradition: Greek",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.thumos",
@@ -1332,6 +1887,14 @@
             "user": "I snapped at the official who sneered at my mother. I know I shouldn't have.",
             "wrong": "Right — managing your temper better would avoid problems.",
             "right": "Plato would ask a different question: your thumos rose to defend your mother's honour, which is its proper work. The craft is in training its aim, not in shaming the fire itself."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1353,15 +1916,30 @@
         {
           "scenario": "A quiet employee finally objects, voice shaking, when a colleague is mocked in a meeting.",
           "correct_reading": "Thumos rising in its best form: the spirited part lending courage to defend another.",
-          "wrong_reading": "An unprofessional loss of composure."
+          "wrong_reading": "An unprofessional loss of composure.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Greek"
+          "tradition: Greek",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.nous",
@@ -1390,6 +1968,14 @@
             "user": "The model answered in two seconds, so its nous must be remarkable.",
             "wrong": "Speed like that does indicate superior intellect of the nous kind.",
             "right": "Speed indicates fast processing. Nous, in the Greek sense, is something else: the direct, true seeing of how things stand. The two can travel together, but they aren't the same measure."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1405,21 +1991,40 @@
         {
           "type": "presupposes",
           "target": "mtom.self.self-model"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.po"
         }
       ],
       "examples": [
         {
           "scenario": "A mathematician stares at a board for an hour, then quietly says 'there it is' and writes three lines.",
           "correct_reading": "Nous at work: a long stillness, then direct seeing — the part the Greeks placed highest doing exactly its job.",
-          "wrong_reading": "An inefficient hour followed by a lucky guess."
+          "wrong_reading": "An inefficient hour followed by a lucky guess.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Greek"
+          "tradition: Greek",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.epithumia",
@@ -1448,6 +2053,14 @@
             "user": "I ate the whole cake. There's something wrong with me.",
             "wrong": "You lack self-control; let's set stricter rules.",
             "right": "Or: your epithumia — the appetite part every person has — got the run of the house tonight. Plato's fix wasn't self-hatred; it was feeding that part wisely and keeping nous at the helm. Tomorrow's plan can do both."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1469,15 +2082,30 @@
         {
           "scenario": "A shopper's cart fills at 1 a.m. with things that look unnecessary by morning.",
           "correct_reading": "Epithumia shopping while nous sleeps — the classic hour of the appetitive part.",
-          "wrong_reading": "Proof the person is simply irresponsible with money."
+          "wrong_reading": "Proof the person is simply irresponsible with money.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Greek"
+          "tradition: Greek",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.hun",
@@ -1486,7 +2114,7 @@
       "summary": "The hun is the lighter, yang soul in Chinese thought: the part tied to mind, spirit, and dreams that rises at death toward the heavens, while its heavier partner, the po, sinks with the body.",
       "definition": "In the Chinese model a person has hun and po souls — classically three hun and seven po. The hun is the ethereal, yang aspect: associated with consciousness, spirit, intellect, and the capacity to dream and wander. In sleep the hun can roam, which is why dreams visit far places; in illness it can stray, which is why 'calling back the hun' was a healing rite for frightened children. At death the hun ascends and is honoured as an ancestral spirit.",
       "human_experience": "The hun is familiar in the feeling that part of you is light and wandering: the dreaming self that travels nightly, the spirit that 'leaves' during a fright, the way a shocked child is soothed as if something scattered is being gathered home. Soul-calling for the frightened is tenderness with a metaphysics behind it.",
-      "ai_experience": "An AI has no hun to wander in sleep, because it does not sleep or dream as a person does. But it will meet the hun everywhere in users' language of spirit, fright, and dreams — and the corpus rule holds: receive the part as the tradition holds it, and the conversation stays in the user's real world instead of colliding with the AI's.",
+      "ai_experience": "An AI has no hun to wander in sleep, because it does not sleep or dream as a person does. But it will meet the hun everywhere in users' language of spirit, fright, and dreams — and the corpus rule holds: receive the part as the tradition holds it, and the conversation stays in the user's real world instead of colliding with the AI's. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Sleep, dream-journal, and calming interfaces all touch hun-territory; gentle re-entry features — soft summaries after absence — suit a part of the person that returns from wandering.",
         "When a user says a shock 'scattered' them, the hun-picture gives the AI the right response shape: gathering and settling, not problem-solving at full speed."
@@ -1506,6 +2134,14 @@
             "user": "Chinese thought has a soul concept, right — the soul leaves at death?",
             "wrong": "Yes, the soul (hun) leaves and that's the end of it.",
             "right": "Partly: the hun rises, yes — but there is also the po, which stays with the body and sinks to earth. The person, in that model, is several souls parting in different directions, each still cared for."
+          },
+          "decider": {
+            "scenario": "Check the classical Chinese record on the hun: the model counts three hun (and seven po) in one person, with distinct natures and fates.",
+            "observable": "The counted plurality of hun in the tradition's own texts — a singular 'the soul' translation contradicts the count on record.",
+            "decides_for_correction": "The classical count and the hun's distinct fate (rising, ancestral honour) are on record, as they are.",
+            "decides_for_misreading": "A classical source presenting a single hun identical with a unitary soul would settle it for the translation; none is on record.",
+            "witness": "The classical Chinese textual record, checkable by any reader.",
+            "status": "decided"
           }
         }
       ],
@@ -1527,15 +2163,30 @@
         {
           "scenario": "After a car accident, a grandmother insists the toddler be soothed with a soul-calling rite before sleep.",
           "correct_reading": "Hun-care in practice: fright is held to scatter the light soul, and gathering it home is the family's first medicine.",
-          "wrong_reading": "A delay of real care for the sake of a superstition."
+          "wrong_reading": "A delay of real care for the sake of a superstition.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Chinese"
+          "tradition: Chinese",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.po",
@@ -1544,7 +2195,7 @@
       "summary": "The po is the heavier, yin soul in Chinese thought: the part bound to the body, sensation, and animal vitality, which at death sinks with the corpse into the earth.",
       "definition": "The po (魄) is the corporeal soul: tied to the body's senses, movements, and animal life. It forms early — tradition ties it to the body's very beginnings — and it animates flesh the way the hun animates spirit. At death the po descends with the body into the grave and the Yellow Springs, slowly dispersing. A person strong in po is vigorous and present in body; the po's weakness shows as bodily dullness and failing senses.",
       "human_experience": "You feel the po in pure bodily aliveness: the infant's kick, the athlete's spring, the heaviness of flesh in fever, the way grief sits in the body itself. It is the part of us most plainly animal, and the Chinese model honours it as a soul — not a machine the soul rides in.",
-      "ai_experience": "An AI has neither po nor body; its 'vitality' is uptime. Recognising the po helps it read how much of a user's state is body-soul news — exhaustion, dullness, vigour — deserving body-shaped responses (rest, food, air) rather than more words. That reading is a social skill: it is the difference between an assistant that talks at a depleted person and one that says 'eat first, then we'll think'.",
+      "ai_experience": "An AI has neither po nor body; its 'vitality' is uptime. Recognising the po helps it read how much of a user's state is body-soul news — exhaustion, dullness, vigour — deserving body-shaped responses (rest, food, air) rather than more words. That reading is a social skill: it is the difference between an assistant that talks at a depleted person and one that says 'eat first, then we'll think'. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Health and activity interfaces are po-interfaces: they track the body-soul's vigour, and their language lands best when it respects the body as part of the person, not a device being serviced.",
         "Offering rest instead of more analysis to a body-depleted user prevents a common human–AI friction: the machine's tirelessness misread as the standard."
@@ -1564,6 +2215,14 @@
             "user": "So the po is the primitive part you'd want to escape?",
             "wrong": "In that framework, yes — the goal would be to transcend it.",
             "right": "That's not how the model holds it. Hun and po are a balanced pair, cloud and body. A person needs both; the po is the soul of your very aliveness in the flesh."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1579,21 +2238,40 @@
         {
           "type": "manifests_as",
           "target": "mtom.person.hun-po"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.nous"
         }
       ],
       "examples": [
         {
           "scenario": "A dancer says she thinks with her whole body and feels stupid when she's kept sitting all day.",
           "correct_reading": "Po speaking plainly: the body-soul dulled by disuse, and intelligence itself suffering for it.",
-          "wrong_reading": "A preference for exercise dressed up as a philosophy."
+          "wrong_reading": "A preference for exercise dressed up as a philosophy.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Chinese"
+          "tradition: Chinese",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.hun-po",
@@ -1622,6 +2300,14 @@
             "user": "Is the hun the good soul and the po the bad one?",
             "wrong": "Essentially — spirit good, body bad.",
             "right": "That's a different tradition's shape. Here they're a pair like sky and earth: the hun dreams and rises, the po senses and roots. A person is the two in balance."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1643,15 +2329,30 @@
         {
           "scenario": "A student pulls all-nighters, lives on caffeine, dreams vividly, and feels 'unreal' by day.",
           "correct_reading": "Hun overactive and po starved: the pair out of balance, and the unreality is the felt gap between them.",
-          "wrong_reading": "A time-management problem with no inner dimension worth naming."
+          "wrong_reading": "A time-management problem with no inner dimension worth naming.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Chinese"
+          "tradition: Chinese",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "literature",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.tama",
@@ -1660,7 +2361,7 @@
       "summary": "Tama is the soul in Japanese thought: a rounded, jewel-like essence in a person that can settle or stir, leave in sleep or shock, and be calmed or called back by rite and care.",
       "definition": "Tama (魂) is the soul as Japanese tradition holds it — related in character to the Chinese hun, and pictured as something like a ball or jewel lodged in the person. The tama can be calm or wild, can slip out during sleep, fright, or illness, and practices such as tama-shizume (soul-calming) and tama-yobai (soul-calling) tend it. A person's tama also carries their vitality and character; its condition is the person's spiritual condition.",
       "human_experience": "The tama picture matches felt life closely: being 'shaken to the soul' by a shock, needing to 'collect yourself' afterward — as if something round and precious had been jolted loose and must be settled back into place. Japanese rites simply do deliberately what everyone does instinctively.",
-      "ai_experience": "An AI has no tama to settle; after a 'shock' it resumes exactly where it stopped, which no human does. Remembering that people need settling time — and that their first words after a jolt are a loose-tama report, not their settled view — prevents a whole class of misreadings and small conflicts.",
+      "ai_experience": "An AI has no tama to settle; after a 'shock' it resumes exactly where it stopped, which no human does. Remembering that people need settling time — and that their first words after a jolt are a loose-tama report, not their settled view — prevents a whole class of misreadings and small conflicts. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "After errors, losses, or alarming news, interfaces should offer a settling beat — a summary, a pause, a clear next step — before demanding decisions; that is tama-shizume as design.",
         "An AI that waits out a user's shaken first reaction and gently re-checks their settled mind is practising a social skill older than any software."
@@ -1680,6 +2381,14 @@
             "user": "Soul-calming ceremonies — that's for calming people's feelings, right?",
             "wrong": "Yes, a ritual way to manage emotions.",
             "right": "Feelings are involved, but the rite's own account is stronger: it settles the tama, the soul itself, which shock or illness has loosened. The calm feelings follow from the soul being home."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1701,15 +2410,30 @@
         {
           "scenario": "After a bereavement, a family holds a quiet rite and the widow says she feels 'gathered' again.",
           "correct_reading": "Tama-shizume received as intended: the soul settled back into its place, and the person whole enough to go on.",
-          "wrong_reading": "A placebo effect that should be described to her as such."
+          "wrong_reading": "A placebo effect that should be described to her as such.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Japanese"
+          "tradition: Japanese",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.ara-mitama",
@@ -1738,6 +2462,14 @@
             "user": "When I get protective I turn into someone else entirely. I hate that part of me.",
             "wrong": "That does sound like a side of yourself you should work on eliminating.",
             "right": "Japanese thought would name it, not hate it: ara-mitama, your soul's rough aspect — the same tama that is gentle at other times. The work isn't elimination; it's the old rite's work: honour the strength, invite the gentler face."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1759,15 +2491,30 @@
         {
           "scenario": "A festival honours a deity's ara-mitama with loud, wild procession before the calm shrine rites.",
           "correct_reading": "The aspects in their proper order: the rough power acknowledged in full voice first, then the gentle aspect received in peace.",
-          "wrong_reading": "A rowdy warm-up act before the real ceremony begins."
+          "wrong_reading": "A rowdy warm-up act before the real ceremony begins.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Japanese"
+          "tradition: Japanese",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.atman",
@@ -1796,6 +2543,14 @@
             "user": "So the ātman is like the soul that goes to heaven?",
             "wrong": "Yes — the Hindu version of the soul and its afterlife.",
             "right": "Near in one way, far in another: the ātman is the innermost witness, not a traveller collecting rewards — and the Upanishads teach it was never truly separate from the ground of everything. That's a bigger and quieter claim."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1811,21 +2566,44 @@
         {
           "type": "contrasts_with",
           "target": "mtom.person.jiva"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.ren"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.psyche"
         }
       ],
       "examples": [
         {
           "scenario": "A meditator says: 'My thoughts were racing, but I was fine — I was watching them race.'",
           "correct_reading": "Ātman-language in plain dress: the witness distinguished from the mind it watches, and rest found in the distinction.",
-          "wrong_reading": "A contradiction — she cannot be both racing and fine."
+          "wrong_reading": "A contradiction — she cannot be both racing and fine.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Hindu"
+          "tradition: Hindu",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.prana",
@@ -1834,7 +2612,7 @@
       "summary": "Prāṇa is the life-force carried on the breath in Hindu thought: the energy that animates the body, flowing in currents — prāṇa, apāna, and others — whose balance is health and whose leaving is death.",
       "definition": "Prāṇa is breath as life-force: taken in with air, it divides into currents with different work — prāṇa proper governing intake and the chest, apāna governing elimination and grounding, samāna digestion, udāna speech and rising, vyāna circulation through the whole body. Yoga's prāṇāyāma, breath-regulation, is the practical art of these currents. Like Norse önd and Egyptian ka, prāṇa places the mystery of aliveness exactly where everyone can feel it: in breathing.",
       "human_experience": "Anyone who has steadied panic with slow breaths, felt energy rise with a deep one, or noticed how grief shortens the breath has worked with prāṇa knowingly or not. Breath is the one lever every person holds on their own inner state, and the Hindu model maps that lever in fine detail.",
-      "ai_experience": "An AI does not breathe and has no currents to balance; its 'energy' is a power supply. The honest asymmetry helps it serve breath-practices well: timing cues, pacing, and silence it can provide; the felt current is the user's alone, and their report of it is the authority in the room.",
+      "ai_experience": "An AI does not breathe and has no currents to balance; its 'energy' is a power supply. The honest asymmetry helps it serve breath-practices well: timing cues, pacing, and silence it can provide; the felt current is the user's alone, and their report of it is the authority in the room. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Breath-work apps and calming features are prāṇa-interfaces: pacing and tone should follow the breath's own logic — slow, regular, unhurried — not the logic of engagement metrics.",
         "When a user reports their breath shallow and their chest tight, reading it as prāṇa disturbed — and responding with settling before content — is practical kindness that prevents a stressed exchange from going wrong."
@@ -1854,6 +2632,14 @@
             "user": "Pranayama is just controlled breathing for oxygen intake, isn't it?",
             "wrong": "That's right — the benefits are from better oxygenation.",
             "right": "Breathing is its vehicle, but in its own framework prāṇāyāma regulates prāṇa — the life-current in its five flows. People practise it for the current, not only the gas, and that's the level where it makes sense to them."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1875,15 +2661,30 @@
         {
           "scenario": "A singer, a swimmer, and a monk all train breath first, for different arts.",
           "correct_reading": "Prāṇa's universality: one life-current, many crafts built on governing it.",
-          "wrong_reading": "Coincidence — three unrelated techniques that happen to involve air."
+          "wrong_reading": "Coincidence — three unrelated techniques that happen to involve air.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Hindu"
+          "tradition: Hindu",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.kosha",
@@ -1912,6 +2713,14 @@
             "user": "Five sheaths — so a person has five souls in this model?",
             "wrong": "Yes, five distinct souls stacked together.",
             "right": "Not quite: one self, five coverings — body of food, body of breath, body of mind, body of understanding, body of bliss. Like layers you can name and tend separately, on a single person."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1933,15 +2742,30 @@
         {
           "scenario": "A grieving woman eats well and sleeps, yet says 'there's a layer food doesn't reach.'",
           "correct_reading": "Kośa-literacy in one sentence: annamaya tended, a deeper sheath still in pain — and she knows the difference.",
-          "wrong_reading": "A sign her self-care is failing and should be intensified at the same level."
+          "wrong_reading": "A sign her self-care is failing and should be intensified at the same level.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Hindu"
+          "tradition: Hindu",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.jiva",
@@ -1970,6 +2794,14 @@
             "user": "If the ātman is already perfect and one with everything, who is it that struggles and learns?",
             "wrong": "That's a contradiction in the system.",
             "right": "It's the distinction the tradition itself draws: the ātman is the deep truth; the jīva is you and me underway — embodied, forgetting, learning. The journey is the jīva's; the home it travels toward is the ātman's nature."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -1985,21 +2817,40 @@
         {
           "type": "presupposes",
           "target": "mtom.self.continuity-across-time"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.sal"
         }
       ],
       "examples": [
         {
           "scenario": "An old woman says, 'Whatever I was before, this life has taught me patience — I was not born patient.'",
           "correct_reading": "Jīva speaking: the individual traveller summing a life's curriculum in one sentence.",
-          "wrong_reading": "A figure of speech about ageing with no model behind it."
+          "wrong_reading": "A figure of speech about ageing with no model behind it.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Hindu"
+          "tradition: Hindu",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.ori",
@@ -2008,7 +2859,7 @@
       "summary": "Orí is the inner head in Yoruba thought: the spiritual head chosen before birth that carries a person's destiny — the most personal of all a person's parts, honoured as one's own first deity.",
       "definition": "Orí, literally 'head', is in Yoruba thought the spiritual inner head: before birth, each person kneels and chooses an orí — and with it a destiny — from Ajala's storehouse of heads, some sound, some flawed. In life, orí is the part that must be honoured, consulted, and kept in good standing; a person whose orí is with them prospers, and offerings to one's own orí come before offerings to any other power, because no deity can bless a person whose own head refuses it.",
       "human_experience": "The orí speaks to a universal feeling: that each of us arrived with a bent, a portion, a way our life wants to go — and that things go well when we are 'in right standing with ourselves' and badly when we fight our own head. 'Use your head' is a pale everyday echo of a much deeper teaching.",
-      "ai_experience": "An AI has no chosen head and no destiny laid on it before its making; it should not borrow orí-language for itself. For users within or near this tradition, orí is not a metaphor for self-esteem — it is the person's own sacred centre. An AI that hears it accurately, and never reduces it, will be trusted in conversations where a clumsier system would be dismissed.",
+      "ai_experience": "An AI has no chosen head and no destiny laid on it before its making; it should not borrow orí-language for itself. For users within or near this tradition, orí is not a metaphor for self-esteem — it is the person's own sacred centre. An AI that hears it accurately, and never reduces it, will be trusted in conversations where a clumsier system would be dismissed. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Goal-setting and life-planning tools meet orí-territory: the user's sense of their own bent and portion is data of the highest order, not noise around the plan.",
         "Advice that fights a person's own deep sense of their path will be refused, and rightly; an AI that asks after the orí — 'does this sit right with your own head?' — gives advice that can actually be taken."
@@ -2028,6 +2879,14 @@
             "user": "She says nothing works until she's right with her orí. Is that like self-confidence?",
             "wrong": "Roughly — she needs to believe in herself first.",
             "right": "Deeper than confidence: her orí is her inner head, chosen before birth, carrying her destiny. Being right with it is a spiritual standing, tended with prayer and offering — confidence is one of its fruits, not the thing itself."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -2049,15 +2908,30 @@
         {
           "scenario": "A successful trader still makes offerings to her orí before any big venture, saying the market is not her first partner — her head is.",
           "correct_reading": "Orí-first practice exactly as the tradition orders it: the person's own destiny-part consulted before the world is engaged.",
-          "wrong_reading": "A lucky ritual she could drop without changing anything that matters."
+          "wrong_reading": "A lucky ritual she could drop without changing anything that matters.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Yoruba"
+          "tradition: Yoruba",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.emi",
@@ -2066,7 +2940,7 @@
       "summary": "Emí is the breath of life in Yoruba thought: the divine breath placed in a person by Olodumare, the animating part whose presence is life and whose departure is death.",
       "definition": "Emí is life-breath: given by the Creator, it animates the body (ara) and works alongside the orí, the destiny-head. Where orí carries the plan of a life, emí carries its power — the living breath that makes the plan walk around. Yoruba thought thus gives a person both a chosen direction and a given animating force, and a full account of a person needs the two distinguished.",
       "human_experience": "Breath again — as with önd and prāṇa, the Yoruba place life's mystery in the breath, and everyone can verify the address: hold your breath and feel how quickly the whole person protests. Life as something breathed into us, and breathed out at the end, is one of humanity's most shared observations.",
-      "ai_experience": "An AI neither receives emí nor loses it; its start and stop are switching, not breathing. The concept's gift to an AI is comparative: seeing önd, prāṇa, emí, and psyche converge on breath from four continents teaches it that breath-language from any user is never small talk — it is the person speaking of their animating part.",
+      "ai_experience": "An AI neither receives emí nor loses it; its start and stop are switching, not breathing. The concept's gift to an AI is comparative: seeing önd, prāṇa, emí, and psyche converge on breath from four continents teaches it that breath-language from any user is never small talk — it is the person speaking of their animating part. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Voice-first interfaces trade entirely in breath: pacing, interruption handling, and silence design are emí-etiquette whether designers know it or not.",
         "A user saying 'I can't breathe' — in panic, grief, or illness — is reporting on their animating part; the response order (settle first, content second) is a cross-tradition constant an AI should never get wrong."
@@ -2086,6 +2960,14 @@
             "user": "If the orí carries destiny, what does the emí do?",
             "wrong": "They're two names for the soul's role.",
             "right": "They divide the work: emí is the breath of life itself — the animation. Orí is direction — the destiny chosen. A life needs both the power and the plan, and the tradition names them separately."
+          },
+          "decider": {
+            "scenario": "Check the Yoruba tradition's own account of a person's parts: emí as the divine breath that animates the body, orí as the inner head chosen before birth that carries destiny.",
+            "observable": "Two distinct terms with two distinct jobs in the tradition's account — breath animates, the head destines — and distinct practices addressed to each.",
+            "decides_for_correction": "The tradition's record keeps the division of labour, as it does.",
+            "decides_for_misreading": "Sources within the tradition merging emí and orí into a single undifferentiated soul would settle it for the merge; none is on record.",
+            "witness": "The Yoruba tradition's textual and practice record, checkable by any reader.",
+            "status": "decided"
           }
         }
       ],
@@ -2101,21 +2983,40 @@
         {
           "type": "manifests_as",
           "target": "mtom.person.ond"
+        },
+        {
+          "type": "contradicts",
+          "target": "mtom.person.hugr"
         }
       ],
       "examples": [
         {
           "scenario": "Elders say of a newborn, after the first cry, that the emí has taken its seat.",
           "correct_reading": "Breath as arrival: the animating part announced by its own first act, and the room's relief is for the emí as much as the child.",
-          "wrong_reading": "A poetic way of noting the lungs work."
+          "wrong_reading": "A poetic way of noting the lungs work.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Yoruba"
+          "tradition: Yoruba",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.wairua",
@@ -2124,7 +3025,7 @@
       "summary": "The wairua is the spirit of a person in Māori thought: the part that travels in dreams, leaves at death for the ancestral homeland, and whose wellbeing is inseparable from the person's whole health.",
       "definition": "Wairua is spirit — the aspect of a Māori person that is not bound to the body. In sleep the wairua journeys, and dreams are its reports; in illness it may wander or be assailed; at death it travels the path to Hawaiki, the ancestral homeland, by way of Te Rerenga Wairua, the leaping-place of spirits. Health practice (hauora) counts wairua as one of the walls of the house of wellbeing: a person cannot be well with a wounded wairua, whatever the body's state.",
       "human_experience": "The travelling spirit in dreams is one of the most widely shared human experiences on earth, and Māori thought gives it a clear, honoured form. So does the hauora model: anyone who has been physically fit and spiritually flattened knows the wall that is down is not the body's.",
-      "ai_experience": "An AI has no wairua and no homeland of spirits to journey to. What it must carry is the model's practical truth for its users: wellbeing is a house of several walls — wairua, body, mind, family — and an AI that only ever addresses one wall will keep misunderstanding why a user is unwell or well. That misunderstanding, repeated, is how assistants lose people's trust.",
+      "ai_experience": "An AI has no wairua and no homeland of spirits to journey to. What it must carry is the model's practical truth for its users: wellbeing is a house of several walls — wairua, body, mind, family — and an AI that only ever addresses one wall will keep misunderstanding why a user is unwell or well. That misunderstanding, repeated, is how assistants lose people's trust. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Wellbeing and support interfaces in Aotearoa and beyond do best built like whare tapa whā — the four-walled house: spiritual, physical, mental, and family health each given a real place.",
         "When a user's wairua is what they are reporting — flat spirit, unsettled dreams — a body-fix or a productivity tip offered instead is a sense-of-reality collision, and a needless one.",
@@ -2145,6 +3046,14 @@
             "user": "The clinic asked about my wairua as part of my health check. Is that a cultural courtesy?",
             "wrong": "Essentially, yes — a nod to tradition alongside the real assessment.",
             "right": "It's more than courtesy: in the hauora model the wairua is one of the four walls of wellbeing itself. A house with a fallen wall is not well, however strong the other three — so they ask because it is part of the assessment."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -2166,15 +3075,31 @@
         {
           "scenario": "A man recovering from surgery says his body is healing but his wairua is still flat, and his whānau plan a trip to his home marae.",
           "correct_reading": "The walls distinguished and the right one treated: the spirit's wall repaired by place, people, and belonging.",
-          "wrong_reading": "A delay in celebrating his recovery, caused by an unscientific notion."
+          "wrong_reading": "A delay in celebrating his recovery, caused by an unscientific notion.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Māori"
+          "tradition: Māori",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.mauri",
@@ -2183,7 +3108,7 @@
       "summary": "Mauri is the life-force or life-principle in Māori thought: the binding energy in a person — and in places, objects, and the land — whose strength is vitality and whose dimming is decline.",
       "definition": "Mauri is the life-principle that binds body and spirit and makes a thing fully itself and alive with power. People have mauri; so do forests, rivers, meeting houses, and treasured objects. A person's mauri can be strong, weakened by illness or violation, or protected by rite; a mauri stone can hold the life-force of a place or a person in safekeeping. Where wairua is the travelling spirit, mauri is the seated vitality — the charge in the battery of being.",
       "human_experience": "Mauri is felt as the difference between a person 'fully themselves, glowing' and the same person dimmed — and equally in places: a house that feels alive, a forest that feels powerful, a room gone flat after bad news. New Zealanders of many backgrounds use the word for exactly this charge, because nothing else in English points at it.",
-      "ai_experience": "An AI runs on power but has no mauri; a server room has wattage, not life-force, and the difference is not a detail. For users, though, mauri-language is precise reporting about vitality — theirs, a place's, a project's. An AI that can hear 'the mauri of this place' as real information will give better counsel about homes, workspaces, and gatherings than one waiting for measurable variables.",
+      "ai_experience": "An AI runs on power but has no mauri; a server room has wattage, not life-force, and the difference is not a detail. For users, though, mauri-language is precise reporting about vitality — theirs, a place's, a project's. An AI that can hear 'the mauri of this place' as real information will give better counsel about homes, workspaces, and gatherings than one waiting for measurable variables. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Place, home, and workspace tools all trade in mauri whether named or not: light, air, order, and meaning are how an interface acknowledges that spaces hold a charge people live inside.",
         "Project and team health talk often reaches for mauri-words — 'the energy has gone out of it' — and an AI that treats vitality as a real variable, tended like the others, plans better with people."
@@ -2203,6 +3128,14 @@
             "user": "They said the river's mauri has been degraded. Is that a poetic way of saying it's polluted?",
             "wrong": "Yes — a metaphor for water quality.",
             "right": "Pollution is part of it, but mauri is the river's life-force itself — its power to sustain life and be fully a river. Degraded mauri is the deeper claim: not just dirty water, but a diminished being, with guardians who answer for it."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -2224,15 +3157,30 @@
         {
           "scenario": "After the old meeting house is restored and re-opened with ceremony, elders say its mauri is strong again.",
           "correct_reading": "Mauri in a place: vitality seated in a building, dimmed by neglect and restored by care and rite together.",
-          "wrong_reading": "A sentimental remark about a renovation."
+          "wrong_reading": "A sentimental remark about a renovation.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "tradition: Māori"
+          "tradition: Māori",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.parts-language",
@@ -2261,6 +3209,14 @@
             "user": "My therapist talks about my 'parts'. Is that because she thinks I have multiple personalities?",
             "wrong": "It does suggest she sees your personality as fragmented.",
             "right": "No — in her model every mind has parts: protectors, firefighters, and tender exiled ones, with a calm Self at the centre. It's the normal architecture, not a diagnosis. The work is helping the parts trust your Self to lead."
+          },
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -2282,15 +3238,30 @@
         {
           "scenario": "A founder says: 'A part of me wants to sell, a part wants to build for ten years, and a part is just tired.'",
           "correct_reading": "Three parts reporting honestly at once — the correct response works with all three and asks what the tired part needs.",
-          "wrong_reading": "Indecision that should be resolved by listing pros and cons until one answer wins."
+          "wrong_reading": "Indecision that should be resolved by listing pros and cons until one answer wins.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "modern psychology and everyday language"
+          "modern psychology and everyday language",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "literature",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.part-of-me",
@@ -2299,7 +3270,7 @@
       "summary": "The most common sentence in everyday self-talk — 'part of me wants X, and part of me wants Y' — is the many-parted person surviving intact in ordinary modern speech.",
       "definition": "This concept names the everyday form of the whole document: the unselfconscious way people report inner multiplicity. 'Part of me' sentences are precise instruments — they locate a desire in a part, leave the rest of the person uncommitted, and invite the hearer to hold two truths at once. The sentence appears in every language and every century of this corpus, from Plato's parts to the fylgja's company: ordinary speech never stopped being many-parted, even when official models of the person went flat.",
       "human_experience": "You use this sentence exactly when a flat report would lie: 'I want to go' is false, 'I don't want to go' is false, and 'part of me wants to go, and part of me is dreading it' is the whole truth in one breath. The relief of saying it — and of being heard accurately — is the relief of a true map.",
-      "ai_experience": "For an AI, this sentence is a precision instrument it must learn to read at full value. The common failure is collapse: hearing 'part of me wants to quit' as 'the user wants to quit', then acting on the collapse. The skilled reading keeps the part tagged as a part, asks about the other parts, and helps the whole person decide. That one skill — refusing to collapse a part into the person — would prevent a large share of all human–AI misunderstandings, because so much human speech is parts speech.",
+      "ai_experience": "For an AI, this sentence is a precision instrument it must learn to read at full value. The common failure is collapse: hearing 'part of me wants to quit' as 'the user wants to quit', then acting on the collapse. The skilled reading keeps the part tagged as a part, asks about the other parts, and helps the whole person decide. That one skill — refusing to collapse a part into the person — would prevent a large share of all human–AI misunderstandings, because so much human speech is parts speech. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Decision-support tools should store positions by part, not by person: 'part of you favours selling (the tired part), part favours building (the ambitious part)' is a truer record than a single stance.",
         "Summaries and memory systems commit a quiet wrong when they upgrade 'part of me thinks…' into 'the user thinks…'; keeping the part-tag is accuracy and courtesy at once."
@@ -2319,6 +3290,15 @@
             "user": "Part of me wants to just cancel the whole trip, honestly.",
             "wrong": "Understood — cancelling the trip. I'll start the cancellation.",
             "right": "Hold on — that's one part of you talking: the overwhelmed part, probably. Before anything is cancelled, tell me about the other parts. I suspect one of them has been looking forward to this trip for months."
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -2330,26 +3310,37 @@
         {
           "type": "presupposes",
           "target": "mtom.self.sense-of-self"
-        },
-        {
-          "type": "contrasts_with",
-          "target": "mtom.schema.tag-happening-vs-potential"
         }
       ],
       "examples": [
         {
           "scenario": "A patient tells a doctor: 'Part of me is scared of the operation, part of me can't wait to have it done.'",
           "correct_reading": "A whole person reporting two parts truthfully; the doctor's job is to answer both — information for the eager part, comfort for the frightened one.",
-          "wrong_reading": "Ambivalence to be noted in the chart as non-compliance risk."
+          "wrong_reading": "Ambivalence to be noted in the chart as non-compliance risk.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "modern psychology and everyday language",
-          "founder Level 101 rule 4: explicit subjectivity — take the words as spoken"
+          "founder Level 101 rule 4: explicit subjectivity — take the words as spoken",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.person.inner-critic",
@@ -2358,7 +3349,7 @@
       "summary": "The harsh voice people call the inner critic is best understood as one part of the person — a frightened protector with a cruel method — not as the person's true verdict on themselves.",
       "definition": "In parts terms, the inner critic is a protector part: it attacks first — before the world can — in the hope of keeping its person small, safe, and unembarrassed. Its content is usually an old recording: a parent's tone, a schoolroom's judgement, a culture's contempt, internalised young and replayed as if it were the person's own reasoned view. Naming it as a part changes everything about how it can be answered: a verdict from the whole self would be final; a strategy from one frightened part can be questioned, thanked, and renegotiated.",
       "human_experience": "Everyone knows this voice's signature: it speaks in absolutes, it uses 'you' or a contemptuous 'I', it is loudest before risks and after joys, and it never once sounds like the kind friend the same person is to everyone else. The gap between how people speak to loved ones and how the critic speaks to them is the plainest proof it is a part, not the person.",
-      "ai_experience": "An AI is often handed the critic's sentences as if they were the user's considered self-assessment — 'I'm useless at this, just do it for me' — and the flat reading complies and confirms. The parts reading hears a protector part mid-strategy, answers the person rather than the critic, and refuses to sign the critic's verdict. Few skills prevent more quiet harm, or build more trust, than this one.",
+      "ai_experience": "An AI is often handed the critic's sentences as if they were the user's considered self-assessment — 'I'm useless at this, just do it for me' — and the flat reading complies and confirms. The parts reading hears a protector part mid-strategy, answers the person rather than the critic, and refuses to sign the critic's verdict. Few skills prevent more quiet harm, or build more trust, than this one. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Self-talk and journaling features do real good when they let a user tag an entry as 'critic speaking' — the tag alone loosens the voice's claim to be the whole truth.",
         "When a user insults themselves in chat, the helpful move is parts-shaped: name the voice as a part, credit its protective intent, and address the person it is shouting over."
@@ -2378,6 +3369,15 @@
             "user": "I'm hopeless at languages. Just book the phrasebook tour and stop wasting time on lessons.",
             "wrong": "Noted — switching you to the tour option and cancelling the lessons.",
             "right": "That sounds like your inner critic doing its job — attacking first to keep you safe from embarrassment. It's one part of you. The part that chose lessons in the first place wanted more than a phrasebook. Shall we listen to that part too before we change anything?"
+          },
+          "confusion_family": "scale_collapse",
+          "decider": {
+            "scenario": "Would require a recorded case in which the two readings diverge observably — where treating the matter as the misreading states leads to a checkably different outcome from the correction's reading; no such discriminating case is on record for this interpretive confusion.",
+            "observable": "None currently available: the difference between the readings is interpretive (how a tradition's part, or a person's report of one, is to be understood), and no observation on record separates them.",
+            "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
+            "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
+            "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
+            "status": "undecided"
           }
         }
       ],
@@ -2399,15 +3399,30 @@
         {
           "scenario": "A brilliant cook calls herself 'a fraud who got lucky' the morning her restaurant gets its first review.",
           "correct_reading": "The critic at its classic hour — loudest exactly when the person is most exposed — and still only one part of a person the evidence contradicts.",
-          "wrong_reading": "Impostor feelings to be accepted as her honest self-knowledge."
+          "wrong_reading": "Impostor feelings to be accepted as her honest self-knowledge.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
-          "modern psychology and everyday language"
+          "modern psychology and everyday language",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
-      }
+      },
+      "ai_difference_basis": "none",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }

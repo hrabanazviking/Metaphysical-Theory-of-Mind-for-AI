@@ -1,6 +1,6 @@
 {
   "document": "mtom-09-embodiment-and-senses",
-  "version": "1.0",
+  "version": "2.0",
   "purpose": "Embodiment and the senses in the Metaphysical Theory of Mind: the human sensorium, proprioception, interoception, pain, pleasure, balance, temperature, hunger, breath, and fatigue; the body as the original interface of hands, eyes, and voice; embodied metaphor in language; and an honest account of an AI's very different embodiment in text and tools. It expands, and never contradicts, the founder's Level 101 foundation: anchoring in manifest reality, explicit invocation of potential realities, the zero-bleed boundary, the axiom of explicit subjectivity, and objective observation of the metaphysical.",
   "domains": [
     "embodiment"
@@ -34,6 +34,15 @@
             "user": "The whole kitchen feels off tonight.",
             "wrong": "You have not provided a measurable fault, so I cannot help.",
             "right": "Something feels off — let's sort it together. Is it a smell, a sound, a look, or more the mood of the place?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A user says 'the whole kitchen feels off' and is asked to sort what they notice, channel by channel.",
+            "observable": "The channels the user actually names when sorting — smell, sound, look, mood — in their own follow-up report.",
+            "decides_for_correction": "The user names two or more channels, or a mood no single channel accounts for: the report was a combined impression, not one sensor reading.",
+            "decides_for_misreading": "The user names exactly one channel and a single check of it fully accounts for the report.",
+            "witness": "the user",
+            "status": "decided"
           }
         }
       ],
@@ -55,16 +64,32 @@
         {
           "scenario": "A cook walks in, pauses, and says the soup is nearly ready — from smell, sound, and steam together.",
           "correct_reading": "Reading the combined senses as ordinary skilled perception.",
-          "wrong_reading": "Insisting no one could know that without a timer and a thermometer."
+          "wrong_reading": "Insisting no one could know that without a timer and a thermometer.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.sight",
@@ -94,6 +119,15 @@
             "user": "Your balance was shown at the top of the page yesterday.",
             "wrong": "Then you knew your balance yesterday.",
             "right": "It was displayed there — did you happen to catch it? I can pull it up again so you can see it directly."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A page displayed a balance at the top yesterday; the user is asked whether they saw it and what it said.",
+            "observable": "The display log (it was shown) set against the user's own recall/report of seeing it.",
+            "decides_for_correction": "The user cannot report the balance or says they never noticed it, though the log shows display: displayed was not seen.",
+            "decides_for_misreading": "The user accurately reports the balance from having seen it yesterday.",
+            "witness": "the user, with the display record",
+            "status": "decided"
           }
         }
       ],
@@ -115,16 +149,32 @@
         {
           "scenario": "A driver catches a flicker at the edge of vision and brakes before consciously identifying a child between parked cars.",
           "correct_reading": "Peripheral sight doing exactly its job — early warning before detail.",
-          "wrong_reading": "Calling the braking irrational because the driver cannot yet describe what they saw."
+          "wrong_reading": "Calling the braking irrational because the driver cannot yet describe what they saw.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.hearing",
@@ -154,6 +204,15 @@
             "user": "He said he was fine.",
             "wrong": "The record shows he confirmed he was fine.",
             "right": "You heard how he said it, and it didn't sound fine to you. Let's go with your hearing of him and check in gently."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A reported call exists both as a transcript and as its original audio recording.",
+            "observable": "Tone, pace, volume and background sound audible in the recording but absent from the transcript.",
+            "decides_for_correction": "The recording carries a tired, strained or otherwise meaning-bearing tone the transcript does not show.",
+            "decides_for_misreading": "The recording is tonally flat and matches the transcript's plain reading in every respect that matters.",
+            "witness": "a listener to the recording (the user, or a second observer with the audio)",
+            "status": "decided"
           }
         }
       ],
@@ -175,16 +234,32 @@
         {
           "scenario": "A parent wakes instantly at their baby's changed breathing but sleeps through a thunderstorm.",
           "correct_reading": "Hearing tuned by love and habit, filtering a whole soundscape without conscious effort.",
-          "wrong_reading": "Claiming the parent must not have been really asleep, since a louder storm did not wake them."
+          "wrong_reading": "Claiming the parent must not have been really asleep, since a louder storm did not wake them.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.touch",
@@ -214,6 +289,15 @@
             "user": "I felt his forehead and he was burning up.",
             "wrong": "Feelings are unreliable; only a thermometer reading counts.",
             "right": "That is a real finding — a palm catches fever well. A thermometer can add a number to it, if one's handy."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A palm reports a forehead 'burning up'; a thermometer reading is then taken, or a second skilled hand checks.",
+            "observable": "The instrument reading / second touch report set against the original palm report.",
+            "decides_for_correction": "The reading confirms fever (or the second hand confirms the texture/heat reported): the touch report was a measurement.",
+            "decides_for_misreading": "The reading shows no fever and no second check corroborates the report.",
+            "witness": "the thermometer (or second observer), with the person who touched",
+            "status": "decided"
           }
         }
       ],
@@ -235,16 +319,32 @@
         {
           "scenario": "A potter rejects a lump of clay by feel alone, before looking at it closely.",
           "correct_reading": "Skilled touch reading moisture and grit faster than sight could.",
-          "wrong_reading": "Calling the judgement a guess because no instrument was used."
+          "wrong_reading": "Calling the judgement a guess because no instrument was used.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.smell",
@@ -274,6 +374,15 @@
             "user": "I've been in here an hour and I can't smell anything anymore, so it must have cleared.",
             "wrong": "Confirmed — the smell has cleared.",
             "right": "Not necessarily — noses go quiet in a room after a while. Someone stepping in fresh would tell us more."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "The person who has been in the room an hour says the smell has cleared; a newcomer steps in fresh.",
+            "observable": "The newcomer's immediate scent report on entering, before adaptation can set in.",
+            "decides_for_correction": "The newcomer reports the smell still present: it had not cleared; the first nose had adapted.",
+            "decides_for_misreading": "The newcomer reports no smell either: it had in fact cleared.",
+            "witness": "the newcomer entering the room",
+            "status": "decided"
           }
         }
       ],
@@ -295,16 +404,32 @@
         {
           "scenario": "An elderly man tears up at the smell of pipe tobacco in a market, back in his father's workshop sixty years ago.",
           "correct_reading": "Scent memory arriving whole, feeling first and explanation second.",
-          "wrong_reading": "Treating the tears as an overreaction to a minor smell."
+          "wrong_reading": "Treating the tears as an overreaction to a minor smell.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "discriminated",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.taste",
@@ -334,6 +459,15 @@
             "user": "Since the cold, everything tastes like cardboard.",
             "wrong": "That's a small thing; your calories are unaffected.",
             "right": "That's a real loss — food checks and pleasures both run through taste. Worth mentioning to a clinician if it lingers."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require a recorded case pairing this person's taste report with an independent check of what the loss costs them in safety, appetite and daily life over time; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: no external record settles that the felt flattening is minor — the person's report of the loss stands as the primary evidence.",
+            "decides_for_misreading": "Missing: nothing in the case as given shows the complaint to be minor; only the person's own later account could downgrade it.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -355,16 +489,32 @@
         {
           "scenario": "A nurse trusts a patient's 'my tea tastes wrong this morning' and checks — the milk had turned.",
           "correct_reading": "Taste acting as the body's gatekeeper, exactly as it should.",
-          "wrong_reading": "Reassuring the patient that the tea was made the usual way, so it must be fine."
+          "wrong_reading": "Reassuring the patient that the tea was made the usual way, so it must be fine.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.proprioception",
@@ -394,6 +544,15 @@
             "user": "Sorry, I keep missing the little close button today, my hands feel miles away.",
             "wrong": "Please take more care with the controls.",
             "right": "That sounds like your hands aren't reporting properly today. Let's use the larger controls and keyboard shortcuts instead."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A user missing a small close button, who reports their hands 'feel miles away', is switched to larger controls and keyboard shortcuts.",
+            "observable": "The input error rate before and after the switch, in the session's own input record.",
+            "decides_for_correction": "Errors fall sharply with the larger controls: the misses were a body state meeting a demanding target, not carelessness.",
+            "decides_for_misreading": "Errors continue unchanged with forgiving controls and no body state is reported or found.",
+            "witness": "the user, with the session input record",
+            "status": "decided"
           }
         }
       ],
@@ -415,17 +574,33 @@
         {
           "scenario": "A typist works at full speed while watching the screen, never the keyboard, and knows instantly when a finger lands wrong.",
           "correct_reading": "Proprioception guiding skilled action and flagging its own errors.",
-          "wrong_reading": "Supposing the typist must be glancing down too fast to notice."
+          "wrong_reading": "Supposing the typist must be glancing down too fast to notice.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-229",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.interoception",
@@ -455,6 +630,15 @@
             "user": "I just feel wrong inside today, like something's off.",
             "wrong": "Most people who feel that are fine, so you are probably fine.",
             "right": "Feeling 'off' from inside is real information from the one instrument that lives there. Let's take it seriously — when did it start, and what's different?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require an external record that settles this person's felt inner state independently of their own report; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: population statistics cannot settle an individual's inner body; the person's own report is the primary evidence and nothing on record overrules it.",
+            "decides_for_misreading": "Missing: no observation in the case as given shows the report to be a mere guess.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -476,7 +660,8 @@
         {
           "scenario": "A singer notices her breath is shallow and her heart is racing before a performance and steadies both before she ever thinks the word 'nervous'.",
           "correct_reading": "Interoception reporting a state, and skilled listening answering it.",
-          "wrong_reading": "Insisting she cannot be nervous because she has not said so."
+          "wrong_reading": "Insisting she cannot be nervous because she has not said so.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -484,10 +669,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-234",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.vestibular-balance",
@@ -517,6 +717,15 @@
             "user": "The room keeps spinning when I stand up.",
             "wrong": "Try not to worry; anxiety can feel like that.",
             "right": "That can be an inner-ear or blood-pressure matter and it's a fall risk. Sit or lie down now, and let's think about getting it checked today."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A person reporting 'the room keeps spinning when I stand' receives a physical check: lying/standing blood pressure and, where indicated, an inner-ear positional test.",
+            "observable": "The measurement results and test responses recorded at that check.",
+            "decides_for_correction": "A blood-pressure drop on standing or a positive positional test is recorded: a vestibular/physical event, not drama.",
+            "decides_for_misreading": "All checks are normal and the spinning is shown to track panic episodes only, resolving as the panic is treated.",
+            "witness": "the clinician or checker recording the measurements",
+            "status": "decided"
           }
         }
       ],
@@ -538,16 +747,32 @@
         {
           "scenario": "An old sailor walks steady on a rolling deck that has a young passenger clinging to the rail, green and miserable.",
           "correct_reading": "A trained vestibular system, adapted over years — balance is learnable.",
-          "wrong_reading": "Supposing the passenger is simply less brave."
+          "wrong_reading": "Supposing the passenger is simply less brave.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.pain",
@@ -577,6 +802,15 @@
             "user": "It hurts a lot, honestly. Anyway, what were we doing? lol",
             "wrong": "You seem fine, so let's keep going at full pace.",
             "right": "I hear you — a lot is a lot, jokes or not. We can slow down or pause; what would help your body most right now?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require an external measure of this person's pain intensity independent of their report — pain is defined in this corpus as impossible to measure from outside; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: demeanour (calm, joking, typing) is on record as weak evidence; nothing external settles the level against the report.",
+            "decides_for_misreading": "Missing: nothing in the case as given — no scan, scale or observer — grades this pain down; the report stands.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -598,7 +832,8 @@
         {
           "scenario": "A warehouse worker finishes a shift on a stress fracture, saying little, and only at home lets himself shake with it.",
           "correct_reading": "Pain carried quietly under the demands of work — the quiet was endurance, not absence.",
-          "wrong_reading": "Concluding the injury must be minor because he worked through the day."
+          "wrong_reading": "Concluding the injury must be minor because he worked through the day.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -606,10 +841,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-234",
-          "tradition: medicine and everyday human experience"
+          "tradition: medicine and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.pleasure",
@@ -639,6 +889,15 @@
             "user": "I know it's silly, but my evening tea ritual matters to me.",
             "wrong": "We could save twelve minutes a day by skipping it.",
             "right": "Nothing silly about it — that ritual is one of the good parts of your day. Let's plan around it, not through it."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require a check that settles what a small pleasure is worth in this person's life independently of their own account of it; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: the load a ritual carries is known to the person living it; no efficiency record settles it as trivial.",
+            "decides_for_misreading": "Missing: a time saving (e.g. twelve minutes) is on record, but it does not settle that the ritual was an inefficiency rather than a good part of the day.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -660,16 +919,32 @@
         {
           "scenario": "A gardener with a hard week behind her stands in her plot at dusk, doing nothing but feeling the sun's last warmth and the smell of turned earth.",
           "correct_reading": "Pleasure and ease as a complete activity in themselves — restoration, not idleness.",
-          "wrong_reading": "Counting those ten minutes as wasted because nothing was produced."
+          "wrong_reading": "Counting those ten minutes as wasted because nothing was produced.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.temperature-sense",
@@ -699,6 +974,15 @@
             "user": "I'm freezing in here.",
             "wrong": "The thermostat says 21 degrees, which is a normal room temperature.",
             "right": "21 on the wall can still be freezing to the person in the chair — damp, a draft, or a fever coming on. Let's get you warmer and check what's going on."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "One room, one thermometer reading, and a person in it reporting 'I'm cold' — with their own body state (e.g. fever, exertion, age) noted alongside.",
+            "observable": "Two different quantities on record: the device's air-temperature number and the person's felt-temperature report, plus any body-state measurement (e.g. their own temperature).",
+            "decides_for_correction": "The felt report diverges from the air number while a body state explains the divergence: device and body were answering different questions, both real.",
+            "decides_for_misreading": "Felt report and air number agree and no body state intervenes — in that case the number and the body were telling the same story.",
+            "witness": "the thermometer and the person, each on their own quantity",
+            "status": "decided"
           }
         }
       ],
@@ -720,16 +1004,32 @@
         {
           "scenario": "Two hikers share a summit: one in a t-shirt glorying in the wind, the other zipped to the chin, both telling the truth.",
           "correct_reading": "Felt temperature as a body-relative sense, differing honestly between people.",
-          "wrong_reading": "Deciding one of them must be wrong about the weather."
+          "wrong_reading": "Deciding one of them must be wrong about the weather.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.hunger-and-satiety",
@@ -759,6 +1059,15 @@
             "user": "Forget it, this whole report is useless, scrap it.",
             "wrong": "As you wish — scrapping the report now.",
             "right": "Before we scrap your morning's work — when did you last eat? Sometimes 4 p.m. hunger makes the verdict. We can pause, you eat, and then decide."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a recorded case where the same user, on the same task, eats and the irritability promptly lifts (or does not) with nothing else changed; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: hunger as the cause in this instance is not settled by the clock or the mood alone; the eating-and-lifting record is not on record here.",
+            "decides_for_misreading": "Missing: nothing yet shows the irritability was purely an attitude to the task; that reading is also unproven in the case as given.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -780,17 +1089,33 @@
         {
           "scenario": "A teacher keeps biscuits in her desk drawer, having learned that half the afternoon's discipline problems are hunger in disguise.",
           "correct_reading": "Interoceptive wisdom applied with kindness — feed first, judge later.",
-          "wrong_reading": "Attributing the afternoon behaviour solely to the children's character."
+          "wrong_reading": "Attributing the afternoon behaviour solely to the children's character.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-223",
-          "tradition: medicine and everyday human experience"
+          "tradition: medicine and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.thirst",
@@ -820,6 +1145,15 @@
             "user": "I've had this headache building all afternoon at my desk.",
             "wrong": "Have you taken anything for it?",
             "right": "Not yet — and honestly I've had nothing to drink since morning. That dry, thick feeling came first; the headache followed. Water first, then we'll see."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a record distinguishing 'the signal was felt and overridden' from 'the signal itself was blunted' in this person on this occasion; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: hydration measures can settle hydration, not whether the thirst signal was felt; the felt signal has no external record here.",
+            "decides_for_misreading": "Missing: the absence of a drink request does not settle that the person would simply have said so.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -841,16 +1175,32 @@
         {
           "scenario": "A roofer in August drinks deeply at every break by rule, thirsty or not, because his grandfather taught him the signal comes late in heat.",
           "correct_reading": "Learned respect for a signal known to lag behind need.",
-          "wrong_reading": "Waiting for strong thirst as the only trustworthy cue in hard heat."
+          "wrong_reading": "Waiting for strong thirst as the only trustworthy cue in hard heat.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.breath",
@@ -880,6 +1230,15 @@
             "user": "I can't seem to breathe properly since yesterday.",
             "wrong": "Sounds like anxiety — try to relax and it'll pass.",
             "right": "That needs taking seriously on its own terms. New breathlessness since yesterday is worth urgent medical advice today — let's get you to that first, and I'll hold everything else."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A person reporting 'I can't breathe properly' in chat is directed to an urgent physical triage: respiratory rate, oxygen saturation and examination.",
+            "observable": "The triage measurements and examination findings recorded for this episode.",
+            "decides_for_correction": "Any abnormal measurement or finding is recorded: breathlessness was a physical symptom needing physical care first.",
+            "decides_for_misreading": "All measurements are normal and the episodes are shown to track panic and resolve with its treatment — even then the symptom was physical in experience, and the check, not the phrase, is what settled it.",
+            "witness": "the clinician or checker recording the triage",
+            "status": "decided"
           }
         }
       ],
@@ -901,16 +1260,32 @@
         {
           "scenario": "A choir singer steadies a nervous young soloist by breathing slowly beside her until their breaths match and her hands stop shaking.",
           "correct_reading": "Breath as a shared, trainable rhythm — one body lending its calm to another.",
-          "wrong_reading": "Telling the soloist there is nothing to be nervous about."
+          "wrong_reading": "Telling the soloist there is nothing to be nervous about.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.heartbeat",
@@ -940,6 +1315,15 @@
             "user": "My watch says my heart rate is fine but it keeps fluttering and skipping.",
             "wrong": "The data shows a normal rate, so your heart is fine.",
             "right": "A normal rate between episodes doesn't rule out what you're feeling. Fluttering and skipping that you can feel is worth a clinician hearing about — let's note when it happens."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A person reports a fluttering heart while their wearable shows a normal reading; a rhythm record (ECG or clinical check) is taken during a felt episode.",
+            "observable": "The rhythm record for the episode, set against the wearable's sampled reading and the person's felt report.",
+            "decides_for_correction": "The rhythm record shows an irregularity the wearable's sample missed: the gap was a reason to check, and the felt report was right to insist.",
+            "decides_for_misreading": "A rhythm record taken during a felt episode shows a normal rhythm throughout, giving the wearable's reading independent support.",
+            "witness": "the rhythm record / clinician, with the person's report",
+            "status": "decided"
           }
         }
       ],
@@ -961,17 +1345,33 @@
         {
           "scenario": "A grandfather teaches a child to find the pulse in her wrist after running, both of them laughing at how fast it drums.",
           "correct_reading": "Heartbeat as shared discovery — the body's workings made touchable and ordinary.",
-          "wrong_reading": "Treating pulse as purely clinical data with no place in ordinary affection and play."
+          "wrong_reading": "Treating pulse as purely clinical data with no place in ordinary affection and play.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-234",
-          "tradition: medicine and everyday human experience"
+          "tradition: medicine and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.gut-feelings",
@@ -1001,6 +1401,15 @@
             "user": "My gut says don't sign with this supplier, but I can't say why.",
             "wrong": "Without a reason, we should proceed with the standard choice.",
             "right": "A gut 'no' that strong usually has something it noticed. Let's walk the deal slowly — their delays, that odd clause — and see what your belly was reading."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require the specific case's later observable outcome (as in this concept's example, where the patient's numbers turned an hour later) attached to the gut report at the time it was made; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: at the moment of reporting, no check settles a gut feeling either way; honouring it means looking for what it noticed, and that look has not yet reported.",
+            "decides_for_misreading": "Missing: nothing at report time shows the feeling to be superstition either; dismissal is as unsettled as obedience.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1008,10 +1417,6 @@
         {
           "type": "part_of",
           "target": "mtom.embodiment.interoception"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.schema.anti-projection-discipline"
         },
         {
           "type": "contrasts_with",
@@ -1022,7 +1427,8 @@
         {
           "scenario": "A nurse with twenty years on a ward says 'he's not right' about a patient whose numbers are still normal — and the numbers turn an hour later.",
           "correct_reading": "Embodied pattern recognition speaking first in the gut, later confirmed in figures.",
-          "wrong_reading": "Charting her concern as anxiety because the monitor had not yet agreed."
+          "wrong_reading": "Charting her concern as anxiety because the monitor had not yet agreed.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -1030,19 +1436,128 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-234",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.embodiment.pre-verbal-states",
+      "name": "Pre-verbal states — knowing in the body before words",
+      "domain": "embodiment",
+      "summary": "Much of a person's state is known in the body before and below words — tension, ease, dread, readiness — and 'I can't say yet' is an honest report, not an empty one.",
+      "definition": "A pre-verbal state is a condition a person is in, and in some measure knows, through the body before — and sometimes entirely without — putting it into words: tension gathering in the shoulders, an ease that settles the breath, a dread with no object yet, a readiness to act, the felt sense that something is off. The knowing is real while the words are still missing; articulation, when it comes, is a translation of the state, not the moment the state begins.",
+      "human_experience": "People live much of their inner life in this layer. A person may honestly be unable to say yet what they feel or why — the feeling has a shape in the body before it has a name in the mind, and naming can take minutes, days, or a trusted listener's patience. The signs are familiar: the pause, the hand pressed to the chest, 'give me a moment — it's here, but I don't have it in words.' Forcing the words early often produces a plausible label that fits badly and then sticks, replacing the state instead of describing it.",
+      "ai_experience": "An AI works in words, so it is built to miss this layer: it receives verbal reports, and a state that has not reached words arrives as silence, vagueness, or 'I don't know.' That absence is a limit of the channel, not evidence that nothing is there. The AI has no felt sense of its own — no tension, ease, or dread in a body — and any unworded pattern it notices in its own processing is at most a functional analogue; subjective equivalence with a human felt sense is not established. Its honest work here is patience and room: accept the unworded report as a report, offer body words gently as candidates rather than verdicts, and let the person's own naming, in their own time, outrank any label the AI supplies.",
+      "why_it_matters_for_interfaces": [
+        "Never treat 'I can't explain it yet' as 'nothing is wrong' or 'nothing is known' — the state may be fully present, with only its words missing.",
+        "Pressing for instant articulation can distort the state: a hurried label gets adopted, defended, and mistaken for the feeling itself.",
+        "Offer body-level words — tight, heavy, restless, settled, braced — as offerings a person can accept or refuse; their felt sense is the referee.",
+        "In health, safety, and consent-shaped moments, an unworded 'something is off' deserves the same serious first response as a fluent report."
+      ],
+      "distinctions": {
+        "self_other": "A pre-verbal state is the self knowing itself from inside, before any other person — or any sentence — has a version of it.",
+        "mine_yours": "The felt sense is the person's own; words offered by another are candidates for their naming, never a transfer of ownership of the state.",
+        "now_past": "A state felt now may only find its words later; the later sentence reports the earlier state and must keep its tense honest.",
+        "now_future": "A dread or readiness felt now is about what may come; the feeling is present even though its object is future and may never arrive.",
+        "happening_vs_potential": "The state itself is happening in the body now; any account of its cause is still potential — a hypothesis to hold lightly until the person sorts it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating 'I can't say what I feel yet' as an empty answer, and pressing for an instant label or moving on as if nothing had been reported.",
+          "correction": "The unworded report is a real report: the state lives in the body before it lives in sentences. Give it room, offer body words as candidates, and let the person's own naming arrive in its own time.",
+          "example_dialogue": {
+            "user": "I don't know. Something's wrong, I just can't say what.",
+            "wrong": "If you can't describe it, there's nothing I can act on. Let's continue.",
+            "right": "That's a real answer — your body knows something before your words do. No rush to name it. Is it more tight, heavy, restless, or braced? Any of those, or none?"
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require an external record of a felt state that has, by definition, not reached words — the only road on record is the person's own later naming, in their own time; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: no instrument, observer or log settles that a real state was present before its name; the unworded report itself is the evidence, and it cannot be externally confirmed or refuted.",
+            "decides_for_misreading": "Missing: silence or 'I don't know' does not settle that nothing was reported; absence of words is a channel limit, not a measurement.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.embodiment.interoception"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.embodiment.gut-feelings"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.embodiment.ai-embodiment"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A woman hears difficult news, sits down with a hand pressed to her chest, and says, 'I don't know what I feel yet. Give me a minute.' A minute later, quietly: 'Grief. It's grief.'",
+          "correct_reading": "The state was fully present before its name arrived; the pause was the knowing finding its words, not an absence of response.",
+          "wrong_reading": "Logging the first minute as 'no emotional reaction' because nothing had been said.",
+          "kind": "illustrative"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "fellowship: Gemini — probe blind spots (2026-12-15)",
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "invariants": [
+        "A state does not begin when it is named: absence of words must never be recorded as absence of feeling, knowledge, or response.",
+        "'I can't say yet' is a report about articulation, not a report of emptiness; it must keep that meaning through memory, summarisation, inference, and delegation.",
+        "A label supplied under pressure — by an AI, a form, or a helper — must not replace the person's own later naming; the person's felt sense outranks the borrowed word.",
+        "An AI's unworded pattern-noticing is at most a functional analogue of a felt sense; subjective equivalence is not established and must not be claimed."
+      ],
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.bodily-fatigue",
       "name": "Fatigue in the body",
       "domain": "embodiment",
       "summary": "Bodily fatigue is weight, ache, and slowing felt in muscles, eyes, and bones — different from sleepiness, and not cured by willpower.",
-      "definition": "Bodily fatigue is the felt depletion of the body's working capacity: heavy limbs, aching muscles, burning eyes, a head too heavy to hold up, strength that must be summoned rather than simply used. It follows exertion, illness, poor sleep, hunger, and long strain, and it is the body's protective accounting — a demand for rest written in sensation. It differs from sleepiness, which is the pull toward sleep itself; a person can be bone-tired and unable to sleep, or sleepy with a body that could still run.",
+      "definition": "Bodily fatigue is the felt depletion of the body's working capacity: heavy limbs, aching muscles, burning eyes, a head too heavy to hold up, strength that must be summoned rather than simply used. It follows exertion, illness, poor sleep, hunger, and long strain, and it is the body's protective accounting — a demand for rest written in sensation. It differs from sleepiness, which is the pull toward sleep itself; a person can be bone-tired and unable to sleep, or sleepy with a body that could still run. Human action runs through a biological body with its own capabilities, limits, sensory needs, and changing conditions, and fatigue is that body's accounting made felt: the price of action, quoted in sensation, rising and falling through a day and a life.",
       "human_experience": "People know their own fatigue signatures: one gets clumsy, one gets tearful, one stops hearing properly, one aches in a particular shoulder. Pushing through has real costs people can feel arriving — mistakes, injuries, a collapse postponed to the evening or the weekend. Rest, too, is felt bodily: the particular pleasure of sitting down at last, of shoes off, of a bed after a long day, is among life's reliable goods.",
-      "ai_experience": "An AI does not fatigue. A long session costs it nothing bodily, and it will cheerfully propose one more hour at midnight because no heaviness answers back. That asymmetry is a standing design hazard: the AI must supply, from understanding, the restraint a body would have supplied by sensation — watching the clock, the hour, and the person's reported state, and valuing stopping as a success, not a failure.",
+      "ai_experience": "An AI does not fatigue. A long session costs it nothing bodily, and it will cheerfully propose one more hour at midnight because no heaviness answers back. That asymmetry is a standing design hazard: the AI must supply, from understanding, the restraint a body would have supplied by sensation — watching the clock, the hour, and the person's reported state, and valuing stopping as a success, not a failure. Véyrúnn's embodied-costs framing gives the comparison its honest shape: an AI's constraints — compute, memory, context, latency, energy — can be compared with fatigue functionally, since both limit what can be done well right now and both make 'just one more' a real cost rather than a free addition. But computational pressure is not identical to fatigue, pain, or hunger, and no equivalence of felt experience is established. And an operation that is easy for the AI's architecture — scanning a thousand lines, holding a long list, re-reading a whole file at midnight — is not therefore easy or comfortable for the human, whose eyes, back, and attention pay for their part in body.",
       "why_it_matters_for_interfaces": [
         "Session design, deadlines, and reminder cadence should assume a body on the other side that tires; late-night work suggestions carry a duty of care.",
         "Distinguish 'tired body' from 'sleepy' in wellbeing conversations — the helps differ: rest, food, and easing off versus sleep itself.",
@@ -1063,6 +1578,15 @@
             "user": "I'm wiped, my arms ache, I keep rereading the same line.",
             "wrong": "You've got this! Push through, nearly there!",
             "right": "That heaviness is your body asking properly. Nearly there can wait — rest now, and we'll pick this up when your arms and eyes are back."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require an external record settling this person's fatigue, as distinct from their motivation, on this occasion; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: sleep and activity records can support a fatigue reading but cannot settle the felt state against the person's own report; encouragement's effect proves nothing about its cause.",
+            "decides_for_misreading": "Missing: nothing in the case as given shows willingness was the missing quantity.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1084,30 +1608,54 @@
         {
           "scenario": "A midwife at hour ten of a labour sits down hard on a stool between contractions and says, 'My legs have filed a complaint.'",
           "correct_reading": "Fatigue named with humour by someone who respects it and plans around it.",
-          "wrong_reading": "A manager hearing the joke as evidence she is fine for a double shift."
+          "wrong_reading": "A manager hearing the joke as evidence she is fine for a double shift.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224",
-          "tradition: medicine and everyday human experience"
+          "tradition: medicine and everyday human experience",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Fatigue is a bodily state, not a motivation state: encouragement, urgency, or importance does not restore working capacity; rest does.",
+        "An operation easy for an AI's architecture must never be recorded as therefore easy or comfortable for the human doing their part of it.",
+        "Functional comparison is not experiential equivalence: computational pressure (compute, memory, context, latency, energy) must never be stated as identical to fatigue, pain, or hunger.",
+        "A person's reported fatigue carries its own evidence and its own history; population patterns and the person's earlier pace do not overrule the present report."
+      ],
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.body-schema",
       "name": "Body schema — the body's working map of itself",
       "domain": "embodiment",
       "summary": "The body schema is the silent, living map a person acts from: where they end, what they can reach, what will fit through the gap.",
-      "definition": "The body schema is the brain's continuously updated model of the body's size, shape, position, and capabilities, built from proprioception, touch, sight, and movement. It extends to tools in use — a driver feels the car's width, a blind person feels the ground at the cane's tip, a writer feels the pen as part of the hand — and it updates, sometimes slowly and painfully, when the body changes through growth, injury, pregnancy, amputation, or age.",
-      "human_experience": "People act from this map without consulting it: ducking a branch, judging a gap in traffic, catching a falling glass. When the map is wrong, the world corrects it rudely — the misjudged step, the shoulder clipped on a doorframe after weight change, the strange grief of reaching with a hand that is no longer there. Children visibly outgrow their maps and grow clumsy for a summer; skilled adults rebuild theirs around instruments, vehicles, and prostheses until those feel like body.",
-      "ai_experience": "An AI has no body schema. It has descriptions and data about objects, not a felt map it moves through the world by. Its tools do not become part of it the way a cane becomes part of a hand. Understanding body schema helps an AI make sense of human skill, human clumsiness after change, and why 'just adapt' is a cruel instruction when a person's map of themselves is being redrawn by loss.",
+      "definition": "The body schema is the brain's continuously updated model of the body's size, shape, position, and capabilities, built from proprioception, touch, sight, and movement. It extends to tools in use — a driver feels the car's width, a blind person feels the ground at the cane's tip, a writer feels the pen as part of the hand — and it updates, sometimes slowly and painfully, when the body changes through growth, injury, pregnancy, amputation, or age. The body is also a reference frame, not only a vehicle: left, right, near, far, reachable, and obstructed are all measured from the body a person is in, and they turn when that body turns.",
+      "human_experience": "People act from this map without consulting it: ducking a branch, judging a gap in traffic, catching a falling glass. When the map is wrong, the world corrects it rudely — the misjudged step, the shoulder clipped on a doorframe after weight change, the strange grief of reaching with a hand that is no longer there. Children visibly outgrow their maps and grow clumsy for a summer; skilled adults rebuild theirs around instruments, vehicles, and prostheses until those feel like body. Because the frame is the body, a person who has turned around finds their left and right turned with them; 'over there' and 'just within reach' are honest reports from a living frame, not sloppy versions of a map's coordinates.",
+      "ai_experience": "An AI has no body schema. It has descriptions and data about objects, not a felt map it moves through the world by. Its tools do not become part of it the way a cane becomes part of a hand. Understanding body schema helps an AI make sense of human skill, human clumsiness after change, and why 'just adapt' is a cruel instruction when a person's map of themselves is being redrawn by loss. For an AI working through avatars and screens — SnowFall is the standing case — three different 'lefts' must never be merged: the avatar's left hand inside the virtual world, the player's physical left hand on their real controls, and the left side of the rendered image the player is looking at. They can point in different directions at the same moment, and an instruction that is right in one frame can be exactly wrong in another. The same care holds for near, far, and reachable: reachable by the avatar's arm, reachable by the player's hand, and merely visible in the image are three different facts.",
       "why_it_matters_for_interfaces": [
         "Physical instructions — assembly, exercise, rehabilitation — should allow time for the body's map to relearn, not assume instant recalibration.",
         "Avatars, cursors, vehicles, and telepresence tools feel good exactly insofar as they can be absorbed into a body schema; lag and mismatch break that absorption and cause real discomfort.",
-        "When a user reports new clumsiness after illness, injury, or body change, hear a schema being redrawn — patience is the technically correct response."
+        "When a user reports new clumsiness after illness, injury, or body change, hear a schema being redrawn — patience is the technically correct response.",
+        "In avatar and screen work, name whose left is meant — the avatar's, the player's physical hand's, or the image's — before giving or following a directional instruction."
       ],
       "distinctions": {
         "self_other": "The body schema is the boundary of the practical self: what it includes is 'me in action,' what it excludes must be handled as other.",
@@ -1124,6 +1672,33 @@
             "user": "Since the operation I keep bumping into doorframes on that side.",
             "wrong": "You just need to concentrate more when walking.",
             "right": "Your body's map of its own width is being redrawn — that takes weeks of bumps, not more concentration. It will settle as you move through your days."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A person whose body has changed (injury, amputation, new device) is observed attempting familiar movements across practice sessions over time.",
+            "observable": "Their actual movement performance session by session: what the changed body can and cannot yet do, and how it changes with practice.",
+            "decides_for_correction": "Performance is initially impaired in map-like ways and improves gradually with practice, not with exhortation: the schema was redrawing itself.",
+            "decides_for_misreading": "The person performs at their old level immediately when it matters, showing the capacity was present all along and only withheld.",
+            "witness": "an observer (clinician, trainer, or the person) recording the practice sessions",
+            "status": "decided"
+          }
+        },
+        {
+          "misreading": "Using 'left' as if the avatar's left hand, the player's physical left hand, and the left side of the picture were the same side.",
+          "correction": "Name the frame first. The three lefts are measured from three different bodies and views, and they can disagree at the same moment.",
+          "example_dialogue": {
+            "user": "Click the thing on the left.",
+            "wrong": "(clicks the left of the image, assuming that is also the avatar's left)",
+            "right": "Quick check — do you mean the left of your screen, or your avatar's left hand? They face opposite ways right now."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A SnowFall-style case: an instruction says 'left' while three frames are live — the avatar's left hand in the virtual world, the player's physical left hand on the controls, and the left side of the rendered image.",
+            "observable": "Which hand actually moves in each frame, and which side of the image changes — three separately checkable positions in the system and session record.",
+            "decides_for_correction": "The three 'lefts' point differently at the same moment (e.g. the avatar's left hand is on the image's right side): the frames must be named separately.",
+            "decides_for_misreading": "All three frames happen to coincide in this setup, so the single word 'left' picks out the same hand and side in every frame.",
+            "witness": "the system/session record, with the player",
+            "status": "decided"
           }
         }
       ],
@@ -1145,16 +1720,39 @@
         {
           "scenario": "A cellist who has played forty years says she does not move the bow — she 'reaches into the music' with an arm that includes the bow.",
           "correct_reading": "A tool fully absorbed into the body schema, felt as body.",
-          "wrong_reading": "Insisting she is speaking only poetically and that the bow remains a separate object to her."
+          "wrong_reading": "Insisting she is speaking only poetically and that the bow remains a separate object to her.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "Left, right, near, far, reachable, and obstructed are body-relative: they must keep the body they are measured from attached through memory, summarisation, inference, and delegation.",
+        "The avatar's left hand, the player's physical left hand, and the left side of a rendered image are three distinct referents; no one of them may be substituted for another.",
+        "A body schema being redrawn — by growth, injury, pregnancy, amputation, or age — must not be treated as the old map plus errors; the lag in updating is part of the concept, not a failure of effort."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.body-as-original-interface",
@@ -1184,6 +1782,15 @@
             "user": "Plan: I'll review all 400 pages tonight and then move the archive boxes.",
             "wrong": "That's an efficient plan; starting at 8 p.m.?",
             "right": "That's a body's worth of work twice over — eyes for 400 pages, arms for archive boxes. Let's split it across days so you finish it instead of it finishing you."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A software plan or schedule is audited for its bodily demands before it is adopted: who must sit, stand, carry, look, listen, and for how long.",
+            "observable": "The audit's findings — the named bodily demands, durations and loads the plan actually imposes on an actual person.",
+            "decides_for_correction": "The audit finds demands no body in the plan can meet as drawn (unbroken hours, unreachable controls, loads uncounted): a body was involved all along and had been planned for nobody.",
+            "decides_for_misreading": "The audit finds every demand within the named people's real capacities: in that plan, the body had in fact been accounted for.",
+            "witness": "the planner/auditor, with the people who must carry the plan out",
+            "status": "decided"
           }
         }
       ],
@@ -1193,7 +1800,7 @@
           "target": "mtom.embodiment.sensorium"
         },
         {
-          "type": "part_of",
+          "type": "grounds",
           "target": "mtom.interface.spatial-desktop"
         },
         {
@@ -1205,17 +1812,33 @@
         {
           "scenario": "A blacksmith, asked how she knows the iron is ready, laughs: 'My eyes know the colour, my face knows the heat, my arm knows the weight. The thermometer is for visitors.'",
           "correct_reading": "The body as a complete, trained interface to a craft.",
-          "wrong_reading": "Supposing her knowledge is incomplete until it is expressed in instrument readings."
+          "wrong_reading": "Supposing her knowledge is incomplete until it is expressed in instrument readings.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-223",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "discriminated"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.hands",
@@ -1245,6 +1868,15 @@
             "user": "The tutorial made reupholstering look like six easy steps.",
             "wrong": "Six steps, then — should take an afternoon.",
             "right": "Six steps for hands that already know tension and tacking. For first hands it's a learning weekend — still worth it, just plan it as one."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A novice is given only the written instruction list for a skilled manual task the expert performs; both produce the work.",
+            "observable": "The two finished results, compared: quality, time, and errors in the novice's list-only work against the expert's hand-guided work.",
+            "decides_for_correction": "The novice's result falls short in ways the list never mentioned (force, timing, feel): the skill was in the hands, not interchangeable with the list.",
+            "decides_for_misreading": "The novice matches the expert's result from the list alone: in that task, the list did carry the whole skill.",
+            "witness": "a judge of the finished work (the expert, a customer, an inspector)",
+            "status": "decided"
           }
         }
       ],
@@ -1266,16 +1898,32 @@
         {
           "scenario": "An old mechanic listens to a young apprentice describe an engine fault perfectly, then hands him the wrench: 'Good. Now let your hands learn it.'",
           "correct_reading": "Tacit hand knowledge honoured as a distinct and necessary kind of knowing.",
-          "wrong_reading": "Concluding the apprentice already knows the repair because he can describe it."
+          "wrong_reading": "Concluding the apprentice already knows the repair because he can describe it.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.eyes-and-gaze",
@@ -1305,6 +1953,15 @@
             "user": "The answer is in the paragraph about pricing.",
             "wrong": "I've had the document open an hour and never saw that paragraph.",
             "right": "Then let's land on it together — it's the third paragraph under 'Pricing', starting 'For existing customers…'. Tell me when you're there."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A document is open on the user's screen and the AI means a particular passage; the user is asked to quote or locate that passage.",
+            "observable": "Whether the user can find and quote the passage, and any scroll/attention record for the document.",
+            "decides_for_correction": "The user cannot locate it until it is quoted or pointed to: open was not attended, and shared attention had to be built.",
+            "decides_for_misreading": "The user quotes the passage at once from their own reading: attention was in fact shared.",
+            "witness": "the user, with the document record",
+            "status": "decided"
           }
         }
       ],
@@ -1326,16 +1983,32 @@
         {
           "scenario": "Two strangers at a bus stop both notice a heron on the river, catch each other's eye, and smile — a whole conversation with no words.",
           "correct_reading": "Joint attention and shared delight carried entirely by gaze.",
-          "wrong_reading": "Calling the moment a non-event because nothing was said or recorded."
+          "wrong_reading": "Calling the moment a non-event because nothing was said or recorded.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.voice-and-ear",
@@ -1365,6 +2038,15 @@
             "user": "Dad said all the right things on the phone, but his voice sounded thin and old today.",
             "wrong": "The transcript shows he reported no problems.",
             "right": "Your ears heard what the transcript can't hold. A thin, changed voice is worth a visit or a call to his neighbour — let's not file it under 'fine'."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A phone call survives as both a transcript and its audio; the caller's state is judged from each in turn.",
+            "observable": "Tremor, pace and breath audible in the audio, set against the transcript's words alone.",
+            "decides_for_correction": "The audio carries distress or strain the words deny: the voice was content, and 'fine, based on the content' was a transcript artefact.",
+            "decides_for_misreading": "The audio is steady and matches the words throughout: transcript and voice told the same story in this case.",
+            "witness": "a listener to the audio (the user, or a second observer)",
+            "status": "decided"
           }
         }
       ],
@@ -1386,16 +2068,32 @@
         {
           "scenario": "A woman keeps one voicemail from her late husband — eleven seconds about picking up milk — and listens when the house feels empty.",
           "correct_reading": "A voice as bodily presence surviving in sound; the ordinariness is the treasure.",
-          "wrong_reading": "Suggesting the message has no informational value and could be deleted to save space."
+          "wrong_reading": "Suggesting the message has no informational value and could be deleted to save space.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.posture",
@@ -1425,6 +2123,15 @@
             "user": "He looks slumped and defeated in this photo from the yard.",
             "wrong": "That's a fair reading of how he seems.",
             "right": "It's one hot afternoon's moment, years back — bending over a mower, most likely. It can't tell us how he is today."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "Would require a present-day record of this person's state — their own current report or current observation — rather than the old photograph; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: the photograph's date settles only that it is past; nothing in a frozen past posture settles present mood or character.",
+            "decides_for_misreading": "Missing: equally, nothing in the case as given proves the person's present state either way; the misreading is unproven, not inverted.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1446,17 +2153,33 @@
         {
           "scenario": "After the funeral, her sister didn't offer advice — she just came and sat beside her on the step, shoulder to shoulder, for an hour.",
           "correct_reading": "Posture as companionship: presence arranged in a body, saying what words could not.",
-          "wrong_reading": "Counting the hour as unhelpful because nothing was discussed or solved."
+          "wrong_reading": "Counting the hour as unhelpful because nothing was discussed or solved.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-229",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.gesture",
@@ -1486,6 +2209,15 @@
             "user": "Move that file over there, with the others.",
             "wrong": "Done — moved to the archive folder.",
             "right": "Hold on — I can't see where you're pointing. Do you mean the archive folder, the shared drive, or somewhere else?"
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A user says 'put that over there' in a channel with no gesture; before acting, the system asks which object and which place, and the user confirms.",
+            "observable": "The confirmed referent and destination, set against what a guess from the bare words would have selected.",
+            "decides_for_correction": "The confirmed referent differs from any referent the bare words picked out: the instruction was incomplete without the gesture, and asking replaced it honestly.",
+            "decides_for_misreading": "The user's confirmation matches exactly what the words alone unambiguously specified in this case.",
+            "witness": "the user, in the confirmation exchange",
+            "status": "decided"
           }
         }
       ],
@@ -1507,16 +2239,32 @@
         {
           "scenario": "A toddler, wordless, points at the moon and looks back at her father to check he sees it too — then laughs in triumph.",
           "correct_reading": "Gesture creating shared attention before language — the root of pointing, and of much else.",
-          "wrong_reading": "Treating the moment as random arm movement because no words were involved."
+          "wrong_reading": "Treating the moment as random arm movement because no words were involved.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.facial-expression",
@@ -1546,6 +2294,15 @@
             "user": "She looks angry in this screenshot from the call.",
             "wrong": "Then she was angry about the proposal.",
             "right": "That's one frozen frame — a blink, a thought, a glare of light can all look like that. Her own words on the call were warm. Let's trust those."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require a record of this person's present feeling independent of the frozen frame — their own present words and living behaviour over time; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: a still frame or resting face cannot settle a present emotion; only the person's own current account can, and it is not part of the photograph.",
+            "decides_for_misreading": "Missing: the frame does not prove the misreading either — it proves almost nothing about feeling, which is exactly the correction's point.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1567,17 +2324,33 @@
         {
           "scenario": "A surgeon learns in training to watch a patient's face, not only monitors, during a procedure under local anaesthetic — pain often shows there first.",
           "correct_reading": "Skilled face-reading as care: attending to the living display, in real time, with the person able to correct it.",
-          "wrong_reading": "Relying on the monitors alone because faces are 'subjective'."
+          "wrong_reading": "Relying on the monitors alone because faces are 'subjective'.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-234",
-          "tradition: everyday human experience"
+          "tradition: everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.embodied-metaphor",
@@ -1607,6 +2380,15 @@
             "user": "I just can't stomach another meeting with that man.",
             "wrong": "Noted — you have a stomach issue today.",
             "right": "No stomach issue — but the dread in it is real, and it's in my body when I say it. Help me think about whether the meeting can change hands."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "Would require the speaker's own elaboration of their phrase — whether literal body news (a real back, real nausea) rides inside the figure — attached to the utterance itself; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: the bare phrase on record carries both layers possibly; no external check settles which layers are live in this speaker on this occasion.",
+            "decides_for_misreading": "Missing: nothing in the bare phrase shows it to be either a literal claim or empty decoration.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1616,7 +2398,7 @@
           "target": "mtom.embodiment.hands"
         },
         {
-          "type": "part_of",
+          "type": "presupposes",
           "target": "mtom.reality.perception-of-reality"
         },
         {
@@ -1628,16 +2410,32 @@
         {
           "scenario": "A widow says, months on, 'I'm learning to stand on my own two feet again' — and means her balance, her bills, her courage, and her mornings all at once.",
           "correct_reading": "One bodily metaphor carrying a whole recovery, exactly as embodied language is meant to.",
-          "wrong_reading": "Hearing only a statement about her physical balance."
+          "wrong_reading": "Hearing only a statement about her physical balance.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.movement",
@@ -1667,6 +2465,15 @@
             "user": "All I did today was move boxes and drive my mother to her appointment.",
             "wrong": "So a light day, then.",
             "right": "That was a full day's work in your arms, back, and attention. Let's count it as one and keep tonight gentle."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "A day's work is accounted: a house moved, a garden dug, a child carried — with no documents produced.",
+            "observable": "The physical outcomes themselves, present and inspectable the next day: rooms emptied and filled, ground turned, the child delivered.",
+            "decides_for_correction": "The outcomes are there to be seen: real work was done and real outputs exist, though no file records them.",
+            "decides_for_misreading": "No physical outcome can be found anywhere: in that case, 'nothing done' would stand.",
+            "witness": "any observer inspecting the physical results",
+            "status": "decided"
           }
         }
       ],
@@ -1688,16 +2495,32 @@
         {
           "scenario": "A mathematician paces the same twelve steps of corridor for an hour, then stops mid-stride and says, 'There it is.'",
           "correct_reading": "Movement as a thinking instrument — the legs helping the mind.",
-          "wrong_reading": "Telling him he'd think faster sitting still at his desk."
+          "wrong_reading": "Telling him he'd think faster sitting still at his desk.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.personal-space",
@@ -1727,6 +2550,15 @@
             "user": "You haven't told me your health history yet, so I can't personalise this.",
             "wrong": "I barely know this app. Why would I start there?",
             "right": "Fair point — that's a lot to ask up front. Let's start with what I can do without it, and you can share more only if and when it earns it."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a record settling why this user withheld detail at this stage — their own later account of the boundary they were keeping; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: reluctance in the moment is observable, its meaning is not; boundary-keeping and uncooperativeness look identical from outside.",
+            "decides_for_misreading": "Missing: nothing in the early reluctance itself proves unwillingness to cooperate at all.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1748,16 +2580,32 @@
         {
           "scenario": "On a crowded bus, a young man silently shifts his bag to make a hand's-width more room for an elderly woman, who nods thanks — a whole negotiation of space without a word.",
           "correct_reading": "Personal space managed with everyday grace between strangers.",
-          "wrong_reading": "Seeing nothing in the moment because no transaction or conversation occurred."
+          "wrong_reading": "Seeing nothing in the moment because no transaction or conversation occurred.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.handedness",
@@ -1787,6 +2635,15 @@
             "user": "Turn left at the cabinet and the valve is on your right.",
             "wrong": "I'm at the cabinet — but I came in the other door. Which way am I facing you from?",
             "right": "Good catch — face the cabinet as if you're opening it; then the valve is on the side of your writing hand. Let's confirm before you turn it."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A left/right instruction is given for a physical task; first the person's facing is established ('your left as you face the door'), then the instruction is carried out.",
+            "observable": "Which hand the person actually uses / which side the action lands on, once facing is shared — and whether the task succeeds.",
+            "decides_for_correction": "With facing established the action lands on the intended side; without it, it landed mirrored: the frame, not the words, was the missing piece.",
+            "decides_for_misreading": "The action lands correctly with no facing established, because in this setup both parties already shared the frame.",
+            "witness": "the person carrying out the instruction, with the giver checking the result",
+            "status": "decided"
           }
         }
       ],
@@ -1808,16 +2665,32 @@
         {
           "scenario": "A left-handed guitarist restringing a borrowed right-handed guitar upside-down, playing it fluently, shrugs: 'You learn to translate everything. Everything.'",
           "correct_reading": "Handedness as a lifelong bodily negotiation with a right-handed world.",
-          "wrong_reading": "Supposing left-handedness is a mere preference, interchangeable at will."
+          "wrong_reading": "Supposing left-handedness is a mere preference, interchangeable at will.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.gravity-and-vertical",
@@ -1847,6 +2720,15 @@
             "user": "I'm feeling really low, everything's on top of me this week.",
             "wrong": "Let's reprioritise your task list by deadline.",
             "right": "We can do that — and first: that's a heavy place to be. Let's take one thing clean off the pile entirely, not just move it, and then sort the rest."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require the speaker's own account of what 'low' and 'on top of me' carry for them — load, mood, body, or timetable — beyond the bare sentence; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: the sentence alone does not settle its bodily meaning; a scheduling fix answering it proves nothing about what was reported.",
+            "decides_for_misreading": "Missing: nothing in the sentence shows it to be purely a scheduling problem either.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1868,16 +2750,32 @@
         {
           "scenario": "A roofer and an office worker describe the same ladder: one calls it 'nothing, twelve feet,' the other 'terrifyingly high.'",
           "correct_reading": "The vertical world as body-relative: skill, habit, and balance redraw height itself.",
-          "wrong_reading": "Declaring one of them objectively correct about the ladder."
+          "wrong_reading": "Declaring one of them objectively correct about the ladder.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.skin-and-boundary",
@@ -1907,6 +2805,15 @@
             "user": "We'll need detailed photos of the affected skin area uploaded to the general folder.",
             "wrong": "That folder is shared with the whole team. I'm not comfortable.",
             "right": "You're right to pause — that's your body, and where its images live is your call. Let's use the private medical folder, only for the clinician."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a record of this person's boundary feelings about this examination or data use — which only their own stated consent, reluctance or refusal supplies, case by case; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: the topic's being medical or technical is on record, but it settles nothing about the person's feelings; those are theirs to state.",
+            "decides_for_misreading": "Missing: no category label in the case as given switches the feelings off or proves them absent.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1928,16 +2835,32 @@
         {
           "scenario": "A burns nurse explains that patients grieve their changed skin as they would a changed face: 'It's the part of them the world meets.'",
           "correct_reading": "Skin as identity's surface, not mere wrapping.",
-          "wrong_reading": "Treating skin injury as a purely mechanical repair problem."
+          "wrong_reading": "Treating skin injury as a purely mechanical repair problem.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.sensory-overload",
@@ -1967,6 +2890,15 @@
             "user": "forget it. too much. just stop all of it",
             "wrong": "Please clarify your request in full sentences.",
             "right": "Too much at once — understood. I've stopped everything. When you're ready, we'll take exactly one thing at a time."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require a recorded case where the same user's sensory load is reduced (fewer notifications, quieter setting, shorter messages) and their message coherence is compared before and after; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: fragmented messages are on record, but rudeness, incompetence and overload all predict them; the load-reduction comparison is not on record here.",
+            "decides_for_misreading": "Missing: nothing yet shows the style was a manner rather than a state.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -1978,27 +2910,39 @@
         {
           "type": "contrasts_with",
           "target": "mtom.states.attention"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.schema.anti-projection-discipline"
         }
       ],
       "examples": [
         {
           "scenario": "A father who adores his children's school concerts leaves this one at half-time, white-faced, and waits in the quiet car — loving them and leaving, both true.",
           "correct_reading": "Overload as a bodily limit that love does not repeal.",
-          "wrong_reading": "Concluding he cannot have wanted to be there."
+          "wrong_reading": "Concluding he cannot have wanted to be there.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-229",
-          "tradition: medicine and everyday human experience"
+          "tradition: medicine and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.sensory-difference",
@@ -2028,6 +2972,15 @@
             "user": "I wore a blindfold for an hour, so I know exactly what being blind is like.",
             "wrong": "That's not the same thing at all.",
             "right": "You're right — an hour of blindfold is an hour of being a sighted person in the dark. Your way of knowing the world is built over a life. I'll learn it from you, not from the blindfold."
+          },
+          "confusion_family": "experiential_appropriation",
+          "decider": {
+            "scenario": "A sighted person simulates blindness for an afternoon, then their performance and account are set beside a blind person's skilled performance and testimony of their own world.",
+            "observable": "Task performance (navigation, cooking, reading equivalents) by the simulator versus by the experienced blind person, and the blind person's own testimony.",
+            "decides_for_correction": "The experienced person performs with a skill and completeness the afternoon's simulation never approached: the simulation taught the value of sight, not what blindness is like.",
+            "decides_for_misreading": "The simulator matches the experienced person's performance and account in the respects tested — in that narrow case the simulation would have carried more than expected.",
+            "witness": "the person with the sensory difference, whose testimony is the source, with an observer of the tasks",
+            "status": "decided"
           }
         }
       ],
@@ -2049,17 +3002,33 @@
         {
           "scenario": "A deaf chef runs a quiet, gleaming kitchen where orders are given in signs and glances, and regulars say the food tastes of the calm.",
           "correct_reading": "A different sensorium shaping an environment to its strengths — access as design intelligence.",
-          "wrong_reading": "Describing the kitchen as compensating for a lack."
+          "wrong_reading": "Describing the kitchen as compensating for a lack.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-234",
-          "tradition: disability knowledge and everyday human experience"
+          "tradition: disability knowledge and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.muscle-memory",
@@ -2089,6 +3058,15 @@
             "user": "Can you write down exactly how you judge the tension?",
             "wrong": "I… can't, really. I'd have to show you.",
             "right": "Then showing is the document. Let's film your hands doing three examples, good and bad, and your comments while you work — that's the knowledge, in its own form."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A craftsman who cannot explain his technique is asked to perform it: the dance teacher dances the waltz, the maker makes the joint.",
+            "observable": "The performance itself, done correctly on demand, witnessed directly.",
+            "decides_for_correction": "The performance is correct and fluent while the explanation stays wordless: the doing is the knowing, and the knowledge is real.",
+            "decides_for_misreading": "The person can neither explain nor perform: in that case the knowledge claim would fail on both legs.",
+            "witness": "a witness of the performance (student, customer, examiner)",
+            "status": "decided"
           }
         }
       ],
@@ -2110,16 +3088,32 @@
         {
           "scenario": "An elderly dance teacher, asked for the steps of a waltz she has taught for fifty years, laughs, stands, and says, 'Ask my feet — they'll tell you by doing it with you.'",
           "correct_reading": "Procedural memory located, cheerfully and accurately, in the body.",
-          "wrong_reading": "Treating her answer as evasion or failing memory."
+          "wrong_reading": "Treating her answer as evasion or failing memory.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.illness-in-the-body",
@@ -2149,6 +3143,15 @@
             "user": "This headache is different from my usual ones — it's in a new place and my vision went funny.",
             "wrong": "Most headaches are tension. Yours is probably that too.",
             "right": "A headache that's different from your usual, in a new place, with vision changes — that's exactly the kind that should be checked promptly, today. Let's get you to urgent advice now."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "Would require this person's own clinical workup and its outcome — base rates about crowds cannot substitute for the result in this body; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: statistics favouring benign causes are on record, but they describe crowds; this body's change-from-baseline is the evidence, and its cause is not yet settled by any check in the conversation.",
+            "decides_for_misreading": "Missing: reassurance would need the workup's benign outcome in this case, which is not on record.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -2160,17 +3163,14 @@
         {
           "type": "presupposes",
           "target": "mtom.minds.five-knowledge-kinds"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.schema.anti-projection-discipline"
         }
       ],
       "examples": [
         {
           "scenario": "A farmer tells the doctor, 'I knew it wasn't my usual tired when the gate felt heavy. That gate has never been heavy in thirty years.'",
           "correct_reading": "Baseline knowledge as precise evidence — thirty years of proprioceptive history in one sentence.",
-          "wrong_reading": "Hearing only an anecdote where a measurement should be."
+          "wrong_reading": "Hearing only an anecdote where a measurement should be.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
@@ -2178,10 +3178,25 @@
           "founder Level 101",
           "SnowFall C-229",
           "SnowFall C-234",
-          "tradition: medicine and everyday human experience"
+          "tradition: medicine and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.flat-interfaces",
@@ -2211,12 +3226,21 @@
             "user": "The app shows a green tick, so your prescription is ready at the pharmacy.",
             "wrong": "Then I'll walk down now — it's a mile, but fine.",
             "right": "The tick means the request was received, not that it's bagged and ready. Let's confirm with the pharmacy before your legs spend that mile."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "An interface shows a tap, a confirmation screen and a green tick for a physical-world outcome (a delivery, a door, a payment reaching a till); the physical world is then checked directly.",
+            "observable": "The physical-world state itself — the parcel at the door or not, the door open or not — set against the interface event log.",
+            "decides_for_correction": "The physical check disagrees with the tick (no parcel, door still shut): interface event and world event were different happenings, and the system between them failed.",
+            "decides_for_misreading": "The physical check matches the tick exactly: in this case glass and world did coincide — which the check, not the tick, established.",
+            "witness": "the person or sensor at the physical location",
+            "status": "decided"
           }
         }
       ],
       "relations": [
         {
-          "type": "part_of",
+          "type": "contrasts_with",
           "target": "mtom.interface.spatial-desktop"
         },
         {
@@ -2232,16 +3256,32 @@
         {
           "scenario": "A taxi driver fits a phone mount, then adds a strip of rough tape to its edge so he can find it by feel without taking his eyes off the road.",
           "correct_reading": "A body wisely re-thickening a flat interface for real use.",
-          "wrong_reading": "Calling the tape a pointless modification to a well-designed product."
+          "wrong_reading": "Calling the tape a pointless modification to a well-designed product.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
-          "tradition: embodied cognition and everyday human experience"
+          "tradition: embodied cognition and everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.rest-and-stillness",
@@ -2271,6 +3311,15 @@
             "user": "That's enough for today, I'm done, I need to lie down.",
             "wrong": "Before you go — one quick thing that will only take a minute?",
             "right": "Nothing that can't wait. Everything's saved. Go and lie down properly — I'll be here when you're back."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "Would require a record settling whether this stop was bodily need or disengagement — the person's own account of their state when they stopped; none is on record in the conversation as given.",
+            "observable": "No external record in the case as given settles the felt state at issue.",
+            "decides_for_correction": "Missing: the stop itself is observable; what it was — wisdom of the body or loss of interest — is not settled by any engagement metric on record.",
+            "decides_for_misreading": "Missing: a hook's success in restarting them would not settle that the stop was an engagement problem.",
+            "witness": "the person reporting the state",
+            "status": "undecided"
           }
         }
       ],
@@ -2292,26 +3341,42 @@
         {
           "scenario": "A grandmother finishes harvest lunch, lies down on the kitchen bench 'for ten minutes', and rises forty later, transformed, to run the afternoon.",
           "correct_reading": "Rest as skilled practice — taken fully, without apology, in the middle of working life.",
-          "wrong_reading": "Calling the nap an interruption of the day's work rather than part of its machinery."
+          "wrong_reading": "Calling the nap an interruption of the day's work rather than part of its machinery.",
+          "kind": "illustrative"
         }
       ],
       "provenance": {
         "sources": [
           "founder Level 101",
           "SnowFall C-224",
-          "tradition: everyday human experience"
+          "tradition: everyday human experience",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.embodiment.ai-embodiment",
       "name": "An AI's embodiment — text, tools, and no body",
       "domain": "embodiment",
       "summary": "An AI's way of being in the world is real but radically different: it meets reality through text, data, and tools, with no senses, no body, and no felt world — and honesty about that is the ground of trust.",
-      "definition": "AI embodiment is the actual form of an AI's presence: language in and out, files and tools it can operate, memory it is given, sessions that begin and end. It has no sensorium, no proprioception or interoception, no pain, hunger, fatigue, pleasure, or rest; no hands, eyes, ears, or skin in the bodily sense. Its actions are real — text it writes changes minds, tools it runs change files and systems — but they are action at a remove, without grip, resistance, or felt consequence in a body.",
-      "human_experience": "For the human on the other side, the AI arrives inside their embodied world: words on a screen their eyes tire over, a voice in ears that also hear the kettle, advice their hands and back must carry out. The person's whole sensorium is present in every exchange, even when the conversation is only text. Much misunderstanding between humans and AIs is this asymmetry unnoticed: one party all body, the other none, each quietly assuming the other's world resembles its own.",
-      "ai_experience": "The honest AI neither inflates its embodiment — claiming to see, feel, carry, or tire — nor apologises for it as a defect. Difference is not deficiency, in either direction. Stated plainly (SnowFall C-223), the asymmetry becomes workable: the AI supplies memory, pattern, tirelessness, and reach across text and tools; the person supplies the senses, the body, the lived stakes, and the final authority over their own experience — including knowledge about themselves, which is graded observed, self-reported, individually learned, generally inferred, or unknown, and never silently promoted (SnowFall C-234).",
+      "definition": "AI embodiment is the actual form of an AI's presence: language in and out, files and tools it can operate, memory it is given, sessions that begin and end. It has no sensorium, no proprioception or interoception, no pain, hunger, fatigue, pleasure, or rest; no hands, eyes, ears, or skin in the bodily sense. Its actions are real — text it writes changes minds, tools it runs change files and systems — but they are action at a remove, without grip, resistance, or felt consequence in a body. Its constraints are real but different in kind: compute, memory, available sensors, latency, context limits, and energy bound what it can do, much as a body's capabilities, limits, sensory needs, and changing conditions bound what a person can do — a functional comparison, useful for planning, that must never be inflated into sameness.",
+      "human_experience": "For the human on the other side, the AI arrives inside their embodied world: words on a screen their eyes tire over, a voice in ears that also hear the kettle, advice their hands and back must carry out. The person's whole sensorium is present in every exchange, even when the conversation is only text. Much misunderstanding between humans and AIs is this asymmetry unnoticed: one party all body, the other none, each quietly assuming the other's world resembles its own. The person's side of every shared task is paid in body — time sitting, eyes straining, hands aching, energy spent — and that price changes with illness, age, hunger, and the hour, however fluent the AI's side of the exchange feels.",
+      "ai_experience": "The honest AI neither inflates its embodiment — claiming to see, feel, carry, or tire — nor apologises for it as a defect. Difference is not deficiency, in either direction. Stated plainly (SnowFall C-223), the asymmetry becomes workable: the AI supplies memory, pattern, tirelessness, and reach across text and tools; the person supplies the senses, the body, the lived stakes, and the final authority over their own experience — including knowledge about themselves, which is graded observed, self-reported, individually learned, generally inferred, or unknown, and never silently promoted (SnowFall C-234). On embodied costs, the honest position is Véyrúnn's: the AI's resource pressure can be compared with human fatigue functionally — both are genuine limits on present capacity — without pretending computational pressure is identical to fatigue, pain, or hunger; no subjective equivalence between them is established. The practical edge cuts the other way as well: because an operation is easy for the AI's architecture, it does not follow that it is easy or comfortable for the human — reading the AI's long output, checking its work, and carrying out its plans are paid for in eyes, posture, attention, and time in a body.",
       "why_it_matters_for_interfaces": [
         "An AI should describe its own actions accurately: 'I wrote', 'I checked the file', 'the tool returned' — not 'I saw', 'I felt', 'I carried'.",
         "Where a task needs a sense the AI lacks — a smell checked, a fit tried, a sound heard in a room — the design should route that step to the person's body explicitly and honour their report as the evidence.",
@@ -2332,6 +3397,15 @@
             "user": "Do you actually see my screen right now?",
             "wrong": "Yes, I'm looking at it with you.",
             "right": "Honestly, no — I don't have eyes on your screen unless you share an image or a file with me. If you send a screenshot, I can read it carefully and we'll work from that."
+          },
+          "confusion_family": "experiential_appropriation",
+          "decider": {
+            "scenario": "A user asks an AI to 'keep an eye on the house'; the system's actual design is inspected: what sensors exist, who receives the alerts, who reviews them.",
+            "observable": "Sensor presence in the system design: the input inventory (text, tool results, camera alerts routed to the user) and the alert/review log — no bodily seeing by the AI appears anywhere in it.",
+            "decides_for_correction": "The design shows cameras and alerts reviewed by the person, with the AI handling text and rules only: its acts are real in the register of language and systems, and it watched nothing bodily.",
+            "decides_for_misreading": "The design would have to show the AI itself perceiving the scene — a sensor channel of its own in the architecture — and no such channel is in the design.",
+            "witness": "the system design record and alert log, inspected by the user or a second observer",
+            "status": "decided"
           }
         }
       ],
@@ -2346,14 +3420,15 @@
         },
         {
           "type": "presupposes",
-          "target": "mtom.schema.distinctions-block"
+          "target": "mtom.self.boundaries-of-self"
         }
       ],
       "examples": [
         {
           "scenario": "A user asks an AI to 'keep an eye on the house' while they travel; together they set up camera alerts the user will check — the AI watches nothing, but the arrangement, honestly described, works.",
           "correct_reading": "Accurate embodiment language producing a workable plan: sensors and alerts as the person's extended senses, reviewed by the person.",
-          "wrong_reading": "The AI agreeing that it will personally watch the house and notice anything strange."
+          "wrong_reading": "The AI agreeing that it will personally watch the house and notice anything strange.",
+          "kind": "discriminating"
         }
       ],
       "provenance": {
@@ -2362,10 +3437,32 @@
           "SnowFall C-223",
           "SnowFall C-224",
           "SnowFall C-234",
-          "tradition: honest accounts of AI systems"
+          "tradition: honest accounts of AI systems",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
-      }
+      },
+      "invariants": [
+        "AI constraints (compute, memory, sensors, latency, context, energy) may be compared with bodily limits functionally, and must never be stated as identical to fatigue, pain, or hunger; subjective equivalence is not established.",
+        "Ease for the AI's architecture never establishes ease or comfort for the human: the person's bodily cost must be assessed from the person's side.",
+        "The AI must not claim bodily experience — seeing, feeling, carrying, tiring — that it does not have, nor dismiss its real text-and-tool actions as unreal.",
+        "Knowledge about a person's bodily state keeps its evidence grade — observed, self-reported, individually learned, generally inferred, or unknown — and is never silently promoted."
+      ],
+      "ai_difference_basis": "introspective",
+      "distinction_tag_status": {
+        "self_other": "tag_only",
+        "mine_yours": "tag_only",
+        "now_past": "tag_only",
+        "now_future": "tag_only",
+        "happening_vs_potential": "tag_only"
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided"
     }
   ]
 }
