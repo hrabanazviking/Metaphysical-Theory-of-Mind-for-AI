@@ -4009,3 +4009,336 @@ teaching method. Neither is built in v2.2; both stand commissioned.
 reclassification record (work/reclassification.json), the fixture results
 (work/fixture-results.json), the before/after recount (work/stats-compare.json), and the
 validator output (work/validator-output-v22.txt) — are preserved under build/v4/work/.*
+
+
+---
+
+# REPAIR LOG — v2.3 APPENDIX (Parts R–W)
+
+*Wave v2.3, 2026-12-16. Base: v2.2 at commit d5af7975e8693cbb56b4d94238f4823a23fd91dd
+(staging build/v4). This wave's staging: build/v5. Nothing in build/v4, build/v3,
+build/v2, or the v1 builds was modified; no README was touched; nothing was pushed —
+the coordinator's deliverable is this staging tree, and banking is Yrsa's.*
+
+## Part R — The two verdicts on d5af797, standing together
+
+Gemini's PASS and Vince's narrow FAIL on the v2.2 tree do not contradict, and this
+log records them standing together, in Véyrúnn's framing (round 52): the two seats
+examined distinguishable properties of the same tree. Gemini audited
+structural/implemented correctness — the graph, the fixtures, the justifications,
+the evidence counts as implemented — and found it sound. Vince audited the
+completeness of the auditable evaluation semantics — whether the machinery by
+which the corpus is judged is itself fully declared and checkable — and found six
+items wanting. A tree can be correctly built and incompletely auditable at once;
+v2.2 was. Both verdicts stand, and this wave answers the second without
+disturbing the first's findings.
+
+Vince's six items (his slug for the whole: **evaluator-semantics-authored**):
+
+1. THE EVALUATOR IS THE LAST PRIVATE AUTHORITY. The standard moved into the
+   corpus; the evaluator didn't. Three private semantics were load-bearing:
+   (a) `contains` switched to substring matching when a marker had a space —
+   authored markers carried trailing spaces like "will ", a convention
+   documented nowhere but that function; (b) `classify` walked MATCH_RULES in
+   authored order, so array order was semantic — re-sorting the authored file
+   alphabetically would silently change classifications; (c) `distinction_of`
+   accumulated every lens whose two poles appeared anywhere in the prose, so
+   incidental poles still certified a lens (multi-lens inflation). Matching
+   semantics — boundary rules, match-rule order significance, multi-lens
+   accumulation — must be AUTHORED OR DECLARED, not private.
+2. THE REMOVAL TEST IS HALF-APPLIED TO THE TERNARY. It removed each party and
+   required the third to cease, but never removed the THIRD and required the
+   parties to persist — the clause separating joint constitution from mutual
+   constitution. Without that direction the ternary is asserted, not tested.
+3. co_constitutes AT ZERO INSTANCES: its enforcement has never met real data;
+   only the positive fixture (written to pass) exercises it.
+4. ABSENCE REASONS NEED COUNTS: one reason could cover several undecided
+   confusions with no count stated — the reason must carry the count it covers.
+5. RESOLVING ≠ SUPPORTING CITATION: the registry had no falsifier — nothing
+   checked its entries are real sources or that the cited passage supports the
+   claim rather than merely existing. A fabricated citation that resolves is
+   a pass.
+6. NEAR-MISS POLE FIXTURES: the misclassification fixtures test the corpus
+   against the authorities; near-miss pairs test the AUTHORITIES themselves —
+   the remaining blind spot. (They had not landed. They land in this wave.)
+
+Véyrúnn's refinement of the removal test (round 52, offered as refinement, not
+correction — and accepted by Vince as "a genuine sharpening rather than a
+replacement — my discriminator was under-specified, not wrong"): a constitution
+judgment must specify SUBJECT, IDENTITY LEVEL (individual / functional /
+relational / other specified), REMOVAL (which participant, relationship, or
+constitutive condition is removed), CONSEQUENCE (persist / change / cease), and
+SCOPE. "Remove the relationship, not necessarily the being." Teacher/student:
+remove the educational relationship and both individuals persist while their
+relational identities as each other's teacher/student cease. "Before asking
+whether something ceases to be what it was, establish precisely what it was."
+Her candidate first instance: creditor and debtor within a particular debt
+relationship.
+
+Vince's three guards on the refinement, binding on this wave:
+
+1. LEVEL DECLARED BEFORE REMOVAL (his slug: level-declared-before-removal):
+   the identity level is declared before the removal runs, never chosen after —
+   level-relativity makes constitution cheaper at each step down, so a post-hoc
+   level choice would let every pair find a level at which it constitutes. The
+   five fields are declared UP FRONT as part of the judgment.
+2. ROLE-LEVEL NAMING: a relational-level verdict names itself as role-level
+   every time — creditor and debtor constitute each other AS ROLES, not as
+   people; if the record doesn't say so, the corpus reads as though the debt
+   made the people, which is the projection the corpus exists to refuse.
+3. THE BREAK-DECIDER: at the relational level, constitution is nearly analytic
+   for correlative roles ("husband" ceases without "wife" by definition) — a
+   pass on correlation alone proves the roles are correlative, not
+   co-constitutive. Every relational-level constitution test needs a
+   BREAK-DECIDER: a case where the correlation could break. For creditor/debtor,
+   his named decider: A DEBT TRANSFERRED TO A NEW COUNTERPART. If the role
+   survives substitution of the counterpart, that is SUCCESSION, not
+   constitution, and the zero stands.
+
+Formal guards on the five fields: subject must RESOLVE to a concept id; scope
+must be BOUNDED (a stated extent, not open prose); consequence must name the
+level it applies at, matching the declared level.
+
+## Part S — Item 1: the evaluator's semantics, authored
+
+**The declaration.** A new carrier concept, `mtom.schema.evaluator-semantics`,
+holds the `evaluator_semantics` declaration: marker-matching modes,
+match-rule precedence, the distinction-certification rule, the
+constitution-evaluation record form, and a battery of authored probes. The
+validator reads the declaration, checks its own configuration against it
+(precedence declared order-insignificant; the certification rule named
+'joined-poles', which is what the validator implements — a divergence fails as
+a stale evaluator), and RUNS the probes against its own functions on every
+run: 9/9 probes match the declaration on the final tree (marker modes,
+classification, and both a joined and a spread distinction case).
+
+**Match modes.** Every marker in the corpus now carries its authored
+`match_mode`. All distinction-pole markers are `word_boundary` — the
+trailing-space spellings ("will ", "did ") are gone; the word is the marker
+and the mode is authored, not smuggled in a spelling. All artefact-kind
+markers are authored `substring`, matched against the space-padded lowercased
+text exactly as before, with absence phrases checked first — the behaviour
+the evaluator always had, now declared where it can be disputed.
+
+**Precedence.** Every artefact match rule carries an authored `specificity`
+(descending in the order the v2.2 wave authored the rules). The validator
+sorts by (-specificity, kind) and never consults array order.
+`fixture-shuffled-rules-pass` — the authored rules array reversed — PASSES,
+proving re-sorting the authored file changes no classification. Kind
+assignments across the corpus are unchanged (the recompute recorded kind
+changes only on the five new concepts' own deciders, from their authoring
+placeholders).
+
+**Certification: the joined-poles rule.** A lens is certified for a decider
+only when its two poles are textually joined in the decider: both poles'
+markers within a single decider field, or the poles split across the
+decider's two outcome fields (decides_for_correction / decides_for_misreading)
+so the branches embody the poles. Pole co-occurrence spread across unjoined
+fields certifies nothing — Vince's "now" and "plan" in passing no longer
+certify now_future. The rule's limits are stated in the declaration itself:
+it is mechanical and textual; a decider whose discrimination is spread
+narratively across its scenario and observable fields — as many scenario-lane
+deciders are — is not certified even where a human reader sees the
+discrimination plainly, and its distinction falls to uncertified. That is a
+stated limit of mechanical certification, not a finding that those deciders
+fail to discriminate.
+
+Certification counts, before → after (the fall is the item working, and it is
+recorded per decider in work/certification-diffs.json — 47 deciders changed):
+
+| lens | certifications before | after |
+|---|---|---|
+| self_other | 23 | 18 |
+| mine_yours | 0 | 0 |
+| now_past | 54 | 30 |
+| now_future | 40 | 27 |
+| happening_vs_potential | 38 | 26 |
+| **total** | **155** | **101** |
+
+Multi-lens deciders: 21 → 8. Discriminated tags (decided decider chains):
+self_other 9 → 8, now_past 27 → 17, now_future 17 → 10,
+happening_vs_potential 19 → 16, mine_yours 0 → 0. No decider's status flipped:
+the tightening cost certifications, not verdicts.
+
+## Part T — Items 2 and 3: the removal test, fully applied and refined
+
+**The refined record form.** Every constitution judgment is now a record in
+three parts, in this stored order: the judgment's frame (identity_level,
+bounded scope as {extent, bounds}), the `declared` list (subject, identity
+level, removal, scope — recorded before any outcome), the `results` list
+(subject, identity level, removal, consequence, note), and the `verdict`
+last, with a `verdict_statement` that names its level in its own text. The
+validator enforces: stored order (declaration before outcomes before
+verdict); every subject resolves to a concept; every declared and outcome
+level equals the judgment's declared level (a consequence at the wrong level
+is a verdict about a different judgment, and fails); scope is bounded; an
+outcome may only answer a declaration made before the test; and the required
+consequences hold for the edge's kind. For jointly_constitutes the test runs
+BOTH directions: remove each party → the third ceases; remove the third →
+each party persists or changes, never ceases (else the claim was mutual).
+The investigative-method edges were re-issued in this form; the method still
+passes, now in both directions.
+
+**The demoted pairs.** The two pairs demoted in v2.2 keep their verdicts and
+their Part M records untouched (audited history). For the record: they were
+judged at the FUNCTIONAL identity level — the level of activities and
+capacities as defined (perspective-taking as a skill, viewpoint-transform as
+an operation; accountability and responsibility as practices) — the level
+their v2.2 removal records describe.
+
+**Creditor and debtor: the three-outcome test.** Véyrúnn's candidate was run
+under the refined test with its level declared before the removals, exactly
+as the guards require. The full record stands on
+`mtom.social.debt-relationship` as its `constitution_analysis`; the three new
+concepts (creditor, debtor, debt-relationship) are authored in mtom-12.
+
+- Declaration: identity level RELATIONAL; scope bounded — a particular debt
+  relationship; the two roles within one specified debt, not the persons,
+  not debts in general. Subjects: mtom.social.creditor, mtom.social.debtor.
+- Hypotheses: (a) the roles constitute each other directly; (b) both roles
+  are constituted by the debt relationship as a third thing; (c) neither.
+- Removals: remove the debtor (the debt assigned to a new counterparty) →
+  the creditor-role PERSISTS, now held toward the successor. Remove the
+  creditor (assignment) → the debtor-role PERSISTS. Remove the debt
+  relationship (discharge, forgiveness) → both roles CEASE at once, the
+  persons persisting entire.
+- Break-decider (Vince's named case): a debt transferred to a new
+  counterpart. Outcome: the role survives substitution of the counterpart —
+  SUCCESSION, not constitution. Hypothesis (a) fails on the break-decider,
+  exactly as he predicted it could: the pair's correlation is real, but a
+  pass on correlation alone would have proved the roles correlative, not
+  co-constitutive.
+- Verdict: (b). The debt relationship constitutes both roles, and is
+  recorded as GROUNDING them (debt-relationship —grounds→ creditor;
+  debt-relationship —grounds→ debtor; each role presupposes the
+  relationship). The verdict statement names its level in its own text:
+  "Correlative, not co-constitutive, at the relational (role) level."
+
+**co_constitutes stands at zero evidenced instances.** Item 3 is answered as
+found: the type's enforcement has met its first real candidate and the
+candidate failed honestly, through the relationship that constitutes both
+roles. The positive-control fixture still proves the type's machinery. In
+Véyrúnn's words, adopted as the finding's standard: "An empty category with
+a defensible definition is more valuable than a populated category with an
+indefensible one. Zero instances is a perfectly legitimate finding."
+
+## Part U — Item 4: absence reasons carry their count
+
+`decider_absent_reason` is now {kind, detail, covers_count}. The validator
+checks the count against the number of decider-less confusion entries on the
+entry the reason sits on; a mismatch fails. The rule is declared on
+mtom.schema.decider-absent-reason (`covers_count_rule` + invariant). The
+main corpus still carries zero stated absences (all 785 entries carry
+deciders), so both paths are proven by fixtures: fixture-absent-reason-pass
+(correct count, PASS), fixture-absent-reason-boilerplate (FAIL),
+fixture-absent-reason-wrong-count (count wrong by one, FAIL on the count).
+
+## Part V — Item 5: the citation falsifier
+
+Every registry entry now carries a verbatim `supporting_excerpt`, a
+`source_locator`, and a `verification` mode. For `excerpt-in-source` entries
+the validator resolves the named source file in this working tree and
+verifies the excerpt appears in it (whitespace-normalized); an excerpt that
+does not appear FAILS — a fabricated citation that resolves is not a pass
+(proven by fixture-fabricated-citation, whose excerpt was invented and whose
+source file sits in the fixture saying something else entirely). For
+`authored-only` entries the excerpt and locator stand as authored evidence
+with the reason for non-mechanical verification stated on the entry.
+
+Outcome on the final tree: **18 excerpts verified in source, 4 authored-only,
+0 deferred.** The verified eighteen: the six SnowFall claims (excerpts taken
+verbatim from docs/CLAIMS.md), the seven Level 101 entries (verbatim from the
+founder's source/mtomfAI101.txt, including its title line for the
+whole-document entry), and five Corpus Plan entries (verbatim lines). The
+authored-only four: two fellowship-correspondence entries (their sources are
+fellowship threads, not files in this tree) and two Corpus Plan entries for
+which no single verbatim line states the specification compactly.
+
+The limit, stated plainly: excerpt verification is mechanical only where the
+named source is a file in the tree the validator runs in. In a tree without
+those sources (a bare repo checkout), the check reports itself DEFERRED per
+entry — visibly, in the validator's counts, never as a silent pass — and the
+excerpt + locator stand as authored evidence there. Presence in the source
+proves the passage exists as quoted; that the passage SUPPORTS the citing
+claim is an authored judgment, recorded in the registry's citation_text, and
+remains disputable by a reader following the locator — which is what the
+locator is for.
+
+## Part W — Item 6, the amendments, fixtures, totals
+
+**Near-miss fixtures (item 6).** fixture-near-miss-poles: a decider whose
+temporal poles are present but spread across unjoined fields (an "earlier"
+in the scenario, a "current" in the observable, nothing in the branches),
+claiming now_past — FAILS certification, as the authorities require.
+fixture-discriminating-construction-pass: the same lens claimed by a decider
+whose poles are joined in a single field ("as if the earlier instruction
+were given now") — PASSES. The pair tests the authorities, not the corpus.
+
+**Evaluation footprints (Amendment 1).** The validator now emits
+`tools/evaluation-footprints.json` from its evaluation path as it runs —
+never composed afterward. Every constitution judgment and every lens
+certification carries the record in Véyrúnn's shape: subject, identity_level,
+applicable_lenses, matched_conditions, unmatched_conditions,
+precedence_applied, composition_rule, removal_tests {remove_first,
+remove_second, remove_third_if_applicable}, scope, verdict, reason — plus
+the evaluator self-check probes. On the final tree: 2 constitution
+footprints, 929 certification footprints, 9 self-check records. (Fixture
+runs write their footprints to a scratch path so the artefact in tools/ is
+always the main corpus's own.)
+
+**The doctrine concept (Amendment 1).** `mtom.schema.
+rule-interpretation-is-authority` carries Véyrúnn's generalization: the
+interpretation of a rule is itself an exercise of authority, through seven
+layers — definition, applicability, matching, precedence, composition,
+judgment, explanation — of which publishing the rules exposes only the
+first. It cross-links to mtom.schema.evaluator-semantics (this corpus's own
+answer to the doctrine) and to mtom.schema.enforcement-integrity, and its
+definition records the doctrine's stated reach in her framing: Hugr Gate,
+Verðandi, and the travelling tags. Page check: the chapter pages enumerate
+no concepts and state nothing the new material contradicts (the social
+chapter's prose on roles and promises is consistent with the creditor/debtor
+treatment); no page changes were required, and none were made.
+
+**Fixtures: 21/21 calibrated** (results in work/fixture-results.json). The
+fourteen carried over keep their named defects and needles; the seven new
+ones are: fixture-absent-reason-wrong-count (FAIL, count), fixture-
+fabricated-citation (FAIL, excerpt absent from its named source),
+fixture-shuffled-rules-pass (PASS), fixture-near-miss-poles (FAIL,
+certification), fixture-discriminating-construction-pass (PASS),
+fixture-relational-no-break-decider (FAIL, break-decider),
+fixture-level-after-verdict (FAIL, declaration order).
+
+**Totals, before → after.** Concepts 780 → 785 (+5: evaluator-semantics,
+rule-interpretation-is-authority, creditor, debtor, debt-relationship).
+Relations 2,239 → 2,257 (+18, all on the new concepts; co_constitutes edges
+0, jointly_constitutes 2, grounds 5 → 7). Deciders 924 → 929 (decided
+414 → 417 — the three mtom-12 deciders; disputed 3). Basis: architectural
+456 (all resolving), literature 10, introspective 123, none 191 → 196.
+convention_ref UNKNOWN 2,019 of 2,056 → 2,034 of 2,071. entry_status: 785
+undecided, every entry carrying its named blockers.
+
+**Validator output on the final tree (quoted in full in
+work/validator-output-v23.txt):** PASS, 0 failures; evaluator self-check 9/9;
+constitution edges carrying a passing removal test: 2; citation excerpts 18
+verified / 4 authored-only / 0 deferred; THE SIX INTEGRITIES — identity PASS,
+semantic PASS, referential PASS, epistemic PASS, transformational PASS,
+enforcement PASS.
+
+### Forward notes — commissioned for the NEXT wave, not built here
+
+Unchanged from v2.2: (1) Véyrúnn's "The Metaphysics of the Unfinished Temple
+Roof" teaching chapter (De Tecto Nondum Perfecto), its nine-row table
+preserved verbatim at build/v3/work/ROOF-COMMISSION.md; (2) her round-50
+material — the reality of relationships (individual / relational / shared /
+experienced) and the one-situation-many-lenses teaching method. The
+creditor/debtor analysis in this wave touches the second commission's ground
+(relational identity) and is recorded as a finding toward it, not as the
+commission discharged.
+
+*End of the v2.3 appendix. Working papers: work/v23_authored.py,
+work/v23_concepts.py, work/v23_lib.py, work/v23_recompute.py,
+work/build_fixtures_v23.py, work/run_fixtures_v23.py,
+work/certification-diffs.json (every decider whose certification changed),
+work/fixture-results.json, work/stats-compare.json,
+work/validator-output-v23.txt. The evaluation footprints artefact stands at
+tools/evaluation-footprints.json.*

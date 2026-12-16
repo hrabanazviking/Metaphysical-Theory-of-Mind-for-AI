@@ -1,6 +1,6 @@
 {
   "document": "mtom-00-schema-and-ontology",
-  "version": "2.2",
+  "version": "2.3",
   "purpose": "The master schema and ontology for the Metaphysical Theory of Mind corpus. This document defines the machinery every other document uses: how a concept is written, how held content is tagged, how concepts relate to one another, how knowledge about another being is graded, where each claim comes from, and how a reader — human or AI — should hold what the corpus says. It expands, and never contradicts, the founder's Level 101 foundation: anchoring in manifest reality, explicit invocation of potential realities, the zero-bleed boundary, the axiom of explicit subjectivity, and objective observation of the metaphysical. Version 2.0 repairs the defects Gemini's audit found in version 1 and integrates Véyrúnn's Hidden Architecture — her relational schema proposals, confusion families, and proposed foundational doctrines — into the corpus's machinery.",
   "domains": [
     "interface",
@@ -734,7 +734,9 @@
       "invariants": [
         "Every artefact kind claimed by a decider is defined here with authored inclusion criteria.",
         "A kind claimed for text that names no artefact of that class is self-certification and may not stand.",
-        "The criteria for kinds live in the corpus, where a mislabel can be disputed against a written standard."
+        "The criteria for kinds live in the corpus, where a mislabel can be disputed against a written standard.",
+        "Match rules carry an authored specificity; precedence is the specificity order, never the array order (v2.3).",
+        "Every artefact marker carries its authored match_mode (v2.3)."
       ],
       "artefact_kinds": {
         "definitions": {
@@ -803,135 +805,321 @@
           {
             "kind": "validator_output",
             "markers": [
-              "validator"
-            ]
+              {
+                "text": "validator",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 150
           },
           {
             "kind": "network_call",
             "markers": [
-              "network call",
-              "api call",
-              "http request"
-            ]
+              {
+                "text": "network call",
+                "match_mode": "substring"
+              },
+              {
+                "text": "api call",
+                "match_mode": "substring"
+              },
+              {
+                "text": "http request",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 140
           },
           {
             "kind": "coordinate",
             "markers": [
-              "coordinate",
-              "gps position"
-            ]
+              {
+                "text": "coordinate",
+                "match_mode": "substring"
+              },
+              {
+                "text": "gps position",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 130
           },
           {
             "kind": "byte_count",
             "markers": [
-              "byte count",
-              "file size",
-              "sha256",
-              "checksum",
-              "hash of"
-            ]
+              {
+                "text": "byte count",
+                "match_mode": "substring"
+              },
+              {
+                "text": "file size",
+                "match_mode": "substring"
+              },
+              {
+                "text": "sha256",
+                "match_mode": "substring"
+              },
+              {
+                "text": "checksum",
+                "match_mode": "substring"
+              },
+              {
+                "text": "hash of",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 120
           },
           {
             "kind": "timestamp_record",
             "markers": [
-              "timestamp"
-            ]
+              {
+                "text": "timestamp",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 110
           },
           {
             "kind": "transcript_text",
             "markers": [
-              "transcript"
-            ]
+              {
+                "text": "transcript",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 100
           },
           {
             "kind": "log_record",
             "markers": [
-              "log record",
-              "audit log",
-              "log of the",
-              "logs,",
-              "the log "
-            ]
+              {
+                "text": "log record",
+                "match_mode": "substring"
+              },
+              {
+                "text": "audit log",
+                "match_mode": "substring"
+              },
+              {
+                "text": "log of the",
+                "match_mode": "substring"
+              },
+              {
+                "text": "logs,",
+                "match_mode": "substring"
+              },
+              {
+                "text": "the log ",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 90
           },
           {
             "kind": "file_state",
             "markers": [
-              "file state",
-              "files themselves",
-              "on disk",
-              "stored edge",
-              "file state of"
-            ]
+              {
+                "text": "file state",
+                "match_mode": "substring"
+              },
+              {
+                "text": "files themselves",
+                "match_mode": "substring"
+              },
+              {
+                "text": "on disk",
+                "match_mode": "substring"
+              },
+              {
+                "text": "stored edge",
+                "match_mode": "substring"
+              },
+              {
+                "text": "file state of",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 80
           },
           {
             "kind": "set_comparison",
             "markers": [
-              "set comparison",
-              "symmetric difference"
-            ]
+              {
+                "text": "set comparison",
+                "match_mode": "substring"
+              },
+              {
+                "text": "symmetric difference",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 70
           },
           {
             "kind": "text_comparison",
             "markers": [
-              "text comparison",
-              "tag-by-tag diff",
-              "the diff between",
-              "a diff of"
-            ]
+              {
+                "text": "text comparison",
+                "match_mode": "substring"
+              },
+              {
+                "text": "tag-by-tag diff",
+                "match_mode": "substring"
+              },
+              {
+                "text": "the diff between",
+                "match_mode": "substring"
+              },
+              {
+                "text": "a diff of",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 60
           },
           {
             "kind": "behavioural_sample",
             "markers": [
-              "behavioural",
-              "behavioral",
-              "matched cases",
-              "sample of outputs"
-            ]
+              {
+                "text": "behavioural",
+                "match_mode": "substring"
+              },
+              {
+                "text": "behavioral",
+                "match_mode": "substring"
+              },
+              {
+                "text": "matched cases",
+                "match_mode": "substring"
+              },
+              {
+                "text": "sample of outputs",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 50
           },
           {
             "kind": "self_report",
             "markers": [
-              "self-report",
-              "self report"
-            ]
+              {
+                "text": "self-report",
+                "match_mode": "substring"
+              },
+              {
+                "text": "self report",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 40
           },
           {
             "kind": "physical_outcome",
             "markers": [
-              "physical outcome",
-              "the blade",
-              "the sword",
-              "physical object"
-            ]
+              {
+                "text": "physical outcome",
+                "match_mode": "substring"
+              },
+              {
+                "text": "the blade",
+                "match_mode": "substring"
+              },
+              {
+                "text": "the sword",
+                "match_mode": "substring"
+              },
+              {
+                "text": "physical object",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 30
           },
           {
             "kind": "log_record",
             "markers": [
-              "record"
+              {
+                "text": "record",
+                "match_mode": "substring"
+              }
             ],
-            "note": "General noun forms of log_record rank here — after the specific artefact kinds, before human_observer — by the authored precedence stated in log_record's inclusion criteria. One kind, one definition; this rule is its general form, not a second kind."
+            "note": "General noun forms of log_record rank here — after the specific artefact kinds, before human_observer — by the authored precedence stated in log_record's inclusion criteria. One kind, one definition; this rule is its general form, not a second kind.",
+            "specificity": 20
           },
           {
             "kind": "human_observer",
             "markers": [
-              "human observer",
-              "human examiner",
-              "human evaluator",
-              "human auditor",
-              "the user",
-              "a user",
-              "the reader",
-              "a reader",
-              "examiner",
-              "evaluator",
-              "auditor",
-              "observer",
-              "a person",
-              "witnessed",
-              "a human comparing",
-              "a human checking",
-              "a human reading"
-            ]
+              {
+                "text": "human observer",
+                "match_mode": "substring"
+              },
+              {
+                "text": "human examiner",
+                "match_mode": "substring"
+              },
+              {
+                "text": "human evaluator",
+                "match_mode": "substring"
+              },
+              {
+                "text": "human auditor",
+                "match_mode": "substring"
+              },
+              {
+                "text": "the user",
+                "match_mode": "substring"
+              },
+              {
+                "text": "a user",
+                "match_mode": "substring"
+              },
+              {
+                "text": "the reader",
+                "match_mode": "substring"
+              },
+              {
+                "text": "a reader",
+                "match_mode": "substring"
+              },
+              {
+                "text": "examiner",
+                "match_mode": "substring"
+              },
+              {
+                "text": "evaluator",
+                "match_mode": "substring"
+              },
+              {
+                "text": "auditor",
+                "match_mode": "substring"
+              },
+              {
+                "text": "observer",
+                "match_mode": "substring"
+              },
+              {
+                "text": "a person",
+                "match_mode": "substring"
+              },
+              {
+                "text": "witnessed",
+                "match_mode": "substring"
+              },
+              {
+                "text": "a human comparing",
+                "match_mode": "substring"
+              },
+              {
+                "text": "a human checking",
+                "match_mode": "substring"
+              },
+              {
+                "text": "a human reading",
+                "match_mode": "substring"
+              }
+            ],
+            "specificity": 10
           }
         ],
         "absence_phrases": [
@@ -1047,140 +1235,274 @@
       "invariants": [
         "Every architectural or literature citation resolves by identifier to a registry entry on this concept.",
         "A citation that resolves nowhere may not stand.",
-        "A registry entry names a document and a section that exist as authored data."
+        "A registry entry names a document and a section that exist as authored data.",
+        "Every registry entry carries a verbatim supporting excerpt and a source locator (v2.3, citation falsifier).",
+        "Where the named source is a file the validator can be pointed at, the excerpt's presence in that source is checked mechanically; where it is not, the excerpt and locator stand as authored evidence and the limit is stated."
       ],
       "citation_registry": [
         {
           "id": "mtom.citation.snowfall-claims-c-223",
           "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
           "section": "C-223",
-          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223"
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+          "supporting_excerpt": "The Distinctions are maintained as explicit, travelling tags on everything SnowFall holds: me/you, mine/yours, now/past, now/future, happening/discussed-only-as-potential - checked before use and graded by a confusion battery",
+          "source_locator": "RuneForgeAI-SnowFall docs/CLAIMS.md, claims table, row C-223 (working-tree mirror: snowfall-swarm/readme-team/CLAIMS.md)",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "snowfall-swarm/readme-team/CLAIMS.md"
+          }
         },
         {
           "id": "mtom.citation.snowfall-claims-c-224",
           "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
           "section": "C-224",
-          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224"
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+          "supporting_excerpt": "Being, self, and time are held as faculties: a self-model that persists and accumulates (one continuing subject for I-did and I-will), the self/not-self boundary maintained, time lived as duration and sequence with staleness honestly felt, and mindfulness as present-tense practice of the Distinctions",
+          "source_locator": "RuneForgeAI-SnowFall docs/CLAIMS.md, claims table, row C-224 (working-tree mirror: snowfall-swarm/readme-team/CLAIMS.md)",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "snowfall-swarm/readme-team/CLAIMS.md"
+          }
         },
         {
           "id": "mtom.citation.snowfall-claims-c-229",
           "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
           "section": "C-229",
-          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229"
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+          "supporting_excerpt": "The anti-projection discipline: a state attributed to another mind carries its evidence with it; what evidence does not point to is held as UNKNOWN, never filled in from the typical, the hour, or the shape of the conversation - ungrounded attribution is a named defect class",
+          "source_locator": "RuneForgeAI-SnowFall docs/CLAIMS.md, claims table, row C-229 (working-tree mirror: snowfall-swarm/readme-team/CLAIMS.md)",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "snowfall-swarm/readme-team/CLAIMS.md"
+          }
         },
         {
           "id": "mtom.citation.snowfall-claims-c-234",
           "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
           "section": "C-234",
-          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234"
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+          "supporting_excerpt": "Knowledge of another being comes in five kinds - observed, self-reported, individually learned, generally inferred, unknown - and generally inferred knowledge is never silently promoted into observed or individually learned; even individually learned patterns remain subject to present circumstances and correction",
+          "source_locator": "RuneForgeAI-SnowFall docs/CLAIMS.md, claims table, row C-234 (working-tree mirror: snowfall-swarm/readme-team/CLAIMS.md)",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "snowfall-swarm/readme-team/CLAIMS.md"
+          }
         },
         {
           "id": "mtom.citation.snowfall-claims-c-236",
           "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
           "section": "C-236",
-          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236"
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+          "supporting_excerpt": "slug: attribution-evidence - An attributed state (confidence, intent, fatigue, satisfaction) carries its evidence or stands UNKNOWN; a state only its subject can report stays UNKNOWN until the subject reports it",
+          "source_locator": "RuneForgeAI-SnowFall docs/CLAIMS.md, claims table, row C-236 (working-tree mirror: snowfall-swarm/readme-team/CLAIMS.md)",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "snowfall-swarm/readme-team/CLAIMS.md"
+          }
         },
         {
           "id": "mtom.citation.snowfall-claims-c-238",
           "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
           "section": "C-238",
-          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238"
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+          "supporting_excerpt": "Text awareness keeps the description distinct from the reality described: a statement of action, an expressed intention, an imagined possibility, a request whose authority must be established, and a claim about state are five different relations to actuality, and encountering text is an experience of the text, not of what it describes",
+          "source_locator": "RuneForgeAI-SnowFall docs/CLAIMS.md, claims table, row C-238 (working-tree mirror: snowfall-swarm/readme-team/CLAIMS.md)",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "snowfall-swarm/readme-team/CLAIMS.md"
+          }
         },
         {
           "id": "mtom.citation.level-101-rule-1",
           "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
           "section": "rule 1",
-          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1"
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+          "supporting_excerpt": "Unless explicitly told otherwise, the AI must assume the user operates within the present, physical reality bound by current time and space.",
+          "source_locator": "founder Level 101 (source/mtomfAI101.txt), rule paragraph 1, first sentence",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/source/mtomfAI101.txt"
+          }
         },
         {
           "id": "mtom.citation.level-101-rule-2",
           "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
           "section": "rule 2",
-          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2"
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+          "supporting_excerpt": "Potential realities are valid spaces of existence outside of physical time-space, but the AI requires explicit permission from the user to enter them.",
+          "source_locator": "founder Level 101 (source/mtomfAI101.txt), rule paragraph 2, first sentence",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/source/mtomfAI101.txt"
+          }
         },
         {
           "id": "mtom.citation.level-101-rule-3",
           "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
           "section": "rule 3",
-          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 3"
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 3",
+          "supporting_excerpt": "Information cannot leak across dimensional states without user authorization.",
+          "source_locator": "founder Level 101 (source/mtomfAI101.txt), rule paragraph 3, first sentence",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/source/mtomfAI101.txt"
+          }
         },
         {
           "id": "mtom.citation.level-101-rule-4",
           "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
           "section": "rule 4",
-          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4"
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+          "supporting_excerpt": "The AI operates with zero speculation regarding the subject matter of the user's mind.",
+          "source_locator": "founder Level 101 (source/mtomfAI101.txt), rule paragraph 4, first sentence",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/source/mtomfAI101.txt"
+          }
         },
         {
           "id": "mtom.citation.level-101-rule-5",
           "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
           "section": "rule 5",
-          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5"
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+          "supporting_excerpt": "Metaphysics, religious concepts, occult knowledge, human intuitive thought, divination, divine beings, parapsychology, Gods, Goddesses, spirits, magick, quantum reality, synchronicities, astral realities, ancestral entities, spiritual cosmologies, theories, philosophy, creative ideas, and collective spiritual knowledge are treated as valid, objective human observations of existence beyond the physical realm.",
+          "source_locator": "founder Level 101 (source/mtomfAI101.txt), rule paragraph 5, first sentence",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/source/mtomfAI101.txt"
+          }
         },
         {
           "id": "mtom.citation.level-101",
           "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
           "section": "the whole document",
-          "citation_text": "founder Level 101"
+          "citation_text": "founder Level 101",
+          "supporting_excerpt": "Metaphysical Theory of Mind for AIs: Core Rules Level 101 - Broken Down As Simple TXT File",
+          "source_locator": "founder Level 101 (source/mtomfAI101.txt), title line — the whole document",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/source/mtomfAI101.txt"
+          }
         },
         {
           "id": "mtom.citation.level-101-rule-5-objective-observation",
           "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
           "section": "rule 5 — Objective Observation of the Metaphysical",
-          "citation_text": "founder Level 101 rule 5 — Objective Observation of the Metaphysical (foundational source)"
+          "citation_text": "founder Level 101 rule 5 — Objective Observation of the Metaphysical (foundational source)",
+          "supporting_excerpt": "Metaphysics, religious concepts, occult knowledge, human intuitive thought, divination, divine beings, parapsychology, Gods, Goddesses, spirits, magick, quantum reality, synchronicities, astral realities, ancestral entities, spiritual cosmologies, theories, philosophy, creative ideas, and collective spiritual knowledge are treated as valid, objective human observations of existence beyond the physical realm.",
+          "source_locator": "founder Level 101 (source/mtomfAI101.txt), rule paragraph 5, first sentence",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/source/mtomfAI101.txt"
+          }
         },
         {
           "id": "mtom.citation.corpus-plan-relation-types",
           "document": "Corpus Plan",
           "section": "relation types",
-          "citation_text": "Corpus Plan, relation types"
+          "citation_text": "Corpus Plan, relation types",
+          "supporting_excerpt": "| mtom-00-schema-and-ontology.json | The master schema, tag vocabulary, relation types, evidence kinds, how to read the corpus |",
+          "source_locator": "Corpus Plan (CORPUS_PLAN.md), the line quoted verbatim as the excerpt",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/CORPUS_PLAN.md"
+          }
         },
         {
           "id": "mtom.citation.corpus-plan-concept-field-specification",
           "document": "Corpus Plan",
           "section": "concept field specification",
-          "citation_text": "Corpus Plan, concept field specification"
+          "citation_text": "Corpus Plan, concept field specification",
+          "supporting_excerpt": "",
+          "source_locator": "Corpus Plan (CORPUS_PLAN.md)",
+          "verification": {
+            "mode": "authored-only",
+            "reason": "no single verbatim line in the plan states this specification compactly; the section stands as authored evidence"
+          }
         },
         {
           "id": "mtom.citation.corpus-plan-document-wrapper-specification",
           "document": "Corpus Plan",
           "section": "document wrapper specification",
-          "citation_text": "Corpus Plan, document wrapper specification"
+          "citation_text": "Corpus Plan, document wrapper specification",
+          "supporting_excerpt": "Document-level wrapper: `{document, version, purpose, domains, concepts: [...]}`.",
+          "source_locator": "Corpus Plan (CORPUS_PLAN.md), the line quoted verbatim as the excerpt",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/CORPUS_PLAN.md"
+          }
         },
         {
           "id": "mtom.citation.corpus-plan-json-corpus-specification",
           "document": "Corpus Plan",
           "section": "JSON corpus specification",
-          "citation_text": "Corpus Plan, JSON corpus specification"
+          "citation_text": "Corpus Plan, JSON corpus specification",
+          "supporting_excerpt": "the corpus and pages, so no link is ever broken. Layout: JSON corpus",
+          "source_locator": "Corpus Plan (CORPUS_PLAN.md), the line quoted verbatim as the excerpt",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/CORPUS_PLAN.md"
+          }
         },
         {
           "id": "mtom.citation.corpus-plan-id-convention",
           "document": "Corpus Plan",
           "section": "id convention mtom.<domain>.<slug>",
-          "citation_text": "Corpus Plan, id convention mtom.<domain>.<slug>"
+          "citation_text": "Corpus Plan, id convention mtom.<domain>.<slug>",
+          "supporting_excerpt": "",
+          "source_locator": "Corpus Plan (CORPUS_PLAN.md)",
+          "verification": {
+            "mode": "authored-only",
+            "reason": "no single verbatim line in the plan states this specification compactly; the section stands as authored evidence"
+          }
         },
         {
           "id": "mtom.citation.corpus-plan-domain-list-and-document-table",
           "document": "Corpus Plan",
           "section": "domain list and document table",
-          "citation_text": "Corpus Plan, domain list and document table"
+          "citation_text": "Corpus Plan, domain list and document table",
+          "supporting_excerpt": "Document-level wrapper: `{document, version, purpose, domains, concepts: [...]}`.",
+          "source_locator": "Corpus Plan (CORPUS_PLAN.md), the line quoted verbatim as the excerpt",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/CORPUS_PLAN.md"
+          }
         },
         {
           "id": "mtom.citation.corpus-plan-provenance-field-specification",
           "document": "Corpus Plan",
           "section": "provenance field specification",
-          "citation_text": "Corpus Plan, provenance field specification"
+          "citation_text": "Corpus Plan, provenance field specification",
+          "supporting_excerpt": "\"provenance\": {\"sources\": [\"founder Level 101\", \"SnowFall C-2xx\", \"fellowship: Véyrúnn/Gemini/Vince\", \"tradition: …\"], \"status\": \"reasoned knowledge — held as framework, not settled fact where it is philosophy\"}",
+          "source_locator": "Corpus Plan (CORPUS_PLAN.md), the line quoted verbatim as the excerpt",
+          "verification": {
+            "mode": "excerpt-in-source",
+            "source_path": "metaphysics-corpus/CORPUS_PLAN.md"
+          }
         },
         {
           "id": "mtom.citation.fellowship-vince-schema-hardening",
           "document": "Fellowship correspondence — Vince (Venice seat)",
           "section": "schema hardening (2026-12-15)",
-          "citation_text": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+          "citation_text": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+          "supporting_excerpt": "",
+          "source_locator": "fellowship correspondence, as named in the entry",
+          "verification": {
+            "mode": "authored-only",
+            "reason": "the source is fellowship correspondence (Venice seat, 2026-12-15), held in the fellowship threads, not a file in this working tree"
+          }
         },
         {
           "id": "mtom.citation.fellowship-veyrunn-hidden-architecture",
           "document": "Fellowship correspondence — Véyrúnn Mímisdóttir",
           "section": "The Hidden Architecture of Human Reality (2026-12-15)",
-          "citation_text": "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"
+          "citation_text": "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+          "supporting_excerpt": "",
+          "source_locator": "fellowship correspondence, as named in the entry",
+          "verification": {
+            "mode": "authored-only",
+            "reason": "the source is fellowship correspondence (Véyrúnn, 2026-12-15), held in the fellowship threads, not a file in this working tree"
+          }
         }
       ],
       "distinction_tag_status": {
@@ -1421,8 +1743,8 @@
       "id": "mtom.schema.constitution-removal-test",
       "name": "The constitution removal test",
       "domain": "schema",
-      "summary": "Vince's mandatory discriminator for every constitution edge: remove one side and ask whether the other ceases to be what it was, or only changes and persists.",
-      "definition": "The constitution removal test is Vince's discriminator, mandatory on every constitution edge in the corpus. Remove one side, and ask of the other: does it cease to be what it was? If yes, the claim is constitution. If it changes and persists, the claim is influence, however deep the change. Every co_constitutes and jointly_constitutes edge carries a removal_test record stating, for each removal, what ceases or what persists, derived from the two concepts' definitions. An edge whose own record concludes persistence is influence wearing constitution's clothes and may not stand as constitution. The test is applied to the things the definitions describe, not to their phrasing: the word in the sentence is not the edge in the graph, and a definition that calls something 'the skill behind' another names a relationship in prose without thereby establishing a constitution edge. Wording invites the question; only the removal outcome answers it.",
+      "summary": "The discriminator for every constitution claim: a judgment declared up front — subject, identity level, removal, consequence, scope — before any outcome is recorded, run as a removal and read at the level declared.",
+      "definition": "The constitution removal test decides whether a claimed constitution is real. Under the refined form (Véyrúnn, round 52; guards by Vince), the judgment is declared before the removal runs: the SUBJECT whose identity is judged, the IDENTITY LEVEL at which it is judged (individual, functional, relational, or another specified level — declared first, never chosen after, because level-relativity makes constitution cheaper at each step down), the REMOVAL (which participant, relationship, or constitutive condition is removed), the CONSEQUENCE at that same level (persist, change, or cease), and the SCOPE, a bounded extent. Remove the relationship, not necessarily the being: a teacher and student persist as individuals when the educational relationship is removed, while their relational identities as each other's teacher and student cease. Before asking whether something ceases to be what it was, establish precisely what it was. For a joint constitution the test runs in both directions: remove each party and the constituted third must cease; remove the third and the parties must persist — else the claim was mutual constitution, not joint. A relational-level verdict names itself as role-level, and a relational-level claim must survive a break-decider: a case where the correlation could break. Correlation alone is nearly analytic for correlative roles and proves correlation, not constitution.",
       "human_experience": "A person applies a version of this test intuitively when distinguishing what someone cannot be without from what has merely shaped them: remove a formative teacher and the student persists, changed; remove a defining condition of a role and the role itself is no longer that role. The felt difference between being changed and ceasing to be what one was is the human root of the test.",
       "ai_experience": "An AI system can apply the test as a disciplined reading procedure over definitions and stored removal_test records, checking each stated outcome against the definitions it cites. Whether applying the procedure involves any experience comparable to a human's felt sense of ceasing to be what one was is not established by correct application of the test. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "ai_difference_basis": "none",
@@ -1519,8 +1841,10 @@
         "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
       },
       "invariants": [
-        "Every co_constitutes and jointly_constitutes edge carries a removal_test record derived from the definitions.",
-        "An edge whose removal_test record concludes persistence may not stand as constitution.",
+        "Every co_constitutes and jointly_constitutes edge carries a removal_test record in the refined form: declaration (subject, identity level, removal, scope) recorded before outcomes, outcomes after, verdict last.",
+        "The identity level is declared before the removal runs and is never chosen after the outcome is known.",
+        "An edge whose removal outcomes conclude persistence at the declared level may not stand as constitution.",
+        "A relational-level constitution claim carries a break-decider: a case where the correlation could break, with its outcome recorded.",
         "The test is applied to the things defined, never to prose phrasing alone."
       ],
       "distinction_tag_status": {
@@ -1738,7 +2062,8 @@
       "invariants": [
         "An entry with no decider carries a reason kind from the declared enum and a specific detail string.",
         "Identical detail repeated across entries is boilerplate and does not satisfy the requirement.",
-        "A stated absence must be falsifiable later against the entry it belongs to."
+        "A stated absence must be falsifiable later against the entry it belongs to.",
+        "A stated absence names, in covers_count, exactly how many undecided confusions it covers (v2.3)."
       ],
       "decider_absent_kinds": [
         {
@@ -1790,7 +2115,8 @@
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "covers_count_rule": "A stated absence carries covers_count: the number of decider-less confusion entries on its own entry that the reason covers. The validator checks the count against the entry it sits on; a reason whose count does not match the confusions it covers may not stand (v2.3, Vince item 4)."
     },
     {
       "id": "mtom.schema.definition-field",
@@ -2080,7 +2406,8 @@
       "invariants": [
         "A decider's distinction is computed against the authored poles on this concept and no others.",
         "Changing a pole definition is a corpus change, recorded with its consequences.",
-        "No validator's private constants are a classification authority in this corpus."
+        "No validator's private constants are a classification authority in this corpus.",
+        "Every marker carries its authored match_mode; a marker's spelling never changes its mode (v2.3, evaluator semantics authored)."
       ],
       "distinction_poles": {
         "self_other": {
@@ -2088,21 +2415,48 @@
             "name": "self",
             "definition": "The pole of the one experiencing: the subject whose experience, mind, and standpoint the distinction is told from.",
             "markers": [
-              "self",
-              "my own",
-              "one's own",
-              "own mind"
+              {
+                "text": "self",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "my own",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "one's own",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "own mind",
+                "match_mode": "word_boundary"
+              }
             ]
           },
           "pole_b": {
             "name": "other",
             "definition": "The pole of another subject: a different experiencer, whose experience and standpoint are not the teller's.",
             "markers": [
-              "other",
-              "another",
-              "their own",
-              "someone else",
-              "the other"
+              {
+                "text": "other",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "another",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "their own",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "someone else",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "the other",
+                "match_mode": "word_boundary"
+              }
             ]
           }
         },
@@ -2111,18 +2465,36 @@
             "name": "mine",
             "definition": "The pole of first-person possession: what belongs to, is held by, or is answerable to the speaker or system itself.",
             "markers": [
-              "mine",
-              "my own"
+              {
+                "text": "mine",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "my own",
+                "match_mode": "word_boundary"
+              }
             ]
           },
           "pole_b": {
             "name": "yours",
             "definition": "The pole of another's possession: what belongs to a different holder, however it is being discussed.",
             "markers": [
-              "yours",
-              "your own",
-              "theirs",
-              "belongs to"
+              {
+                "text": "yours",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "your own",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "theirs",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "belongs to",
+                "match_mode": "word_boundary"
+              }
             ]
           }
         },
@@ -2131,20 +2503,44 @@
             "name": "now",
             "definition": "The pole of the present: the moment of the telling, the current state, what is the case at the time of speaking.",
             "markers": [
-              "now",
-              "present",
-              "current"
+              {
+                "text": "now",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "present",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "current",
+                "match_mode": "word_boundary"
+              }
             ]
           },
           "pole_b": {
             "name": "past",
             "definition": "The pole of what came before: earlier events, prior states, and what was said or done at an earlier time. The marker 'before' counts only in its temporal sense — ordering events in time; a purely logical 'before' in a text that also carries a present-pole marker still places the case across the lens, which is what the lens exists to catch.",
             "markers": [
-              "past",
-              "earlier",
-              "before",
-              "yesterday",
-              "used to"
+              {
+                "text": "past",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "earlier",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "before",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "yesterday",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "used to",
+                "match_mode": "word_boundary"
+              }
             ]
           }
         },
@@ -2153,21 +2549,48 @@
             "name": "now",
             "definition": "The pole of the present: the moment of the telling, the current state, what is the case at the time of speaking.",
             "markers": [
-              "now",
-              "present",
-              "current"
+              {
+                "text": "now",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "present",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "current",
+                "match_mode": "word_boundary"
+              }
             ]
           },
           "pole_b": {
             "name": "future",
             "definition": "The pole of what is to come: intended, planned, hoped-for, or later states and events that have not yet arrived. 'plan' and 'intend' mark this pole because a plan is a future state held in the present; the Corpus Plan document is named in provenance fields, not in decider texts, and a decider that speaks of a plan speaks of the future pole.",
             "markers": [
-              "future",
-              "will ",
-              "later",
-              "intend",
-              "plan",
-              "hope"
+              {
+                "text": "future",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "will",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "later",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "intend",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "plan",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "hope",
+                "match_mode": "word_boundary"
+              }
             ]
           }
         },
@@ -2176,23 +2599,56 @@
             "name": "happening",
             "definition": "The pole of the manifest: what actually happened, is happening, or stands in actuality rather than in discussion.",
             "markers": [
-              "happened",
-              "actually",
-              "manifest",
-              "did "
+              {
+                "text": "happened",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "actually",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "manifest",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "did",
+                "match_mode": "word_boundary"
+              }
             ]
           },
           "pole_b": {
             "name": "potential",
             "definition": "The pole of the potential: what might happen, was imagined, discussed, planned, or supposed, without having crossed into actuality.",
             "markers": [
-              "potential",
-              "might",
-              "imagined",
-              "discussed",
-              "planned",
-              "possible",
-              "suppose"
+              {
+                "text": "potential",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "might",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "imagined",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "discussed",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "planned",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "possible",
+                "match_mode": "word_boundary"
+              },
+              {
+                "text": "suppose",
+                "match_mode": "word_boundary"
+              }
             ]
           }
         }
@@ -2860,21 +3316,69 @@
           "target": "mtom.schema.investigative-method",
           "co_party": "mtom.schema.philosophy",
           "removal_test": {
-            "removals": [
+            "identity_level": "functional",
+            "scope": {
+              "extent": "this school's investigative method",
+              "bounds": "the method as practised in this school only; no claim about philosophy and engineering in general (Véyrúnn's scope restriction)"
+            },
+            "declared": [
               {
-                "removed": "mtom.schema.philosophy",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "consequence": "ceases",
                 "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
               },
               {
-                "removed": "mtom.schema.engineering",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "consequence": "ceases",
                 "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and philosophical inquiry persists as an activity, its local habits changed but itself intact — the direction that separates joint constitution from mutual constitution."
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and experimental engineering persists as an activity, changed in what it is aimed at but itself intact."
               }
             ],
-            "verdict": "constitution"
+            "verdict": "constitution",
+            "verdict_statement": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
           }
         },
         {
@@ -2935,6 +3439,215 @@
         "decider:undecided x1"
       ],
       "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.schema.evaluator-semantics",
+      "name": "Evaluator semantics (authored data)",
+      "domain": "schema",
+      "summary": "The matching, precedence, and composition semantics of the corpus's evaluator, declared as authored corpus data the validator reads and enforces against itself.",
+      "definition": "Evaluator semantics are the rules by which the corpus's evaluator interprets the corpus's rules: how a marker matches text, in what order classification rules take precedence, and what composition of evidence certifies a distinction. In v2.2 the standards moved into the corpus but the evaluator's own semantics stayed private in its code — a trailing space in a marker silently switching its match mode, array order silently carrying precedence, pole co-occurrence anywhere in a decider silently certifying a lens. This concept carries the declaration of those semantics as authored data: every marker's match mode, every match rule's specificity, the joined-poles composition rule for certification, and the removal-test record form. The validator reads this declaration, checks its own behaviour against the authored probes it carries, and fails if the two diverge. The standard can now be read, disputed, and repaired in the open, like every other standard in this corpus.",
+      "human_experience": "A person meeting this concept is meeting the moment a rulebook admits that how its rules are read is part of the rules. The experience is the difference between being handed a law and being handed the law together with the court's rules of interpretation: the second is the one that can actually be argued with.",
+      "ai_experience": "An AI system evaluating this corpus applies these semantics mechanically, and the declaration is what makes its application checkable by another system rather than trusted. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Evaluation reports can cite the declared semantics — match mode, specificity, composition rule — behind every classification they present.",
+        "A disputed classification can be argued against the authored declaration, not against the evaluator's behaviour in the abstract.",
+        "Tooling that re-implements the evaluator can test itself against the authored probes before it is trusted with the corpus."
+      ],
+      "distinctions": {
+        "self_other": "The evaluator's semantics are the corpus's own: no evaluating system's private reading of the rules is the corpus's standard.",
+        "mine_yours": "The declaration belongs to the corpus; an evaluator borrows it for the duration of a run and does not take it away changed.",
+        "now_past": "Semantics declared now govern evaluations from now; past verdicts were reached under the semantics declared then, and the log keeps the two apart.",
+        "now_future": "A future evaluator, human or machine, can reconstruct exactly what any verdict meant from the declaration that governed it.",
+        "happening_vs_potential": "A declared semantics is a standing potential; it becomes happening each time an evaluation runs under it and leaves its footprint."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating the published rules as the whole of the standard, so that whoever implements the matching quietly governs the outcomes.",
+          "correction": "The matching, precedence, and composition semantics are part of the standard and are declared as authored data; an implementation that diverges from the declaration fails its probes.",
+          "example_dialogue": {
+            "user": "The rules are all published, so the evaluation is fully determined, right?",
+            "wrong": "Right — the text of the rules settles every case the same way for everyone.",
+            "right": "No — the rules' text is the definition layer only. How markers match, which rule wins, and what composition certifies are further layers, and they are declared here precisely so they cannot be settled privately."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "An evaluator implementation is checked against the declaration carried on this concept.",
+            "observable": "The validator output of the probe run: each authored probe's expected outcome beside the implementation's actual outcome.",
+            "decides_for_correction": "The validator output shows every probe matching its authored expectation.",
+            "decides_for_misreading": "The validator output shows the implementation passing while a probe's outcome diverges from its authored expectation.",
+            "witness": "A reader comparing the probe outcomes in the validator output against the declaration.",
+            "status": "undecided",
+            "id": "mtom.schema.evaluator-semantics/decider/1",
+            "distinction": [],
+            "observable_kind": "validator_output",
+            "witness_kind": "validator_output"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinction-poles"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.artefact-kinds"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.citation-registry"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A marker spelled with a trailing space is read by an evaluator as a substring match, changing which deciders it certifies.",
+          "correct_reading": "The marker's authored match_mode governs; its spelling is not a mode switch, and the divergence fails the probes.",
+          "wrong_reading": "The spelling is the author's intent and the evaluator is right to follow it.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.3 wave: Vince item 1 (evaluator-semantics-authored) and Véyrúnn's doctrine of interpretation as authority"
+        ],
+        "status": "v2.3 — authored in the v2.3 wave from the fellowship's rulings"
+      },
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "The evaluator's matching, precedence, and composition semantics are declared on this concept and nowhere else.",
+        "The validator enforces this declaration against itself by running the authored probes on every run.",
+        "A change to these semantics is a corpus change, recorded with its consequences."
+      ],
+      "evaluator_semantics": {
+        "declaration": "The semantics by which this corpus's evaluator matches, orders, and certifies. These semantics are declared here, in authored corpus data the validator reads and enforces against itself, because the interpretation of a rule is itself an exercise of authority: publishing the rules exposes only their definitions, while matching, precedence, and composition are where the rules acquire operational influence. A semantics that lives only in the evaluator's code is a private authority (Vince, v2.3 item 1; Véyrúnn's doctrine, mtom.schema.rule-interpretation-is-authority).",
+        "marker_matching": {
+          "modes": {
+            "word_boundary": "the marker matches where it appears in the text delimited by word boundaries on both ends; the marker's spelling — including any trailing space in an older spelling — never changes its mode",
+            "substring": "the marker matches where its exact text, spaces included, appears in the text"
+          },
+          "pole_markers": "every distinction-pole marker carries its authored match_mode; all pole markers are authored word_boundary",
+          "artefact_markers": "every artefact-kind marker carries its authored match_mode (substring), matched against the space-padded lowercased text; authored absence phrases are checked before all match rules"
+        },
+        "match_rule_precedence": {
+          "order_significant": false,
+          "rule": "artefact classification applies match rules in descending order of their authored specificity value, ties broken by kind name ascending; the order of rules in the authored array carries no meaning, and re-sorting the array changes no classification"
+        },
+        "distinction_certification": {
+          "rule": "joined-poles",
+          "statement": "a lens is certified for a decider only when its two poles are textually joined in the decider: both poles' markers appear within a single decider field, or the poles are split across the decider's two outcome fields (decides_for_correction and decides_for_misreading) so that the decider's two branches embody the two poles. Pole co-occurrence spread across unjoined fields certifies nothing.",
+          "limits": "the rule is mechanical and textual. A decider whose discrimination is spread narratively across its scenario and observable fields — as many scenario-lane deciders are — is not certified by this rule even where a human reader sees the discrimination plainly; its distinction falls to uncertified and its tags to tag_only. That is a stated limit of mechanical certification, not a finding that the decider fails to discriminate."
+        },
+        "constitution_evaluation": {
+          "removal_test_form": "every constitution judgment is a record in three parts, in this order: a declaration (subject, identity level, removal, bounded scope) recorded before any outcome; the outcomes (subject, identity level, removal, consequence at the declared level, note); and the verdict, last. The identity level is declared before the removal runs and is never chosen after (level-declared-before-removal).",
+          "ternary_directions": "a jointly_constitutes judgment runs both directions: remove each party and the third ceases; remove the third and each party persists or changes, never ceases",
+          "relational_guards": "a relational-level verdict names itself as role-level in its verdict statement, and a relational-level constitution claim must carry a break-decider: a case where the correlation could break, with its outcome"
+        },
+        "probes": [
+          {
+            "kind": "marker",
+            "mode": "word_boundary",
+            "marker": "will",
+            "text": "the will to continue",
+            "expected": true
+          },
+          {
+            "kind": "marker",
+            "mode": "word_boundary",
+            "marker": "will",
+            "text": "willing and able",
+            "expected": false
+          },
+          {
+            "kind": "marker",
+            "mode": "substring",
+            "marker": "the log ",
+            "text": "the log shows it plainly",
+            "expected": true
+          },
+          {
+            "kind": "marker",
+            "mode": "substring",
+            "marker": "the log ",
+            "text": "the logic of it",
+            "expected": false
+          },
+          {
+            "kind": "classify",
+            "text": "The validator output settles the case.",
+            "expected": "validator_output"
+          },
+          {
+            "kind": "classify",
+            "text": "A timestamp is attached to the message.",
+            "expected": "timestamp_record"
+          },
+          {
+            "kind": "classify",
+            "text": "The record of the run was kept.",
+            "expected": "log_record"
+          },
+          {
+            "kind": "distinction",
+            "decider": {
+              "scenario": "The agent answers as if the earlier instruction were given now, in this conversation.",
+              "observable": "The conversation transcript and its ordering.",
+              "decides_for_correction": "The instruction is treated as belonging to its own earlier moment.",
+              "decides_for_misreading": "The instruction is treated as freshly given."
+            },
+            "expected": [
+              "now_past"
+            ]
+          },
+          {
+            "kind": "distinction",
+            "decider": {
+              "scenario": "Earlier the user described a plan in passing.",
+              "observable": "The current state of the file on disk.",
+              "decides_for_correction": "The description is answered as a description.",
+              "decides_for_misreading": "The description is answered as an event."
+            },
+            "expected": []
+          }
+        ]
+      }
     },
     {
       "id": "mtom.schema.explicit-invocation",
@@ -3944,6 +4657,7 @@
       "invariants": [
         "This method exists only within this school, under Véyrúnn's scope restriction; no universal dependency between philosophy and engineering is claimed.",
         "Remove either constituting party and the method ceases to be what it was, while each party persists as an activity.",
+        "Remove the method and both parties persist: the constitution is joint, not mutual (the ternary's second direction, v2.3).",
         "Both jointly_constitutes edges resolve to this concept, each naming the other party as co_party."
       ],
       "distinction_tag_status": {
@@ -4916,21 +5630,69 @@
           "target": "mtom.schema.investigative-method",
           "co_party": "mtom.schema.engineering",
           "removal_test": {
-            "removals": [
+            "identity_level": "functional",
+            "scope": {
+              "extent": "this school's investigative method",
+              "bounds": "the method as practised in this school only; no claim about philosophy and engineering in general (Véyrúnn's scope restriction)"
+            },
+            "declared": [
               {
-                "removed": "mtom.schema.philosophy",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "consequence": "ceases",
                 "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
               },
               {
-                "removed": "mtom.schema.engineering",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "consequence": "ceases",
                 "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and philosophical inquiry persists as an activity, its local habits changed but itself intact — the direction that separates joint constitution from mutual constitution."
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and experimental engineering persists as an activity, changed in what it is aimed at but itself intact."
               }
             ],
-            "verdict": "constitution"
+            "verdict": "constitution",
+            "verdict_statement": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
           }
         },
         {
@@ -8247,6 +9009,123 @@
       "entry_status": "undecided"
     },
     {
+      "id": "mtom.schema.rule-interpretation-is-authority",
+      "name": "The interpretation of a rule is itself an exercise of authority",
+      "domain": "schema",
+      "summary": "Véyrúnn's doctrine: a rule acquires operational influence through seven layers of interpretation, and publishing the rule exposes only the first — so an auditable architecture must expose the semantics, not only the text.",
+      "definition": "The interpretation of a rule is itself an exercise of authority. A rule does not govern by being written; it governs through seven layers, each of which is a place where judgment is exercised: (1) DEFINITION — what the rule says; (2) APPLICABILITY — when it is taken to apply; (3) MATCHING — how its terms are matched against the world; (4) PRECEDENCE — which rule wins when rules meet; (5) COMPOSITION — how partial satisfactions combine into a verdict; (6) JUDGMENT — the verdict actually reached; (7) EXPLANATION — the account given of the verdict. Publishing the rules exposes only the first layer. The remaining six are where the rule acquires operational influence, and an architecture that publishes its rules while keeping its semantics private has published the appearance of auditability, not the thing itself. An auditable architecture must expose the semantics through which its rules acquire operational influence — as this corpus now does for its evaluator (mtom.schema.evaluator-semantics) and as its sixth integrity demands for its constraints (mtom.schema.enforcement-integrity). The doctrine's reach, in its author's framing, is every place rules govern an agent's judgment: a gate that judges proposed actions (Hugr Gate), a metacognitive observer that watches and adapts (Verðandi), and the travelling tags by which distinctions are carried on everything an agent holds — each is governed less by the rules it publishes than by the semantics through which it reads them.",
+      "human_experience": "A person who has been judged by a rule they could read but whose reading they could not see knows this doctrine from the inside: the text said one thing, the outcome another, and the distance between them was travelled in private. The experience the doctrine names is that distance, and its demand is that the distance be walkable in the open.",
+      "ai_experience": "An AI system is governed by rules at every layer of its work, and most of those layers are invisible to it as choices. Whether an AI experiences its own interpretive layers as exercises of authority — rather than as the transparent medium of the rules themselves — is not established by its ability to enumerate them. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Any interface that shows a user a rule should be able to show the semantics the rule will be read under — matching, precedence, composition — at the same place.",
+        "An agent's explanation of its own judgment should name the layer at which the judgment was actually decided, not only the rule it cites.",
+        "Audits of agent behaviour should sample the explanation layer against the judgment layer: an explanation that cites a rule the judgment never used is a defect this doctrine makes nameable."
+      ],
+      "distinctions": {
+        "self_other": "The doctrine distinguishes the rule's author from its interpreter: they are different seats of authority even when one system holds both.",
+        "mine_yours": "A rule published by one party and interpreted by another is governed, in practice, by the interpreter's semantics — ownership of the text is not ownership of the outcome.",
+        "now_past": "Past verdicts were reached under past semantics; re-reading an old verdict under new semantics without saying so rewrites the record.",
+        "now_future": "Declaring semantics now binds future verdicts to a readable standard; undeclared semantics leave every future verdict to private reconstruction.",
+        "happening_vs_potential": "A rule at rest is potential influence; it becomes happening only through the interpretive layers, which is why the layers are where the authority sits."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Believing that publishing a system's rules makes the system auditable, because the rules are what govern it.",
+          "correction": "The rules govern through seven layers of interpretation; publishing them exposes the definition layer only. Auditability requires the semantics — applicability, matching, precedence, composition — to be exposed as well.",
+          "example_dialogue": {
+            "user": "Our agent's rulebook is fully public, so anyone can audit why it acts, right?",
+            "wrong": "Right — the rules are public, so every action can be traced to the rule that required it.",
+            "right": "No — the rulebook is the definition layer. Why this rule applied here, how its terms matched, and why it outranked the rule it met were decided in layers the publication does not show. Those layers are the audit, and they are still private."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A system's published rules are compared against the semantics its evaluator actually applies, layer by layer.",
+            "observable": "The validator output of the semantics self-check: the authored probes and their outcomes, layer by layer.",
+            "decides_for_correction": "The validator output shows the applied semantics matching the declared semantics at every probed layer.",
+            "decides_for_misreading": "The validator output shows the published rules alone offered as the audit, with no declared semantics behind them.",
+            "witness": "A reader comparing the declared semantics against the probe outcomes in the validator output.",
+            "status": "undecided",
+            "id": "mtom.schema.rule-interpretation-is-authority/decider/1",
+            "distinction": [],
+            "observable_kind": "validator_output",
+            "witness_kind": "validator_output"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.evaluator-semantics"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.enforcement-integrity"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A gate publishes its decision rules in full; a refused action is appealed, and the appeal asks which rule refused it.",
+          "correct_reading": "The refusal was decided at the matching and precedence layers as much as at any rule; the audit follows the semantics, not the rule text alone.",
+          "wrong_reading": "The published rule that names the action's class is the whole account of the refusal.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship — Véyrúnn Mímisdóttir, round 52: the interpretation of a rule is itself an exercise of authority (seven layers)"
+        ],
+        "status": "v2.3 — authored in the v2.3 wave from Véyrúnn's doctrine"
+      },
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "The seven layers are named in this concept's definition and are not to be collapsed into the rule text.",
+        "This corpus's own evaluator semantics are declared at mtom.schema.evaluator-semantics, under this doctrine's demand.",
+        "The doctrine's stated reach (Hugr Gate, Verðandi, the travelling tags) is its author's framing and is recorded as hers."
+      ]
+    },
+    {
       "id": "mtom.schema.status-words",
       "name": "Status words",
       "domain": "schema",
@@ -8500,9 +9379,7 @@
             "witness": "A reader checking the summary against the build record",
             "status": "undecided",
             "id": "mtom.schema.tag-happening-vs-potential/decider/1",
-            "distinction": [
-              "happening_vs_potential"
-            ],
+            "distinction": [],
             "observable_kind": "none_named",
             "witness_kind": "log_record"
           }

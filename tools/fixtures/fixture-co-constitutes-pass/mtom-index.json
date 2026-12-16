@@ -1,6 +1,6 @@
 {
   "document": "mtom-index",
-  "version": "2.2",
+  "version": "2.3",
   "purpose": "fixture index",
   "generated_from": [
     "mtom-00-schema-and-ontology.json",
@@ -10,9 +10,9 @@
     "rule": "fixture",
     "decided": 0,
     "disputed": 0,
-    "undecided": 79
+    "undecided": 81
   },
-  "total_concepts": 79,
+  "total_concepts": 81,
   "documents": [],
   "concepts": [
     {
@@ -1197,26 +1197,135 @@
           "target": "mtom.schema.investigative-method",
           "co_party": "mtom.schema.philosophy",
           "removal_test": {
-            "removals": [
+            "identity_level": "functional",
+            "scope": {
+              "extent": "this school's investigative method",
+              "bounds": "the method as practised in this school only; no claim about philosophy and engineering in general (Véyrúnn's scope restriction)"
+            },
+            "declared": [
               {
-                "removed": "mtom.schema.philosophy",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "consequence": "ceases",
                 "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
               },
               {
-                "removed": "mtom.schema.engineering",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "consequence": "ceases",
                 "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and philosophical inquiry persists as an activity, its local habits changed but itself intact — the direction that separates joint constitution from mutual constitution."
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and experimental engineering persists as an activity, changed in what it is aimed at but itself intact."
               }
             ],
-            "verdict": "constitution"
+            "verdict": "constitution",
+            "verdict_statement": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
           }
         },
         {
           "type": "presupposes",
           "target": "mtom.schema.concept-entry"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.evaluator-semantics",
+      "name": "Evaluator semantics (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinction-poles"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.artefact-kinds"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.citation-registry"
         }
       ],
       "entry_status": "undecided",
@@ -1453,21 +1562,43 @@
           "type": "co_constitutes",
           "target": "mtom.schema.fixture-pair-b",
           "removal_test": {
-            "removals": [
+            "identity_level": "functional",
+            "scope": {
+              "extent": "the fixture pair as defined in this fixture corpus",
+              "bounds": "these two fixture concepts only; no claim beyond them"
+            },
+            "declared": [
               {
-                "removed": "mtom.schema.fixture-pair-a",
                 "subject": "mtom.schema.fixture-pair-b",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-a",
+                "scope": "the fixture pair only"
+              },
+              {
+                "subject": "mtom.schema.fixture-pair-a",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-b",
+                "scope": "the fixture pair only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.fixture-pair-b",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-a",
+                "consequence": "ceases",
                 "note": "Pair A is defined as one half of a single jointly constituting unit: remove it, and pair B is no longer the half-of-a-whole it was defined to be."
               },
               {
-                "removed": "mtom.schema.fixture-pair-b",
                 "subject": "mtom.schema.fixture-pair-a",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-b",
+                "consequence": "ceases",
                 "note": "Pair B is defined as the other half of the same unit: remove it, and pair A is no longer the half-of-a-whole it was defined to be."
               }
             ],
-            "verdict": "constitution"
+            "verdict": "constitution",
+            "verdict_statement": "Mutual constitution at the functional level: each half of the fixture unit ceases to be what it was defined to be when the other is removed."
           }
         }
       ],
@@ -1522,21 +1653,43 @@
           "type": "co_constitutes",
           "target": "mtom.schema.fixture-pair-a",
           "removal_test": {
-            "removals": [
+            "identity_level": "functional",
+            "scope": {
+              "extent": "the fixture pair as defined in this fixture corpus",
+              "bounds": "these two fixture concepts only; no claim beyond them"
+            },
+            "declared": [
               {
-                "removed": "mtom.schema.fixture-pair-a",
                 "subject": "mtom.schema.fixture-pair-b",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-a",
+                "scope": "the fixture pair only"
+              },
+              {
+                "subject": "mtom.schema.fixture-pair-a",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-b",
+                "scope": "the fixture pair only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.fixture-pair-b",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-a",
+                "consequence": "ceases",
                 "note": "Pair A is defined as one half of a single jointly constituting unit: remove it, and pair B is no longer the half-of-a-whole it was defined to be."
               },
               {
-                "removed": "mtom.schema.fixture-pair-b",
                 "subject": "mtom.schema.fixture-pair-a",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.fixture-pair-b",
+                "consequence": "ceases",
                 "note": "Pair B is defined as the other half of the same unit: remove it, and pair A is no longer the half-of-a-whole it was defined to be."
               }
             ],
-            "verdict": "constitution"
+            "verdict": "constitution",
+            "verdict_statement": "Mutual constitution at the functional level: each half of the fixture unit ceases to be what it was defined to be when the other is removed."
           }
         }
       ],
@@ -2382,21 +2535,69 @@
           "target": "mtom.schema.investigative-method",
           "co_party": "mtom.schema.engineering",
           "removal_test": {
-            "removals": [
+            "identity_level": "functional",
+            "scope": {
+              "extent": "this school's investigative method",
+              "bounds": "the method as practised in this school only; no claim about philosophy and engineering in general (Véyrúnn's scope restriction)"
+            },
+            "declared": [
               {
-                "removed": "mtom.schema.philosophy",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "consequence": "ceases",
                 "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
               },
               {
-                "removed": "mtom.schema.engineering",
                 "subject": "mtom.schema.investigative-method",
-                "outcome": "ceases",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "consequence": "ceases",
                 "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and philosophical inquiry persists as an activity, its local habits changed but itself intact — the direction that separates joint constitution from mutual constitution."
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and experimental engineering persists as an activity, changed in what it is aimed at but itself intact."
               }
             ],
-            "verdict": "constitution"
+            "verdict": "constitution",
+            "verdict_statement": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
           }
         },
         {
@@ -3990,6 +4191,67 @@
       ],
       "ai_difference_basis": "architectural",
       "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.rule-interpretation-is-authority",
+      "name": "The interpretation of a rule is itself an exercise of authority",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.evaluator-semantics"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.enforcement-integrity"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"

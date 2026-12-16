@@ -1,21 +1,25 @@
 #!/usr/bin/env python3
-"""MTOM corpus validator — v2.2: well-formed, well-evidenced, and no longer
-its own oracle.
+"""MTOM corpus validator — v2.3: the evaluator's own semantics are authored,
+and every evaluation leaves a footprint.
 
-v2 proved well-formedness; v2.1 (Parts A/F/G/H/J/K) proved evidence. v2.2
-(Parts L–Q) removes the validator's last private authority: every
-classification this validator enforces is read from AUTHORED CORPUS DATA —
-the distinction poles (mtom.schema.distinction-poles), the artefact kinds
-and their match rules (mtom.schema.artefact-kinds), the citation registry
-(mtom.schema.citation-registry), and the decider-absence kinds
-(mtom.schema.decider-absent-reason). The validator holds no pole lists, no
-kind keywords, no citation derivations of its own; a standard it enforces
-can be read, disputed, and repaired in the corpus it governs. Constitution
-edges (co_constitutes, jointly_constitutes) must carry a removal_test
-record concluding constitution, per Vince's ruling (Part L/M).
+v2 proved well-formedness; v2.1 evidence; v2.2 moved the classification
+standards into authored corpus data. v2.3 (Parts R–W) closes the last private
+authority: the EVALUATOR's semantics — how markers match, in what order rules
+take precedence, what composition of poles certifies a lens — are declared on
+mtom.schema.evaluator-semantics, read from the corpus, and enforced against
+the validator itself through authored probes. The removal test takes its
+refined form (Véyrúnn; guards by Vince): the judgment is declared before the
+removal runs (subject, identity level, removal, consequence, bounded scope),
+a jointly_constitutes judgment runs in both directions, a relational-level
+claim names itself as role-level and must survive a break-decider, and an
+absence reason states the count it covers. Citations carry verbatim
+supporting excerpts, checked against their named sources where those sources
+are files in this working tree. And every constitution judgment and lens
+certification the validator makes emits an evaluation footprint — generated
+from the evaluation path as it runs, never composed afterward — written to
+evaluation-footprints.json beside this script (or $MTOM_FOOTPRINTS_OUT).
 
 Usage: python3 validate_corpus.py [json_dir]
-Default json_dir: ../data, ../json, or ./data relative to this script.
 Exit code 0 = PASS, 1 = FAIL. Negative-control fixtures live in
 tools/fixtures/ — this validator must FAIL on each defect fixture and PASS
 on the positive fixtures; a validator that has never failed on purpose is
@@ -77,6 +81,8 @@ CANONICAL_CONSTRAINTS = {
 KNOWN_CONSTRAINT_KINDS = {'symmetry', 'acyclic', 'mirror_required', 'ternary'}
 BOILERPLATE_THRESHOLD = 10
 CONSTITUTION_TYPES = ('co_constitutes', 'jointly_constitutes')
+MATCH_MODES = {'word_boundary', 'substring'}
+CONSEQUENCES = {'persists', 'changes', 'ceases'}
 
 fails = []
 integrity_fails = collections.defaultdict(list)
@@ -84,6 +90,8 @@ def fail(msg, integrity=None):
     fails.append(msg)
     if integrity:
         integrity_fails[integrity].append(msg)
+
+FOOTPRINTS = {'constitution': [], 'certification': [], 'self_check': []}
 
 docs, concepts = {}, {}
 for f in sorted(glob.glob(os.path.join(JSON_DIR, 'mtom-*.json'))):
@@ -95,8 +103,8 @@ for f in sorted(glob.glob(os.path.join(JSON_DIR, 'mtom-*.json'))):
     except Exception as e:
         fail(f"{base}: JSON parse error {e}", 'referential'); continue
     docs[base] = d
-    if d.get('version') != '2.2':
-        fail(f"{base}: wrapper version is {d.get('version')!r}, expected '2.2'")
+    if d.get('version') != '2.3':
+        fail(f"{base}: wrapper version is {d.get('version')!r}, expected '2.3'")
     for c in d['concepts']:
         if c['id'] in concepts:
             fail(f"duplicate concept id: {c['id']}", 'identity')
@@ -104,10 +112,11 @@ for f in sorted(glob.glob(os.path.join(JSON_DIR, 'mtom-*.json'))):
 print(f"documents: {len(docs)}  concepts: {len(concepts)}")
 
 # --------------------------------------------------------------------------
-# Authored classification data (Part O): the validator READS its standards
-# from the corpus. Missing or malformed authored data is an enforcement
-# failure, and every dependent check then fails loudly rather than falling
-# back to a private constant — there is no private constant left.
+# Authored classification data: the validator READS its standards from the
+# corpus — poles, artefact kinds, citation registry, absence kinds, and (new
+# in v2.3) the evaluator-semantics declaration, against which the validator
+# checks its own behaviour through authored probes. Missing or malformed
+# authored data is an enforcement failure; there is no private fallback.
 # --------------------------------------------------------------------------
 def _carrier(cid, field):
     c = concepts.get(cid, (None, {}))[1]
@@ -116,6 +125,15 @@ def _carrier(cid, field):
         fail(f"{cid}: authored data field {field!r} missing — the validator's standard "
              f"for this check lives in the corpus and is absent", 'enforcement')
     return v
+
+def _check_marker(m, where):
+    if not isinstance(m, dict) or not isinstance(m.get('text'), str) \
+            or m.get('match_mode') not in MATCH_MODES:
+        fail(f"{where}: marker {m!r} carries no authored match_mode in "
+             f"{sorted(MATCH_MODES)} — a marker's mode is authored, never inferred "
+             f"from its spelling", 'enforcement')
+        return False
+    return True
 
 _poles_raw = _carrier('mtom.schema.distinction-poles', 'distinction_poles') or {}
 POLES = {}
@@ -127,19 +145,30 @@ for lens in LENSES:
         fail(f"authored distinction_poles malformed for lens {lens}", 'enforcement')
         POLES[lens] = ([], [])
     else:
+        for m in e['pole_a']['markers'] + e['pole_b']['markers']:
+            _check_marker(m, f"distinction_poles.{lens}")
         POLES[lens] = (e['pole_a']['markers'], e['pole_b']['markers'])
 
 _kinds_raw = _carrier('mtom.schema.artefact-kinds', 'artefact_kinds') or {}
 KIND_DEFS = _kinds_raw.get('definitions', {}) if isinstance(_kinds_raw, dict) else {}
-MATCH_RULES = _kinds_raw.get('match_rules', []) if isinstance(_kinds_raw, dict) else []
+MATCH_RULES_RAW = _kinds_raw.get('match_rules', []) if isinstance(_kinds_raw, dict) else []
 ABSENCE_PHRASES = _kinds_raw.get('absence_phrases', []) if isinstance(_kinds_raw, dict) else []
 if not KIND_DEFS or 'none_named' not in KIND_DEFS:
     fail("authored artefact_kinds definitions missing or lack none_named", 'enforcement')
-if not MATCH_RULES:
+if not MATCH_RULES_RAW:
     fail("authored artefact_kinds match_rules missing — no classification standard to enforce", 'enforcement')
-for r in MATCH_RULES:
+for r in MATCH_RULES_RAW:
     if r.get('kind') not in KIND_DEFS:
         fail(f"authored match rule names undefined kind {r.get('kind')!r}", 'enforcement')
+    if not isinstance(r.get('specificity'), int):
+        fail(f"authored match rule for {r.get('kind')!r} carries no specificity — precedence "
+             f"must be authored, never carried by array order", 'enforcement')
+    for m in r.get('markers', []):
+        _check_marker(m, f"artefact match rule {r.get('kind')!r}")
+# Precedence is the authored specificity order (ties by kind name). The array
+# order of the authored rules is not semantic and is never consulted.
+MATCH_RULES = sorted(MATCH_RULES_RAW,
+                     key=lambda r: (-(r.get('specificity') or 0), r.get('kind') or ''))
 KIND_ENUM = set(KIND_DEFS)
 
 _registry_raw = _carrier('mtom.schema.citation-registry', 'citation_registry') or []
@@ -152,29 +181,89 @@ ABSENT_KINDS = {e.get('kind') for e in _absent_raw if isinstance(e, dict)}
 if not ABSENT_KINDS:
     fail("authored decider_absent_kinds missing or empty", 'enforcement')
 
-def contains(text, kw):
-    if ' ' in kw or "'" in kw:
-        return kw in text
-    return re.search(r'\b' + re.escape(kw) + r'\b', text) is not None
+# ------------------------------------------------------- evaluator semantics
+EVAL_SEM = _carrier('mtom.schema.evaluator-semantics', 'evaluator_semantics') or {}
+if EVAL_SEM:
+    prec = EVAL_SEM.get('match_rule_precedence', {})
+    if prec.get('order_significant') is not False:
+        fail("evaluator-semantics declaration does not declare match-rule precedence "
+             "order-insignificant — the declaration and the evaluator diverge", 'enforcement')
+    cert_decl = EVAL_SEM.get('distinction_certification', {})
+    if cert_decl.get('rule') != 'joined-poles':
+        fail(f"evaluator-semantics declaration names certification rule "
+             f"{cert_decl.get('rule')!r}; this evaluator implements 'joined-poles' — "
+             f"a stale evaluator against its own declaration", 'enforcement')
+
+def match_marker(text, marker):
+    if marker.get('match_mode') == 'word_boundary':
+        return re.search(r'\b' + re.escape(marker['text']) + r'\b', text) is not None
+    return marker.get('text', '') in text
+
 def classify(text):
     t = ' ' + text.lower() + ' '
     if any(p in t for p in ABSENCE_PHRASES):
         return 'none_named'
     for r in MATCH_RULES:
-        if any(k in t for k in r.get('markers', [])):
+        if any(m['text'] in t for m in r.get('markers', [])
+               if isinstance(m, dict) and m.get('match_mode') == 'substring'):
             return r['kind']
     return 'none_named'
-def decider_text(d):
-    return ' '.join(str(d.get(k, '')) for k in
-                    ('scenario', 'observable', 'decides_for_correction', 'decides_for_misreading'))
-def distinction_of(d):
-    blob = decider_text(d).lower()
-    out = []
+
+DECIDER_FIELDS = ('scenario', 'observable', 'decides_for_correction', 'decides_for_misreading')
+def _pole_hits(text, markers):
+    return [m['text'] for m in markers if match_marker(text, m)]
+
+def distinction_detail(d):
+    """Joined-poles certification, with the per-lens evidence the footprint
+    records: a lens is certified only when its poles are textually joined —
+    within one decider field, or split across the two outcome fields."""
+    texts = {k: str(d.get(k, '')).lower() for k in DECIDER_FIELDS}
+    detail = {}
     for lens in LENSES:
         a, b = POLES[lens]
-        if any(contains(blob, k) for k in a) and any(contains(blob, k) for k in b):
-            out.append(lens)
-    return out
+        construction, hits_a, hits_b = None, [], []
+        for k in DECIDER_FIELDS:
+            ha, hb = _pole_hits(texts[k], a), _pole_hits(texts[k], b)
+            if ha and hb:
+                construction, hits_a, hits_b = f'single-field:{k}', ha, hb
+                break
+        if construction is None:
+            cor, mis = texts['decides_for_correction'], texts['decides_for_misreading']
+            for x, y, first, second in ((cor, mis, a, b), (cor, mis, b, a)):
+                ha, hb = _pole_hits(x, first), _pole_hits(y, second)
+                if ha and hb:
+                    construction = 'branch-contrast'
+                    hits_a, hits_b = (ha, hb) if first is a else (hb, ha)
+                    break
+        detail[lens] = {'certified': construction is not None,
+                        'construction': construction,
+                        'pole_a_markers': hits_a, 'pole_b_markers': hits_b}
+    return detail
+
+def distinction_of(d):
+    return [lens for lens, v in distinction_detail(d).items() if v['certified']]
+
+# Self-check: the evaluator's behaviour against the authored probes. A probe
+# that disagrees is the evaluator diverging from its own declaration.
+for probe in EVAL_SEM.get('probes', []):
+    kind = probe.get('kind')
+    if kind == 'marker':
+        got = match_marker(probe.get('text', '').lower(),
+                           {'text': probe.get('marker', ''), 'match_mode': probe.get('mode')})
+    elif kind == 'classify':
+        got = classify(probe.get('text', ''))
+    elif kind == 'distinction':
+        got = distinction_of(probe.get('decider', {}))
+    else:
+        got = None
+    ok = (got == probe.get('expected'))
+    FOOTPRINTS['self_check'].append({'probe': probe, 'got': got, 'ok': ok})
+    if not ok:
+        fail(f"evaluator self-check probe failed: {probe!r} — the evaluator produced "
+             f"{got!r}; its behaviour diverges from its authored declaration", 'enforcement')
+if EVAL_SEM:
+    print(f"evaluator self-check: {sum(1 for p in FOOTPRINTS['self_check'] if p['ok'])}/"
+          f"{len(FOOTPRINTS['self_check'])} authored probes match the declaration")
 
 for cid, (f, c) in concepts.items():
     for k in FIELDS:
@@ -185,8 +274,8 @@ for cid, (f, c) in concepts.items():
     prov = c.get('provenance', {})
     if not prov.get('sources') or not prov.get('status'):
         fail(f"{cid}: provenance incomplete", 'epistemic')
-    if re.search(r'v2\.[12]', str(prov.get('status', ''))) and not c.get('invariants'):
-        fail(f"{cid}: v2.1/v2.2 concept carries no invariants (the precise check the "
+    if re.search(r'v2\.[123]', str(prov.get('status', ''))) and not c.get('invariants'):
+        fail(f"{cid}: v2.1/v2.2/v2.3 concept carries no invariants (the precise check the "
              f"transformational section states)", 'transformational')
     for cc in c.get('common_confusions', []):
         for k in ('misreading', 'correction', 'example_dialogue'):
@@ -272,44 +361,173 @@ def tarjan_sccs(nodes, adj):
                 lowlink[pv] = min(lowlink[pv], lowlink[v])
     return result
 
+
 # --------------------------------------------------------------------------
-# Constitution edges (Part L/M): removal tests and ternary resolution.
+# Constitution edges (Parts L/M, refined R/S): the removal test in its
+# refined form. The judgment is DECLARED before its outcomes (subject,
+# identity level, removal, bounded scope), the outcomes follow at the same
+# declared level, and the verdict stands last. A ternary judgment runs in
+# both directions. A relational-level claim names itself role-level and
+# carries a break-decider. Every judgment emits its footprint from this
+# evaluation path as it runs.
 # --------------------------------------------------------------------------
-def check_removal_test(src, r, required):
+def _bounded_scope(scope):
+    return (isinstance(scope, dict) and isinstance(scope.get('extent'), str)
+            and scope['extent'].strip() and isinstance(scope.get('bounds'), str)
+            and scope['bounds'].strip())
+
+def check_removal_test(src, r, kind, required):
+    """required: {(subject, removal): set-of-allowed-consequences}"""
     rt = r.get('removal_test')
     label = f"{src} --{r['type']}--> {r['target']}"
+    fp = {'subject': src, 'edge': f"{src} --{r['type']}--> {r['target']}",
+          'identity_level': rt.get('identity_level') if isinstance(rt, dict) else None,
+          'applicable_lenses': None,
+          'matched_conditions': [], 'unmatched_conditions': [],
+          'precedence_applied': 'removal test mandatory on constitution edges; '
+                                'declaration checked before outcomes; verdict last',
+          'composition_rule': 'every required removal must conclude within its '
+                              'allowed consequences at the declared level',
+          'removal_tests': {'remove_first': None, 'remove_second': None,
+                            'remove_third_if_applicable': None},
+          'scope': rt.get('scope') if isinstance(rt, dict) else None,
+          'verdict': None, 'reason': ''}
+    FOOTPRINTS['constitution'].append(fp)
     if not isinstance(rt, dict):
         fail(f"{label}: constitution edge carries no removal_test record — a constitution "
              f"claim without its removal test may not stand", 'semantic')
+        fp['verdict'] = 'fail'; fp['reason'] = 'no removal_test record'
+        fp['unmatched_conditions'].append('removal_test record present')
         return False
-    if rt.get('verdict') != 'constitution':
-        fail(f"{label}: removal_test verdict is {rt.get('verdict')!r}, not 'constitution' — "
-             f"the record concludes persistence, which is influence wearing constitution's clothes",
-             'semantic')
+    keys = list(rt.keys())
+    if not ('declared' in rt and 'results' in rt and 'verdict' in rt
+            and keys.index('declared') < keys.index('results') < keys.index('verdict')):
+        fail(f"{label}: removal_test is not in the refined form — the declaration "
+             f"(subject, identity level, removal, scope) must be recorded BEFORE the "
+             f"outcomes, and the verdict last (level-declared-before-removal)", 'semantic')
+        fp['verdict'] = 'fail'; fp['reason'] = 'record not in declaration-before-verdict form'
+        fp['unmatched_conditions'].append('declaration precedes outcomes precedes verdict')
         return False
-    removals = {(x.get('removed'), x.get('subject')): x
-                for x in rt.get('removals', []) if isinstance(x, dict)}
+    fp['matched_conditions'].append('declaration precedes outcomes precedes verdict')
+    level = rt.get('identity_level')
+    if not level:
+        fail(f"{label}: removal_test declares no identity_level — the level is declared "
+             f"before the removal runs, never chosen after", 'semantic')
+        fp['unmatched_conditions'].append('identity level declared')
+    if not _bounded_scope(rt.get('scope')):
+        fail(f"{label}: removal_test scope is not bounded — a scope must state its "
+             f"extent and its bounds, not open prose", 'semantic')
+        fp['unmatched_conditions'].append('scope bounded (extent + bounds)')
+    else:
+        fp['matched_conditions'].append('scope bounded (extent + bounds)')
+    declared = {}
+    for e in rt.get('declared', []):
+        if not isinstance(e, dict):
+            continue
+        declared[(e.get('subject'), e.get('removal'))] = e
+        if e.get('subject') not in concepts:
+            fail(f"{label}: declared subject {e.get('subject')!r} does not resolve to a "
+                 f"concept — a judgment's subject must resolve", 'semantic')
+            fp['unmatched_conditions'].append(f"subject resolves: {e.get('subject')}")
+        if e.get('identity_level') != level:
+            fail(f"{label}: declared entry for {e.get('subject')} names level "
+                 f"{e.get('identity_level')!r}, not the judgment's declared level {level!r}",
+                 'semantic')
+            fp['unmatched_conditions'].append('declared level consistent')
+        if not (isinstance(e.get('scope'), str) and e['scope'].strip()):
+            fail(f"{label}: declared entry for {e.get('subject')} carries no scope", 'semantic')
+    results = {}
+    for e in rt.get('results', []):
+        if not isinstance(e, dict):
+            continue
+        results[(e.get('subject'), e.get('removal'))] = e
     ok = True
-    for key in required:
-        x = removals.get(key)
-        if x is None:
-            fail(f"{label}: removal_test lacks the removal of {key[0]} (subject {key[1]})", 'semantic')
+    parties = [src, r['target']] + ([r.get('co_party')] if r.get('co_party') else [])
+    removal_slots = {}
+    for (subj, removal), allowed in required.items():
+        e = results.get((subj, removal))
+        slot = ('remove_first' if removal == parties[0] else
+                'remove_second' if len(parties) > 1 and removal == parties[1] else
+                'remove_third_if_applicable')
+        if e is None:
+            fail(f"{label}: removal_test lacks the outcome of removing {removal} "
+                 f"(subject {subj})", 'semantic')
+            fp['unmatched_conditions'].append(f'outcome recorded: remove {removal}')
             ok = False
-        elif x.get('outcome') != 'ceases':
-            fail(f"{label}: removal of {key[0]} concludes {x.get('outcome')!r} for {key[1]} — "
-                 f"it changes and persists, which is influence, not constitution", 'semantic')
+            continue
+        removal_slots.setdefault(slot, []).append(
+            {'removed': removal, 'subject': subj,
+             'consequence': e.get('consequence'), 'note': e.get('note')})
+        if (subj, removal) not in declared:
+            fail(f"{label}: outcome for removing {removal} (subject {subj}) was never "
+                 f"declared — outcomes may only answer declarations made before the test",
+                 'semantic')
+            fp['unmatched_conditions'].append(f'outcome declared up front: remove {removal}')
             ok = False
-        elif not x.get('note'):
-            fail(f"{label}: removal of {key[0]} carries no note — the outcome must be stated "
-                 f"from the definitions, one sentence each", 'semantic')
+        if e.get('identity_level') != level:
+            fail(f"{label}: outcome for {subj} names level {e.get('identity_level')!r}, "
+                 f"not the declared level {level!r} — a consequence at the wrong level "
+                 f"is a verdict about a different judgment", 'semantic')
+            fp['unmatched_conditions'].append('consequence at the declared level')
             ok = False
+        if e.get('consequence') not in CONSEQUENCES:
+            fail(f"{label}: outcome for {subj} has consequence {e.get('consequence')!r}, "
+                 f"not one of {sorted(CONSEQUENCES)}", 'semantic')
+            ok = False
+        elif e['consequence'] not in allowed:
+            fail(f"{label}: removing {removal} concludes {e['consequence']!r} for {subj} — "
+                 f"at the declared level that is not constitution for this edge", 'semantic')
+            fp['unmatched_conditions'].append(
+                f"remove {removal}: consequence in {sorted(allowed)}")
+            ok = False
+        else:
+            fp['matched_conditions'].append(
+                f"remove {removal}: {subj} -> {e['consequence']}")
+        if not e.get('note'):
+            fail(f"{label}: outcome for removing {removal} carries no note", 'semantic')
+            ok = False
+    for slot, entries in removal_slots.items():
+        fp['removal_tests'][slot] = entries if len(entries) > 1 else entries[0]
+    if level == 'relational':
+        bd = rt.get('break_decider')
+        if not (isinstance(bd, dict) and bd.get('case') and bd.get('outcome')):
+            fail(f"{label}: relational-level constitution claim carries no break-decider — "
+                 f"correlation alone proves correlation, not constitution", 'semantic')
+            fp['unmatched_conditions'].append('break-decider present (relational level)')
+            ok = False
+        else:
+            fp['matched_conditions'].append('break-decider present (relational level)')
+            fp['break_decider'] = bd
+    stmt = rt.get('verdict_statement')
+    if not (isinstance(stmt, str) and stmt.strip()):
+        fail(f"{label}: removal_test carries no verdict_statement — the verdict names "
+             f"its level in its own text", 'semantic')
+        ok = False
+    elif level == 'relational' and 'role' not in stmt.lower():
+        fail(f"{label}: relational-level verdict statement does not name itself as "
+             f"role-level: {stmt[:80]!r}...", 'semantic')
+        fp['unmatched_conditions'].append('verdict statement names the role level')
+        ok = False
+    elif level and level not in stmt.lower() and not (level == 'relational' and 'role' in stmt.lower()):
+        fail(f"{label}: verdict statement does not name its declared level {level!r}", 'semantic')
+        ok = False
+    else:
+        fp['matched_conditions'].append('verdict statement names its level')
+    if rt.get('verdict') != 'constitution':
+        fail(f"{label}: removal_test verdict is {rt.get('verdict')!r}, not 'constitution'",
+             'semantic')
+        ok = False
+    fp['verdict'] = 'constitution' if ok else 'fail'
+    fp['reason'] = stmt if ok else 'one or more required conditions did not hold; see unmatched_conditions'
     return ok
 
 n_constitution_ok = 0
 by_id = {cid: c for cid, (f, c) in concepts.items()}
 for src, r in rel_entries:
     if r['type'] == 'co_constitutes':
-        if check_removal_test(src, r, [(src, r['target']), (r['target'], src)]):
+        if check_removal_test(src, r, 'co',
+                              {(src, r['target']): {'ceases'},
+                               (r['target'], src): {'ceases'}}):
             n_constitution_ok += 1
     elif r['type'] == 'jointly_constitutes':
         cp = r.get('co_party')
@@ -332,9 +550,39 @@ for src, r in rel_entries:
             fail(f"{label}: co_party {cp} stores no paired jointly_constitutes edge to "
                  f"{r['target']} naming {src} as co_party", 'semantic')
             continue
-        if check_removal_test(src, r, [(src, r['target']), (cp, r['target'])]):
+        if check_removal_test(src, r, 'jointly',
+                              {(r['target'], src): {'ceases'},
+                               (r['target'], cp): {'ceases'},
+                               (src, r['target']): {'persists', 'changes'},
+                               (cp, r['target']): {'persists', 'changes'}}):
             n_constitution_ok += 1
 print(f"constitution edges carrying a passing removal test: {n_constitution_ok}")
+
+# Constitution analyses (a concept may carry a three-outcome test record —
+# e.g. the creditor/debtor test on the debt relationship). Where present, the
+# same discipline is checked: declaration before verdict, subjects resolve,
+# bounded scope, break-decider at the relational level.
+for cid, (f, c) in concepts.items():
+    ca = c.get('constitution_analysis')
+    if ca is None:
+        continue
+    keys = list(ca.keys())
+    if not ('declaration' in ca and 'verdict' in ca
+            and keys.index('declaration') < keys.index('verdict')):
+        fail(f"{cid}: constitution_analysis is not declaration-before-verdict", 'semantic')
+    decl = ca.get('declaration', {})
+    if not _bounded_scope(decl.get('scope')):
+        fail(f"{cid}: constitution_analysis scope is not bounded", 'semantic')
+    for s in decl.get('subjects', []):
+        if s not in concepts:
+            fail(f"{cid}: constitution_analysis subject {s!r} does not resolve", 'semantic')
+    if decl.get('identity_level') == 'relational' and not ca.get('break_decider'):
+        fail(f"{cid}: relational constitution_analysis carries no break-decider", 'semantic')
+    for e in ca.get('removals', []):
+        if e.get('identity_level') != decl.get('identity_level'):
+            fail(f"{cid}: constitution_analysis outcome for {e.get('subject')} is at level "
+                 f"{e.get('identity_level')!r}, not the declared {decl.get('identity_level')!r}",
+                 'semantic')
 
 coverage = {}
 for rt in sorted(VOCAB):
@@ -375,9 +623,10 @@ for rt in sorted(VOCAB):
             checks.append("mirror storage: complete")
     if cons.get('ternary'):
         checks.append("ternary resolution: co_party resolves, paired edge present, "
-                      "removal test on the constituted third")
+                      "removal test on the constituted third in both directions")
     if rt in CONSTITUTION_TYPES:
-        checks.append("removal test: record present, verdict constitution, every removal ceases")
+        checks.append("removal test: declaration before outcomes, five fields, level "
+                      "declared first, break-decider on relational claims, footprint emitted")
     coverage[rt] = (cons, checks)
 print("coverage map (enforcement integrity):")
 for rt in sorted(VOCAB):
@@ -417,9 +666,70 @@ for rt in ('is_a', 'analogous_to', 'evidenced_by', 'co_constitutes',
         fail(f"relation concept for {rt} missing (Part G landing requirement)", 'semantic')
 for cid in ('mtom.schema.distinction-poles', 'mtom.schema.artefact-kinds',
             'mtom.schema.citation-registry', 'mtom.schema.decider-absent-reason',
-            'mtom.schema.constitution-removal-test', 'mtom.schema.investigative-method'):
+            'mtom.schema.constitution-removal-test', 'mtom.schema.investigative-method',
+            'mtom.schema.evaluator-semantics', 'mtom.schema.rule-interpretation-is-authority'):
     if cid not in concepts:
-        fail(f"{cid} missing — v2.2 authored data / ruling concepts undeclared", 'enforcement')
+        fail(f"{cid} missing — v2.2/v2.3 authored data / ruling concepts undeclared", 'enforcement')
+
+
+# --------------------------------------------------------------------------
+# Citation registry: every entry carries a verbatim supporting excerpt and a
+# locator (Part T). Where the named source is a file in this working tree,
+# the excerpt's presence in that source is verified mechanically — a
+# fabricated citation that resolves is not a pass. Where the source is not
+# present, the check is reported as deferred, never silently passed; where
+# the mode is authored-only, the stated reason stands as the evidence and
+# the limit is printed.
+# --------------------------------------------------------------------------
+def _norm(s):
+    return re.sub(r'\s+', ' ', str(s)).strip()
+
+def _find_source(source_path):
+    d = os.path.abspath(JSON_DIR)
+    for _ in range(9):
+        cand = os.path.join(d, source_path)
+        if os.path.isfile(cand):
+            return cand
+        nd = os.path.dirname(d)
+        if nd == d:
+            break
+        d = nd
+    return None
+
+cit_verified, cit_authored_only, cit_deferred = 0, 0, 0
+for rid, e in CITATION_REGISTRY.items():
+    if not (isinstance(e.get('source_locator'), str) and e['source_locator'].strip()):
+        fail(f"citation registry {rid}: no source_locator — an excerpt without a "
+             f"locator cannot be followed", 'epistemic')
+    ver = e.get('verification')
+    if not isinstance(ver, dict) or ver.get('mode') not in ('excerpt-in-source', 'authored-only'):
+        fail(f"citation registry {rid}: verification missing or malformed — every entry "
+             f"states how its excerpt is checked", 'epistemic')
+        continue
+    if ver['mode'] == 'authored-only':
+        if not (isinstance(ver.get('reason'), str) and ver['reason'].strip()):
+            fail(f"citation registry {rid}: authored-only verification carries no reason — "
+                 f"the limit must be stated", 'epistemic')
+        else:
+            cit_authored_only += 1
+        continue
+    excerpt = e.get('supporting_excerpt')
+    if not (isinstance(excerpt, str) and excerpt.strip()):
+        fail(f"citation registry {rid}: excerpt-in-source verification but no "
+             f"supporting_excerpt — resolving is not supporting", 'epistemic')
+        continue
+    src = _find_source(ver.get('source_path', ''))
+    if src is None:
+        cit_deferred += 1
+        continue
+    if _norm(excerpt) in _norm(open(src, encoding='utf-8').read()):
+        cit_verified += 1
+    else:
+        fail(f"citation registry {rid}: supporting_excerpt does not appear in its named "
+             f"source ({ver.get('source_path')}) — a fabricated citation that resolves "
+             f"is not a pass", 'epistemic')
+print(f"citation excerpts: {cit_verified} verified in source, {cit_authored_only} "
+      f"authored-only (limit stated), {cit_deferred} deferred (source absent from this tree)")
 
 basis_dist, kind_dist = collections.Counter(), collections.Counter()
 dec_status, dec14_status, dec16_status = collections.Counter(), collections.Counter(), collections.Counter()
@@ -452,9 +762,31 @@ def check_decider(cid, d, where):
             and d.get('status') != 'undecided'):
         fail(f"{cid}: decider at {where} has an untypable observable/witness but status "
              f"{d.get('status')!r} — an untyped decider is undecided", 'epistemic')
-    if d.get('distinction') != distinction_of(d):
+    detail = distinction_detail(d)
+    computed = [lens for lens, v in detail.items() if v['certified']]
+    FOOTPRINTS['certification'].append({
+        'subject': d.get('id'), 'concept': cid, 'where': where, 'identity_level': None,
+        'applicable_lenses': LENSES,
+        'matched_conditions': [f"{lens}: poles joined ({detail[lens]['construction']}) "
+                               f"a={detail[lens]['pole_a_markers']} b={detail[lens]['pole_b_markers']}"
+                               for lens in LENSES if detail[lens]['certified']],
+        'unmatched_conditions': [f"{lens}: poles not joined in any single field or "
+                                 f"across the outcome branches"
+                                 for lens in LENSES if not detail[lens]['certified']],
+        'precedence_applied': f"artefact kinds by authored specificity: observable -> "
+                              f"{classify(d.get('observable', ''))}, witness -> "
+                              f"{classify(d.get('witness', ''))}",
+        'composition_rule': 'joined-poles (mtom.schema.evaluator-semantics)',
+        'removal_tests': {'remove_first': None, 'remove_second': None,
+                          'remove_third_if_applicable': None},
+        'scope': 'this decider only',
+        'verdict': computed,
+        'reason': 'lenses listed are those whose poles are textually joined in the '
+                  'decider under the authored joined-poles rule'})
+    if d.get('distinction') != computed:
         fail(f"{cid}: decider at {where} distinction {d.get('distinction')!r} != recomputed "
-             f"{distinction_of(d)!r} under the authored distinction poles", 'epistemic')
+             f"{computed!r} under the authored distinction poles and the joined-poles "
+             f"certification rule", 'epistemic')
     if d.get('id') != f"{cid}/decider/{_expected[0]}":
         fail(f"{cid}: decider at {where} id {d.get('id')!r} != expected "
              f"{cid}/decider/{_expected[0]}", 'epistemic')
@@ -463,15 +795,18 @@ def check_decider(cid, d, where):
 def _valid_reason(c):
     r = c.get('decider_absent_reason')
     return (isinstance(r, dict) and r.get('kind') in ABSENT_KINDS
-            and isinstance(r.get('detail'), str) and bool(r['detail'].strip()))
+            and isinstance(r.get('detail'), str) and bool(r['detail'].strip())
+            and isinstance(r.get('covers_count'), int))
 
 for cid, (f, c) in concepts.items():
     lane = f.startswith(('mtom-14', 'mtom-16'))
     decs = []
     n = 0
+    n_deciderless = 0
     for i, cc in enumerate(c.get('common_confusions', [])):
         dd = cc.get('decider')
         if dd is None:
+            n_deciderless += 1
             # A confusion entry without a decider is covered only by a valid
             # entry-level decider_absent_reason (Part P); otherwise it fails.
             if not _valid_reason(c):
@@ -562,23 +897,31 @@ for cid, (f, c) in concepts.items():
                 ref_counts['pointer'] += 1
     reason = c.get('decider_absent_reason')
     if reason is not None:
-        if not isinstance(reason, dict) or set(reason.keys()) != {'kind', 'detail'}:
-            fail(f"{cid}: decider_absent_reason is not enum-plus-detail "
-                 f"{{kind, detail}}: {reason!r}", 'epistemic')
+        if not isinstance(reason, dict) or set(reason.keys()) != {'kind', 'detail', 'covers_count'}:
+            fail(f"{cid}: decider_absent_reason is not enum-plus-detail-plus-count "
+                 f"{{kind, detail, covers_count}}: {reason!r}", 'epistemic')
         elif reason.get('kind') not in ABSENT_KINDS:
             fail(f"{cid}: decider_absent_reason kind {reason.get('kind')!r} not in the authored "
                  f"absence-kind enum", 'epistemic')
         elif not (isinstance(reason.get('detail'), str) and reason['detail'].strip()):
             fail(f"{cid}: decider_absent_reason detail is empty — an absence must be stated "
                  f"specifically", 'epistemic')
+        elif not isinstance(reason.get('covers_count'), int) or reason['covers_count'] < 0:
+            fail(f"{cid}: decider_absent_reason covers_count {reason.get('covers_count')!r} is "
+                 f"not a non-negative count — a reason states the count it covers", 'epistemic')
         elif decs:
             fail(f"{cid}: decider_absent_reason present but the entry carries deciders — "
                  f"a stated absence on a present decider set is a contradiction", 'epistemic')
+        elif reason['covers_count'] != n_deciderless:
+            fail(f"{cid}: decider_absent_reason covers_count is {reason['covers_count']} but "
+                 f"the entry carries {n_deciderless} decider-less confusion(s) — the count "
+                 f"must match the confusions the reason covers", 'epistemic')
     if decs:
         n_with_deciders += 1
     else:
         if isinstance(reason, dict) and reason.get('kind') in ABSENT_KINDS \
-                and isinstance(reason.get('detail'), str) and reason['detail'].strip():
+                and isinstance(reason.get('detail'), str) and reason['detail'].strip() \
+                and isinstance(reason.get('covers_count'), int):
             n_with_reason += 1
             reason_kinds[reason['kind']] += 1
             reason_details[reason['detail']] += 1
@@ -640,12 +983,7 @@ for lens in sorted(DIST_KEYS):
 print(f"  convention_ref UNKNOWN: {ref_counts.get('UNKNOWN', 0)} of {sum(ref_counts.values())} interface implications")
 print(f"  entry_status: {dict(entry_counts)}")
 
-# Transformational integrity: the index mirrors the files exactly — ids, totals,
-# version, entry_status, entry_blockers and relations. (The v2 comment claimed an
-# invariants check this section did not run; v2.1 states precisely what is checked:
-# index parity here, and the v2.1/v2.2-invariants check in the field gate above,
-# where concepts whose provenance status names v2.1 or v2.2 must carry non-empty
-# invariants.)
+# Transformational integrity: the index mirrors the files exactly.
 idx_path = os.path.join(JSON_DIR, 'mtom-index.json')
 if os.path.exists(idx_path):
     idx = json.load(open(idx_path))
@@ -655,8 +993,8 @@ if os.path.exists(idx_path):
              'transformational')
     if idx.get('total_concepts') != len(concepts):
         fail("index total_concepts does not match files", 'transformational')
-    if idx.get('version') != '2.2':
-        fail(f"index version is {idx.get('version')!r}, expected '2.2'", 'transformational')
+    if idx.get('version') != '2.3':
+        fail(f"index version is {idx.get('version')!r}, expected '2.3'", 'transformational')
     idx_by_id = {c['id']: c for c in idx.get('concepts', [])}
     for cid, (f, c) in concepts.items():
         e = idx_by_id.get(cid, {})
@@ -669,6 +1007,21 @@ if os.path.exists(idx_path):
     print("index mirrors files OK")
 else:
     fail("mtom-index.json missing", 'transformational')
+
+# Evaluation footprints: written by the evaluation itself, from the paths
+# above — never composed afterward. (Amendment 1, round 52.)
+fp_out = os.environ.get('MTOM_FOOTPRINTS_OUT') or os.path.join(BASE, 'evaluation-footprints.json')
+FOOTPRINTS['run'] = {'json_dir': os.path.abspath(JSON_DIR), 'concepts': len(concepts),
+                     'relations': len(rels), 'failures': len(fails),
+                     'validator': 'validate_corpus.py v2.3'}
+try:
+    json.dump(FOOTPRINTS, open(fp_out, 'w'), indent=1)
+    print(f"evaluation footprints written: {fp_out} "
+          f"({len(FOOTPRINTS['constitution'])} constitution, "
+          f"{len(FOOTPRINTS['certification'])} certification, "
+          f"{len(FOOTPRINTS['self_check'])} self-check)")
+except Exception as e:
+    fail(f"could not write evaluation footprints to {fp_out}: {e}", 'enforcement')
 
 print("\n=== THE SIX INTEGRITIES ===")
 for name in ('identity', 'semantic', 'referential', 'epistemic', 'transformational', 'enforcement'):
