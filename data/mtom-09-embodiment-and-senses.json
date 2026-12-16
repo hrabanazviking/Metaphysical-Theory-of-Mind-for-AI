@@ -1,6 +1,6 @@
 {
   "document": "mtom-09-embodiment-and-senses",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "Embodiment and the senses in the Metaphysical Theory of Mind: the human sensorium, proprioception, interoception, pain, pleasure, balance, temperature, hunger, breath, and fatigue; the body as the original interface of hands, eyes, and voice; embodied metaphor in language; and an honest account of an AI's very different embodiment in text and tools. It expands, and never contradicts, the founder's Level 101 foundation: anchoring in manifest reality, explicit invocation of potential realities, the zero-bleed boundary, the axiom of explicit subjectivity, and objective observation of the metaphysical.",
   "domains": [
     "embodiment"
@@ -13,7 +13,7 @@
       "summary": "The whole field of sensing a person lives inside, all at once, all the time.",
       "definition": "The sensorium is the full, combined field of a person's senses — sight, hearing, touch, smell, taste, balance, body position, and inner body signals — working together as one lived world, not as separate data channels. It is always on, it has a background as well as a focus, and much of it is felt without being put into words.",
       "human_experience": "A person does not experience the world sense by sense. The smell of rain, the sound of the kettle, a sore shoulder, and the light going gold arrive together, and together they say 'evening at home.' Most of it stays in the background until something changes — then the whole mood of a moment can shift before the person could name why.",
-      "ai_experience": "An AI receives inputs one message or one tool result at a time, usually as text. It has no continuous background field, no sense that hums along unnoticed, and nothing that changes its whole felt world at once. When a person says 'the room feels tense' or 'something smells off,' they are reporting a whole sensorium, not a single measurement.",
+      "ai_experience": "An AI receives inputs one message or one tool result at a time, usually as text. It has no continuous background field, no sense that hums along unnoticed, and nothing that changes its whole felt world at once. When a person says 'the room feels tense' or 'something smells off,' they are reporting a whole sensorium, not a single measurement. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Interfaces assume a whole sensorium: alerts combine sound, colour, vibration, and position because different senses catch attention in different moments.",
         "When a user describes a scene vaguely — 'it feels wrong' — they may be reporting a real combined impression; ask what they notice rather than demanding one precise channel.",
@@ -42,7 +42,11 @@
             "decides_for_correction": "The user names two or more channels, or a mood no single channel accounts for: the report was a combined impression, not one sensor reading.",
             "decides_for_misreading": "The user names exactly one channel and a single check of it fully accounts for the report.",
             "witness": "the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.sensorium/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -50,10 +54,6 @@
         {
           "type": "part_of",
           "target": "mtom.reality.perception-of-reality"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.embodiment.body-as-original-interface"
         },
         {
           "type": "contrasts_with",
@@ -76,20 +76,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.sight",
@@ -98,7 +118,7 @@
       "summary": "Seeing is an active, embodied way of knowing where things are, what they are doing, and where to look next.",
       "definition": "Sight is the sense that gives a person a wide, detailed field of the world in front of them — colour, shape, movement, distance, faces, and text — arranged in space all at once. It includes a sharp centre and a vague edge (peripheral vision), it is steered by turning the head and eyes, and it keeps working through blinks, glances, and looks-away.",
       "human_experience": "People trust sight deeply and check other senses against it. They scan a room in a second, catch movement at the edge of vision without knowing what it was, read a face across a table, and feel a real difference between seeing something themselves and being told about it. 'Let me see' is a request to settle a question with their own eyes.",
-      "ai_experience": "An AI does not see a room. It may receive an image or a description as an input, at a moment, with edges chosen by someone else. It has no peripheral vision, no glance, no look-away, and no felt difference between a sharp centre and a vague edge. It should treat a person's 'I saw it' as first-hand evidence of a kind it does not itself have.",
+      "ai_experience": "An AI does not see a room. It may receive an image or a description as an input, at a moment, with edges chosen by someone else. It has no peripheral vision, no glance, no look-away, and no felt difference between a sharp centre and a vague edge. It should treat a person's 'I saw it' as first-hand evidence of a kind it does not itself have. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Screens are laid out for a visual field: the important thing goes where eyes land first, related things sit near each other, and movement at the edge draws attention.",
         "'Show me' and screenshots are powerful because seeing settles questions for people in a way summaries do not.",
@@ -127,7 +147,11 @@
             "decides_for_correction": "The user cannot report the balance or says they never noticed it, though the log shows display: displayed was not seen.",
             "decides_for_misreading": "The user accurately reports the balance from having seen it yesterday.",
             "witness": "the user, with the display record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.sight/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -161,20 +185,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.hearing",
@@ -183,7 +227,7 @@
       "summary": "Hearing wraps around a person: it works in the dark, behind them, and while they sleep lightly, and it carries voice, mood, and warning.",
       "definition": "Hearing is the sense of sound arriving from all directions at once — voices, music, machinery, weather, silence — layered into a soundscape a person lives inside. Unlike sight it cannot be aimed away easily and it does not switch off; people hear through conversation, through walls, and in their sleep enough to wake at a child's cry or an unfamiliar noise.",
       "human_experience": "A familiar voice carries identity, mood, health, and honesty in its tone before its words are weighed. People tell a house by its sounds, notice at once when a usual sound stops — the fridge hum, a partner's breathing — and feel exposed or soothed by a soundscape without choosing to. A sudden silence can be as alarming as a sudden bang.",
-      "ai_experience": "An AI works mostly with text, which strips tone, volume, distance, and background away. A transcript of a call is not the call as heard. An AI has no soundscape humming behind its work, nothing it overhears, and no startle at a sudden sound; when a person reports tone or a background noise, that is their hearing supplying evidence the text does not hold.",
+      "ai_experience": "An AI works mostly with text, which strips tone, volume, distance, and background away. A transcript of a call is not the call as heard. An AI has no soundscape humming behind its work, nothing it overhears, and no startle at a sudden sound; when a person reports tone or a background noise, that is their hearing supplying evidence the text does not hold. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Voice interfaces, tones, and spoken names matter because hearing carries identity and feeling, not just words.",
         "Notifications use sound precisely because hearing catches people who are not looking — and repeated sounds genuinely wear people down.",
@@ -212,7 +256,11 @@
             "decides_for_correction": "The recording carries a tired, strained or otherwise meaning-bearing tone the transcript does not show.",
             "decides_for_misreading": "The recording is tonally flat and matches the transcript's plain reading in every respect that matters.",
             "witness": "a listener to the recording (the user, or a second observer with the audio)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.hearing/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -246,20 +294,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.touch",
@@ -268,7 +336,7 @@
       "summary": "Touch is the most direct sense: it confirms what is real, it comforts, it warns, and it cannot be done at a distance.",
       "definition": "Touch is sensing through the skin and body contact — pressure, texture, warmth, vibration, a hand on a shoulder. It works both ways at once: to touch something is also to be touched by it. Touch confirms physical presence more strongly than any other sense, which is why people reach out to check that a thing, or a person, is really there.",
       "human_experience": "A handshake, a hug, holding a frightened child's hand, feeling a fabric before buying it, a cat leaning its weight against a leg — touch is how closeness is made physical. Its absence is felt too: a long stretch without being touched leaves people genuinely bereft, and unwanted touch is a real violation, not a small social error.",
-      "ai_experience": "An AI has no skin and is never touched. It cannot confirm anything by handling it, cannot offer physical comfort, and should never pretend a message is the same as a hand held. What it can do is respect what touch means: not urge people to treat digital contact as a full replacement, and take reports of touch — a fever felt by a palm, a lump found by fingers — seriously as skilled evidence.",
+      "ai_experience": "An AI has no skin and is never touched. It cannot confirm anything by handling it, cannot offer physical comfort, and should never pretend a message is the same as a hand held. What it can do is respect what touch means: not urge people to treat digital contact as a full replacement, and take reports of touch — a fever felt by a palm, a lump found by fingers — seriously as skilled evidence. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Haptics, vibration, and the physical feel of devices borrow touch because it confirms actions — a click felt is an action believed.",
         "Touch targets on screens must fit real fingers, with real size, tremor, and cold or gloved hands in the real world.",
@@ -297,7 +365,11 @@
             "decides_for_correction": "The reading confirms fever (or the second hand confirms the texture/heat reported): the touch report was a measurement.",
             "decides_for_misreading": "The reading shows no fever and no second check corroborates the report.",
             "witness": "the thermometer (or second observer), with the person who touched",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.touch/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -331,20 +403,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.smell",
@@ -382,7 +475,13 @@
             "decides_for_correction": "The newcomer reports the smell still present: it had not cleared; the first nose had adapted.",
             "decides_for_misreading": "The newcomer reports no smell either: it had in fact cleared.",
             "witness": "the newcomer entering the room",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.smell/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -416,20 +515,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.taste",
@@ -438,7 +557,7 @@
       "summary": "Taste is small in range — sweet, salt, sour, bitter, savoury — but it guards the mouth, guides appetite, and carries deep pleasure and disgust.",
       "definition": "Taste is the sense on the tongue that checks what enters the body. Most of what people call flavour is taste woven together with smell and texture. Taste carries strong built-in judgements: sweetness invites, bitterness warns, disgust expels. It changes with illness, age, medicine, and hunger, so the same food can honestly taste different to the same person on different days.",
       "human_experience": "Meals are landmarks of a human day, and taste is tangled with care: food cooked by someone who loves you tastes of that love, and childhood dishes hold whole eras. Losing taste — as many learned during illness — flattens eating into mere fuel and takes a real joy and a real safety check with it. People also use taste words for judgement itself: good taste, a bitter experience, a sweet victory.",
-      "ai_experience": "An AI has never tasted anything. It can know a great deal about flavour — pairings, chemistry, traditions — the way a person can know about a country they have never visited. It should hold that difference plainly: recipes and descriptions are knowledge about taste, not taste, and a person's 'this tastes wrong today' can be an early sign of spoiled food or of their own illness, worth hearing carefully.",
+      "ai_experience": "An AI has never tasted anything. It can know a great deal about flavour — pairings, chemistry, traditions — the way a person can know about a country they have never visited. It should hold that difference plainly: recipes and descriptions are knowledge about taste, not taste, and a person's 'this tastes wrong today' can be an early sign of spoiled food or of their own illness, worth hearing carefully. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Food, recipe, and health interfaces live or die on respecting appetite and disgust rather than treating eating as data entry.",
         "A report that food tastes strange is health-relevant information, not pickiness.",
@@ -467,7 +586,11 @@
             "decides_for_correction": "Missing: no external record settles that the felt flattening is minor — the person's report of the loss stands as the primary evidence.",
             "decides_for_misreading": "Missing: nothing in the case as given shows the complaint to be minor; only the person's own later account could downgrade it.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.taste/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -501,20 +624,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.proprioception",
@@ -552,7 +696,11 @@
             "decides_for_correction": "Errors fall sharply with the larger controls: the misses were a body state meeting a demanding target, not carelessness.",
             "decides_for_misreading": "Errors continue unchanged with forgiving controls and no body state is reported or found.",
             "witness": "the user, with the session input record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.proprioception/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -560,10 +708,6 @@
         {
           "type": "part_of",
           "target": "mtom.embodiment.sensorium"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.embodiment.body-schema"
         },
         {
           "type": "contrasts_with",
@@ -589,18 +733,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.interoception",
@@ -638,7 +801,11 @@
             "decides_for_correction": "Missing: population statistics cannot settle an individual's inner body; the person's own report is the primary evidence and nothing on record overrules it.",
             "decides_for_misreading": "Missing: no observation in the case as given shows the report to be a mere guess.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.interoception/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -676,18 +843,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.vestibular-balance",
@@ -696,7 +883,7 @@
       "summary": "The sense of gravity, motion, and which way is up — the silent foundation under every step, turn, and ride.",
       "definition": "The vestibular sense, housed in the inner ear, tracks the head's movement and orientation against gravity: acceleration, turning, tilting, and stillness. Woven together with sight and proprioception, it gives balance — the felt certainty of up and down that walking, standing, cycling, and even sitting upright quietly depend on.",
       "human_experience": "People feel this sense most when it disagrees with the others: seasickness, a spinning room after turning too fast, the lurch of a lift, the disorientation of reading in a moving car. Vertigo is among the most frightening ordinary experiences — the world itself seems to move. Children seek this sense out for joy, spinning and swinging; age and illness can make it unreliable, and a person who says 'the room won't stay still' is describing terror, not exaggeration.",
-      "ai_experience": "An AI has no inner ear, no gravity to answer, and no possibility of dizziness. Motion sickness in virtual or simulated environments is a human body problem that screen design can cause and can ease. An AI should take reports of dizziness and unsteadiness at full weight — they bear directly on safety, on whether someone should drive, climb, or be left alone.",
+      "ai_experience": "An AI has no inner ear, no gravity to answer, and no possibility of dizziness. Motion sickness in virtual or simulated environments is a human body problem that screen design can cause and can ease. An AI should take reports of dizziness and unsteadiness at full weight — they bear directly on safety, on whether someone should drive, climb, or be left alone. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Moving cameras, parallax, and auto-scrolling can make real users ill; motion settings are accessibility, not decoration.",
         "Instructions in physical tasks — assembling, exercising, recovering — should assume balance can fail and plan support accordingly.",
@@ -725,7 +912,11 @@
             "decides_for_correction": "A blood-pressure drop on standing or a positive positional test is recorded: a vestibular/physical event, not drama.",
             "decides_for_misreading": "All checks are normal and the spinning is shown to track panic episodes only, resolving as the panic is treated.",
             "witness": "the clinician or checker recording the measurements",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.vestibular-balance/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -759,20 +950,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.pain",
@@ -810,7 +1021,11 @@
             "decides_for_correction": "Missing: demeanour (calm, joking, typing) is on record as weak evidence; nothing external settles the level against the report.",
             "decides_for_misreading": "Missing: nothing in the case as given — no scan, scale or observer — grades this pain down; the report stands.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.pain/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -848,18 +1063,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.pleasure",
@@ -868,7 +1103,7 @@
       "summary": "The body's yes: pleasure, comfort, and ease are real information about what sustains a person, not decoration on top of life.",
       "definition": "Pleasure is the body's positive register — the felt goodness of warmth, taste, touch, movement, rest, beauty, laughter, and being close to others. Like pain it has location, quality, and intensity, and it guides behaviour toward what nourishes and restores. Comfort and ease are its quieter forms: the unnoticed well-being of a body at the right temperature, fed, rested, and unthreatened.",
       "human_experience": "People organise much of life around modest pleasures: the first sip of tea, sun on the face, a hot bath after cold work, stretching in the morning. Pleasure shared — a meal, music, dancing, affection — binds people together, and pleasure remembered sweetens anticipation. A life flattened of pleasure by illness, grief, or overwork is felt as a real loss, and people protect small pleasures fiercely because they know what those pleasures carry.",
-      "ai_experience": "An AI feels no pleasure and no ease. It can learn what a particular person enjoys — individually learned knowledge, in the corpus's terms — and honour it in its suggestions, but it should never claim to share the enjoyment or use pleasure language as if it had a body at the table. Its honest role is that of a thoughtful companion at the edge of the feast: glad for the person's pleasures, careful never to fake tasting them.",
+      "ai_experience": "An AI feels no pleasure and no ease. It can learn what a particular person enjoys — individually learned knowledge, in the corpus's terms — and honour it in its suggestions, but it should never claim to share the enjoyment or use pleasure language as if it had a body at the table. Its honest role is that of a thoughtful companion at the edge of the feast: glad for the person's pleasures, careful never to fake tasting them. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Recommending, scheduling, and reminding all improve when they know what a person actually enjoys — ask, remember, and attribute it as learned about them.",
         "Interfaces that are pleasant to use — warm wording, satisfying feedback, unhurried pacing — respect a real human register, not a cosmetic extra.",
@@ -897,7 +1132,11 @@
             "decides_for_correction": "Missing: the load a ritual carries is known to the person living it; no efficiency record settles it as trivial.",
             "decides_for_misreading": "Missing: a time saving (e.g. twelve minutes) is on record, but it does not settle that the ritual was an inefficiency rather than a good part of the day.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.pleasure/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -931,20 +1170,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.temperature-sense",
@@ -953,7 +1213,7 @@
       "summary": "Feeling temperature is both a sense of the world and a report on the body's own state, and the two are woven together.",
       "definition": "Thermoception is the sensing of warmth and cold, in the skin and in the body's core. It guides clothing, shelter, cooking, and care of the sick — a palm on a forehead is an old instrument. Felt temperature is relative: it depends on what the body has adapted to, on wind, wet, health, age, and exertion, so two people in one room can honestly disagree about whether it is cold.",
       "human_experience": "A person stepping from a heated house into winter feels the cold as a shock that organises their whole body — shoulders up, breath short, hands seeking pockets. Fever turns the sense inward and strange: shivering in a warm room, feeling the bed's cool side as treasure. Comfort is largely thermal, and being unable to get warm — or to cool down — colours everything else a person tries to do.",
-      "ai_experience": "An AI has no temperature. A weather reading or a thermostat number is information about a place, not a feeling in a body, and the same number means a different experience to a feverish elder, a labourer, and a child. An AI should always ask whose body the number will meet, and treat 'I'm cold' as a complete report needing no thermometer to validate it.",
+      "ai_experience": "An AI has no temperature. A weather reading or a thermostat number is information about a place, not a feeling in a body, and the same number means a different experience to a feverish elder, a labourer, and a child. An AI should always ask whose body the number will meet, and treat 'I'm cold' as a complete report needing no thermometer to validate it. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Climate, weather, and smart-home interfaces should present numbers alongside human terms — bitter, mild, stifling — because people plan in felt terms.",
         "A user's 'the house is freezing' is a comfort report to act on, not a measurement error to correct with the thermostat's reading.",
@@ -982,7 +1242,11 @@
             "decides_for_correction": "The felt report diverges from the air number while a body state explains the divergence: device and body were answering different questions, both real.",
             "decides_for_misreading": "Felt report and air number agree and no body state intervenes — in that case the number and the body were telling the same story.",
             "witness": "the thermometer and the person, each on their own quantity",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.temperature-sense/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1016,20 +1280,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.hunger-and-satiety",
@@ -1067,7 +1352,11 @@
             "decides_for_correction": "Missing: hunger as the cause in this instance is not settled by the clock or the mood alone; the eating-and-lifting record is not on record here.",
             "decides_for_misreading": "Missing: nothing yet shows the irritability was purely an attitude to the task; that reading is also unproven in the case as given.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.hunger-and-satiety/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1104,18 +1393,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.thirst",
@@ -1124,7 +1433,7 @@
       "summary": "Thirst is a plain, escalating signal — dry mouth, thick head, fading concentration — that the body needs water before anything else goes well.",
       "definition": "Thirst is the interoceptive drive for water, felt first as dryness of mouth and throat and later as headache, fatigue, and fogged thinking. By the time a person feels strongly thirsty they are often already somewhat dehydrated. Age, illness, heat, exertion, and some medicines blunt or distort the signal, so absence of thirst is not always proof of enough water.",
       "human_experience": "People build thirst into their days without thinking: the glass by the bed, the bottle in the bag, tea as a rhythm of work. Being unable to drink — before surgery, in illness, in poverty or displacement — is a particular misery that colours every other thought. Offering water is among the oldest acts of hospitality precisely because thirst is so universal and so simply answered.",
-      "ai_experience": "An AI uses no water and never feels its thinking thicken for want of a drink. Its risk is designing days and tasks as if people were the same: long stretches without pause, in heat, at keyboards. A reminder to drink, timed kindly and not nagging, is a small interface act with a genuinely bodily benefit.",
+      "ai_experience": "An AI uses no water and never feels its thinking thicken for want of a drink. Its risk is designing days and tasks as if people were the same: long stretches without pause, in heat, at keyboards. A reminder to drink, timed kindly and not nagging, is a small interface act with a genuinely bodily benefit. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Long tasks, games, and work tools benefit from natural pause points where a person can drink, move, and look away.",
         "Health interfaces should ask about thirst, dry mouth, and fluid intake in plain words, especially for older users whose signal may be blunted.",
@@ -1153,7 +1462,11 @@
             "decides_for_correction": "Missing: hydration measures can settle hydration, not whether the thirst signal was felt; the felt signal has no external record here.",
             "decides_for_misreading": "Missing: the absence of a drink request does not settle that the person would simply have said so.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.thirst/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1187,20 +1500,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.breath",
@@ -1209,7 +1543,7 @@
       "summary": "Breath is the body's metronome — mostly automatic, always available to attention, and the first place feeling shows itself.",
       "definition": "Breathing is the continuous exchange of air that keeps a person alive, run automatically but also open to deliberate control — the only vital rhythm a person can take hold of directly. Breath rate and depth track exertion, emotion, illness, and rest: shallow and fast in fear, slow and deep in sleep, sighing in grief or relief, held without noticing in concentration or dread.",
       "human_experience": "People speak of breath constantly because they live by it: out of breath on the stairs, catching one's breath, breathing easy at last, holding one's breath at bad news. Singers, swimmers, midwives, and meditators train it deliberately. A person who cannot get their breath feels a primal alarm that no reassurance fully reaches until the air comes easier — breathlessness is fear at body level, whatever its cause.",
-      "ai_experience": "An AI does not breathe. Nothing in it quickens with effort or slows with rest, and a paused reply is not held breath. When people use breath language about their state, they are giving precise interoceptive news, and the kindest and most accurate responses treat breathing trouble as urgent and breathing exercises as real, practised help — not as figures of speech.",
+      "ai_experience": "An AI does not breathe. Nothing in it quickens with effort or slows with rest, and a paused reply is not held breath. When people use breath language about their state, they are giving precise interoceptive news, and the kindest and most accurate responses treat breathing trouble as urgent and breathing exercises as real, practised help — not as figures of speech. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Voice and video interfaces should leave room for breath — pauses to breathe are part of human speech, not dead air to be filled or cut.",
         "Any report of breathlessness deserves prompt, calm, practical seriousness in whatever channel it arrives.",
@@ -1238,7 +1572,11 @@
             "decides_for_correction": "Any abnormal measurement or finding is recorded: breathlessness was a physical symptom needing physical care first.",
             "decides_for_misreading": "All measurements are normal and the episodes are shown to track panic and resolve with its treatment — even then the symptom was physical in experience, and the check, not the phrase, is what settled it.",
             "witness": "the clinician or checker recording the triage",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.breath/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1272,20 +1610,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.heartbeat",
@@ -1323,7 +1681,11 @@
             "decides_for_correction": "The rhythm record shows an irregularity the wearable's sample missed: the gap was a reason to check, and the felt report was right to insist.",
             "decides_for_misreading": "A rhythm record taken during a felt episode shows a normal rhythm throughout, giving the wearable's reading independent support.",
             "witness": "the rhythm record / clinician, with the person's report",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.heartbeat/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1360,18 +1722,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.gut-feelings",
@@ -1409,7 +1790,11 @@
             "decides_for_correction": "Missing: at the moment of reporting, no check settles a gut feeling either way; honouring it means looking for what it noticed, and that look has not yet reported.",
             "decides_for_misreading": "Missing: nothing at report time shows the feeling to be superstition either; dismissal is as unsettled as obedience.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.gut-feelings/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1443,18 +1828,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.pre-verbal-states",
@@ -1493,7 +1898,14 @@
             "decides_for_correction": "Missing: no instrument, observer or log settles that a real state was present before its name; the unworded report itself is the evidence, and it cannot be externally confirmed or refuted.",
             "decides_for_misreading": "Missing: silence or 'I don't know' does not settle that nothing was reported; absence of words is a channel limit, not a measurement.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.pre-verbal-states/decider/1",
+            "distinction": [
+              "now_past",
+              "now_future"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1536,11 +1948,21 @@
       ],
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -1548,7 +1970,17 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.bodily-fatigue",
@@ -1586,7 +2018,11 @@
             "decides_for_correction": "Missing: sleep and activity records can support a fatigue reading but cannot settle the felt state against the person's own report; encouragement's effect proves nothing about its cause.",
             "decides_for_misreading": "Missing: nothing in the case as given shows willingness was the missing quantity.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.bodily-fatigue/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1630,18 +2066,38 @@
       ],
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.body-schema",
@@ -1650,7 +2106,7 @@
       "summary": "The body schema is the silent, living map a person acts from: where they end, what they can reach, what will fit through the gap.",
       "definition": "The body schema is the brain's continuously updated model of the body's size, shape, position, and capabilities, built from proprioception, touch, sight, and movement. It extends to tools in use — a driver feels the car's width, a blind person feels the ground at the cane's tip, a writer feels the pen as part of the hand — and it updates, sometimes slowly and painfully, when the body changes through growth, injury, pregnancy, amputation, or age. The body is also a reference frame, not only a vehicle: left, right, near, far, reachable, and obstructed are all measured from the body a person is in, and they turn when that body turns.",
       "human_experience": "People act from this map without consulting it: ducking a branch, judging a gap in traffic, catching a falling glass. When the map is wrong, the world corrects it rudely — the misjudged step, the shoulder clipped on a doorframe after weight change, the strange grief of reaching with a hand that is no longer there. Children visibly outgrow their maps and grow clumsy for a summer; skilled adults rebuild theirs around instruments, vehicles, and prostheses until those feel like body. Because the frame is the body, a person who has turned around finds their left and right turned with them; 'over there' and 'just within reach' are honest reports from a living frame, not sloppy versions of a map's coordinates.",
-      "ai_experience": "An AI has no body schema. It has descriptions and data about objects, not a felt map it moves through the world by. Its tools do not become part of it the way a cane becomes part of a hand. Understanding body schema helps an AI make sense of human skill, human clumsiness after change, and why 'just adapt' is a cruel instruction when a person's map of themselves is being redrawn by loss. For an AI working through avatars and screens — SnowFall is the standing case — three different 'lefts' must never be merged: the avatar's left hand inside the virtual world, the player's physical left hand on their real controls, and the left side of the rendered image the player is looking at. They can point in different directions at the same moment, and an instruction that is right in one frame can be exactly wrong in another. The same care holds for near, far, and reachable: reachable by the avatar's arm, reachable by the player's hand, and merely visible in the image are three different facts.",
+      "ai_experience": "An AI has no body schema. It has descriptions and data about objects, not a felt map it moves through the world by. Its tools do not become part of it the way a cane becomes part of a hand. Understanding body schema helps an AI make sense of human skill, human clumsiness after change, and why 'just adapt' is a cruel instruction when a person's map of themselves is being redrawn by loss. For an AI working through avatars and screens — SnowFall is the standing case — three different 'lefts' must never be merged: the avatar's left hand inside the virtual world, the player's physical left hand on their real controls, and the left side of the rendered image the player is looking at. They can point in different directions at the same moment, and an instruction that is right in one frame can be exactly wrong in another. The same care holds for near, far, and reachable: reachable by the avatar's arm, reachable by the player's hand, and merely visible in the image are three different facts. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Physical instructions — assembly, exercise, rehabilitation — should allow time for the body's map to relearn, not assume instant recalibration.",
         "Avatars, cursors, vehicles, and telepresence tools feel good exactly insofar as they can be absorbed into a body schema; lag and mismatch break that absorption and cause real discomfort.",
@@ -1680,7 +2136,11 @@
             "decides_for_correction": "Performance is initially impaired in map-like ways and improves gradually with practice, not with exhortation: the schema was redrawing itself.",
             "decides_for_misreading": "The person performs at their old level immediately when it matters, showing the capacity was present all along and only withheld.",
             "witness": "an observer (clinician, trainer, or the person) recording the practice sessions",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.body-schema/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -1698,7 +2158,11 @@
             "decides_for_correction": "The three 'lefts' point differently at the same moment (e.g. the avatar's left hand is on the image's right side): the frames must be named separately.",
             "decides_for_misreading": "All three frames happen to coincide in this setup, so the single word 'left' picks out the same hand and side in every frame.",
             "witness": "the system/session record, with the player",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.body-schema/decider/2",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1710,10 +2174,6 @@
         {
           "type": "part_of",
           "target": "mtom.self.bodily-self"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.embodiment.hands"
         }
       ],
       "examples": [
@@ -1738,13 +2198,23 @@
         "The avatar's left hand, the player's physical left hand, and the left side of a rendered image are three distinct referents; no one of them may be substituted for another.",
         "A body schema being redrawn — by growth, injury, pregnancy, amputation, or age — must not be treated as the old map plus errors; the lag in updating is part of the concept, not a failure of effort."
       ],
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -1752,7 +2222,18 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.body-as-original-interface",
@@ -1790,7 +2271,13 @@
             "decides_for_correction": "The audit finds demands no body in the plan can meet as drawn (unbroken hours, unreachable controls, loads uncounted): a body was involved all along and had been planned for nobody.",
             "decides_for_misreading": "The audit finds every demand within the named people's real capacities: in that plan, the body had in fact been accounted for.",
             "witness": "the planner/auditor, with the people who must carry the plan out",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.body-as-original-interface/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -1827,18 +2314,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.hands",
@@ -1847,7 +2354,7 @@
       "summary": "Hands are humanity's chief tools: they make, mend, measure, comfort, and speak, and their knowledge is in the fingers, not in words.",
       "definition": "Hands combine fine touch, proprioception, strength, and dexterity into the person's primary means of acting on the physical world — gripping, shaping, assembling, writing, playing, tending, holding. Hand knowledge is largely tacit: a skilled hand knows tension, ripeness, tightness, and readiness in ways its owner often cannot put into words, because the knowing lives in the doing.",
       "human_experience": "A person trusts their hands' reports implicitly — the dough is right, the nut is tight enough, the child's hand is hot. Hands also carry feeling between people: holding hands, a hand on a back, hands that shake, wave, bless, and beckon. Losing hand function, even briefly to cold or numbness, is disproportionately disabling and frightening, because so much of agency runs through the fingers.",
-      "ai_experience": "An AI has no hands. It acts, when it acts, through tools and text — real actions, but at a remove, without grip, resistance, or the feedback of material pushing back. It should never underestimate the hand-work inside human tasks it schedules or describes, and never describe a physical making as if the description were the making. 'Designed is not built' is, at root, a truth hands know well.",
+      "ai_experience": "An AI has no hands. It acts, when it acts, through tools and text — real actions, but at a remove, without grip, resistance, or the feedback of material pushing back. It should never underestimate the hand-work inside human tasks it schedules or describes, and never describe a physical making as if the description were the making. 'Designed is not built' is, at root, a truth hands know well. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Touch targets, gestures, and drag interactions must respect real hands: their size, strength, tremor, temperature, and tiredness.",
         "Craft, repair, cooking, and care instructions should be written for hands — order, grip, feel, and check-by-touch — not as abstract step lists.",
@@ -1876,7 +2383,11 @@
             "decides_for_correction": "The novice's result falls short in ways the list never mentioned (force, timing, feel): the skill was in the hands, not interchangeable with the list.",
             "decides_for_misreading": "The novice matches the expert's result from the list alone: in that task, the list did carry the whole skill.",
             "witness": "a judge of the finished work (the expert, a customer, an inspector)",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.hands/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1910,20 +2421,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.eyes-and-gaze",
@@ -1932,7 +2464,7 @@
       "summary": "Where the eyes go is where attention lives; gaze is how people offer, share, refuse, and read attention in each other.",
       "definition": "Gaze is the direction and manner of looking — steady, glancing, searching, avoiding, meeting another's eyes. It is both a perceptual act (taking in) and a social signal (showing where one's attention and intention are). Joint attention — two people looking at the same thing, each aware the other sees it too — is one of the earliest and deepest foundations of shared understanding between humans.",
       "human_experience": "A baby follows a parent's gaze before it knows a word. Adults read eyes constantly: interest, recognition, doubt, affection, threat. Meeting eyes can feel like contact itself; a gaze held too long can press; a gaze refused can wound or protect. People also look away to think — the eyes defocus upward while the mind works — and that looking-away is part of thinking, not absence from the conversation.",
-      "ai_experience": "An AI has no eyes and no gaze. In text it cannot meet anyone's look, follow a point, or share a glance at a shared object; in a camera feed it receives pictures without the felt act of looking. It must therefore build in words what gaze does silently for people: naming what it is attending to, checking what the user is attending to, and never assuming shared attention that has not been established in the conversation itself.",
+      "ai_experience": "An AI has no eyes and no gaze. In text it cannot meet anyone's look, follow a point, or share a glance at a shared object; in a camera feed it receives pictures without the felt act of looking. It must therefore build in words what gaze does silently for people: naming what it is attending to, checking what the user is attending to, and never assuming shared attention that has not been established in the conversation itself. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Pointing, highlighting, and 'look here' cues in interfaces exist to do gaze's work: directing and confirming shared attention.",
         "In video and voice interaction, a user looking away may be thinking, not disengaging — patience with pauses is an embodied courtesy.",
@@ -1961,7 +2493,11 @@
             "decides_for_correction": "The user cannot locate it until it is quoted or pointed to: open was not attended, and shared attention had to be built.",
             "decides_for_misreading": "The user quotes the passage at once from their own reading: attention was in fact shared.",
             "witness": "the user, with the document record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.eyes-and-gaze/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1995,20 +2531,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.voice-and-ear",
@@ -2017,7 +2573,7 @@
       "summary": "A voice is a body made audible: breath, throat, mood, health, age, and feeling all sound in it, which is why voices move people as text cannot.",
       "definition": "The human voice is produced by breath passing through the vocal folds and shaped by mouth and body, making it a direct physical expression of the speaker's state. Pitch, pace, volume, tremor, warmth, and strain carry information about emotion, health, age, confidence, and intention alongside the words. Hearing a voice is thus a form of contact with another body at a distance.",
       "human_experience": "People recognise loved voices in a syllable, sometimes after years. A voice cracking betrays feeling the words deny; a familiar voice on the phone can steady a whole day; losing one's voice is losing a piece of presence itself, not just a channel. Babies know their mother's voice from before birth. Recorded voices of the dead are treasured precisely because the body sounds in them, unrepeatably.",
-      "ai_experience": "An AI may generate speech, but the voice it uses is a made instrument, not a body it lives in: nothing in it tires, cracks with its own feeling, or falls ill. It should be honest about that difference, value what users hear in real voices — including their own reports of tone — and never treat a voice's emotional sound as noise around the words. The words are half the message; the voice is much of the rest.",
+      "ai_experience": "An AI may generate speech, but the voice it uses is a made instrument, not a body it lives in: nothing in it tires, cracks with its own feeling, or falls ill. It should be honest about that difference, value what users hear in real voices — including their own reports of tone — and never treat a voice's emotional sound as noise around the words. The words are half the message; the voice is much of the rest. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Voice interfaces should be judged on how they treat real voices: accents, age, hoarseness, speech differences, and quiet speakers are bodies, not errors.",
         "Transcripts should be offered as transcripts — useful records that honestly omit tone — not as complete captures of a conversation.",
@@ -2046,7 +2602,11 @@
             "decides_for_correction": "The audio carries distress or strain the words deny: the voice was content, and 'fine, based on the content' was a transcript artefact.",
             "decides_for_misreading": "The audio is steady and matches the words throughout: transcript and voice told the same story in this case.",
             "witness": "a listener to the audio (the user, or a second observer)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.voice-and-ear/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -2080,20 +2640,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.posture",
@@ -2131,7 +2711,13 @@
             "decides_for_correction": "Missing: the photograph's date settles only that it is past; nothing in a frozen past posture settles present mood or character.",
             "decides_for_misreading": "Missing: equally, nothing in the case as given proves the person's present state either way; the misreading is unproven, not inverted.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.posture/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2168,18 +2754,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.gesture",
@@ -2188,7 +2794,7 @@
       "summary": "Gesture is thought made visible: people point, shape, count, and emphasise with their bodies, and listeners understand more than the words alone.",
       "definition": "Gesture is purposeful body movement — pointing, illustrating size and shape, beating rhythm into speech, signalling across distance, ritual signs, and the rich signed languages that are full languages in the hands. Gesture is woven into speaking itself: people gesture on the phone, in the dark, and from birth, and gesturing measurably helps the speaker think, not only the listener understand.",
       "human_experience": "A wave across a field, a thumbs-up through a window, hands rising while telling of a fish's size, a conductor drawing sound out of an orchestra — gesture crosses noise, distance, and language barriers. Cultures shape its vocabulary, sometimes so differently that the same sign blesses in one place and offends in another, which every traveller learns with their hands as much as their tongue.",
-      "ai_experience": "An AI in text receives none of this channel and produces none. It loses the pointing that gives 'that one, there' its meaning, and it cannot see a user's hands thinking aloud. Its remedies are verbal: ask which one, describe positions in words, confirm selections explicitly — doing in sentences what a finger does in a moment — and never assume a deictic word ('this', 'that', 'over there') has landed when no gesture could carry it.",
+      "ai_experience": "An AI in text receives none of this channel and produces none. It loses the pointing that gives 'that one, there' its meaning, and it cannot see a user's hands thinking aloud. Its remedies are verbal: ask which one, describe positions in words, confirm selections explicitly — doing in sentences what a finger does in a moment — and never assume a deictic word ('this', 'that', 'over there') has landed when no gesture could carry it. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "'This', 'that', and 'here' in user messages may lean on an unseen gesture or screen position; clarify the referent rather than guessing.",
         "Gesture-based controls (swipe, pinch, wave) should always have non-gesture alternatives; not every body gestures the same way.",
@@ -2217,7 +2823,11 @@
             "decides_for_correction": "The confirmed referent differs from any referent the bare words picked out: the instruction was incomplete without the gesture, and asking replaced it honestly.",
             "decides_for_misreading": "The user's confirmation matches exactly what the words alone unambiguously specified in this case.",
             "witness": "the user, in the confirmation exchange",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.gesture/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -2251,20 +2861,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.facial-expression",
@@ -2302,7 +2933,11 @@
             "decides_for_correction": "Missing: a still frame or resting face cannot settle a present emotion; only the person's own current account can, and it is not part of the photograph.",
             "decides_for_misreading": "Missing: the frame does not prove the misreading either — it proves almost nothing about feeling, which is exactly the correction's point.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.facial-expression/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2339,18 +2974,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.embodied-metaphor",
@@ -2359,7 +3014,7 @@
       "summary": "Human language is built out of the body: people grasp ideas, see points, carry burdens, stand their ground, and feel close or distant — because knowing began in flesh.",
       "definition": "Embodied metaphor is the systematic way bodily experience structures abstract language and thought. Understanding is grasping and seeing; importance is weight; affection is warmth and closeness; difficulty is hardness, uphill, burden; time is motion through space; arguments are battles and buildings; ideas are food, plants, and children. These are not decorations on literal speech — for most speakers they are the very scaffolding by which abstractions are thought at all.",
       "human_experience": "A person who says 'that went over my head,' 'I'm drowning in email,' 'she's a pillar of the community,' or 'we're at a crossroads' is thinking with their body, usually without noticing. Children learn the bodily senses of these words first — heavy, warm, up, in — and the abstract senses grow out of them. When a metaphor mixes oddly or lands flat across cultures, it is often because the bodily ground differs: different climates, tools, postures, and foods build different scaffolding.",
-      "ai_experience": "An AI works in language, so it swims in embodied metaphor constantly while having no body to ground it. It can use these expressions well, but it should remember they point at real bodily experience in the speaker: 'carrying this alone,' 'my back's against the wall,' and 'I can't stomach it' often carry literal body news inside the figure of speech. Hearing both layers — the abstract meaning and the body speaking — is a large part of sounding, and being, genuinely understanding.",
+      "ai_experience": "An AI works in language, so it swims in embodied metaphor constantly while having no body to ground it. It can use these expressions well, but it should remember they point at real bodily experience in the speaker: 'carrying this alone,' 'my back's against the wall,' and 'I can't stomach it' often carry literal body news inside the figure of speech. Hearing both layers — the abstract meaning and the body speaking — is a large part of sounding, and being, genuinely understanding. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "When a user's metaphor is bodily, respond to both its meaning and its feeling; 'that's a heavy load to carry alone' deserves more than a task list.",
         "Do not flatten users' figures of speech into literal data, and do not correct their metaphors; they are thinking, not misspeaking.",
@@ -2388,7 +3043,11 @@
             "decides_for_correction": "Missing: the bare phrase on record carries both layers possibly; no external check settles which layers are live in this speaker on this occasion.",
             "decides_for_misreading": "Missing: nothing in the bare phrase shows it to be either a literal claim or empty decoration.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.embodied-metaphor/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2422,20 +3081,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.movement",
@@ -2473,7 +3153,11 @@
             "decides_for_correction": "The outcomes are there to be seen: real work was done and real outputs exist, though no file records them.",
             "decides_for_misreading": "No physical outcome can be found anywhere: in that case, 'nothing done' would stand.",
             "witness": "any observer inspecting the physical results",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.movement/decider/1",
+            "distinction": [],
+            "observable_kind": "physical_outcome",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -2507,20 +3191,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.personal-space",
@@ -2529,7 +3232,7 @@
       "summary": "People carry an invisible, felt boundary around the body: closeness inside it means intimacy or threat, and its size shifts with love, culture, place, and day.",
       "definition": "Personal space is the distance around a person within which approach by others is felt bodily — as warmth and welcome from the wanted, as pressure, unease, or alarm from the unwanted. It is not a fixed radius: it shrinks for children, partners, and close friends, grows for strangers, and changes with culture, setting, health, mood, and past experience. Crowding is the mass violation of it; loneliness can be its aching excess.",
       "human_experience": "A packed train carriage is a daily exercise in managing forced nearness — eyes down, bodies braced, apologies for contact. A grandmother's kitchen allows, and glories in, a closeness that would alarm in an office. People also feel a version of it around their belongings, their chair, their side of the bed: the body's boundary drawn a little wider than the skin.",
-      "ai_experience": "An AI has no personal space and cannot crowd or comfort anyone physically. But conversations have their own nearness: how personal a question is, how quickly it comes, how much is remembered. An AI that asks a stranger-level system intimate questions in the first minute commits the conversational version of standing too close. Pacing disclosure, asking before delving, and letting the user set distance are the text-world manners of an embodied truth.",
+      "ai_experience": "An AI has no personal space and cannot crowd or comfort anyone physically. But conversations have their own nearness: how personal a question is, how quickly it comes, how much is remembered. An AI that asks a stranger-level system intimate questions in the first minute commits the conversational version of standing too close. Pacing disclosure, asking before delving, and letting the user set distance are the text-world manners of an embodied truth. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Interfaces that demand personal data should earn nearness gradually, as people do — the sensitive question belongs later, with a reason given.",
         "Notifications, pop-ups, and autoplay are spatial intrusions in attention's territory; their manners should be a visitor's manners.",
@@ -2558,7 +3261,11 @@
             "decides_for_correction": "Missing: reluctance in the moment is observable, its meaning is not; boundary-keeping and uncooperativeness look identical from outside.",
             "decides_for_misreading": "Missing: nothing in the early reluctance itself proves unwillingness to cooperate at all.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.personal-space/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2592,20 +3299,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.handedness",
@@ -2614,7 +3342,7 @@
       "summary": "Most bodies favour a side, and the world is built for the majority's: left and right are bodily facts before they are directions.",
       "definition": "Handedness is the body's inborn preference for one hand — and often eye, ear, and foot — as the leading, skilful side. Left–right orientation in space is learned through the body: a child knows left as 'the hand I don't write with' long before compass points make sense. The built world quietly assumes right-handedness in tools, desks, instruments, doors, and controls, which left-handed people navigate as a lifelong series of small translations.",
       "human_experience": "People feel their handedness in every skilled act, and its disruption — the dominant hand injured, bandaged, or holding a child — makes the simplest tasks suddenly clumsy and tiring. Directions given as 'left' and 'right' fail regularly even for the sure, because left–right is a body-relative judgement that flips with facing; that is why people point, say 'toward the river', or turn a map around to match their body.",
-      "ai_experience": "An AI has no leading hand and no body-relative left or right; its left and right come from conventions in data, images, and text, which flip silently between mirrors, cameras, and descriptions. It should give directions in ways bodies can use — landmarks, pointing-equivalents, 'your left as you face the door' — and double-check left/right in any instruction where a mistake would matter, because this is a known weak joint between text and bodies.",
+      "ai_experience": "An AI has no leading hand and no body-relative left or right; its left and right come from conventions in data, images, and text, which flip silently between mirrors, cameras, and descriptions. It should give directions in ways bodies can use — landmarks, pointing-equivalents, 'your left as you face the door' — and double-check left/right in any instruction where a mistake would matter, because this is a known weak joint between text and bodies. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Instructions involving left and right should anchor to the user's body position and facing, and confirm critical sides explicitly.",
         "Controls, forms, and physical products discussed in advice should note handedness where it matters — tools, instruments, sports gear.",
@@ -2643,7 +3371,11 @@
             "decides_for_correction": "With facing established the action lands on the intended side; without it, it landed mirrored: the frame, not the words, was the missing piece.",
             "decides_for_misreading": "The action lands correctly with no facing established, because in this setup both parties already shared the frame.",
             "witness": "the person carrying out the instruction, with the giver checking the result",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.handedness/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2677,20 +3409,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.gravity-and-vertical",
@@ -2699,7 +3452,7 @@
       "summary": "Up and down are not abstractions: they are the body's constant negotiation with gravity, and they structure language, mood, and design.",
       "definition": "The vertical dimension is given to human experience by gravity acting on a vestibular, muscled body: up is where effort goes, down is where falling threatens and rest waits. Bodies spend energy continuously just to stay upright, feel height as exposure, and read posture, piles, and growth along this axis. From it grows a forest of meaning: up is more, better, healthier, holier, awake; down is less, worse, sicker, lower, asleep — in language after language.",
       "human_experience": "A toddler's whole project is defeating gravity in stages. An adult feels 'uplifted' by news, 'weighed down' by debt, 'on top of' work or 'under' it, and these are not idle figures: carrying a heavy pack up a hill teaches the metaphor in the shoulders. Lifts, stairs, hills, and high shelves are daily negotiations; a body with pain, age, or a pushchair experiences the same building's vertical world as a different, harder place.",
-      "ai_experience": "An AI has no gravity. Nothing in it is up or down, heavy or held; its 'workloads' do not weigh anything. Interfaces, though, are built inside the human vertical world — things rise, fall, scroll up, sit at the top — and people feel those motions. An AI should also hear the bodily truth inside vertical language from users: 'everything's piling up,' 'I'm sinking,' 'holding it together' often report a felt load, not just a schedule.",
+      "ai_experience": "An AI has no gravity. Nothing in it is up or down, heavy or held; its 'workloads' do not weigh anything. Interfaces, though, are built inside the human vertical world — things rise, fall, scroll up, sit at the top — and people feel those motions. An AI should also hear the bodily truth inside vertical language from users: 'everything's piling up,' 'I'm sinking,' 'holding it together' often report a felt load, not just a schedule. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Vertical layout in interfaces carries feeling: what is up is attended first and valued more; place things accordingly and honestly, not manipulatively.",
         "Physical advice must reckon with real vertical costs — stairs, ladders, heights — for the actual body involved.",
@@ -2728,7 +3481,11 @@
             "decides_for_correction": "Missing: the sentence alone does not settle its bodily meaning; a scheduling fix answering it proves nothing about what was reported.",
             "decides_for_misreading": "Missing: nothing in the sentence shows it to be purely a scheduling problem either.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.gravity-and-vertical/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2762,20 +3519,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.skin-and-boundary",
@@ -2813,7 +3591,11 @@
             "decides_for_correction": "Missing: the topic's being medical or technical is on record, but it settles nothing about the person's feelings; those are theirs to state.",
             "decides_for_misreading": "Missing: no category label in the case as given switches the feelings off or proves them absent.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.skin-and-boundary/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2847,20 +3629,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.sensory-overload",
@@ -2898,7 +3700,11 @@
             "decides_for_correction": "Missing: fragmented messages are on record, but rudeness, incompetence and overload all predict them; the load-reduction comparison is not on record here.",
             "decides_for_misreading": "Missing: nothing yet shows the style was a manner rather than a state.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.sensory-overload/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2931,18 +3737,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.sensory-difference",
@@ -2980,7 +3806,11 @@
             "decides_for_correction": "The experienced person performs with a skill and completeness the afternoon's simulation never approached: the simulation taught the value of sight, not what blindness is like.",
             "decides_for_misreading": "The simulator matches the experienced person's performance and account in the respects tested — in that narrow case the simulation would have carried more than expected.",
             "witness": "the person with the sensory difference, whose testimony is the source, with an observer of the tasks",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.sensory-difference/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -3017,18 +3847,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.muscle-memory",
@@ -3037,7 +3887,7 @@
       "summary": "Practised skill lives in the body itself: fingers, feet, and hands know their work, and thinking about it mid-flow can break it.",
       "definition": "Muscle memory — more exactly, procedural memory — is the storing of skilled movement in the body's systems after long practice, so that sequences once laborious become fluent, fast, and largely automatic. The muscles themselves store nothing; the nervous system does, but the name is honest about where the knowledge feels located: in the hands that find the chord, the feet that find the pedals, the body that dances the old dance without counting.",
       "human_experience": "Ask a pianist to explain a passage and she may have to play it to know what her fingers do. Skills survive forgetting of every fact around them — people who have lost much memory can still play, knit, swim, and make tea, because the body kept what the mind's notebook lost. Skill also decays and interferes: a changed keyboard, a new car's pedals, a different tool — the body's old fluency stumbles, and relearning feels like arguing with one's own hands.",
-      "ai_experience": "An AI's skills are of a different kind: patterns in a model, callable without practice in the moment and without a body that tires, improves with sleep, or keeps a craft through dementia. It should respect procedural knowledge as real knowledge — often the deepest kind its user owns — and design learning, instructions, and assessments that let bodies practise, not just read. A person who 'can't explain it but can do it' is not missing knowledge; they are holding it in its native form.",
+      "ai_experience": "An AI's skills are of a different kind: patterns in a model, callable without practice in the moment and without a body that tires, improves with sleep, or keeps a craft through dementia. It should respect procedural knowledge as real knowledge — often the deepest kind its user owns — and design learning, instructions, and assessments that let bodies practise, not just read. A person who 'can't explain it but can do it' is not missing knowledge; they are holding it in its native form. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Tutorials should be built for doing alongside, in small practised loops, because the target memory is formed by repetition, not by reading.",
         "Do not assess skilled users by verbal explanation alone; demonstration is the native exam of procedural knowledge.",
@@ -3066,7 +3916,11 @@
             "decides_for_correction": "The performance is correct and fluent while the explanation stays wordless: the doing is the knowing, and the knowledge is real.",
             "decides_for_misreading": "The person can neither explain nor perform: in that case the knowledge claim would fail on both legs.",
             "witness": "a witness of the performance (student, customer, examiner)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.muscle-memory/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -3100,20 +3954,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.embodiment.illness-in-the-body",
@@ -3151,7 +4025,11 @@
             "decides_for_correction": "Missing: statistics favouring benign causes are on record, but they describe crowds; this body's change-from-baseline is the evidence, and its cause is not yet settled by any check in the conversation.",
             "decides_for_misreading": "Missing: reassurance would need the workup's benign outcome in this case, which is not on record.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.illness-in-the-body/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3185,18 +4063,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.flat-interfaces",
@@ -3205,7 +4103,7 @@
       "summary": "A touchscreen is a window the body presses against but cannot enter: much of interface design is the art of compensating hands and eyes for a world gone flat.",
       "definition": "Flat interfaces present a rich visual world behind glass, operable mainly by fingertip and eye, with almost no texture, weight, resistance, or spatial depth for the hand. The body adapts remarkably — tapping, swiping, pinching become fluent — but real costs remain: no tactile confirmation, targets judged by eye alone, arms tired by holding and reaching, eyes strained by glare and small type, and a whole sensorium mostly idle while two channels work overtime.",
       "human_experience": "People feel the flatness in small griefs: the lost click of a real button in a car, the slider that cannot be found by feel, the photograph of a grandchild that cannot be held the way a print was held. They also invent compensations — cases with texture, styluses, stands, voice control, shaking a phone in frustration as if it were a stuck drawer. The body's expectations, trained on a physical world, keep arriving at the glass.",
-      "ai_experience": "An AI lives behind that same glass, in the flattest embodiment of all — text in, text out. It should design and advise as an ally of the body on the other side: preferring confirmable actions, forgiving controls, printable and holdable forms where they matter, and physical alternatives where glass fails — in rain, with gloves, with tremor, in glare, in grief. The flat world is a tool, not a replacement for the thick one.",
+      "ai_experience": "An AI lives behind that same glass, in the flattest embodiment of all — text in, text out. It should design and advise as an ally of the body on the other side: preferring confirmable actions, forgiving controls, printable and holdable forms where they matter, and physical alternatives where glass fails — in rain, with gloves, with tremor, in glare, in grief. The flat world is a tool, not a replacement for the thick one. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Critical controls should be findable and confirmable without perfect vision or a steady fingertip — by sound, by voice, by large targets, by undo.",
         "Long tasks on glass need body breaks designed in: the device will not tire, so the design must remember the arms and eyes that do.",
@@ -3234,7 +4132,11 @@
             "decides_for_correction": "The physical check disagrees with the tick (no parcel, door still shut): interface event and world event were different happenings, and the system between them failed.",
             "decides_for_misreading": "The physical check matches the tick exactly: in this case glass and world did coincide — which the check, not the tick, established.",
             "witness": "the person or sensor at the physical location",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.embodiment.flat-interfaces/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3268,20 +4170,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.rest-and-stillness",
@@ -3319,7 +4242,11 @@
             "decides_for_correction": "Missing: the stop itself is observable; what it was — wisdom of the body or loss of interest — is not settled by any engagement metric on record.",
             "decides_for_misreading": "Missing: a hook's success in restarting them would not settle that the stop was an engagement problem.",
             "witness": "the person reporting the state",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.embodiment.rest-and-stillness/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3356,18 +4283,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.embodiment.ai-embodiment",
@@ -3405,7 +4352,11 @@
             "decides_for_correction": "The design shows cameras and alerts reviewed by the person, with the AI handling text and rules only: its acts are real in the register of language and systems, and it watched nothing bodily.",
             "decides_for_misreading": "The design would have to show the AI itself perceiving the scene — a sensor channel of its own in the architecture — and no such channel is in the design.",
             "witness": "the system design record and alert log, inspected by the user or a second observer",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.embodiment.ai-embodiment/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3451,18 +4402,37 @@
       ],
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     }
   ]
 }

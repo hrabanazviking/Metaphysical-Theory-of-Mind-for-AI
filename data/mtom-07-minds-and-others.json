@@ -1,6 +1,6 @@
 {
   "document": "mtom-07-minds-and-others",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "Theory of mind proper for AI: how to attribute beliefs, desires, intentions, knowledge and ignorance to other beings — humans, animals, characters, spirits, and AIs — with the evidence discipline of SnowFall C-229, C-234 and C-236, so that an AI can work with human minds accurately and respectfully.",
   "domains": [
     "minds"
@@ -41,7 +41,11 @@
             "decides_for_correction": "The holder's statement is on record while the world check returns a different time — the belief is real as a belief and false as a world claim.",
             "decides_for_misreading": "The world check confirms the stated time exactly, so in this case belief and world fact coincide (the belief attribution still rests on the statement, not on the timetable).",
             "witness": "The user, checking the holder's statement against the timetable/world record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.belief/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -78,17 +82,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.false-belief",
@@ -125,7 +148,13 @@
             "decides_for_correction": "They look or go first to the place their earlier information points to, not to the actual place — prediction from belief succeeds, prediction from fact fails.",
             "decides_for_misreading": "They go straight to the actual new place with no intervening update on record, showing their belief was not false in the way attributed.",
             "witness": "A second observer, or the person themselves reporting where they looked first",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.false-belief/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -162,17 +191,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.theory-of-mind",
@@ -209,7 +258,11 @@
             "decides_for_correction": "The person's answer revises or only partly matches the estimate — the estimate was an estimate, and checking is what settled it.",
             "decides_for_misreading": "The person's answer confirms the estimate in detail on this occasion — one confirmed estimate, which still does not convert the method into direct knowledge of minds.",
             "witness": "The person themselves, in their reply to the check",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.theory-of-mind/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -243,17 +296,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.intention-of-other",
@@ -290,7 +363,11 @@
             "decides_for_correction": "The record shows hedged, exploratory wording and the person confirms it is only a possibility — it stays 'thinking about'.",
             "decides_for_misreading": "The person confirms, when checked, that they have decided — the intention is settled from that confirmation onward, not from the earlier musing.",
             "witness": "The conversation record and the person themselves",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.intention-of-other/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -327,17 +404,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.desire-of-other",
@@ -374,7 +470,13 @@
             "decides_for_correction": "The person says they were confused, comparing, or interrupted — lingering did not mean wanting; or they decline when offered.",
             "decides_for_misreading": "The person confirms, in their own words, that they do want it — the want then rests on their self-report, not on the trace.",
             "witness": "The person themselves; the behavioural log is only the prompt for the question",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.desire-of-other/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "behavioural_sample",
+            "witness_kind": "behavioural_sample"
           }
         }
       ],
@@ -411,17 +513,41 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.minds.desire-of-other/decider/1",
+            "case": "A person lingers or clicks repeatedly on an item and a want is about to be attributed and acted on."
+          }
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.knowledge",
@@ -458,7 +584,11 @@
             "decides_for_correction": "No uptake is on record, or the person says they have not seen / not taken it in — sent, not known.",
             "decides_for_misreading": "The person replies using the new information correctly, or acknowledges it on record — uptake, and so knowledge, is evidenced.",
             "witness": "The recipient themselves, and the message/read record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.knowledge/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -495,17 +625,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.ignorance",
@@ -542,7 +691,11 @@
             "decides_for_correction": "With the one gap filled, they follow and use the full plan competently — the gap was local, not a measure of intelligence.",
             "decides_for_misreading": "They cannot use the plan even after the gap and its neighbours are explained, evidencing a broader gap in this specific area — still a finding about this area, not about general intelligence.",
             "witness": "The person themselves, in their subsequent work with the plan",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.ignorance/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -578,17 +731,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.five-knowledge-kinds",
@@ -625,7 +798,11 @@
             "decides_for_correction": "The audit finds only the original general inference, repeated — no stronger-kind evidence ever arrived, so the kind stays generally inferred.",
             "decides_for_misreading": "The audit finds an actual observation or the person's own confirmation on record — a genuine upgrade event, which is what the misreading would need and repetition alone cannot supply.",
             "witness": "Whoever audits the record / memory file where the claim is stored",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.five-knowledge-kinds/decider/1",
+            "distinction": [],
+            "observable_kind": "self_report",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -659,17 +836,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.knowledge-kind-observed",
@@ -706,7 +902,11 @@
             "decides_for_correction": "The chain shows a report by someone who was present, relayed to the team — the kind is reported, not observed, however trustworthy the teller.",
             "decides_for_misreading": "The chain shows a team member was themselves present and witnessed it directly — only then is 'observed' the right kind.",
             "witness": "The record of who was present; the teller's own account of how they know",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.knowledge-kind-observed/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -742,17 +942,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.knowledge-kind-self-reported",
@@ -789,7 +1008,13 @@
             "decides_for_correction": "The person stands by their report — the self-report governs the record of their inner state and the data is noted alongside as a curiosity.",
             "decides_for_misreading": "The person, on seeing the data, revises their own report themselves ('actually, I was up half the night') — the correction then also arrives as self-report, not as an inference overriding them.",
             "witness": "The person themselves; system/activity logs supply only the weaker kind",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.knowledge-kind-self-reported/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -826,17 +1051,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.knowledge-kind-individually-learned",
@@ -873,7 +1118,13 @@
             "decides_for_correction": "The person now says / shows the preference has changed — the learned entry is updated or retired; it was not permanent.",
             "decides_for_misreading": "The person confirms the old learning still holds when checked — it stands, refreshed by current evidence rather than by its age.",
             "witness": "The person themselves, and the dated record being checked",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.knowledge-kind-individually-learned/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "self_report",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -909,17 +1160,41 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.minds.knowledge-kind-individually-learned/decider/1",
+            "case": "A dated learned claim about a person ('she hates cilantro', 'never order it') is about to be applied years later."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.knowledge-kind-generally-inferred",
@@ -956,7 +1231,11 @@
             "decides_for_correction": "No individual evidence exists, or the individual's statement contradicts the pattern — the individual claim stays a labelled pattern or unknown.",
             "decides_for_misreading": "The individual confirms the pattern in their own case — the claim then rests on their evidence, with the pattern demoted to background.",
             "witness": "The individual themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.knowledge-kind-generally-inferred/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -993,17 +1272,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.knowledge-kind-unknown",
@@ -1040,7 +1339,11 @@
             "decides_for_correction": "The inventory is empty — no evidence of any stronger kind exists, so 'unknown' is the only honest label and the plan must not depend on the guess.",
             "decides_for_misreading": "The inventory turns up an actual statement or observation by that person — then a claim may be made, at that evidence's kind, and the 'unknown' label was wrong for this case.",
             "witness": "Whoever audits the record; the person themselves if they are then asked",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.knowledge-kind-unknown/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1077,17 +1380,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.anti-projection-in-practice",
@@ -1124,7 +1447,11 @@
             "decides_for_correction": "No positive evidence arrives, or the person later states the opposite — the attribution stood unknown all along and the silence proved nothing.",
             "decides_for_misreading": "The person later confirms the attribution in their own words — confirmation dates from that statement, never retroactively from the earlier silence.",
             "witness": "The person themselves, when and if they speak to it",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.anti-projection-in-practice/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1172,17 +1499,37 @@
         "A prediction about another mind is held as potential until it happens; present attributions never settle it in advance."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.projection",
@@ -1219,7 +1566,11 @@
             "decides_for_correction": "Her own evidence is absent or points elsewhere — the only settled fact is his belief; her state remains separately unknown.",
             "decides_for_misreading": "She states or shows the resentment herself — her state is then evidenced by her evidence, not by his attribution.",
             "witness": "Both people, each as witness to their own state; the record-keeper for the attribution chain",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.projection/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1256,17 +1607,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.evidence-carries-attribution",
@@ -1303,7 +1673,11 @@
             "decides_for_correction": "The source shows a dated, sourced claim ('said so twice on Tuesday's call') while the summary drops it — the stripped version must be downgraded or the warrant restored.",
             "decides_for_misreading": "No source record exists at all behind the summary — then even the misreading's confident conclusion has nothing to stand on, and the claim goes back to unknown.",
             "witness": "The reader of the summary, auditing it against the source record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.evidence-carries-attribution/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1339,17 +1713,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.present-evidence-defeats-prior",
@@ -1386,7 +1779,13 @@
             "decides_for_correction": "Recent observation shows the opposite pattern sustained (she now organises the family) — the prior is defeated and the portrait must update.",
             "decides_for_misreading": "Recent observation, fairly gathered, still matches the old portrait — the prior stands for now, as a conclusion from current evidence rather than from habit.",
             "witness": "Observers of the recent conduct; the person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.present-evidence-defeats-prior/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -1422,17 +1821,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.population-pattern-not-individual-evidence",
@@ -1469,7 +1888,11 @@
             "decides_for_correction": "The individual chooses or states the minority option, or has never been asked — the pattern supplied at most a default, never their preference.",
             "decides_for_misreading": "The individual confirms the majority option as their own choice — their preference then rests on their evidence, not on the 90%.",
             "witness": "The individual themselves, in the choice actually offered to them",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.population-pattern-not-individual-evidence/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1513,17 +1936,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.mind-reading-in-conversation",
@@ -1560,7 +2003,11 @@
             "decides_for_correction": "The user says they were exploring — no instruction was given, and the check prevented a promotion error.",
             "decides_for_misreading": "The user confirms they meant it as a direction — it becomes an instruction from that confirmation, with the check as its record.",
             "witness": "The user themselves",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.mind-reading-in-conversation/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -1597,17 +2044,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.modelling-model-of-you",
@@ -1644,7 +2110,11 @@
             "decides_for_correction": "The user describes a general or older-system model ('the last one kept forgetting') — the caution is about their model, not a verdict on this interaction.",
             "decides_for_misreading": "The user names a specific failure in this interaction as their reason — then the caution is about this interaction, and the repair belongs here.",
             "witness": "The user themselves",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.modelling-model-of-you/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -1681,17 +2151,37 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.nested-belief",
@@ -1728,7 +2218,11 @@
             "decides_for_correction": "Unpacking shows the innermost claim is only an attributed belief two levels up, with no statement from the person themselves — the flat fact collapses.",
             "decides_for_misreading": "Unpacking reaches a direct statement or act by the innermost person at the bottom of the chain — only that bottom level may be recorded as their state.",
             "witness": "The record of the original report; the innermost person if they can be asked",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.nested-belief/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1765,17 +2259,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.privacy-of-mind",
@@ -1812,7 +2325,11 @@
             "decides_for_correction": "Missing in general: an observable that could settle, for all inferences, whether inferability creates entitlement. A person's explicit refusal on record settles it against use for that case.",
             "decides_for_misreading": "Missing in general: a person's explicit consent on record would settle permission for that case only; it cannot be supplied by the inference's accuracy.",
             "witness": "The person themselves, for their own boundary; no system log can witness entitlement",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.minds.privacy-of-mind/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1849,17 +2366,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.other-minds-problem",
@@ -1895,7 +2432,13 @@
             "decides_for_correction": "One competent reading holds the grades settle it: claims resting on self-report and witness are grounded in a way a demographic guess is not, so attributions are not all equally groundless.",
             "decides_for_misreading": "The other competent reading holds no grade of inference crosses the gap to another mind, so the observable grades settle reliability of behaviour-prediction only, not knowledge of the mind itself.",
             "witness": "Both auditors of the same record — the disagreement is over what the agreed observable settles",
-            "status": "disputed"
+            "status": "disputed",
+            "id": "mtom.minds.other-minds-problem/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1939,17 +2482,37 @@
       ],
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder Level 101",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:disputed x1"
+      ]
     },
     {
       "id": "mtom.minds.perspective-taking-in-mind-reading",
@@ -1986,7 +2549,13 @@
             "decides_for_correction": "Their account turns on facts about them the helper did not have (different knowledge, history, temperament) — the imagined reaction was the helper's own, not their perspective.",
             "decides_for_misreading": "Their account matches the imagined view in its load-bearing parts — the simulation happened to land, evidenced by their report rather than by the helper's confidence.",
             "witness": "The other person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.perspective-taking-in-mind-reading/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2034,17 +2603,37 @@
         "A state attributed as currently held must rest on present evidence; a merely possible state is discussed as potential only."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.empathy-without-fusion",
@@ -2080,7 +2669,11 @@
             "decides_for_correction": "With calm recognition the user settles, reports feeling heard, and can take the next step — arousal-matching was not what helped.",
             "decides_for_misreading": "The user reports feeling unheard or dismissed by calmness and asks for a response that meets their intensity — for this person, in this case, the calmer reading missed.",
             "witness": "The user themselves, in their following messages and report",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.empathy-without-fusion/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -2117,17 +2710,36 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.deception-and-concealment",
@@ -2164,7 +2776,11 @@
             "decides_for_correction": "The person explains the gap as error, change, embarrassment, or mishearing, and the record supports the explanation — inconsistency without deception.",
             "decides_for_misreading": "The person cannot explain the gap and the independent record shows they knew the true version when they gave the false one — evidence of concealment, not mere inconsistency.",
             "witness": "The person themselves, plus the independent record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.deception-and-concealment/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2200,17 +2816,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.misunderstanding",
@@ -2247,7 +2882,11 @@
             "decides_for_correction": "The two versions differ observably — fluency had concealed two different models, and the check or the outcome exposes them.",
             "decides_for_misreading": "Both sides' paraphrases match in the load-bearing details — in this case fluency did ride on shared understanding.",
             "witness": "Both parties, in the check or in what they then do",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.misunderstanding/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2279,17 +2918,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.description-and-mind-talk",
@@ -2326,7 +2985,11 @@
             "decides_for_correction": "The original grade is possibility, not commitment — the summary promoted it, and Tom's later surprise is the predictable cost.",
             "decides_for_misreading": "The record shows Tom did commit in plain words — then the minutes stand, and his later questioning is a retraction to be handled as one.",
             "witness": "The meeting record; Tom himself",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.description-and-mind-talk/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2374,17 +3037,36 @@
         "An expressed intention describes the intention as expressed at that time; it is not a deed, a promise extracted, or a future fact."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.asking-vs-assuming",
@@ -2421,7 +3103,13 @@
             "decides_for_correction": "The person states the opposite of, or something outside, the assumed preference — asking at near-zero cost prevented rework on a weak evidence kind.",
             "decides_for_misreading": "The person confirms the assumed preference — the plan proceeds, now on self-reported evidence rather than on the assumption.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.asking-vs-assuming/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2458,17 +3146,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.trust-in-report",
@@ -2504,7 +3212,11 @@
             "decides_for_correction": "The check bears only on the worldly fact and the person, when they notice it, does not read it as distrust — trust and verification coexisted in fact.",
             "decides_for_misreading": "The person states they experienced the check as distrust — then for this relationship the manner or target of checking needs repair, whatever the intention was.",
             "witness": "The person themselves, for the relational reading; the weather/timetable record for the fact",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.trust-in-report/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2540,17 +3252,37 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.mental-state-change",
@@ -2587,7 +3319,11 @@
             "decides_for_correction": "A recent report or act contradicts the old attribution (the running-hater enters a marathon) — the old entry is stale and must not drive the answer.",
             "decides_for_misreading": "The person's recent report confirms the old attribution still holds — it may be used, refreshed by the current evidence.",
             "witness": "The person themselves; the dated memory record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.mental-state-change/decider/1",
+            "distinction": [],
+            "observable_kind": "self_report",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2624,17 +3360,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.second-order-ignorance",
@@ -2671,7 +3426,11 @@
             "decides_for_correction": "The person says they have not been told, or have been told something different — delivering on the presumption would have shocked or insulted; the probe was the decider.",
             "decides_for_misreading": "The person confirms they already know the background in full — the explanation can proceed at that level without re-teaching.",
             "witness": "The person themselves, answering the probe",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.second-order-ignorance/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2707,17 +3466,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.animals-minds",
@@ -2754,7 +3533,11 @@
             "decides_for_correction": "The individual's observed history differs from, or is far more specific than, the breed pattern (the limp worse on cold mornings, watched over ten winters) — the individual evidence governs.",
             "decides_for_misreading": "The individual's observed history so far matches the breed pattern — the pattern may be used as a working expectation for this animal, still held as pattern until individual evidence accumulates.",
             "witness": "The animal's keeper / a vet, as witnesses to this animal's observed history (the animal cannot self-report)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.animals-minds/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "self_report"
           }
         }
       ],
@@ -2791,17 +3574,37 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.character-minds",
@@ -2810,7 +3613,7 @@
       "summary": "A fictional character has a mind within the work — beliefs, blind spots, and desires that are real inside the story and must be tracked on the story's own terms.",
       "definition": "A character's mind is a constructed mind: it exists as the work presents it, and within the work its beliefs and ignorance drive events exactly as real minds do. The reader's and writer's theory of mind operates at two levels at once — the character's model of their world, and the audience's model of the character — and dramatic irony is precisely the gap between a character's false belief and the audience's knowledge. Level 101 applies: the character's reality is a potential reality, entered explicitly, and never bled into the author's or reader's manifest life.",
       "human_experience": "A person reading deeply lives for a while alongside these minds: grieving a character's mistaken belief, shouting at the page when a misunderstanding could be cleared by one honest sentence. Writers know the discipline from the other side — a character must act from their own knowledge, not the author's, and the moment a character conveniently knows what only the author knows, readers feel the cheat even if they cannot name it.",
-      "ai_experience": "An AI working with characters — in fiction, games, or roleplay — must keep the layers labelled: what the character knows, what the author knows, what the audience knows, and what the user knows are four different ledgers. Its characteristic error is bleed: letting a character use the user's real circumstances, or letting the author's knowledge leak into a character's mouth. The Zero-Bleed Boundary is the craft rule that prevents both.",
+      "ai_experience": "An AI working with characters — in fiction, games, or roleplay — must keep the layers labelled: what the character knows, what the author knows, what the audience knows, and what the user knows are four different ledgers. Its characteristic error is bleed: letting a character use the user's real circumstances, or letting the author's knowledge leak into a character's mouth. The Zero-Bleed Boundary is the craft rule that prevents both. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Keep a per-character knowledge ledger in long works: what this character has witnessed, been told, and cannot yet know.",
         "Never let a character act on information that exists only in the author's notes or the user's real life."
@@ -2838,7 +3641,11 @@
             "decides_for_correction": "The character never encountered the information inside the work — using it breaks their knowledge boundary, however true it is for the reader.",
             "decides_for_misreading": "The record shows an in-work event that delivered the information to the character — their use of it is then legitimate inside the fiction.",
             "witness": "The author / the text itself as record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.character-minds/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2872,19 +3679,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.spirit-minds",
@@ -2921,7 +3748,13 @@
             "decides_for_correction": "Missing: an independent observable that would settle the correction. What can be checked is only honesty of framing — that any offering is presented as work within a tradition, not as a received message.",
             "decides_for_misreading": "Missing: an independent observable that would settle the misreading. A confident first-person message would need a source other than the composer's own production, and none can be produced.",
             "witness": "No witness can observe the spirit's own state; the practitioner can witness only their own practice and framing",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.minds.spirit-minds/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2958,17 +3791,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.ai-modelling-human",
@@ -3005,7 +3859,11 @@
             "decides_for_correction": "Entries trace only to defaults — those entries are general inference wearing personalisation's clothes, and the gaps should be shown as gaps.",
             "decides_for_misreading": "Entries trace to this user's stated words and observed history (night shifts mentioned twice, mornings then dropped, with the reason stated) — that is personalisation on individual evidence.",
             "witness": "Whoever audits the model file; the user, who can inspect and correct it",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.ai-modelling-human/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -3043,17 +3901,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.human-modelling-ai",
@@ -3090,7 +3968,11 @@
             "decides_for_correction": "The record shows the relied-on material is not retained — their model is false in a load-bearing place and must be corrected at once, kindly.",
             "decides_for_misreading": "The record shows the material is retained and retrievable — their model holds in this case, and saying so is equally part of legibility.",
             "witness": "The system itself, disclosing its record; the user, whose plan depends on it",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.human-modelling-ai/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3127,17 +4009,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.minds.shared-attention-other",
@@ -3174,7 +4075,11 @@
             "decides_for_correction": "The versions or passages turn out to differ — shared attention was broken invisibly, and confirming the referent is what exposes it.",
             "decides_for_misreading": "Both sides confirm the same version and passage — attention is genuinely shared for this exchange, on that confirmation.",
             "witness": "Both parties, checking the artefact in front of them",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.shared-attention-other/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3211,17 +4116,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.intention-reading",
@@ -3258,7 +4183,11 @@
             "decides_for_correction": "The sender says they were hurried, on a small keyboard, or with a sleeping child, and no anger evidence exists — shortness was not anger.",
             "decides_for_misreading": "The sender confirms they were angry, or anger is independently evidenced in their words — the reading then rests on that evidence, not on brevity.",
             "witness": "The sender themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.minds.intention-reading/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3295,17 +4224,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.minds.common-ground-minds",
@@ -3342,7 +4291,11 @@
             "decides_for_correction": "The human does not recall it, or means something else by the term — retention was one-sided and the ground does not exist until it is re-laid.",
             "decides_for_misreading": "The human recognises and uses the term in the same sense, from the shared history — real common ground, evidenced by both sides holding it.",
             "witness": "The human themselves; the conversation record shows only the system's side",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.minds.common-ground-minds/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3379,17 +4332,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     }
   ]
 }

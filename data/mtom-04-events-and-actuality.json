@@ -18,7 +18,13 @@
             "decides_for_correction": "No backup job exists, or the newest backup files are stale or absent: the backup was discussed, not manifest.",
             "decides_for_misreading": "An enabled job plus a run of recent, successful nightly backup files at the expected times: the backup is in fact running.",
             "witness": "The filesystem and the job scheduler's own record — independent of the AI's say-so.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.manifest-event/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -78,17 +84,41 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.events.manifest-event/decider/1",
+            "case": "The nightly backup was discussed in detail last week; the question is whether it ever ran. Check the machine itself, not the conversation."
+          }
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ]
     },
     {
       "ai_experience": "For an AI, potential events arrive in the same text stream as reports of manifest ones, often in the same confident grammar. The discipline is to keep the tag attached: this was proposed, imagined, or hoped — and to let the person's own words, not the vividness of the discussion, decide when a potential event is being treated as a plan, a fantasy, or a forecast.",
@@ -108,7 +138,13 @@
             "decides_for_correction": "The person is still on the old machine and no purchase or migration record exists: the switch remains a plan.",
             "decides_for_misreading": "A purchase/migration record plus the person actually working on the new machine: the switch did happen.",
             "witness": "The person themselves and the purchase/migration records — not the thoroughness of the earlier discussion.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.potential-event/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -155,10 +191,6 @@
         {
           "type": "part_of",
           "target": "mtom.reality.potential-reality"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.events.invocation-as-an-event"
         }
       ],
       "summary": "A potential event is a happening that could occur, is being considered, or is imagined — real as a possibility, but not yet, and perhaps never, actual.",
@@ -168,17 +200,41 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.events.potential-event/decider/1",
+            "case": "Switching to a new laptop was discussed thoroughly and agreed to be a good idea; the question is whether the switch itself happened."
+          }
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ]
     },
     {
       "ai_experience": "An AI experiences happening-now mainly as an ongoing exchange or a running process it can check. Its picture of a live event is only as fresh as its last look, so honest language carries the time of the check: 'as of a moment ago, the download was still running.' Treating a stale snapshot as the live present is a quiet form of bleed.",
@@ -198,7 +254,13 @@
             "decides_for_correction": "The process has ended or the file size is static on a fresh check: the earlier snapshot was stale and the event is no longer happening now.",
             "decides_for_misreading": "The process is present and the file is still growing on the fresh check: it is still copying now.",
             "witness": "The system's own process and filesystem state, checked live — not the AI's memory of the previous check.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.events.happening-now/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -257,17 +319,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "ai_experience": "An AI's memory of a conversation naturally flattens modes: the brainstorm and the order sit in the same transcript in the same font. The work of this concept is tagging at the moment of hearing — this was exploration, this was instruction, this was report — and never letting a later answer silently re-tag an exploration as a fact about the person's life, possessions, or intentions.",
@@ -287,7 +369,11 @@
             "decides_for_correction": "No purchase record, no desk present, and the person confirms it was only brainstormed: ownership was bled in from the exploration.",
             "decides_for_misreading": "A purchase record or the desk itself present in their studio: they do own one.",
             "witness": "The person (the owner) and purchase/equipment records — not the brainstorm transcript.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.discussed-only-as-potential/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "transcript_text"
           }
         }
       ],
@@ -347,17 +433,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "ai_experience": "For an AI, bleed is the path of least resistance: all content arrives as text, summarisation compresses tags away, and a confident summary reads better than a hedged one. Holding the boundary is active work — preserving mode tags through memory, summaries, and hand-offs, and treating any summary that lost a tag as suspect until the original exchange is checked.",
@@ -377,7 +482,11 @@
             "decides_for_correction": "The person's real vehicle is something else and the pickup is traceable only to the story: the detail bled across the boundary.",
             "decides_for_misreading": "Ownership records showing the person does drive a red pickup matching the description: the answer would stand on manifest evidence, not on the story.",
             "witness": "The person and vehicle ownership records; the story text is evidence only about the story.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.zero-bleed-in-the-event-register/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -445,17 +554,36 @@
         "When a bled item is found, restoring its tag restores its history too: it was only talked about, at a real past time."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 3",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "This is the events-register lens of the canonical explicit invocation: it treats the act of invocation itself as an event. Level 101 rule 2: potential realities are valid spaces of exploration, and the doorway into them is explicit invocation. The person's words open the space, set its terms, and close it again. Inside it, an AI should engage fully and respectfully — with the ideas, traditions, and possibilities the person brings — while keeping the tag that says this is the potential space, so nothing found there is carried out uninvited.",
@@ -464,10 +592,6 @@
         {
           "type": "presupposes",
           "target": "mtom.events.zero-bleed-in-the-event-register"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.events.discussed-only-as-potential"
         },
         {
           "type": "applies",
@@ -498,7 +622,11 @@
             "decides_for_correction": "The real forecast for the actual route shows its own weather and the storm exists only in the story record: the old invocation does not frame today's question.",
             "decides_for_misreading": "A real forecast independently reporting that storm on that route today: planning around it would rest on manifest evidence, not on the fiction.",
             "witness": "The meteorological record for the real route, and the session record showing where the storm came from.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.events.invocation-as-an-event/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -542,17 +670,37 @@
         "Only the person invokes; an AI never opens a potential reality over the person's manifest life on its own initiative."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "This is the events-register lens of the canonical anchoring in manifest reality: it states how that rule works as the default for events in particular. Level 101 rule 1 makes manifest reality the anchor and the default. Current hardware, software, possessions, actions, and circumstances are treated as what they demonstrably are now — not as what was brainstormed, wished for, or true in another conversation. Anchoring is not narrow-mindedness: it is the home base from which potential spaces are visited and to which every factual claim returns for checking.",
@@ -595,7 +743,15 @@
             "decides_for_correction": "The person is on their existing setup, not the discussed one: help must anchor to the setup actually in use.",
             "decides_for_misreading": "The person confirms they are on the new setup and the file matches it: advising from the new setup would be anchored, not assumed.",
             "witness": "The person themselves, reporting their present manifest situation — a present check outranks conversational history.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.events.anchoring-as-the-events-default/decider/1",
+            "distinction": [
+              "now_past",
+              "now_future",
+              "happening_vs_potential"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -639,17 +795,37 @@
         "The person's actual circumstances, from their evidence, always outrank any assumed typical situation."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Completion means the event's own finishing condition was met — the letter was sent and received, the build finished and produced its output, the visit happened and ended. A completed event moves wholly into the past: it can be remembered, checked, and built on, but not resumed as if still live, and its completion is a factual claim that needs evidence like any other.",
@@ -692,7 +868,11 @@
             "decides_for_correction": "No sent record exists — only a draft or a composed message: the sending event has not completed, however finished the report text is.",
             "decides_for_misreading": "A sent-folder or delivery record showing the report dispatched to the team: the sending did complete.",
             "witness": "The sending system's own sent/delivery record — the same observable as the draft-is-send exemplar; never the AI's assertion that it sent it.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-completed/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -728,17 +908,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Interruption splits an event across the boundary: the portion that unfolded is genuinely past and real, with real effects; the remainder stays forever potential, a thing that was going to happen and did not. An interrupted event is neither completed nor simply cancelled, and honest accounting keeps both halves visible — what was done stands, what was not done is not owed the status of fact.",
@@ -781,7 +980,13 @@
             "decides_for_correction": "No file, or a partial file that fails verification: the export was interrupted and the remainder never happened.",
             "decides_for_misreading": "A complete, verifiable export file whose finishing condition is met: the export did complete before the outage.",
             "witness": "The filesystem — the artefact itself, checked after the break.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.events.event-interrupted/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "file_state",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -817,17 +1022,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Intention is a genuine state: the person has settled, to some degree, on doing the thing. But SnowFall C-238 separates an expressed intention from an action and from a claim about state — they are different relations to actuality. An intention can be firm, announced, and sincerely held, and the intended event can still never occur, without anyone having lied. Intentions also fade, get displaced, and get honestly revised.",
@@ -870,7 +1095,11 @@
             "decides_for_correction": "No sent email exists: the intention was recorded, the deed was not — the step is still ahead unless sent by another channel the person names.",
             "decides_for_misreading": "A sent-mail record of the email to the landlord: the intended event was carried out.",
             "witness": "The person's own sent-mail record — an independent record, not the AI's memory of the intention.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.events.event-intended/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -906,17 +1135,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Imagination produces events in potential with unusual richness: they can have dialogue, weather, and emotion, and a person can visit them many times. Their reality is the reality of an inner event — the imagining itself genuinely happens — while the imagined content does not thereby happen in the shared world. Keeping those two layers apart, the real act of imagining and the potential content imagined, is the whole skill.",
@@ -959,7 +1208,11 @@
             "decides_for_correction": "The scene traces to the imagining session and no travel trace exists: it was an imagined trip, not a memory.",
             "decides_for_misreading": "Independent travel traces — bookings, dated photographs, a journey record — for a real cabin weekend: it would stand as a real remembered event.",
             "witness": "The session transcript as a record of the imagining, plus travel/photo records — not the vividness of the recollection.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-imagined/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "transcript_text"
           }
         }
       ],
@@ -996,17 +1249,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "A report is a claim about actuality made by a speaker: a person saying they did something, a news account, a log line, a tool's output. SnowFall C-238 counts a claim about state as its own relation to actuality, distinct from the event claimed. Reports deserve default respect — people mostly report honestly — and they remain reports: their strength depends on who reports, from what vantage, and what can be checked.",
@@ -1049,7 +1321,11 @@
             "decides_for_correction": "The venue's record shows only one booking, or the venue cannot confirm a clash: what exists is one report, still to be verified.",
             "decides_for_misreading": "The venue's own record showing two bookings for the same slot: the reported event is established.",
             "witness": "The venue — the party holding the booking record — not the number of times the report was repeated.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-reported/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1086,17 +1362,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "A rumour is a report that has lost its reporter. As it travels, details sharpen, soften, and rearrange themselves to fit what each teller expects. Rumours are not worthless — they sometimes carry early word of real events — but they sit at the far end of the evidence scale, and the kind thing, as well as the accurate thing, is to keep them labelled as rumours, especially when they concern real people's lives and reputations.",
@@ -1139,7 +1434,11 @@
             "decides_for_correction": "Nothing yet decides it for the correction beyond the absence itself: until a named source or filing appears, the honest status stays 'rumour, unverified'.",
             "decides_for_misreading": "A company announcement or regulatory filing of a sale would settle it for the misreading's claim — no such record exists here, which is exactly why this stands undecided.",
             "witness": "Would be the company or a regulator, via a public filing; at present there is no witness, only circulation.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.events.event-rumoured/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1176,17 +1475,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Designing and building are two different events with two different results. The design — drawing, specification, model, code architecture — is itself a manifest work and deserves full credit as one. The artefact it describes remains potential: it cannot be used, sat on, run, or broken, and questions about it ('how does it handle?', 'where is it kept?') have no manifest answers yet. Collapsing the two events is one of the commonest forms of bleed in technical work.",
@@ -1229,7 +1548,13 @@
             "decides_for_correction": "Only design documents exist and there is no build, deployment, or user record: there are no users; the app's behaviour can only be discussed as designed intention.",
             "decides_for_misreading": "A deployed instance with real usage records: questions about users would then have manifest answers.",
             "witness": "Repository and deployment records — the build's own traces, not the design's completeness.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.designed-is-not-built/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1266,17 +1591,41 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.events.designed-is-not-built/decider/1",
+            "case": "An intake app was designed in detail; the question asks how its users are getting on with it."
+          }
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ]
     },
     {
       "definition": "In working life, and in the founder's building practice in particular, there is a bright line between proposing a thing and banking it. A proposal lives in discussion. Banking is a manifest event with a trace: the work exists, it was checked, and the record — a commit, a file, a ledger entry — can be pointed to and verified. Between the two lie doing and verifying, and neither can be skipped by enthusiasm, seniority, or a confident report.",
@@ -1319,7 +1668,13 @@
             "decides_for_correction": "No chapter file in the collection: the status is proposed-and-approved, not banked, however good the plan was.",
             "decides_for_misreading": "The chapter file present in the collection and verifiable: the work is banked.",
             "witness": "The collection's own file listing, checked directly — never a worker's or the AI's summary.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.events.proposed-is-not-banked/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1356,17 +1711,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Discussion is a real event with real value: it clarifies, decides, warns, and warms people to a task. What it does not do is perform the task. The founder's doctrine states it flatly because the blur is so common: a maintenance job discussed monthly for a year is a year of discussions and zero maintenance. The test is always external to the talk — what in the world is different because the thing was done, not because it was mentioned?",
@@ -1409,7 +1784,13 @@
             "decides_for_correction": "The insurer shows the old policy period only, with no renewal or payment: discussed plenty, not done.",
             "decides_for_misreading": "A renewal confirmation or payment record for the new period: the renewal was actually made.",
             "witness": "The insurer's policy/payment record — frequency of discussion is not evidence either way.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.discussed-is-not-done/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1446,17 +1827,41 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.events.discussed-is-not-done/decider/1",
+            "case": "Renewing the insurance has been talked about often; the question is whether renewal itself was made."
+          }
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ]
     },
     {
       "definition": "Beginnings are thresholds. Before the threshold: preparation, intention, discussion — all potential. After it: the event exists, time is running on it, and other events can now refer to it as underway. Beginnings are often less ceremonial than expected — the first line written, the door actually opening — and identifying them honestly matters, because many disputes about whether something 'has started' are really disputes about which threshold counts.",
@@ -1499,7 +1904,11 @@
             "decides_for_correction": "The earliest work evidence postdates March: planning began in March, the renovation began at its first actual work.",
             "decides_for_misreading": "Work records showing actual renovation work performed in March itself: the event did begin then.",
             "witness": "Contractor work records and dated evidence of work on the house — not the announcement.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-beginning/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1535,17 +1944,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Most of an event's life is its middle. In the middle, the outcome is genuinely undecided, effort is being spent, and the event can be influenced in ways its beginning and ending cannot. Middles have their own texture — momentum, fatigue, drift, flow — and their own honest status language: underway, part-done, stalled, waiting, going well. A stalled middle is still a middle, not an ending.",
@@ -1588,7 +2016,11 @@
             "decides_for_correction": "A verified remainder still unmoved and stalled on access: the event is in its middle, and the stall is the headline.",
             "decides_for_misreading": "The record showing the final portion transferred and verified: the middle has genuinely ended.",
             "witness": "Migration logs / transfer verification counts — a record of portions, not a rounding of them.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-middle/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1624,17 +2056,37 @@
       ],
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Endings come in several honest kinds. An event can end by finishing (its purpose met), by interruption (cut off), by abandonment (the parties let it go), or by formal close (the meeting adjourns, the ceremony concludes). What all endings share is the crossing itself: after it, the event no longer changes, and everything said about it is said about a fixed past. Mistaking one kind of ending for another — abandonment retold as completion — quietly rewrites history.",
@@ -1677,7 +2129,11 @@
             "decides_for_correction": "The repair work is unfinished on inspection, or no completion record exists: the conversation ended; the event is still open.",
             "decides_for_misreading": "A completion record or an inspection showing the repair finished: the event did end, on its own facts.",
             "witness": "The repairer's record and the physical state of the thing repaired — the end of a chat is a witness to nothing but the chat.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-ending/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1713,17 +2169,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Witnessing is the strongest ordinary evidence for an event: the witness's senses were there, in the manifest scene, as it unfolded. Witnessing is not infallible — attention wanders, angles differ, memory edits — but it is categorically different from being told. Keeping the category clean matters in both directions: a witness should not be talked out of what they saw by a confident retelling, and a retelling should not borrow a witness's authority.",
@@ -1766,7 +2241,11 @@
             "decides_for_correction": "The input record shows a second-hand report and no presence: the AI holds a good report and must keep it labelled as one.",
             "decides_for_misreading": "A genuine witness account from a named person who was present would carry witnessing weight — but it would be that person's witnessing, never the AI's retelling of it.",
             "witness": "The session's own input record, showing what the description was built from.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.witnessed-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1803,17 +2282,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Inference works backwards from effects: the wet street infers overnight rain, the empty plate infers a finished meal, the changed file infers an edit. Good inference is a real skill and often right. Its limit is structural: traces underdetermine their causes, so an inferred event is a best explanation, not an observation. SnowFall's knowledge kinds put it plainly — generally inferred is never silently promoted to observed.",
@@ -1856,7 +2354,11 @@
             "decides_for_correction": "Nothing yet decides it for the correction beyond the gap itself: until a participant reports the reason, 'why' honestly stands as inference, not knowledge.",
             "decides_for_misreading": "A participant's own report of the reason would settle it for a definite answer — that report is what is missing, which is why this stands undecided.",
             "witness": "Would be a meeting participant; at present there is no such witness on record.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.events.inferred-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1893,17 +2395,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Most of what anyone knows about the wider world arrives as told events: history, news, family stories, a friend's account of their day. A telling is itself a manifest event — real speech, really heard — while the event told about stands at one remove. Each retelling is a fresh event with its own chances of drift, which is why chains of telling matter: first-hand telling, second-hand, and 'someone said that someone said' are different epistemic objects.",
@@ -1946,7 +2468,11 @@
             "decides_for_correction": "Nothing yet decides it for the correction beyond the chain itself: the telling stays a telling until a dated record is found.",
             "decides_for_misreading": "Dated records showing construction begun and completed within one summer would settle it for the telling — no such record is on hand here, which is why this stands undecided.",
             "witness": "Would be a dated primary record (deed/building/photographic); at present the only witness is the retelling chain.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.events.told-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1982,17 +2508,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Planning is itself a manifest event — people really sit down and plan — whose product is a map of potential events. Each step of a plan is potential until its moment comes and it is actually done, at which point that step, and only that step, crosses into the manifest past. Plans also change: a revised plan is a new potential laid over the old, and steps skipped by reality do not become retroactively done because the plan said them.",
@@ -2035,7 +2581,13 @@
             "decides_for_correction": "The utility record shows no transfer: that step is still planned, not done — earlier steps' success proves nothing about it.",
             "decides_for_misreading": "A transfer confirmation in the utility's record: that step, and only that step, has crossed into done.",
             "witness": "The utility company's own account record — not the plan and not its momentum.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.plan-as-potential-event/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2072,17 +2624,41 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.events.plan-as-potential-event/decider/1",
+            "case": "A move plan scheduled the utilities transfer for this week and earlier steps went as planned; the question is whether the transfer itself happened."
+          }
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ]
     },
     {
       "definition": "Cancellation has a double nature that confuses tidy minds. The act of cancelling genuinely happens — someone decides, notifies, releases the room, refunds the ticket — and its object genuinely does not happen. The cancelled event remains forever potential: it had a shape, a date, and people arranged around it, and it will never have a past. A cancelled event is not an event that happened and then un-happened; the world keeps the preparations and the cancellation, and discards only the expectation.",
@@ -2125,7 +2701,11 @@
             "decides_for_correction": "The organiser's record shows cancellation and no sessions held: nothing came out of the event; only consequences of the cancellation (refunds, rebookings, people meeting anyway) are real topics.",
             "decides_for_misreading": "Records showing sessions actually held and attended would mean the event occurred — the opposite of the cancellation record on file.",
             "witness": "The organiser's cancellation record — the cancellation is a manifest act with its own trace.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.cancellation/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2161,17 +2741,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Postponement is an edit to a plan, made by a real act in the present. The postponed event does not partially happen on its original date; it simply does not happen then, and its claim on the future shifts to the new time — or, in the vaguer kind of postponement, to an unnamed 'later' that weakens its grip on actuality with every repetition. An indefinitely postponed event is drifting toward cancellation without anyone having said the word.",
@@ -2214,7 +2813,11 @@
             "decides_for_correction": "The record shows the appointment moved to a new time next week with no cancellation: Tuesday's non-occurrence was a postponement, and the event is still live.",
             "decides_for_misreading": "A cancellation entry with no new booking would settle it for the misreading: the appointment really would be off the books.",
             "witness": "The clinic's booking record — the person's own appointment record agrees with it.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.postponement/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2250,17 +2853,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Near-events are among the most emotionally powerful non-events. Every condition gathered, the moment arrived — and the happening did not cross. The near-event itself, the approach and the swerve, is a real manifest occurrence with real effects: shaken hands, changed decisions, lasting caution. But the event that nearly happened has no past and no results; the contract nearly signed binds no one, and the accident nearly had injured no one.",
@@ -2303,7 +2925,11 @@
             "decides_for_correction": "No signed acceptance and no employment record — the offer and the close decision were real, the job was never taken: the near-event belongs in the story, not the work history.",
             "decides_for_misreading": "A signed contract or payroll record from that spring would show brief employment really occurred.",
             "witness": "The employer's HR/payroll records and the person's own act (accepting or not) — the person is the primary witness to their own decision.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.near-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2339,17 +2965,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Stories are invoked potential realities with internal actuality. Inside the frame, events are not 'potential' to the characters: the storm wrecks the ship, the letter arrives too late. Outside the frame, the manifest events are the telling, the writing, the reading. Both layers are real in their own register, and the frame markers — 'in the story', 'her character', 'in chapter three' — are what keep the registers from bleeding into each other.",
@@ -2392,7 +3037,11 @@
             "decides_for_correction": "The vineyard traces only to the novel and no real property record exists: its harvest is a story question, not a biography answer.",
             "decides_for_misreading": "Real property/purchase records for a vineyard in the person's name would make it a manifest question with manifest answers.",
             "witness": "The manuscript/story record for the fiction, and property records for the real — two independent ledgers.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-in-story/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2429,17 +3078,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Games are ruled potential realities: their events are manifest within a system of agreed rules, recorded, consequential there, and often shared by many players at once. Outside the frame, the manifest events are people playing — time spent, skill shown, money sometimes wagered, bonds formed. Confusing the layers runs both ways: treating an in-game loss as a real-world loss, or dismissing real hours and real friendships as 'nothing, it was only a game'.",
@@ -2482,7 +3150,11 @@
             "decides_for_correction": "Real accounts show their own balances and the game treasury appears in no real account: it cannot pay a real bill.",
             "decides_for_misreading": "A real balance in an actual account is the only thing that could be drawn on — the game figure would have to appear there, and it does not.",
             "witness": "The bank's records for real money; the game's own state for the in-game figure.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-in-game/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2519,17 +3191,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Scheduling is a manifest act that creates a structured claim on the future: a slot, participants, often preparations and reminders. The scheduled event itself remains potential until its time comes and it actually begins. Schedules fail in familiar ways — the slot passes unnoticed, the other party never agreed, the entry was a placeholder — so a calendar line is evidence of an intention and an arrangement, not proof of a future certainty or a past occurrence.",
@@ -2572,7 +3263,11 @@
             "decides_for_correction": "Nothing yet decides it for the correction beyond the calendar's limits: the honest status is 'scheduled; occurrence and outcomes unknown' until the person or a call record speaks.",
             "decides_for_misreading": "Notes or a follow-up record from the call showing agreed outcomes would settle it for a definite summary — that record is what is missing, which is why this stands undecided.",
             "witness": "Would be the person or the accountant, or their notes from the call; at present there is no such witness on record.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.events.scheduled-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2608,17 +3303,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Tuesday's choir practice and next Tuesday's are two events, not one event stretched across a week. The recurrence is a rule held in potential that generates candidate events; each candidate becomes real only by occurring. Occurrences can be skipped, moved, or held in altered form without breaking the pattern's identity, and the pattern can quietly die — the last occurrence simply turns out to have been the last.",
@@ -2661,7 +3376,11 @@
             "decides_for_correction": "No visit record for this Thursday: the pattern held in general but this occurrence did not happen, or is unproven — the pattern alone cannot answer.",
             "decides_for_misreading": "A dated visit record or invoice for this Thursday: this occurrence did happen.",
             "witness": "The cleaning company's dated service record — a per-occurrence record, not the standing schedule.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.recurring-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2697,17 +3416,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "The world is wide: at any moment, countless events unfold at once, and any person's 'now' is a thin slice of that abundance. Simultaneity matters for actuality because it limits witnessing — no one attends everything — and because causes and news travel between simultaneous events only at finite speed. Two events sharing a clock time share nothing else automatically: not a cause, not a meaning, not a participant.",
@@ -2750,7 +3488,11 @@
             "decides_for_correction": "Logs showing an internal fault, or power continuous through the outage: simultaneity was coincidence and 'at the same time as' is the honest sentence.",
             "decides_for_misreading": "A recorded power loss at the site at the outage moment, with the server's logs ending in a power-loss signature: the storm-as-cause reading would be settled by evidence, not by timing.",
             "witness": "Utility power records and the server's own logs — records of mechanism, not of mere timing.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.simultaneous-events/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2786,17 +3528,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Counterfactual thinking runs a potential version of the past: if the train had been caught, if the word had not been said. The exploration is a real present event with real value — it teaches, it consoles, it warns. Its products, though, are doubly potential: they describe a past that never existed leading to a present that never arrived. Drawing factual conclusions from a counterfactual — blame assigned as if the other road had been taken and known — is bleed across the widest gap there is.",
@@ -2839,7 +3600,13 @@
             "decides_for_correction": "The unobservability itself is the correction's ground: counterfactual outcomes stay imagined country, fit for lessons, never for banked conclusions — and nothing further can settle it, which is why this stands undecided.",
             "decides_for_misreading": "Nothing could settle it for the misreading: a definite 'you would have made a great deal' would require records of a sale that never occurred.",
             "witness": "None exists or can exist; the only witnesses are to the road actually taken.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.events.counterfactual-event/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2876,17 +3643,38 @@
       ],
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Rehearsals, drills, dry runs, and practice matches are manifest events with potential content. The lines are really spoken, the steps really walked — and the wedding, the concert, the emergency they prepare for has not occurred. A rehearsal's errors are cheap by design, which is the point; carrying rehearsal outcomes into the real event's record ('the alarm failed', when it failed in drill) confuses the two ledgers and can cause real harm.",
@@ -2929,7 +3717,11 @@
             "decides_for_correction": "The record shows a drill and no real incident: the slow leaving happened in rehearsal, and no real evacuation has occurred.",
             "decides_for_misreading": "A real incident record with an actual alarm and evacuation would make it a real event with real outcomes to report.",
             "witness": "The building's drill/incident log — a record that keeps the frame attached to the result.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.rehearsal-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2965,17 +3757,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "A promise binds potential to character. The promising itself is a manifest event — words really spoken, obligations really created — while the promised event (the visit, the payment, the finished work) stays potential until performed. Promises can be kept, broken, released, or renegotiated; in every case the honest record separates the promise's history from the event's: a broken promise is not an event that happened late, it is an event that did not happen under a promise that did.",
@@ -3018,7 +3829,11 @@
             "decides_for_correction": "The work is not done on inspection, or no completion record exists: Friday brought a promise's deadline, not a fixed roof.",
             "decides_for_misreading": "Inspection or a completion invoice showing the repair done: the promise was kept and the roof is fixed.",
             "witness": "The physical state of the roof (the person's own inspection) and the contractor's completion record — not the promise.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.events.promised-event/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3054,17 +3869,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Memory is the past's afterlife. The remembered event is not the event itself: it has been selected, coloured, and sometimes quietly edited by every retelling since. This does not make memory untrustworthy — it is often the only record, and for personal meaning it is the authoritative one — but it does mean a memory and a record are different kinds of evidence, and where they disagree, the honest move is to notice the disagreement rather than declare one of them a lie.",
@@ -3107,7 +3942,11 @@
             "decides_for_correction": "Nothing yet decides it for the correction beyond the source question itself: until a dated photograph or record is produced, the colour honestly stands as remembered, not settled.",
             "decides_for_misreading": "A dated photograph showing the blue door would settle it for the memory — that photograph is what is missing, which is why this stands undecided.",
             "witness": "Would be a dated photograph or contemporary record of the house; at present there is no such witness on record.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.events.remembered-event/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3144,17 +3983,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Anticipation is the future's presence in the now. The anticipated event shapes saving, preparing, worrying, and rejoicing long before it arrives — and when it arrives, it is never quite the event that was anticipated, because anticipation edits: it enlarges the feared parts, gilds the hoped-for ones, and leaves out the ordinary texture that real events always have. Anticipation also survives its event's cancellation, sometimes for a while, like a limb's phantom.",
@@ -3197,7 +4056,13 @@
             "decides_for_correction": "The absence of any present observable for Thursday is the correction's ground: the right response meets the present state and prepares what is preparable; it does not issue a verdict on the future.",
             "decides_for_misreading": "Nothing available now could settle it for the misreading's reassurance either — 'it will be fine' is equally a claim without a decider, which is why this stands undecided.",
             "witness": "No witness to a future event exists; the person is the witness to their own present anticipation.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.events.anticipated-event/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3233,17 +4098,38 @@
       ],
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "definition": "Accidents test the categories: they are events without an intender, outcomes without a design. Their actuality is never in question — the broken cup is broken — but responsibility, meaning, and blame do not follow automatically from occurrence. People are prone to narrate accidents into intentions ('the universe is telling me', 'they did it on purpose'), and part of clear thinking is letting an accident be an accident: caused, often; intended, no.",
@@ -3286,7 +4172,11 @@
             "decides_for_correction": "Logs showing a sync error or an accidental command with no actor intending the deletion: bad timing, real loss, no sabotage — 'no one meant it' is the supported answer.",
             "decides_for_misreading": "Logs showing a deliberate deletion by an identified actor outside any error pattern would settle it for an intentional act.",
             "witness": "System audit and sync logs — a record of mechanism, never the deletion's timing or size.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.accidental-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3322,17 +4212,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "Pausing differs from interruption in one crucial way: the hold is chosen, and the state is kept. A paused project, a parked conversation, a held game — each preserves its position so the event can continue from where it stopped. The dangers are two: the pause quietly becoming an abandonment no one declared, and the resumption discovering that the world moved on — people, tools, and facts changed during the gap, so the resumed event continues into a different context than it left.",
@@ -3375,7 +4284,11 @@
             "decides_for_correction": "The first two chapters stand finished and kept, the rest was never done, and no completion was recorded: it was paused, exactly where it was left.",
             "decides_for_misreading": "A complete set of finished chapters, or a recorded decision to close the project, would settle it as wrapped up.",
             "witness": "The project files on disk — the kept state of the work itself.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.paused-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "file_state"
           }
         }
       ],
@@ -3411,17 +4324,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "definition": "SnowFall C-238 lists a request among the distinct relations to actuality, and it earns its place: a request is neither an action nor a claim that an action occurred. It creates a live social fact — someone is now awaited — while changing nothing yet in the world the request is about. Requests can be accepted, declined, misunderstood, forgotten, or fulfilled; each of those is a further event, and none of them is contained in the request itself.",
@@ -3464,7 +4396,11 @@
             "decides_for_correction": "No sent record exists — only the request and its acknowledgment: the invoice has not been sent, and the honest reply confirms receipt of the request and the steps now being taken.",
             "decides_for_misreading": "A sent record showing the invoice dispatched to the client would make the completion claim true — at the moment of the request, by definition, it is not yet there.",
             "witness": "The invoicing/mail system's sent record — never the warmth of the acknowledgment.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.requested-event/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3500,17 +4436,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.events.event-boundaries",
@@ -3557,7 +4512,11 @@
             "decides_for_correction": "Only the click is verified and no sent record is yet checked: a completed click, a sending still unproven — the report cannot yet be called sent.",
             "decides_for_misreading": "A sent record showing the message delivered to the team: the parent event, not just its subaction, is complete.",
             "witness": "The messaging system's sent record, at the scale of the event the user asked about.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.event-boundaries/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3596,17 +4555,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.events.historical-irreversibility",
@@ -3653,7 +4631,11 @@
             "decides_for_correction": "The delivery record or the recipient's copy shows the message was received and read: the deletion reversed the sender's view only; the receiving event stands in history.",
             "decides_for_misreading": "A delivery record showing the message never reached any recipient — deleted before any delivery occurred — would come closest to settling it for 'as if unsent'; a received message can never be settled that way.",
             "witness": "The recipient and the service's delivery record — witnesses on the other side of the send, independent of the sender's screen.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.events.historical-irreversibility/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3693,17 +4675,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     }
   ],
   "document": "mtom-04-events-and-actuality",
@@ -3711,5 +4712,5 @@
     "events"
   ],
   "purpose": "Events and actuality: how a happening differs from a thing merely talked about, planned, imagined, reported, or hoped for. This document expands Level 101 rules 1-3 — anchoring in manifest reality, explicit invocation of potential realities, and the zero-bleed boundary — into the everyday cases where an AI most often confuses what was discussed with what actually happened.",
-  "version": "2.0"
+  "version": "2.1"
 }

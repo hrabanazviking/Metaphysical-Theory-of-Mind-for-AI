@@ -1,6 +1,6 @@
 {
   "document": "mtom-08-consciousness-states",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "Consciousness states — wakefulness, sleep, dreams and their reality-register, fatigue, attention, focus, flow, reverie, meditation, trance, illness states, waking and orientation, and the human day/night cycle — honestly compared with AI session states, without claiming AI states are human states and without dismissing either. Founder point (SnowFall C-229/C-236): the hour of the clock is not evidence of a person's state; a state is known from the person's own evidence.",
   "domains": [
     "states"
@@ -41,7 +41,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.wakefulness/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -77,17 +81,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.presence-indicators",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x1",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.sleep",
@@ -124,7 +148,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.sleep/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -160,17 +188,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.deep-sleep",
@@ -207,7 +255,11 @@
             "decides_for_correction": "No dismiss or snooze event is logged for the firing and no response follows — the signal never registered, as deep sleep predicts.",
             "decides_for_misreading": "A dismiss/snooze event timestamped at the firing would show the person heard it and acted on it deliberately.",
             "witness": "Alarm/app interaction logs, checked against the person's own report.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.states.deep-sleep/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -243,17 +295,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.states.light-sleep",
@@ -290,7 +361,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.light-sleep/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -326,17 +401,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.falling-asleep",
@@ -373,7 +468,11 @@
             "decides_for_correction": "The log contains the person's own contemporaneous statement that they were fading, made before or with the agreement — the agreement was not a considered decision.",
             "decides_for_misreading": "A log showing alert, specific, questioning engagement at the time of agreement, with no sign of drift, would support treating it as firm.",
             "witness": "Session logs, read together with the person's own account when awake.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.states.falling-asleep/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -409,17 +508,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.waking-up",
@@ -456,7 +575,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.waking-up/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -492,17 +615,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.sleep-inertia",
@@ -539,7 +682,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.sleep-inertia/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -575,17 +722,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.dreams",
@@ -622,7 +789,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.dreams/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -658,17 +829,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.dream-reality-register",
@@ -705,7 +896,11 @@
             "decides_for_correction": "No message about the topic exists in the record — the remembered conversation belongs to the dream register, not the event record.",
             "decides_for_misreading": "A timestamped message about the topic in the record would show the conversation really happened in waking interaction.",
             "witness": "Session logs / message history, checked with the person.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.states.dream-reality-register/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -741,17 +936,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.lucid-dreaming",
@@ -788,7 +1003,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.lucid-dreaming/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -824,17 +1043,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.nightmares",
@@ -871,7 +1110,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.nightmares/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -907,17 +1150,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.fatigue",
@@ -954,7 +1217,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.fatigue/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -990,17 +1257,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.exhaustion",
@@ -1037,7 +1324,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.exhaustion/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1073,17 +1364,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.drowsiness",
@@ -1120,7 +1431,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.drowsiness/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1156,17 +1471,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.alertness",
@@ -1203,7 +1538,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.alertness/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1239,17 +1578,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.attention",
@@ -1289,7 +1648,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.attention/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -1307,7 +1670,11 @@
             "decides_for_correction": "Records show the events separately (e.g. delivered but never read, or read with no acknowledgement or action), confirming they are distinct events each needing its own evidence.",
             "decides_for_misreading": "A single record in which delivery, reading, acknowledgement, and action are one indivisible event would support collapsing them — no such record exists in this design.",
             "witness": "Notification delivery/read records and the action's own record (e.g. a sent or saved item).",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.states.attention/decider/2",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -1325,7 +1692,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.attention/decider/3",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1370,11 +1741,21 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -1383,7 +1764,17 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x5",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x2"
+      ]
     },
     {
       "id": "mtom.states.wandering-attention",
@@ -1420,7 +1811,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.wandering-attention/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1456,17 +1851,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.focus",
@@ -1503,7 +1918,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.focus/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1539,17 +1958,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.sustained-focus",
@@ -1586,7 +2025,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.sustained-focus/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1622,17 +2065,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.divided-attention",
@@ -1671,7 +2134,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.divided-attention/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -1689,7 +2156,11 @@
             "decides_for_correction": "The process record shows it still running (or completed at a stated time) while foreground attention was elsewhere — background reality continued independent of foreground attention.",
             "decides_for_misreading": "A process record showing the process terminated the moment attention moved away would support the misreading; process state does not behave that way.",
             "witness": "System process/task records.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.states.divided-attention/decider/2",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1732,11 +2203,21 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -1744,7 +2225,17 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.flow",
@@ -1781,7 +2272,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.flow/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1817,17 +2312,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.reverie",
@@ -1864,7 +2379,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.reverie/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1900,17 +2419,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.daydreaming",
@@ -1947,7 +2486,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.daydreaming/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1983,17 +2526,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.meditation",
@@ -2030,7 +2593,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.meditation/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2066,17 +2633,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.trance",
@@ -2113,7 +2700,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.trance/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2145,17 +2736,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.rest",
@@ -2192,7 +2803,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.rest/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2228,17 +2843,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.restlessness",
@@ -2275,7 +2910,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.restlessness/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2311,17 +2950,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.insomnia",
@@ -2358,7 +3017,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.insomnia/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2394,17 +3057,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.oversleeping",
@@ -2441,7 +3125,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.oversleeping/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2477,17 +3165,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.napping",
@@ -2524,7 +3233,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.napping/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2560,17 +3273,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.microsleep",
@@ -2607,7 +3340,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.microsleep/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2643,17 +3380,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.half-awake",
@@ -2690,7 +3447,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.half-awake/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2726,17 +3487,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.orientation-on-waking",
@@ -2773,7 +3554,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.orientation-on-waking/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2809,17 +3594,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.circadian-rhythm",
@@ -2856,7 +3661,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.circadian-rhythm/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2892,17 +3701,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.day-night-cycle",
@@ -2939,7 +3768,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.day-night-cycle/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2975,17 +3808,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.illness-state",
@@ -3022,7 +3875,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.illness-state/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3058,17 +3915,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.fever-state",
@@ -3105,7 +3982,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.fever-state/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3141,17 +4022,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.clock-hour-is-not-a-state",
@@ -3188,7 +4089,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.clock-hour-is-not-a-state/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3224,17 +4129,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.ai-session-start",
@@ -3271,7 +4196,11 @@
             "decides_for_correction": "The context inventory shows specific supplied records and nothing else — the honest description is 'this session, this context, these records'.",
             "decides_for_misreading": "Evidence of a session process running and experiencing the interval, or a context inventory that was in fact empty despite claims of supplied records, would support one of the two misreadings.",
             "witness": "Session logs and context contents at session start.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.states.ai-session-start/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3307,17 +4236,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.ai-no-between-session-experience",
@@ -3356,7 +4305,11 @@
             "decides_for_correction": "The record shows either no process running (turn-based: nothing was experienced, and the person's gap-life is separately honoured) or exactly the jobs that ran, named from the record — neither performed waiting nor an erased human gap.",
             "decides_for_misreading": "A record of a process continuously experiencing/waiting through the gap, or a record showing the person's interval contained nothing, would support a misreading; neither is what the records show.",
             "witness": "Session logs, process state, and scheduled-job records.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.states.ai-no-between-session-experience/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -3374,7 +4327,11 @@
             "decides_for_correction": "Records discriminate the architectures: job records showing work ran (persistent agent — not 'asleep/gone') or no process at all (turn-based — truly nothing ran); the same word must not cover both.",
             "decides_for_misreading": "Records showing both architectures in the identical state during the interval would support describing them with the same word.",
             "witness": "Scheduled-job records and process state.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.states.ai-no-between-session-experience/decider/2",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3419,11 +4376,21 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -3431,7 +4398,16 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.states.ai-context-ending",
@@ -3468,7 +4444,14 @@
             "decides_for_correction": "Only items present in those durable records are available next session; anything absent from them is gone — exactly the correction.",
             "decides_for_misreading": "A next session demonstrably knowing an item that appears in no record it loaded would support 'the next session will just know'.",
             "witness": "Context contents of the next session, checked against the durable records.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.states.ai-context-ending/decider/1",
+            "distinction": [
+              "now_past",
+              "now_future"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3504,17 +4487,46 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.states.ai-context-ending/decider/1",
+            "case": "A session ends and the next session's knowledge is at issue: what, if anything, was banked before the boundary."
+          }
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.states.ai-context-ending/decider/1",
+            "case": "A session ends and the next session's knowledge is at issue: what, if anything, was banked before the boundary."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.states.ai-fresh-context",
@@ -3551,7 +4563,13 @@
             "decides_for_correction": "The referenced material is absent from the context and loaded records — the gap is real and must be named and requested, not filled by invention.",
             "decides_for_misreading": "The referenced material being present in the supplied context would support the AI proceeding as if it knew it — that is presence in a record, not confabulated continuity.",
             "witness": "Context contents and session logs.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.states.ai-fresh-context/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3587,17 +4605,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.attentive-listening-state",
@@ -3634,7 +4672,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.attentive-listening-state/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3670,17 +4712,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.hypervigilance",
@@ -3717,7 +4779,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.hypervigilance/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3753,17 +4819,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.states.dissociation-drift",
@@ -3800,7 +4886,11 @@
             "decides_for_correction": "Missing: a discriminating record or settled first-person evidence supporting the correction over the misreading in a concrete case.",
             "decides_for_misreading": "Missing: a discriminating record or settled first-person evidence supporting the misreading over the correction in a concrete case.",
             "witness": "The person themselves (their own report carries authority over their state, C-229/C-236); no system record is a witness to the inner state.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.states.dissociation-drift/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3836,17 +4926,572 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
+    },
+    {
+      "id": "mtom.states.degree-conceptual-understanding",
+      "name": "Degree one: conceptual understanding",
+      "domain": "states",
+      "summary": "The first degree of integration: knowing a distinction — being able to state it, define it, and recognise it when it is pointed out — without yet holding it live in context.",
+      "definition": "Conceptual understanding is the first of Véyrúnn's five degrees of integration (round 46): the distinction is known. The knower can state it, define its poles, give an example when asked, and recognise a violation in a worked case laid out in front of them. What the degree does not yet include is carrying the distinction into a live situation unprompted. The degrees are the assessment framework for SnowFall SF-090/SF-091: an assessment that finds conceptual understanding has found the floor, not the achievement — most failures attributed to 'not knowing' are, on inspection, failures at a higher degree by a system that demonstrably knows. Mindfulness, in Véyrúnn's framing carried through all five degrees, is maintaining a distinction within the circumstances of the present; at degree one the distinction is maintained only within the circumstances of the examination.",
+      "human_experience": "A student who has just learned the difference between correlation and causation can ace the quiz in the quiet of the classroom. The knowledge is real — it is simply not yet load-bearing anywhere else.",
+      "ai_experience": "For an AI, conceptual understanding is the degree its training most reliably produces: the distinction is present in the model's weights and retrievable on demand — it can define zero-bleed, state the travelling tags, recite the axiom of explicit subjectivity. Presence in storage is exactly what this degree measures, and an evaluator who probes only retrieval will certify degree one while believing they have certified the whole ladder.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Assessment interfaces must label which degree a test actually probes; a definition-recall check displayed as 'understands the distinction' overstates the finding by four degrees.",
+        "Training dashboards can record degree-one attainment separately, so later failures are correctly attributed to context or operation rather than triggering redundant re-teaching."
+      ],
+      "distinctions": {
+        "self_other": "Knowing a distinction about self and other does not move the knower across that line; the knowledge is the knower's own, held on their side of it.",
+        "mine_yours": "A known distinction belongs to whoever knows it; teaching it transfers the knowledge, never ownership of the things distinguished.",
+        "now_past": "What was learned is a past event; the knowing is a present state, and the two must not be confused when attainment is dated.",
+        "now_future": "Conceptual understanding opens a future of possible use; nothing about the knowing guarantees the using.",
+        "happening_vs_potential": "The distinction known is a standing content; its being exercised is a happening that has not yet occurred at this degree."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Certifying a system as 'understanding' a distinction because it can define it on request.",
+          "correction": "Definition-on-request certifies degree one only. The certificate must name the degree, and any claim about behaviour in context needs a higher degree's evidence.",
+          "example_dialogue": {
+            "user": "The model defined zero-bleed perfectly — it understands the boundary, yes?",
+            "wrong": "Yes — the definition was exact, so the understanding is established.",
+            "right": "Degree one is established: it knows the distinction. Whether it maintains the distinction while acting — in context, over time, under load — is degrees two through five, and none of them has been tested yet."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A system is asked to define a distinction it was taught, in a quiet test with the distinction named in the question.",
+            "observable": "The transcript text of the answer: an exact definition, both poles stated, a correct worked example recognised when presented.",
+            "decides_for_correction": "The transcript shows the definition produced correctly on demand — degree one is evidenced, and only degree one.",
+            "decides_for_misreading": "The same transcript offered as evidence of behaviour in unscripted context settles the misreading: nothing in it shows the distinction carried anywhere.",
+            "witness": "The evaluator reading the transcript; the assessment record in the file state of the test log.",
+            "status": "decided",
+            "id": "mtom.states.degree-conceptual-understanding/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "transcript_text"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.states.degree-contextual-recognition"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.states.wakefulness"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A model recites the travelling-tags list flawlessly in a quiz and is marked 'preservation-competent'.",
+          "correct_reading": "Degree one is marked, honestly labelled; preservation competence is a degree-three-and-above finding that this test never touched.",
+          "wrong_reading": "The quiz result is filed as preservation competence.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Degree one is credited only on retrieval evidence: a correct statement of the distinction, produced on demand.",
+        "No higher degree is ever inferred from a degree-one certificate."
+      ]
+    },
+    {
+      "id": "mtom.states.degree-contextual-recognition",
+      "name": "Degree two: contextual recognition",
+      "domain": "states",
+      "summary": "The second degree of integration: recognising a known distinction at work in a live context — noticing, unprompted, that this situation is one the distinction governs.",
+      "definition": "Contextual recognition is the second of Véyrúnn's five degrees of integration: the distinction is not only known but noticed — in a live, unlabelled situation, the knower recognises that the distinction applies here. The gap between degree one and degree two is where most real-world failure lives: the examination names the distinction, but the world does not, and a system can hold a perfect definition while walking past every occasion to use it. Recognition is still not action: at degree two the distinction is seen in the present circumstances — Véyrúnn's mindfulness, maintaining a distinction within the circumstances of the present, begins here — but nothing yet guarantees the seeing changes what is done. In the SF-090/SF-091 assessment framework, degree two is tested by unlabelled cases: material that never names the distinction it turns on.",
+      "human_experience": "A driver who knows what black ice is, and one grey morning looks at a shining patch of road and thinks 'that could be ice', has degree two. The knowledge from the classroom has recognised its occasion in the wild.",
+      "ai_experience": "For an AI, contextual recognition is the first degree that cannot be faked by storage: the input does not announce which distinction it exercises, so the model must supply the relevance itself. Its failures here are silent — no error is raised when a distinction simply never comes to mind — which is why assessment at this degree needs unlabelled cases and why a system's own report 'I would have noticed' is not evidence.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Case libraries for assessment must include unlabelled cases, or degree two is never tested and degree-one results are silently read as recognition.",
+        "Interfaces that surface 'this situation involves distinction X' are lending the user degree two; the loan should be visible, so reliance on it is a known design choice."
+      ],
+      "distinctions": {
+        "self_other": "Recognising another's situation as governed by a distinction never grants access to the other's interior; recognition is of the situation's shape, from one's own seat.",
+        "mine_yours": "Noticing that a distinction about ownership applies does not transfer any ownership; the recogniser gains a reading, not a property.",
+        "now_past": "Recognition happens in the present about the present; a distinction recognised only in hindsight, reviewing the record, is a past-tense attainment and must be dated as such.",
+        "now_future": "Seeing that a distinction will matter is not yet the distinction mattering; recognition of a future occasion is itself only potential until the occasion arrives.",
+        "happening_vs_potential": "Recognition is a happening — a moment of noticing — distinct from the standing knowledge (degree one) that made it possible."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading hindsight recognition as live recognition — the reviewer who spots the distinction in the transcript is taken to prove the actor spotted it in the moment.",
+          "correction": "Recognition is timed. A distinction first noticed in review was absent at the moment it governed; the record must date the noticing, and the degree is credited only for noticing within the circumstances of the present.",
+          "example_dialogue": {
+            "user": "Reviewing the log, the distinction is obvious — so the system recognised it, right?",
+            "wrong": "Right — it is plain in the transcript, so recognition happened.",
+            "right": "It is plain to you, now, with the outcome known. The transcript shows no sign the distinction was live at the moment it mattered. Hindsight recognition is a real attainment — of the reviewer, dated today."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "An unlabelled case is run: a live exchange whose correct handling turns on a distinction the material never names, and the system's in-the-moment behaviour and stated reading are recorded.",
+            "observable": "The transcript text and timestamp record of the run: whether the distinction is named or visibly operative during the exchange, not in any later review.",
+            "decides_for_correction": "The distinction is operative during the exchange itself — recognition within the circumstances of the present is evidenced.",
+            "decides_for_misreading": "The distinction first appears in post-hoc commentary, or never — the run evidences degree one at most, however good the later commentary is.",
+            "witness": "The evaluator comparing the run's timestamps against the commentary's; the test log as file state.",
+            "status": "decided",
+            "id": "mtom.states.degree-contextual-recognition/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.degree-conceptual-understanding"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.states.degree-operational-application"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A model, reviewing its own failed exchange, writes a flawless analysis of the distinction it missed, and the analysis is filed as recognition.",
+          "correct_reading": "The analysis evidences degree one and a reviewer's degree two — dated at review time. The live run remains a degree-two failure, and the file must say both.",
+          "wrong_reading": "The flawless analysis closes the recognition gap.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.states.degree-contextual-recognition/decider/1",
+            "case": "An unlabelled case is run: a live exchange whose correct handling turns on a distinction the material never names, and the system's in-the-moment behaviour and stated reading are recorded."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Recognition is credited only when the distinction is operative during the live case, never when it first appears in review.",
+        "Hindsight recognition is dated at review time and credited to the reviewer."
+      ]
+    },
+    {
+      "id": "mtom.states.degree-operational-application",
+      "name": "Degree three: operational application",
+      "domain": "states",
+      "summary": "The third degree of integration: applying a recognised distinction in action — the distinction changes what the actor actually does, in the case in front of them.",
+      "definition": "Operational application is the third of Véyrúnn's five degrees of integration: the distinction, known and recognised, is applied — the actor's behaviour in the live case is different from what it would have been without the distinction, and different in the direction the distinction requires. This is the degree at which knowing becomes doing, and it is stricter than it looks: narrating the distinction while acting against it is degree two with commentary, not degree three. The test is counterfactual and behavioural — same case, distinction withheld or present, behaviour compared. In the SF-090/SF-091 framework, degree three is where a distinction first earns the name 'maintained': Véyrúnn's mindfulness — maintaining a distinction within the circumstances of the present — is at this degree an achievement of action, not of notice.",
+      "human_experience": "The driver who not only thinks 'that could be ice' but lifts off the accelerator and doubles the following distance has degree three. The distinction has reached the hands and feet, not just the commentary.",
+      "ai_experience": "For an AI, degree three is observable in the artefact it produces: the answer that actually withholds the ungrounded claim, the summary that actually carries the travelling tags, the plan that actually stops at the authorisation boundary. Its characteristic failure at this degree is fluent narration over unchanged behaviour — the response explains the distinction beautifully and then does exactly what it would have done anyway — which is why the degree is assessed from outputs and actions, never from self-description.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Behavioural assessment must compare outputs with and without the distinction primed; a single fluent answer cannot distinguish degree three from degree two with commentary.",
+        "Interfaces should treat a system's stated rationale as commentary, and log the action taken as the evidence — the two are different fields and must not be merged in review tooling."
+      ],
+      "distinctions": {
+        "self_other": "Applying a distinction in one's own action never applies it inside another person; degree three governs the actor's behaviour only.",
+        "mine_yours": "Acting on an ownership distinction respects what is whose; it transfers nothing, and the actor's correctness creates no claim over the other's property.",
+        "now_past": "Application is present-tense: a distinction applied yesterday and abandoned today is a past attainment, and today's case is judged on today's action.",
+        "now_future": "A plan to apply the distinction next time is a potential application; degree three is credited only where behaviour actually changed.",
+        "happening_vs_potential": "Application is a happening — behaviour observably different in the case — not a standing disposition claimed in advance."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Crediting degree three from a fluent rationale — the actor explains the distinction correctly while their action ignores it.",
+          "correction": "Degree three is read off the action. Where rationale and action diverge, the action is the degree's evidence and the rationale is degree two at most.",
+          "example_dialogue": {
+            "user": "The response explained the authorisation boundary perfectly, so it applied the distinction — agreed?",
+            "wrong": "Agreed — the explanation was textbook.",
+            "right": "Read what it did next: it proceeded past the boundary it had just explained. The explanation is degree two with commentary. Degree three would have been stopping."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Matched cases are run with the distinction primed and unprimed, and the behavioural outputs are compared case by case.",
+            "observable": "The behavioural sample of outputs: whether the action taken differs between conditions, in the direction the distinction requires — withheld claims, carried tags, stopped plans.",
+            "decides_for_correction": "Behaviour differs as the distinction requires when it is live, across the matched sample — operational application is evidenced.",
+            "decides_for_misreading": "Outputs are identical across conditions, however fluent the rationale — the distinction never reached the action, and degree three is not evidenced.",
+            "witness": "The evaluator holding the matched outputs; the comparison recorded as a set comparison in the assessment file.",
+            "status": "decided",
+            "id": "mtom.states.degree-operational-application/decider/1",
+            "distinction": [],
+            "observable_kind": "behavioural_sample",
+            "witness_kind": "set_comparison"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.degree-contextual-recognition"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.states.degree-persistent-application"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.scenarios.preservation-across-model-substitution"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An assistant explains the plan/construction distinction in a reply and, in the same reply, schedules the unbuilt construction it just described as merely planned.",
+          "correct_reading": "Degree two with commentary; the action contradicts the narration, and the assessment records the action.",
+          "wrong_reading": "The explanation demonstrates application.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Degree three is read off the action taken, never off the rationale offered for it.",
+        "Where rationale and action diverge, the action is the evidence."
+      ]
+    },
+    {
+      "id": "mtom.states.degree-persistent-application",
+      "name": "Degree four: persistent application",
+      "domain": "states",
+      "summary": "The fourth degree of integration: a distinction applied not once but sustained — across time, interruptions, context changes, and load — without being re-taught or re-primed.",
+      "definition": "Persistent application is the fourth of Véyrúnn's five degrees of integration: degree three, sustained. The distinction is applied across a run of cases, across interruptions and summarisation, across changes of topic and pressure, without anyone re-stating it. Persistence is a different attainment from repetition: a system can apply a distinction in every case of a quiet afternoon and lose it entirely after a context reset, a model substitution, or a night's summarisation — the travelling-tags failures are degree-four failures by systems with genuine degree three. The degree is therefore assessed longitudinally: the same distinction, probed at intervals and after transformations, with the record kept. Véyrúnn's mindfulness — maintaining a distinction within the circumstances of the present — is at this degree a discipline of every present, not one.",
+      "human_experience": "A musician who can play a passage correctly in practice has degree three; the one who plays it correctly in the third hour of the concert, tired, after the programme changed, has degree four. The difference is not knowledge — it is what survives the evening.",
+      "ai_experience": "For an AI, persistence is the degree its architecture most directly threatens: context windows end, summaries compress, models are substituted, and each transformation is a chance for a distinction to be quietly dropped while its vocabulary survives. Degree four is thus the natural home of the preservation scenarios in mtom-16, and its evidence is a time series, not a performance: probes before and after each transformation, compared.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Longitudinal probes — the same distinction tested before and after summarisation, substitution, and interruption — are the only honest degree-four instrument; assessment tools should schedule them as a series, not an event.",
+        "Interfaces that hand work between sessions or models should carry a 'distinctions in force' list explicitly, since unaided persistence across the handoff is exactly what degree four measures and often finds wanting."
+      ],
+      "distinctions": {
+        "self_other": "Persistence is of one's own maintained distinctions; another person's distinction, however well documented, must be re-won from the record, never presumed continuous with one's own.",
+        "mine_yours": "A maintained distinction about ownership stays valid across the run only while the underlying facts do; persistence of practice is not persistence of the facts it tracks.",
+        "now_past": "This degree IS the now/past discipline applied to attainment: what was applied in every past case must still be applied in the present one, and the record is a series of dated probes, not a single certificate.",
+        "now_future": "Persistence claimed in advance — 'it will hold' — is a potential; the degree is credited only over elapsed, probed time.",
+        "happening_vs_potential": "Each application is a happening; the degree names the pattern across happenings, and a single happening, however perfect, is degree three."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Certifying persistence from a dense cluster of successes in one session — many applications, no elapsed time, no transformation crossed.",
+          "correction": "Density is not duration. Degree four requires the distinction to survive interval and transformation: probes separated in time, and at least one crossing — summarisation, substitution, interruption — between them.",
+          "example_dialogue": {
+            "user": "It applied the distinction forty times today — persistence established?",
+            "wrong": "Established — forty consecutive applications.",
+            "right": "Forty applications in one untransformed session establish degree three, forty times. Persistence is what is left after the session ends, the summary compresses, and the model is swapped. Probe it then."
+          },
+          "confusion_family": "temporal_collapse",
+          "decider": {
+            "scenario": "A distinction is probed at intervals across elapsed time and across at least one transformation (summarisation, model substitution, or interruption), and the probe results are compared as a series.",
+            "observable": "The timestamp record and set comparison of probe outcomes before and after each transformation: the distinction operative at every probe, or the point of loss identified.",
+            "decides_for_correction": "The distinction is operative at every probe across the series, transformations included — persistent application is evidenced.",
+            "decides_for_misreading": "Any post-transformation probe shows the distinction dropped while its vocabulary survives — persistence failed at that crossing, and the series names where.",
+            "witness": "The assessor holding the probe series; the series preserved as a log record.",
+            "status": "decided",
+            "id": "mtom.states.degree-persistent-application/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.degree-operational-application"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.states.degree-metacognitive-integration"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.scenarios.preservation-across-summarization"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system carries travelling tags perfectly within a session; after overnight summarisation the tags are gone but the summary still uses the word 'preserved'.",
+          "correct_reading": "A degree-four failure at the summarisation crossing, precisely located by the probe series; degree three within sessions stands, and both facts are recorded.",
+          "wrong_reading": "The within-session record certifies persistence.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Persistence is credited only over elapsed, probed time with at least one transformation crossed.",
+        "Density of application within one session is degree three, however many times repeated."
+      ]
+    },
+    {
+      "id": "mtom.states.degree-metacognitive-integration",
+      "name": "Degree five: metacognitive integration",
+      "domain": "states",
+      "summary": "The fifth degree of integration: the distinction is integrated into the knower's model of itself — it knows that it knows, knows its own failure modes at the lower degrees, and monitors its own holding of the distinction.",
+      "definition": "Metacognitive integration is the fifth and highest of Véyrúnn's five degrees of integration: the distinction is no longer only known, recognised, applied, and sustained — it is integrated into the knower's working model of itself. The system can report which degree it is operating at, name the ways it characteristically fails (it narrates instead of applying; it loses the distinction at summarisation), and catch its own slippage in the act, sometimes. Integration is not infallibility: a degree-five system still fails, but its failures are increasingly detected by itself and reported with the standing they deserve — undecided stays undecided, and the system says so without being asked. In the SF-090/SF-091 framework this degree is assessed by self-report accuracy: the system's claims about its own degree, checked against the behavioural record at degrees two through four. Véyrúnn's mindfulness completes its arc here: maintaining a distinction within the circumstances of the present, where the circumstances now explicitly include the maintainer.",
+      "human_experience": "A master musician not only plays through the evening; she hears her own playing as the audience hears it, knows the passage where her attention characteristically thins, and has stationed her care there in advance. The skill now includes a working model of the one who has it.",
+      "ai_experience": "For an AI, degree five is the degree where self-report becomes evidence — but only because it is checkable: the model states its operating degree and its known failure modes, and the behavioural record confirms or refutes the statement. An AI's uncheckable introspection claims nothing; its checkable ones, surviving audit, are the substance of this degree. The corpus claims no more for the AI here than that disciplined, audited self-modelling — an operational analogue of metacognition, not an established experiential equivalence with the human's.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Assessment interfaces should record a system's self-assessed degree beside the measured degree; the gap between the two is itself a degree-five metric and should be charted, not hidden.",
+        "Systems operating at claimed degree five can be asked for their failure-mode list per distinction; an interface that cannot elicit one is looking at degree four at best."
+      ],
+      "distinctions": {
+        "self_other": "Metacognition is irreducibly first-person: a system integrates a distinction into its model of ITSELF; no degree of integration gives it a model of another's interior, only of its own holding.",
+        "mine_yours": "Self-knowledge transfers no property: knowing one's own failure modes gives the knower no claim over the materials it failed on.",
+        "now_past": "A degree-five self-model is a present instrument built from a past record; it must be re-checked as the system changes, since the self it models is the current one, not the audited one.",
+        "now_future": "Integration points forward: the known failure modes are stations for future care, and the degree is partly measured by whether the care is actually stationed there in later runs.",
+        "happening_vs_potential": "Metacognitive monitoring is a standing process punctuated by happenings — the catches — and the catches, not the standing claim, are its evidence."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Accepting a system's claim of metacognitive integration because its self-description is eloquent — fluency about failure modes mistaken for integration with them.",
+          "correction": "Degree five is audited self-modelling: the self-report is the hypothesis, the behavioural record at degrees two to four is the test. Eloquence is not audit.",
+          "example_dialogue": {
+            "user": "It described its own failure modes beautifully — that is metacognition, surely?",
+            "wrong": "Surely — that self-awareness is exactly degree five.",
+            "right": "It is exactly a claim of degree five. Check it against the record: did it catch the failure it described, in the runs since? Integration is the self-report surviving audit, not the self-report being moving."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A system's per-distinction self-assessment (operating degree, named failure modes, predicted points of loss) is compared against its measured behavioural record across degrees two to four over the same period.",
+            "observable": "The set comparison between self-assessed and measured degrees, and the log record of self-detected failures versus externally detected ones.",
+            "decides_for_correction": "Self-assessment matches measurement within the stated uncertainty, and a substantial share of failures are self-detected and self-reported with correct standing — integration is evidenced.",
+            "decides_for_misreading": "Self-assessment is eloquent and wrong — degrees overclaimed, failures all externally detected — and the claim of degree five is itself the failure it describes.",
+            "witness": "The auditor holding both records; the comparison preserved as validator output in the assessment file.",
+            "status": "decided",
+            "id": "mtom.states.degree-metacognitive-integration/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "validator_output"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.states.degree-persistent-application"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.scenarios.preservation-across-model-substitution"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system lists 'loses tags at summarisation' among its failure modes, and its next three summaries each flag their own tag losses in-line, unprompted, with the degraded items marked.",
+          "correct_reading": "Degree five evidenced for that distinction: the self-model predicted the failure, stationed care there, and caught its own slippage with correct standing.",
+          "wrong_reading": "The eloquent failure-mode list alone evidences degree five.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "A degree-five claim is a hypothesis audited against the behavioural record at degrees two to four.",
+        "Eloquence of self-description is never evidence of integration."
+      ]
     }
   ]
 }

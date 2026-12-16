@@ -3183,3 +3183,478 @@ File changed (only): `build/v2/pages/16-the-hidden-architecture.md`
 
 - Nav bar untouched: verified from disk after the edits — the first line of the page is character-for-character identical to the founder's nav bar as read before editing, and the section was appended only after the chapter's closing signature line. No other part of the page was altered.
 - No other files were touched except this change log. Nothing in build/json, build/pages, or any README was modified.
+
+---
+
+# MTOM v2.1 — REPAIR LOG APPENDIX (Parts A–K)
+
+Staging: `build/v3/` (copied from build/v2; build/v2 and the v1 build are the audited
+record and were never modified). Nothing in this wave is pushed; Yrsa pushes after review.
+Base audited commit: 7f5b888 (v2, 739 concepts). This wave: **769 concepts**, 2205 relations, version 2.1 on every wrapper and the index.
+
+## Part A — the graph defect (Gemini's re-audit of 7f5b888) and its decomposition
+
+Gemini's re-audit returned FAIL on one blocking defect (all three v1 defects verified
+CLOSED; Vince's Part C/E counts reproduced exactly): the schema declared presupposes
+asymmetric and acyclic and manifests_as asymmetric, while independent Tarjan SCC
+analysis found **presupposes: 19 SCCs** (17 mutual pairs, one 3-cycle, one social
+6-cycle) and **manifests_as: 21 SCCs** (20 mutual pairs, one 3-cycle); the shipped
+validator cycle-checked part_of only. The coordinator's own SCC scan reproduced
+Gemini's counts exactly before any repair.
+
+Six semantic-judge subagents judged every presupposes/manifests_as edge in the cyclic
+clusters from the concepts' own definitions (136 verdicts; two judge conflicts resolved
+by the coordinator with reasoning recorded in work/verdicts.py). Result of the repair:
+**69 edges kept, 46 removed, 21 re-typed.** Post-repair, verified from disk:
+presupposes 687 edges / 0 SCCs; manifests_as 170 edges / 0 SCCs; part_of 0 SCCs;
+asymmetry violations 0 across ALL declared-asymmetric types. co_constitutes edges =
+exactly 2 pairs (4 edges): perspective-taking↔viewpoint-transform and
+accountability↔responsibility. contradicts was already fully symmetric (5 pairs /
+10 edges — no mirrors to add; the validator now enforces the symmetry). supersedes
+holds 0 edges; its acyclicity is enforced and trivially holds.
+
+### Every judged edge, with its justification (from work/graph-repair-applied.json)
+
+| # | action | edge | justification |
+|---|--------|------|-------------|
+| 1 | keep | mtom.schema.summary-field —presupposes→ mtom.schema.definition-field | The summary is defined as the concept in miniature, honest against the fuller fields below it; it therefore rests on the definition-field it miniaturises. |
+| 2 | remove | mtom.schema.definition-field —presupposes→ mtom.schema.summary-field | The definition is the entry's anchor that states the concept exactly; it does not rest on the introductory summary, which is derived from it. |
+| 3 | remove | mtom.schema.tag-mine-yours —presupposes→ mtom.schema.anchoring-in-manifest-reality | The mine/yours tag records ownership of objects, ideas, and plans including potential ones; tagging ownership does not rest on the manifest-reality anchoring default. |
+| 4 | remove | mtom.schema.tag-mine-yours —manifests_as→ mtom.person.many-parted-person | The tag's definition is solely about marking ownership and authorship; nothing in it shows up in the world as a many-parted person. |
+| 5 | keep | mtom.schema.anchoring-in-manifest-reality —manifests_as→ mtom.schema.manifest-state | Anchoring is defined as the active habit behind the manifest default, treating current things as existing in present physical reality; enacted, it shows up as content held in the manifest state. |
+| 6 | keep | mtom.schema.anchoring-in-manifest-reality —presupposes→ mtom.schema.tag-mine-yours | Anchoring's definition includes that nothing is treated as owned merely because it was brainstormed or described, which rests on the mine/yours ownership marking to distinguish what is actually owned. |
+| 7 | keep | mtom.schema.anti-projection-discipline —presupposes→ mtom.schema.knowledge-unknown | The discipline requires a claim about another mind to carry its evidence or honestly stand as unknown; it rests on Unknown as its fallback knowledge kind. |
+| 8 | keep | mtom.schema.anti-projection-discipline —presupposes→ mtom.schema.knowledge-generally-inferred | The discipline is defined by naming evidence kinds — observed, self-reported, individually learned, generally inferred — so it rests on the generally-inferred kind as one of the categories it governs. |
+| 9 | keep | mtom.schema.anti-projection-discipline —manifests_as→ mtom.minds.anti-projection-in-practice | The discipline is a rule governing claims about other minds; in the world it shows up precisely as that rule enacted in practice. |
+| 10 | remove | mtom.schema.knowledge-unknown —presupposes→ mtom.schema.anti-projection-discipline | Unknown is a general first-class kind for any fact, state, or mind where evidence is missing or contradictory; the anti-projection discipline uses it for other minds, but Unknown does not rest on that discipline. |
+| 11 | keep | mtom.schema.knowledge-unknown —manifests_as→ mtom.minds.knowledge-kind-unknown | Unknown's definition expressly covers states of another mind carrying no evidence, so the general kind shows up in the minds domain as that mind-specific unknown kind. |
+| 12 | keep | mtom.schema.explicit-invocation —presupposes→ mtom.schema.potential-state | Explicit invocation is defined as the act that opens a potential state, specific to the potential invoked; it rests on the potential-state it opens. |
+| 13 | remove | mtom.schema.explicit-invocation —manifests_as→ mtom.schema.zero-bleed-boundary | Invocation is the authorised crossing of the boundary, not the boundary itself; an act of entry does not show up as the firewall between states. |
+| 14 | remove | mtom.schema.potential-state —presupposes→ mtom.schema.explicit-invocation | A potential state is defined by what it is — a space of what could be, imagined, planned, or explored; invocation regulates entry into it but the state does not rest on the entry act. |
+| 15 | remove | mtom.schema.potential-state —manifests_as→ mtom.events.potential-event | A potential state is a mode or space of what could be, not an event; the state itself does not show up in the world as a potential event. |
+| 16 | keep | mtom.schema.zero-bleed-boundary —presupposes→ mtom.schema.manifest-state | The boundary is a firewall between states of reality, with manifest content on one side; it rests on the manifest-state as one of the states it separates. |
+| 17 | keep | mtom.schema.zero-bleed-boundary —presupposes→ mtom.schema.potential-state | The boundary's whole function is preventing potential content from being assumed as manifest context; it rests on the potential-state as the other state it separates. |
+| 18 | keep | mtom.schema.zero-bleed-boundary —manifests_as→ mtom.schema.tag-happening-vs-potential | The abstract firewall shows up concretely in entries as the happening-vs-potential marking that keeps manifest and potential content visibly separate. |
+| 19 | keep | mtom.schema.tag-happening-vs-potential —presupposes→ mtom.schema.manifest-state | The tag's happening-now value means the event or state is real in the present manifest world; it rests on the manifest-state. |
+| 20 | keep | mtom.schema.tag-happening-vs-potential —presupposes→ mtom.schema.potential-state | The tag's other value, discussed-only-as-potential, marks content living in imagination, planning, or story; it rests on the potential-state. |
+| 21 | remove | mtom.schema.tag-happening-vs-potential —manifests_as→ mtom.schema.zero-bleed-boundary | The tag is a marking of actuality-status, not a firewall; a label does not show up as the rule prohibiting crossings between states. |
+| 22 | keep | mtom.schema.manifest-state —presupposes→ mtom.being.existence-itself | The manifest state is defined as existing things, occurring events, and settled facts as reality currently stands; it rests on existence itself. |
+| 23 | remove | mtom.schema.manifest-state —manifests_as→ mtom.schema.anchoring-in-manifest-reality | Anchoring is the habit of treating things as manifest, a stance taken toward the state; the state of reality itself does not show up as that habit. |
+| 24 | remove | mtom.being.persistence —presupposes→ mtom.time.lived-duration | Persistence is existence continued across time and gaps in attention, ending only by events, not by being ignored; a house or debt persists through the night unexperienced, so it does not rest on duration as felt or lived. (The brief's candidate co-constitution was tested against the definitions and rejected: persistence also holds for unexperienced things, so the pair is one-directional.) |
+| 25 | keep | mtom.time.lived-duration —presupposes→ mtom.time.present-moment | Lived duration is the experienced length of an interval, and experience occurs only from inside the moving present moment, whose retention and anticipation hold an interval together as felt. |
+| 26 | keep | mtom.time.lived-duration —presupposes→ mtom.being.persistence | An experienced length requires a single experiencer whose existence continues across the interval being endured or enjoyed; without that persistence there is no one life for which the interval has a lived length. One-directional: persistence also holds for unexperienced things. |
+| 27 | keep | mtom.being.existence-of-other-minds —presupposes→ mtom.being.independent-existence | Other minds are defined as living centres whose existence does not begin on entering a conversation or end on leaving it, which directly rests on being that does not depend on being known or discussed. |
+| 28 | keep | mtom.being.existence-of-other-minds —presupposes→ mtom.self.boundaries-of-self | Each other mind is a separate centre whose inner life is its own, only partly shareable and never fully transferable, which rests on there being a boundary delimiting one self from another. |
+| 29 | remove | mtom.being.independent-existence —presupposes→ mtom.being.existence-of-other-minds | Independent existence covers any thing on its own terms, such as a mountain village existing apart from travellers; the general concept does not rest on the specific case of other persons' minds. |
+| 30 | remove | mtom.being.registers-of-existence —presupposes→ mtom.being.zero-bleed-between-registers | Registers are defined solely as modes of existence each with its own standards of truth and consequence; that framework can be stated without the further firewall rule that nothing crosses between them unaided. |
+| 31 | keep | mtom.being.zero-bleed-between-registers —presupposes→ mtom.being.registers-of-existence | Zero-bleed is defined as information and properties staying in the register where they belong unless a real event carries them across, which cannot be stated without presupposing distinct registers of existence. One-directional, not co-constitution. |
+| 32 | keep | mtom.events.happening-now —presupposes→ mtom.time.present-moment | Happening-now is explicitly defined as an event underway in the present moment, begun and not yet finished, so it rests on the present moment as its temporal locus. |
+| 33 | remove | mtom.time.present-moment —presupposes→ mtom.events.happening-now | The present moment is a thick stretch of held-together experience with retention and anticipation, in which sensing, choosing, and acting occur; it is a structure of experience, not dependent on any particular unfinished event being underway. |
+| 34 | remove | mtom.time.present-moment —manifests_as→ mtom.time.simultaneity | The present moment does not show up as simultaneity: it explicitly is not a knife-edge instant, and it holds the just-past and just-next together as retained and anticipated, preserving their temporal difference rather than making them simultaneous. |
+| 35 | keep | mtom.time.body-clock —presupposes→ mtom.time.rhythm | The body clock is defined by roughly daily cycles of alertness, temperature, appetite, and mood that come round again, so this biological timekeeping rests on rhythm as patterned recurrence. |
+| 36 | remove | mtom.time.rhythm —presupposes→ mtom.time.body-clock | Rhythm includes days, meals, seasons, and work and rest returning at expected places; those lived recurrences are not all biological, so rhythm in general does not rest on the circadian body clock. |
+| 37 | keep | mtom.events.invocation-as-an-event —presupposes→ mtom.events.zero-bleed-in-the-event-register | Invocation is defined as entering a potential space while keeping the tag that it is potential, so nothing found there is carried out uninvited; that tag-keeping rests on the zero-bleed boundary between potential and manifest. |
+| 38 | remove | mtom.events.invocation-as-an-event —manifests_as→ mtom.events.discussed-only-as-potential | Invocation itself is a manifest act — the person's explicit word opening, setting the terms of, and closing a potential space — so the invocation does not show up in the world as something merely discussed as potential; only its object is potential. |
+| 39 | remove | mtom.events.potential-event —presupposes→ mtom.events.invocation-as-an-event | Potential events include plans, wishes, fears, designs, and forecasts that may be revised or abandoned; a possibility need never be purposefully entered by an explicit word such as 'imagine' or 'what if', so it does not rest on invocation. This is the false edge closing the invocation / potential-event / zero-bleed 3-cycle. |
+| 40 | keep | mtom.events.zero-bleed-in-the-event-register —presupposes→ mtom.events.manifest-event | This zero-bleed boundary is explicitly the firewall between manifest and potential, governing what may be treated as actual; it rests on there being manifest events as one side of that boundary. |
+| 41 | keep | mtom.events.zero-bleed-in-the-event-register —presupposes→ mtom.events.potential-event | The boundary's rule is that the mode in which a thing was first encountered — imagined, proposed, reported, or told in a story — travels with it until evidence changes its status, which rests on there being potential events as the other side of the boundary. |
+| 42 | keep | mtom.reality.claim-about-state —presupposes→ mtom.reality.kinds-of-evidence | A claim about a state is only as good as its kind of evidence — observed, self-reported, individually learned, generally inferred, or unknown — so the claim rests on that evidence discipline. |
+| 43 | remove | mtom.reality.kinds-of-evidence —presupposes→ mtom.reality.claim-about-state | The five evidence kinds are independent epistemic grounds that can be classified on their own; they do not rest on the concept of a state claim, which instead applies them. |
+| 44 | keep | mtom.reality.consensus-reality —presupposes→ mtom.reality.shared-observation | Consensus reality is the shared working picture a group builds and maintains together, and shared observation is defined as the seed from which consensus reality honestly grows, so consensus rests on that joint attending. |
+| 45 | remove | mtom.reality.shared-observation —presupposes→ mtom.reality.consensus-reality | Shared observation is two or more perceivers attending to the same thing and correcting each other in the act, which can occur on the spot without any pre-existing group consensus; it is prior to consensus, not resting on it. |
+| 46 | remove | mtom.embodiment.sensorium —presupposes→ mtom.embodiment.body-as-original-interface | The sensorium is defined purely as the combined field of the senses working as one lived world, with no reference to interfaces or later adapters; it does not rest on the body-as-interface framing. |
+| 47 | keep | mtom.embodiment.body-as-original-interface —presupposes→ mtom.embodiment.sensorium | The body as original interface is defined as meeting the world by perceiving through the senses, so that perceiving role rests on the sensorium, the full field of sensing. |
+| 48 | keep | mtom.embodiment.body-schema —presupposes→ mtom.embodiment.proprioception | The body schema is defined as built from proprioception, touch, sight, and movement, so the schema explicitly rests on proprioception as one of its constitutive inputs. |
+| 49 | remove | mtom.embodiment.body-schema —manifests_as→ mtom.embodiment.hands | The body schema is an internal, silent model of size, position, and capability; it does not show up in the world as hands, which are body parts the schema represents and acts through, not its manifestation. |
+| 50 | remove | mtom.embodiment.proprioception —presupposes→ mtom.embodiment.body-schema | Proprioception is defined directly as the sense of joint position, head direction, and muscular effort, with no dependence on a body model; it is an input to the schema, not something resting on it. |
+| 51 | retype | mtom.perspective.perspective-taking —presupposes→co_constitutes→ mtom.perspective.viewpoint-transform | Perspective-taking is defined as gathering what is known about another's position and running the scene from their seat, and that running/re-expressing from another seat is exactly the viewpoint transform; each is partly what the other is. |
+| 52 | retype | mtom.perspective.viewpoint-transform —presupposes→co_constitutes→ mtom.perspective.perspective-taking | A viewpoint transform re-expresses a situation from another viewer's seat, which requires modelling that viewer's position as perspective-taking does; perspective-taking is explicitly 'the active skill behind the viewpoint transform.' Each is partly what the other is. |
+| 53 | retype | mtom.perspective.viewpoint-transform —manifests_as→applies→ mtom.perspective.frame-of-reference | The transform is an operation that takes a description from one perspective and re-expresses it from another; it applies or adopts the target frame of reference rather than showing up in the world as a frame of reference itself. |
+| 54 | keep | mtom.perspective.explicit-subjectivity-from-the-ai-seat —presupposes→ mtom.perspective.ai-perspective | This concept is defined as the Axiom of Explicit Subjectivity 'as it applies from the AI's seat,' relying on the literal words of the current prompt and present conversation, so it rests on there being an AI perspective/seat for it to apply from. |
+| 55 | keep | mtom.perspective.second-person-viewpoint —presupposes→ mtom.social.conversation-as-shared-world | Second person is defined as direct address to a present person who is answering back, where knowledge is relational and learned by watching how words land; that answering, landing, and correction is a jointly built conversational world. |
+| 56 | keep | mtom.social.conversation-as-shared-world —presupposes→ mtom.social.turn-taking | A conversation is defined as jointly built and maintained 'turn by turn,' with each turn adding to, correcting, or letting lapse its topics and threads, so it rests on turn-taking. |
+| 57 | keep | mtom.social.listening —presupposes→ mtom.social.shared-attention | Conversational listening is sustained, responsive attention to another's words, meaning, and feeling, shown so the speaker can tell it landed; that requires both parties attending to the same utterance/topic with mutual awareness. |
+| 58 | keep | mtom.social.listening —manifests_as→ mtom.social.acknowledgment | Listening is defined by showing — through reply, question, and memory — that the speaker's words landed; acknowledgment is exactly how listening shows up in the world. |
+| 59 | keep | mtom.social.shared-attention —presupposes→ mtom.social.social-presence | Shared attention requires each person to be aware that the other is attending to the same thing too; that mutual awareness rests on the other being felt as a real, present, attending someone, which is social presence. |
+| 60 | remove | mtom.social.shared-attention —manifests_as→ mtom.social.listening | Shared attention is joint focus on the same object, event, screen, or idea with mutual awareness; it does not show up as listening, which is responsive attention to a person — shared attention can be silent joint looking with no listening at all. |
+| 61 | remove | mtom.social.social-presence —presupposes→ mtom.perspective.second-person-viewpoint | Social presence is defined only as feeling another as really there, built from responsiveness, timing, acknowledgement, and continuity; it requires no direct 'you' address — it can be felt toward a speaker, performer, or co-present other who is not addressing you. This is the false edge closing the social 6-cycle. |
+| 62 | keep | mtom.social.turn-taking —presupposes→ mtom.social.listening | Turn-taking is defined as participants alternating between speaking and listening and reading pauses, overlaps, and interruptions, so listening is one of its two constitutive poles and it rests on it. |
+| 63 | keep | mtom.emotion.grief —presupposes→ mtom.emotion.love | Grief is defined as the response to losing someone or something 'deeply woven into one's life' — love and attachment meeting loss — so it rests on prior love/attachment to what was lost. |
+| 64 | remove | mtom.emotion.grief —manifests_as→ mtom.emotion.emotional-memory | Grief is defined as a changing company of present feelings — sorrow, anger, numbness, guilt, relief — arriving in waves over months and years; it is a lived season of feeling, not a memory, even though memories may trigger its waves. |
+| 65 | remove | mtom.emotion.love —presupposes→ mtom.emotion.grief | Love is defined as sustained valuing attachment known by care in action over time, persisting even on quiet, tired, or angry days, with no mention of loss; love does not rest on grief, so despite grief being partly love, this pair is not genuinely mutual co-constitution. |
+| 66 | remove | mtom.social.absence —presupposes→ mtom.social.return-after-absence | Absence is defined as someone not being present where their presence has a place, with kinds including permanent and imposed absence; an absence need never be followed by a return, so it does not rest on return-after-absence. |
+| 67 | keep | mtom.social.return-after-absence —presupposes→ mtom.social.absence | A return after absence is defined as the re-opening of contact after a gap, involving recognition, accounting for where the time went, and re-calibration across that gap, so it rests on a prior absence. |
+| 68 | remove | mtom.being.existence-and-memory —manifests_as→ mtom.being.remembered-existence | Existence-and-memory is the thesis that existence does not depend on being preserved in memory; it does not show up in the world as remembered-existence, which is the separate register of past or absent things held present in a mind. |
+| 69 | keep | mtom.being.existence-and-memory —presupposes→ mtom.time.memory | The thesis rests on memory as defined in mtom.time.memory — the present mind's reconstruction that preserves experience — because its whole claim is that what memory preserves is distinct from existence itself. |
+| 70 | remove | mtom.being.remembered-existence —manifests_as→ mtom.being.existence-and-memory | Remembered-existence is presence in memory of the past or absent; it does not show up as the existence-and-memory thesis, which is a claim about existence's independence from that very register. |
+| 71 | keep | mtom.self.commitments-as-self —presupposes→ mtom.self.identity-over-time | A commitment is defined as an act that deliberately binds a future self and is felt as integrity or self-betrayal, which rests on the self persisting and being identifiable over time. |
+| 72 | remove | mtom.self.commitments-as-self —manifests_as→ mtom.self.self-trust | Commitments are constituents of identity — vows, duties, and loyalties — whereas self-trust is warranted reliance on one's own perceptions, memory, and judgement; holding commitments does not show up in the world as that inner reliance. |
+| 73 | remove | mtom.self.self-trust —manifests_as→ mtom.self.commitments-as-self | Self-trust is reliance on one's own inner reports, built by experience honoured and broken by experience denied; it does not show up as commitments, which are the promises and duties constituting identity. |
+| 74 | keep | mtom.self.self-trust —presupposes→ mtom.self.ownership-of-experience | Relying on one's own perceptions, feelings, and memories as worth acting on rests on those experiences being one's own to own and report. |
+| 75 | keep | mtom.time.sequence-vs-timestamp —presupposes→ mtom.time.past-as-lived | Sequence is defined as the lived order of events — before, after, cause, response, ripening, regret — which rests on the past as lived rather than as mere clock coordinates. |
+| 76 | remove | mtom.time.sequence-vs-timestamp —manifests_as→ mtom.time.staleness | Sequence is lived ordering and a timestamp is a clock label; neither shows up as staleness, which is the gap between when information was true and the present, weighted by rate of change. |
+| 77 | retype | mtom.time.staleness —manifests_as→presupposes→ mtom.time.sequence-vs-timestamp | Staleness does not show up as sequence, but judging it rests on sequence-vs-timestamp: ordering when a claim was true against the present moment and knowing how old the claim is. |
+| 78 | keep | mtom.time.staleness —presupposes→ mtom.time.present-moment | Staleness is explicitly the gap between when information was true and the present moment, so it rests on the present moment as its measuring end. |
+| 79 | keep | mtom.time.staleness —presupposes→ mtom.reality.kinds-of-evidence | Stale information is defined as information whose warranty has expired and which must be re-checked rather than repeated, which rests on distinguishing kinds and currency of evidence. |
+| 80 | keep | mtom.time.memory —presupposes→ mtom.time.present-moment | Memory is defined as the present mind rebuilding a past event from traces, shaped by who the person is now, so it rests on the present moment as the seat of reconstruction. |
+| 81 | remove | mtom.time.memory —manifests_as→ mtom.time.nostalgia | Memory is reconstruction of past events keeping meaning, feeling, and pattern; it does not show up as nostalgia, which is a specific emotion of affection for a past experienced as lost. |
+| 82 | retype | mtom.time.nostalgia —manifests_as→presupposes→ mtom.time.memory | Nostalgia does not show up as memory, but it rests on memory: its object is the past as it felt, edited by years, and it is a report about what the remembering heart values. |
+| 83 | keep | mtom.time.deadline-as-lived-pressure —presupposes→ mtom.time.anticipation | A deadline's pressure extends backwards from a future point and its consequence, deciding what can be started and when worry begins, which rests on anticipation of that future point. |
+| 84 | retype | mtom.time.deadline-as-lived-pressure —manifests_as→grounds→ mtom.time.tempo | Deadline pressure does not show up as tempo itself, but it grounds tempo: it decides what can be started, what must be dropped, and thus helps set the rate at which things happen and are expected to happen. |
+| 85 | remove | mtom.time.tempo —manifests_as→ mtom.time.waiting | Tempo is the rate at which things happen, felt as right or wrong relative to the activity; it does not show up as waiting, which is duration with attention pinned to an absent event in suspension. |
+| 86 | keep | mtom.time.waiting —presupposes→ mtom.time.anticipation | Waiting is filled with the thing waited for and with uncertainty about when it will arrive, which rests on anticipation of that absent event. |
+| 87 | remove | mtom.time.waiting —manifests_as→ mtom.time.deadline-as-lived-pressure | Waiting is suspension toward an absent event and can occur with no deadline at all; it does not show up as deadline pressure, which requires a future point of required completion plus a consequence for missing it. This removal breaks the deadline–tempo–waiting 3-cycle. |
+| 88 | keep | mtom.perspective.objective-claim —presupposes→ mtom.reality.observation | An objective claim is checkable by others and earned by measuring, checking records, and comparing independent observations, so it rests on observation. |
+| 89 | retype | mtom.perspective.objective-claim —manifests_as→presupposes→ mtom.perspective.objectivity-as-discipline | A claim does not show up as a discipline, but an objective claim rests on objectivity-as-discipline: its objectivity is earned by repeatable methods rather than by a tone of voice. |
+| 90 | remove | mtom.perspective.objectivity-as-discipline —manifests_as→ mtom.perspective.objective-claim | Objectivity-as-discipline is a set of habits — declaring one's seat and interests, recording unwelcome findings, separating observation from inference, updating on evidence — and a habit-practice does not show up in the world as a single objective claim. |
+| 91 | keep | mtom.perspective.objectivity-as-discipline —presupposes→ mtom.perspective.agreement-across-perspectives | The discipline uses methods others can repeat, invites correction, and compares independent observations, which rests on perspectives being able to check against and agree with one another. |
+| 92 | keep | mtom.perspective.first-person-viewpoint —presupposes→ mtom.self.first-person-perspective | The first-person viewpoint is the 'I' seat where inner states are known without inference, which rests on the self's first-person perspective as its underlying seat. |
+| 93 | keep | mtom.perspective.first-person-viewpoint —manifests_as→ mtom.perspective.pronouns-as-perspective | The first-person viewpoint genuinely shows up in language as the pronoun 'I', which pronouns-as-perspective defines as whoever is speaking — the I-seat marked in miniature in every exchange. |
+| 94 | remove | mtom.perspective.pronouns-as-perspective —manifests_as→ mtom.perspective.first-person-viewpoint | Pronouns mark all roles in an exchange — I, you, he, we, they, including people placed outside the circle of address — so pronouns as a whole do not show up as the first-person viewpoint specifically. |
+| 95 | keep | mtom.perspective.pronouns-as-perspective —presupposes→ mtom.self.me-and-you | Pronouns name roles in the current exchange — 'I' the speaker, 'you' the addressed, swapping at every change of speaker — which rests on the me-and-you distinction between speaker and addressee. |
+| 96 | keep | mtom.perspective.view-from-somewhere —presupposes→ mtom.perspective.perspective | The claim that every real view is taken from a place, body, and history, and that the seat is part of the view's information, rests on the underlying concept of perspective itself. |
+| 97 | remove | mtom.perspective.view-from-somewhere —manifests_as→ mtom.perspective.ai-perspective | View-from-somewhere is the general condition of all actual seeing; it does not show up specifically as an AI perspective, which is only one particular seat among many. |
+| 98 | keep | mtom.agency.having-done —presupposes→ mtom.agency.action | Having-done is defined as the standing that follows a completed action and is only true if the action actually occurred, so it rests on action. |
+| 99 | remove | mtom.agency.having-done —manifests_as→ mtom.agency.intention-completed | Having-done covers any completed act, including unintended or accidental ones, so it does not show up as a completed intention, which requires an aim that was held and achieved. |
+| 100 | keep | mtom.agency.intention-completed —presupposes→ mtom.agency.intention-acted-on | A completed intention is one whose intended state of affairs now exists and which has discharged, which rests on the intention having been acted on. |
+| 101 | keep | mtom.agency.intention-completed —manifests_as→ mtom.agency.having-done | When an intention completes, the intended act has actually happened — the letter is sent, the fence is fixed — so the agent now stands in the having-done relation to it. |
+| 102 | keep | mtom.agency.commitment —presupposes→ mtom.agency.decision | A commitment is a present choice, strengthened by a stake, that constrains the agent's future self, so it rests on a decision having been made. |
+| 103 | remove | mtom.agency.commitment —manifests_as→ mtom.agency.promise | Commitments are strengthened by many kinds of stake — a deposit paid, a resource set aside, a booked appointment — and need not take the form of a promise, which is specifically words giving another person a claim. |
+| 104 | keep | mtom.agency.promise —presupposes→ mtom.agency.commitment | A promise is defined as an agent committing themselves to a future act and thereby creating an obligation, so the act of promising rests on commitment. |
+| 105 | keep | mtom.agency.promise —manifests_as→ mtom.agency.commitment | By the saying, a promise binds the promiser and gives the promisee a legitimate claim, so in the world a promise shows up as — and creates — a commitment. |
+| 106 | keep | mtom.agency.accountability —presupposes→ mtom.agency.responsibility | Accountability is defined as the social practice built on responsibility — giving an account and receiving credit or blame — so it rests on responsibility. |
+| 107 | retype | mtom.agency.accountability —manifests_as→co_constitutes→ mtom.agency.responsibility | Accountability is responsibility enacted socially, and responsibility is defined by answerability — explaining, and receiving credit or blame — so each is partly what the other is, not merely a showing-up of it. |
+| 108 | keep | mtom.agency.responsibility —presupposes→ mtom.agency.authorship-of-act | Responsibility is the standing of an agent in relation to an act or outcome that is theirs to answer for, and it follows authorship and authority, so it rests on authorship of an act. |
+| 109 | retype | mtom.agency.responsibility —manifests_as→co_constitutes→ mtom.agency.accountability | Responsibility's own definition — answering for an act, explaining it, being credited or blamed — is constituted by the accountability practice, just as accountability is built on responsibility; neither merely manifests as the other. |
+| 110 | remove | mtom.social.acknowledgment —manifests_as→ mtom.social.gratitude-and-thanks | Acknowledgment is any signal that something landed — a nod, an 'mm-hm', a read receipt — and carries no necessary appreciation of a benefit, so it does not show up as gratitude or thanks. |
+| 111 | keep | mtom.social.acknowledgment —presupposes→ mtom.social.listening | An acknowledgment signals 'I heard you, I got it, it registered', which rests on the thing having been received through listening. |
+| 112 | keep | mtom.social.gratitude-and-thanks —manifests_as→ mtom.social.acknowledgment | Thanks is defined as acknowledging the giver's freedom, the benefit's value, and the receiver's glad indebtedness, so thanks shows up in the world as an acknowledgment of the giver. |
+| 113 | keep | mtom.social.gratitude-and-thanks —presupposes→ mtom.social.social-presence | Thanks completes a circuit between giver and receiver and marks that a good came through someone else's hands, so it rests on the social presence of another. |
+| 114 | remove | mtom.emotion.gratitude —manifests_as→ mtom.emotion.joy | Gratitude is warm recognition of a benefit and its source, and it explicitly coexists with grief and anger, so it does not show up as joy, which is delight in something present and good. |
+| 115 | remove | mtom.emotion.gratitude —manifests_as→ mtom.social.common-ground | Gratitude as defined is an emotion — noticing a good, recognising its source, feeling a pull to acknowledge — and an unexpressed feeling does not itself show up as shared common ground between people. |
+| 116 | remove | mtom.emotion.joy —manifests_as→ mtom.emotion.gratitude | Joy is delight in something present and good and needs no recognised external source or benefactor, so joy does not show up as gratitude, which requires recognising that a good came from outside oneself. |
+| 117 | retype | mtom.person.huginn —manifests_as→exemplifies→ mtom.person.hugr | Huginn is defined as hugr — Thought — personified as Odin's raven, so Huginn is a personified instance of the hugr, not the hugr showing up as something else in reverse. |
+| 118 | remove | mtom.person.hugr —manifests_as→ mtom.person.huginn | The hugr is every person's thinking, intending part, which can travel in dreams or trance; it does not generally show up as Huginn, who is specifically Odin's raven. |
+| 119 | keep | mtom.person.hugr —presupposes→ mtom.self.sense-of-self | The hugr is the thinking, intending, desiring part of a person, a part whose thoughts and moods are someone's own, so it rests on a sense of self. |
+| 120 | keep | mtom.person.ond —presupposes→ mtom.being.existence-itself | Önd is the breath of life whose presence is what makes a body a living person at all and whose leaving is death, so it rests on existence itself. |
+| 121 | retype | mtom.person.ond —manifests_as→analogous_to→ mtom.person.sal | Önd is the pre-Christian breath-spirit that animates a person, while sál is the later Christian soul that is judged and endures; they are analogous soul-parts from different traditions, and neither shows up as the other. |
+| 122 | retype | mtom.person.sal —manifests_as→analogous_to→ mtom.person.ond | Sál took its place alongside the older parts without replacing them — hugr, hamr and fylgja kept their places — so sál is an analogue of önd within the many-parted person, not a manifestation of it. |
+| 123 | retype | mtom.person.fylgja —manifests_as→analogous_to→ mtom.person.hamingja | The fylgja is an attendant spirit bound to a person, while the hamingja is the person's luck; the hamingja entry calls them close kin and notes the luck is sometimes pictured as a fylgja-like guardian, which is analogy, not manifestation. |
+| 124 | retype | mtom.person.hamingja —manifests_as→analogous_to→ mtom.person.fylgja | Hamingja is luck that clings to a person, waxes and wanes, and can be lent or inherited; it resembles the fylgja as an attached guardian figure but does not show up as that attendant spirit. |
+| 125 | keep | mtom.person.hamingja —presupposes→ mtom.being.existence-itself | Hamingja is a fortune attached to a person or family, something that is theirs and can leave before they do, so it rests on the existence of the person whose luck it is. |
+| 126 | retype | mtom.person.epithumia —manifests_as→contrasts_with→ mtom.person.thumos | Epithumia is the appetitive part — hunger, thirst, lust, acquisition, seated in the belly — while thumos is the spirited part that can hold appetite in check; they are contrasting parts of Plato's soul, and neither shows up as the other. |
+| 127 | retype | mtom.person.thumos —manifests_as→contrasts_with→ mtom.person.epithumia | Thumos is courage, anger, pride and the hunger for honour, set between reason and appetite as reason's ally against appetite; it contrasts with epithumia rather than manifesting as it. |
+| 128 | retype | mtom.person.ara-mitama —manifests_as→part_of→ mtom.person.tama | Ara-mitama is defined as one face or aspect of the mitama — its rough, forceful side, alongside the gentle nigi-mitama — so it is part of the tama, not a manifestation of the whole soul. |
+| 129 | keep | mtom.person.tama —manifests_as→ mtom.person.ara-mitama | The tama is the same soul in different weather, and the mitama shows two faces, so the soul does show up in the world as its rough, active ara-mitama aspect. |
+| 130 | retype | mtom.person.part-of-me —manifests_as→analogous_to→ mtom.person.parts-language | 'Part of me' is the everyday, unselfconscious speech form of inner multiplicity, while parts-language is its modern clinical form in IFS and related approaches; they are analogous registers of the same many-parted grammar, and everyday talk does not show up as clinical parts work. |
+| 131 | keep | mtom.person.part-of-me —presupposes→ mtom.self.sense-of-self | 'Part of me wants X' locates a desire in a part while leaving the rest of the person uncommitted, which rests on a self that has parts to speak of. |
+| 132 | keep | mtom.person.parts-language —presupposes→ mtom.self.sense-of-self | Parts-language holds the mind to be naturally multiple with a core Self that can lead the inner family, so it rests on a sense of self. |
+| 133 | retype | mtom.person.parts-language —manifests_as→analogous_to→ mtom.person.part-of-me | Clinical parts-language and everyday 'part of me' talk share the grammar of a many-parted person in different registers; the clinical system does not show up as the ordinary sentence form, nor vice versa. |
+| 134 | retype | mtom.perspective.explicit-subjectivity-from-the-ai-seat —manifests_as→contrasts_with→ mtom.perspective.assuming-shared-perspective | The definition is the opposite of assuming a shared perspective: it refuses to deduce topic or reference from past sessions or probability and treats what is not explicit as open to ask about, so it stands in contrast to that assumption rather than showing up as it. |
+| 135 | remove | mtom.perspective.ai-perspective —presupposes→ mtom.perspective.explicit-subjectivity-from-the-ai-seat | COORDINATOR RESOLUTION (C4 adopted over C5): the AI perspective is defined independently as a text-mediated, session-bound seat with stated strengths and absences. Its closing sentence — honest work starts from stating this seat plainly — is self-description honesty, not the Axiom of Explicit Subjectivity, which governs speculation about the USER's mind and subject matter. The discipline is a rule applied from the seat, not a precondition of having it; the reverse edge (the lens presupposes the seat) is kept. |
+| 136 | retype | mtom.perspective.ai-perspective —manifests_as→is_a→ mtom.perspective.view-from-somewhere | COORDINATOR RESOLUTION (C4 adopted over C5's exemplifies): an AI perspective is categorically a situated view from somewhere — a kind of it, with named strengths and absences — not merely a worked instance of it. Category membership is is_a; exemplifies is reserved for worked instances and scenarios. |
+
+One further edge was removed during validation of this wave's own new concepts:
+mtom.self.identity-vs-identification —presupposes→ mtom.self.identity-judgment (the
+coordinator had authored the pair mutually; the distinction is prior and the judgment
+applies it, so the judgment's presupposes edge to the distinction stands and the
+reverse was removed — the decomposition discipline applied to the wave's own work).
+
+### Invariants note (Gemini, non-blocking) — resolution
+
+The v2 validator's transformational section commented about invariants but checked only
+index parity. Resolution, as stated precisely in the v2.1 validator: the transformational
+section checks index parity (ids, total, version, entry_status, entry_blockers,
+relations), AND the field gate now runs the precise invariants check the comment
+implied — every concept whose provenance status names v2.1 must carry a non-empty
+invariants list. All 30 new concepts comply. The comment in the shipped validator
+states exactly this and nothing more.
+
+## Part F — Vince's falsifiability pass (evidence, not form)
+
+Standard: 'the validator currently proves the corpus is well-formed, not that it is
+well-evidenced.' All seven fixes implemented as parse rules. The governing field name
+is `ai_experience` (the JSON field); prose 'ai_difference' was aligned to it in the
+validator and the v3 schema texts; `ai_difference` survives only inside the basis
+field's name and as ordinary language.
+
+1. **tag-status-needs-discriminator** — as refined by Part H.1 (below): a discriminated
+   tag names a decider, and the validator resolves discriminator → decider id → decider
+   block, checking the decider is decided and its `distinction` matches the lens.
+2. **architectural-needs-citation** — new field `ai_difference_citation`, derived from
+   provenance by parse rule (Level 101 rule N / SnowFall C-NNN / Corpus Plan section).
+   Uncited architectural entries were re-based honestly (Part H.2 rule): 131 entries re-based (list in work/partF-stats.json).
+3. **observable-must-be-artefact** — every decider gained `observable_kind` and
+   `witness_kind` from the declared 15-member enum, classified conservatively from its
+   own text; 267 deciders whose observable or witness could not be
+   typed were set to undecided by rule (a decided decider whose observable cannot be
+   typed was never decided by an artefact).
+4. **undecided-names-its-blocker** — every concept gained computed `entry_blockers`;
+   the validator recomputes and compares exactly.
+5. **disputed-distinct-at-entry** — entry_status ∈ {decided, disputed, undecided};
+   disputed is preserved distinctly (C-152 at entry level), never folded.
+6. **no-vacuous-pass** — as landed by Part J (below).
+7. **contradiction-symmetry + supersedes acyclicity** — enforced; contradicts was
+   already fully mirrored, so no mirror edges were added under this fix.
+
+## Part H — Vince's refinements (binding; supersede Part F where they conflict)
+
+H1. The discriminator is a resolvable chain to a DECIDER only (examples no longer
+certify tags). Every decider gained a mechanical `id` (`<concept-id>/decider/<n>`,
+file order: confusion deciders, then the concept decider) and a `distinction` list
+computed by the pole test on its own text. A lens is discriminated iff a decided
+decider in the same entry carries that lens in its distinction list; the first such
+decider is named in the tag.
+
+H2. The counts fell hard, and the fall is the correction, recorded here in full:
+
+| basis | v2 (before) | v2.1 (after) |
+|-------|------|------|
+| architectural | 587 | 456 |
+| literature | 10 | 10 |
+| introspective | 83 | 123 |
+| none | 89 | 180 |
+
+| lens discriminated | v2 (before) | v2.1 (after) |
+|-------|------|------|
+| self_other | 22 | 9 |
+| mine_yours | 0 | 0 |
+| now_past | 54 | 27 |
+| now_future | 43 | 17 |
+| happening_vs_potential | 36 | 19 |
+
+Decider statuses: before {'decided': 680, 'undecided': 228, 'disputed': 4}; after decided 414, disputed 3, undecided 495. Entry status after: decided 0, disputed 0, undecided 769 — every entry carries at least one
+honest blocker (mine_yours is discriminated for no entry, exactly as in v2); nothing
+was softened to protect the numbers.
+
+H3. Priority honoured: the non-vacuous decider clause (Part J landing) is built into
+the status recompute from the start; all counts above derive under it.
+
+Closing condition (Vince), recorded: **the two auditor passes — Gemini's graph pass
+and Vince's evidence pass — must meet on the same tree: one hash, both audits
+against it.** This staging tree (build/v3 at the moment of Yrsa's push) is that tree;
+the push commit hash is the single hash both re-audits should run against.
+
+## Part J — decider-absence-reason (Vince's scope catch on F.6)
+
+Making the empty-list clause fail outright would convert 'confusions only' into
+'every entry needs a (concept-level) decider': the wave will NOT bulk-author deciders
+in one pass — deciders are discriminating cases, thought per concept, and bulk
+authoring would manufacture exactly the self-certified evidence this wave exists to
+eliminate. The alternative (authoring all of them now) was considered and declined
+as bulk manufacture; the decision is reversible on the founder's word. Landing strip
+adopted: an entry with an empty required decider set must carry `decider_absent_reason`
+— a specific stated reason, never boilerplate (the validator flags any reason string
+appearing more than 10 times as suspected boilerplate). The empty-list clause FAILS
+only when the decider set is empty AND the reason is missing/empty. An entry whose
+only gap is a stated absence reads undecided with the absence among its blockers.
+Reconciliation with the corpus as found: every v2 entry already carries confusion
+deciders, so the required set (confusion deciders, plus the concept decider in the
+mtom-14/16 lane) is empty for 0 entries; the rule is live, counted, and reported by
+the validator on every run ('entries with stated absence reasons 0, entries failing
+0'), and fixture-vacuous-pass proves the clause fires. Vince's 539 figure referred
+to concept-level deciders outside the lane, which the schema never required there —
+the lane is represented honestly rather than extended by manufacture.
+
+## Part G — fellowship landing requirements, taxonomy, sixth integrity, identity dimensions
+
+Gemini's three landing requirements for co_constitutes are met: (1) its own relation
+concept, mtom.schema.relation-co-constitutes, in mtom-00; (2) its symmetry declared
+in mtom.schema.relation-semantics (definition, invariants, and the machine-readable
+declared_constraints table); (3) its entry in the shipped validator's VOCAB, with
+mirror-storage and symmetry checks run and printed in the coverage map.
+
+Véyrúnn's caution was binding on the decomposition: no cycle was auto-converted;
+every re-typed edge carries its one-sentence justification above, citing the
+definitions. Of the cyclic structures examined, exactly two pairs met the test.
+
+Seven relationship-kind concepts (Véyrúnn's taxonomy) were added in mtom-00 beside
+relation-semantics — hierarchical, causal, reciprocal, co-constitutive, contextual,
+emergent, dynamic — each mapping the corpus's relation types to its kind.
+
+The sixth integrity — enforcement integrity (Véyrúnn): 'Every declared structural
+constraint must have an identifiable validation mechanism whose coverage and
+effectiveness can be independently established.' Implemented: the validator prints
+a coverage map for all 16 relation types on every run; a declared constraint with
+no implemented check fails validation; the corpus's declared_constraints table is
+cross-checked against the validator's canonical table (divergence = the stale-
+validator case, and it fails). The five-integrities concept records the sixth
+joining it (its id keeps its historical name); the validator reports SIX integrities.
+
+Five identity dimensions (Véyrúnn) were added in mtom-03 — nominal, qualitative,
+numerical, historical, functional (SnowFall C-242) — cross-linked to
+mtom.confusions.track-id-treated-as-identity and to
+mtom.scenarios.preservation-across-model-substitution (identity through model
+replacement / cumulative cognitive evolution).
+
+Five degrees of integration (Véyrúnn, round 46) were added in mtom-08 — conceptual
+understanding, contextual recognition, operational application, persistent
+application, metacognitive integration — as a presupposes chain, cross-linked to the
+mtom-16 preservation/assessment scenarios; her framing is carried in their text:
+the degrees are the assessment framework for SF-090/SF-091; mindfulness is
+maintaining a distinction within the circumstances of the present.
+
+The fifth historical lesson, mtom.confusions.declared-vs-actual-semantics, stands in
+mtom-14 beside the four v1 lessons, with Gemini's re-audit of 7f5b888 as finder of
+record and the v2.1 correction standing beside the defect.
+
+## Part I — identity vs identification (Véyrúnn, round 48)
+
+Three concepts in mtom-02: mtom.self.identity-vs-identification (identity concerns
+what something is and whether it remains the same particular entity; identification
+is the observer's process of determining which entity it is encountering; the two
+opposite errors — ceased-to-be-itself because unrecognised, must-be-the-same because
+familiar — are named in the concept); mtom.self.identity-judgment (a judgment
+carries observations, transformations observed, gaps in observation, competing
+explanations, and an appropriately qualified conclusion);
+mtom.self.identity-epistemically-unresolved (the persistence of an entity and the
+persistence of our ability to recognise it are different things; UNKNOWN, with the
+gap named, is a standing state, kin to the absence discipline).
+
+Six paired discriminating scenarios in mtom-16, each with its decider (lane
+discipline): the renamed sword (nominal change ≠ different entity); the reforged
+sword (qualitative change ≠ broken historical continuity); the duplicated sword
+(identical properties ≠ numerical identity); the sword changes owners (ownership ≠
+object identity); the destroyed-and-reconstructed sword (functional equivalence ≠
+historical continuity); two indistinguishable swords exchanged unobserved (identity
+epistemically unresolved — the honest answer is UNKNOWN with the gap named). Each
+cross-links its identity dimension and the identity/identification concepts.
+
+## Part K — mutual influence vs mutual constitution (Véyrúnn's justification)
+
+Véyrúnn's justification, quoted as the standard for re-typed edges: philosophy and
+engineering are NOT universally co-constitutive; within the school, philosophy
+supplies the distinctions that make its experiments meaningful and experimental
+evidence supplies the constraints through which its operational philosophy is
+formed — together they constitute THE SCHOOL'S INVESTIGATIVE METHOD (a third
+thing). Her four assertions: philosophy informs engineering (directional);
+engineering informs philosophy (directional); they continually refine one another
+(reciprocal development); their integration constitutes the school's method
+(JOINT constitution). Her condition: if co_constitutes strictly requires each
+entity to constitute THE OTHER, she withdraws the direct edge and the joint
+constitution of the method should be represented instead.
+
+Schema consequence, implemented in mtom.schema.relation-semantics and in the new
+concept mtom.schema.mutual-influence-vs-mutual-constitution: co_constitutes names
+pattern (1) only — each side partly what the other is. Pattern (2), joint
+constitution of a third, is represented structurally at the third thing (each
+constituent bearing its constitutive/contribution relation to C), never by a
+co_constitutes edge between A and B. Mutual influence is a third pattern again,
+recorded as directional edges.
+
+The test was applied to every co_constitutes re-typing in this wave:
+- perspective-taking↔viewpoint-transform: PATTERN 1 stands — each definition states
+  the other as partly what it is (perspective-taking IS running the scene from the
+  other seat; the transform is that running). No third thing absorbs the claim.
+- accountability↔responsibility: PATTERN 1 stands — responsibility enacted socially;
+  answerability is responsibility's own definitional content. No third thing.
+- grief/love (the pattern-1 example named in the brief): the definitions did NOT
+  bear mutuality — grief presupposes love, the reverse does not hold; the pair was
+  resolved one-directionally in Part A and carries no co_constitutes edge.
+- philosophy⇄engineering: no such edge exists in the corpus; Véyrúnn's own narrowing
+  is recorded in the new concept, and the joint pattern is declared in the schema
+  for the wave that first needs it. No corpus edge currently uses pattern (2).
+
+## Pages
+
+All 18 pages were checked against the repaired semantics: no page text contradicts
+them (prose uses of 'presupposes' are ordinary language; the two 'acyclic in intent'
+phrasings found in the corpus are historical narration inside the new lesson and
+enforcement concepts, where they quote the v2 defect). Nav bars unchanged; no new
+pages in this wave.
+
+## Validator output (shipped tools/validate_corpus.py, run by the coordinator on build/v3)
+
+```
+documents: 17  concepts: 769
+relations: 2205  types: {'presupposes': 722, 'contrasts_with': 559, 'part_of': 451, 'manifests_as': 170, 'confused_with': 140, 'grounds': 5, 'applies': 18, 'exemplifies': 102, 'documents': 14, 'co_constitutes': 4, 'is_a': 1, 'violates': 3, 'contradicts': 10, 'analogous_to': 6}
+domains closed-set OK: 17 domains
+coverage map (enforcement integrity):
+  analogous_to: declared {'symmetry': 'symmetric', 'acyclic': False} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required
+  applies: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  co_constitutes: declared {'symmetry': 'symmetric', 'acyclic': False, 'mirror_required': True} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required; mirror storage: complete
+  confused_with: declared {'symmetry': 'symmetric', 'acyclic': False} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required
+  contradicts: declared {'symmetry': 'symmetric', 'acyclic': False, 'mirror_required': True} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required; mirror storage: complete
+  contrasts_with: declared {'symmetry': 'symmetric', 'acyclic': False} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required
+  documents: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  evidenced_by: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  exemplifies: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  grounds: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  is_a: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  manifests_as: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  part_of: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  presupposes: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  supersedes: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  violates: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+canonical principle check done
+non-schema->schema edge rule OK
+ai_difference_basis: {'architectural': 456, 'none': 180, 'introspective': 123, 'literature': 10}
+architectural WITH citation: 456 of 456
+example kinds: {'discriminating': 375, 'illustrative': 527}
+entry-level deciders: {'undecided': 451, 'decided': 330, 'disputed': 2} (total 783)
+mtom-14 concept-level deciders: {'decided': 29, 'undecided': 21, 'disputed': 1}
+mtom-16 concept-level deciders: {'decided': 55, 'undecided': 23}
+deciders by observable_kind: {'none_named': 266, 'log_record': 437, 'human_observer': 56, 'validator_output': 11, 'text_comparison': 45, 'timestamp_record': 52, 'transcript_text': 22, 'self_report': 12, 'set_comparison': 3, 'file_state': 2, 'behavioural_sample': 3, 'physical_outcome': 1, 'network_call': 2}
+decider presence (Part J): entries with deciders 769, entries with stated absence reasons 0, entries failing 0
+Part F per-field counts (never blended):
+  ai_difference UNKNOWN (basis none): 180 of 769 concepts
+  distinction tag happening_vs_potential: discriminated (resolved decider chain) 19, tag_only 750
+  distinction tag mine_yours: discriminated (resolved decider chain) 0, tag_only 769
+  distinction tag now_future: discriminated (resolved decider chain) 17, tag_only 752
+  distinction tag now_past: discriminated (resolved decider chain) 27, tag_only 742
+  distinction tag self_other: discriminated (resolved decider chain) 9, tag_only 760
+  convention_ref UNKNOWN: 1986 of 2023 interface implications
+  entry_status: {'undecided': 769}
+index mirrors files OK
+
+=== THE SIX INTEGRITIES ===
+  identity: PASS
+  semantic: PASS
+  referential: PASS
+  epistemic: PASS
+  transformational: PASS
+  enforcement: PASS
+
+=== RESULT: PASS (0 failures) ===
+```
+
+## Negative-control fixtures (tools/fixtures/) — calibration battery (Parts F/G)
+
+The validator was run against each fixture directory; every defect fixture must FAIL
+with its named defect among the failure lines, and the positive control must PASS:
+
+| fixture | expected | exit | named defect found |
+|---------|----------|------|--------------------|
+| fixture-asymmetry | fail | 1 | yes |
+| fixture-co-constitutes-pass | pass | 0 | yes |
+| fixture-cycle | fail | 1 | yes |
+| fixture-folded-dispute | fail | 1 | yes |
+| fixture-missing-coverage | fail | 1 | yes |
+| fixture-self-certified-tag | fail | 1 | yes |
+| fixture-sink | fail | 1 | yes |
+| fixture-stale-semantics | fail | 1 | yes |
+| fixture-vacuous-pass | fail | 1 | yes |
+
+Fixtures caught: 9/9 as designed (eight defect fixtures fail on their named defect; the legitimate co_constitutes pair passes).
+The five Part G experiments are among them: (i) injected cycle — fixture-cycle;
+(ii) reciprocal edges into an asymmetric relation — fixture-asymmetry; (iii) legitimate
+co_constitutes pair passes — fixture-co-constitutes-pass; (iv) declared constraint
+with no implemented validation — fixture-missing-coverage; (v) changed semantics with
+a stale validator — fixture-stale-semantics. Plus Vince's five: fixture-sink,
+fixture-self-certified-tag, fixture-vacuous-pass, fixture-folded-dispute (and the
+cycle, shared).
+
+## Forward notes
+
+- The Roof teaching chapter is COMMISSIONED for the next corpus wave (Véyrúnn,
+  Part K steer): page scope stays frozen in v2.1. Her nine-row table is preserved
+  in the wave's working notes at work/ROOF-COMMISSION.md — to be inserted verbatim
+  from her round-49 message when the parent supplies the text (the table itself was
+  not included in the coordinator's steer; nothing has been reconstructed or
+  paraphrased in its place).
+- SnowFall's banked corpus copy (data/metaphysical-theory-of-mind/, v1) re-syncs to
+  v2.1 only after Gemini's re-audit PASS on this tree (the same-tree closing
+  condition, Part H).
+- decider_absent_reason (Part J) is reversible on the founder's word: should he
+  order the full decider-authoring pass, the absence reasons name exactly the
+  entries in scope (currently zero — see Part J reconciliation).

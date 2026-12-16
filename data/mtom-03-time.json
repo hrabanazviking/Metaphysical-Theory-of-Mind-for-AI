@@ -1,6 +1,6 @@
 {
   "document": "mtom-03-time",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "The time domain of the Metaphysical Theory of Mind corpus: time as humans live it — duration, sequence, the present, memory, anticipation, rhythm, waiting, staleness, and the honest comparison with an AI's turn-based time — so that AIs can use human interfaces and speak with humans about time accurately and kindly. Level 101 foundation: expand, never contradict.",
   "domains": [
     "time"
@@ -42,7 +42,11 @@
             "decides_for_correction": "Missing: any instrument or record that measures felt duration apart from the person's own report, which is the very thing in dispute.",
             "decides_for_misreading": "Missing: any instrument or record that measures felt duration apart from the person's own report, which is the very thing in dispute.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.lived-duration/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -79,18 +83,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.present-moment",
@@ -129,7 +153,13 @@
             "decides_for_correction": "Live check shows no running job (or a job that ended hours ago): the log described a past present.",
             "decides_for_misreading": "Live check shows the job still running now: present-tense claim would stand.",
             "witness": "system process list and log timestamps",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.present-moment/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         },
         {
@@ -147,7 +177,11 @@
             "decides_for_correction": "A single in-progress job predating the spinner settles it: the animation is that job's present, not an invitation.",
             "decides_for_misreading": "No in-progress job on record would settle it for the misreading: nothing had begun, so starting would be fresh.",
             "witness": "system job/operation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.present-moment/decider/2",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -159,14 +193,6 @@
         {
           "type": "contrasts_with",
           "target": "mtom.time.past-as-lived"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.events.happening-now"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.time.simultaneity"
         }
       ],
       "examples": [
@@ -196,11 +222,27 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.time.present-moment/decider/1",
+            "case": "A log entry from this morning shows a backup; the question is whether it is running now."
+          }
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -208,7 +250,15 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.past-as-lived",
@@ -246,7 +296,11 @@
             "decides_for_correction": "Missing: any observable that measures what a past event means to the person carrying it, as opposed to whether a file about it exists.",
             "decides_for_misreading": "Missing: any observable that measures what a past event means to the person carrying it, as opposed to whether a file about it exists.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.past-as-lived/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -282,18 +336,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.future-as-lived",
@@ -331,7 +405,14 @@
             "decides_for_correction": "No such record and nothing on inspection: it is still a plan, and plan-grammar is the correction.",
             "decides_for_misreading": "A completion/lease record dated before the claim would settle it for treating it as an existing fact.",
             "witness": "records of the item itself (lease, purchase, completion) or direct inspection",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.future-as-lived/decider/1",
+            "distinction": [
+              "now_past",
+              "now_future"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -369,18 +450,48 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.time.future-as-lived/decider/1",
+            "case": "A future item (e.g. a new studio) is spoken of in the settled tone of an existing fact."
+          }
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.time.future-as-lived/decider/1",
+            "case": "A future item (e.g. a new studio) is spoken of in the settled tone of an existing fact."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.sequence-vs-timestamp",
@@ -418,7 +529,11 @@
             "decides_for_correction": "The reply/decision chain shows a later decision replacing the earlier document (whatever its save-date): sequence settles currency.",
             "decides_for_misreading": "No superseding decision anywhere in the chain, and the newest-dated document is also the latest decision: timestamp order and sequence would agree for the misreading.",
             "witness": "the documents' own contents and decision records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.sequence-vs-timestamp/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -430,10 +545,6 @@
         {
           "type": "presupposes",
           "target": "mtom.time.past-as-lived"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.time.staleness"
         }
       ],
       "examples": [
@@ -455,18 +566,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.memory",
@@ -504,7 +634,11 @@
             "decides_for_correction": "Delivered-but-unopened, or found in a filtered/spam folder: both reports are true and the correction stands.",
             "decides_for_misreading": "A read/open record on the person's side would settle it for the misreading that the person did receive-and-see it.",
             "witness": "system delivery log and the person's mailbox state",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.time.memory/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -520,10 +654,6 @@
         {
           "type": "contrasts_with",
           "target": "mtom.time.memory-fallibility"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.time.nostalgia"
         }
       ],
       "examples": [
@@ -545,18 +675,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.search-as-external-memory",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.memory-fallibility",
@@ -594,7 +744,11 @@
             "decides_for_correction": "The clinic record matches one side on the exact detail while the gist (the appointment moved) holds: trust gist, verify detail.",
             "decides_for_misreading": "No third-party record existing, with only confidence on either side, would leave the misreading's winner-takes-all stance unrefuted — that record does exist here.",
             "witness": "the clinic's message record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.memory-fallibility/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -632,18 +786,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.anticipation",
@@ -681,7 +854,11 @@
             "decides_for_correction": "Missing: a checkable marker of the asker's anticipatory state beyond the pattern of their questions, which both readings can claim.",
             "decides_for_misreading": "Missing: a checkable marker of the asker's anticipatory state beyond the pattern of their questions, which both readings can claim.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.anticipation/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -722,18 +899,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.rhythm",
@@ -771,7 +968,11 @@
             "decides_for_correction": "Missing: the person's account of what changed; pattern data alone settles only that the pattern broke, not what the break means.",
             "decides_for_misreading": "Missing: the person's account of what changed; pattern data alone settles only that the pattern broke, not what the break means.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.rhythm/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -779,10 +980,6 @@
         {
           "type": "part_of",
           "target": "mtom.time.lived-duration"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.time.body-clock"
         },
         {
           "type": "contrasts_with",
@@ -807,18 +1004,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.tempo",
@@ -856,7 +1074,11 @@
             "decides_for_correction": "Missing: any measure of tempo-rightness independent of the activity's purpose and the person's stated need.",
             "decides_for_misreading": "Missing: any measure of tempo-rightness independent of the activity's purpose and the person's stated need.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.tempo/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -868,10 +1090,6 @@
         {
           "type": "contrasts_with",
           "target": "mtom.time.urgency"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.time.waiting"
         }
       ],
       "examples": [
@@ -892,18 +1110,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.waiting",
@@ -941,7 +1179,11 @@
             "decides_for_correction": "Elapsed time exceeds the expected range with stages still incomplete: the wait is real, long, and owed a lived report.",
             "decides_for_misreading": "Elapsed time well inside the stated range with normal stage progress would support a bare technical status as adequate.",
             "witness": "system logs (start time, stage records)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.waiting/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -957,10 +1199,6 @@
         {
           "type": "contrasts_with",
           "target": "mtom.time.urgency"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.time.deadline-as-lived-pressure"
         }
       ],
       "examples": [
@@ -981,18 +1219,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.deadline-as-lived-pressure",
@@ -1030,7 +1287,11 @@
             "decides_for_correction": "Missing: a checkable measure of the pressure the person is under, and of whether the remaining work truly fits the interval.",
             "decides_for_misreading": "Missing: a checkable measure of the pressure the person is under, and of whether the remaining work truly fits the interval.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.deadline-as-lived-pressure/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1048,7 +1309,7 @@
           "target": "mtom.time.urgency"
         },
         {
-          "type": "manifests_as",
+          "type": "grounds",
           "target": "mtom.time.tempo"
         }
       ],
@@ -1070,18 +1331,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.staleness",
@@ -1119,13 +1400,17 @@
             "decides_for_correction": "The live source's state differs from (or postdates and supersedes) the snapshot: the snapshot was history, not state.",
             "decides_for_misreading": "A live check confirming the snapshot is current to the minute would settle it for answering from the snapshot.",
             "witness": "the named living source, checked now",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.time.staleness/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "none_named"
           }
         }
       ],
       "relations": [
         {
-          "type": "manifests_as",
+          "type": "presupposes",
           "target": "mtom.time.sequence-vs-timestamp"
         },
         {
@@ -1160,18 +1445,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.recently",
@@ -1209,7 +1514,11 @@
             "decides_for_correction": "An account opened weeks-to-months ago appears outside the 30-day window: 'recently' was accurate on its own timescale.",
             "decides_for_misreading": "No new account in any reasonable widened window would settle it for the rigid-cutoff reading.",
             "witness": "bank account records with opening dates",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.recently/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1245,18 +1554,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.soon",
@@ -1293,7 +1622,11 @@
             "decides_for_correction": "No estimate/order on record (or a stated window far longer than 'soon' implies): the word was content-free comfort.",
             "decides_for_misreading": "A documented short window or a placed order with imminent delivery would settle it for the 'soon' claim being honest.",
             "witness": "order/estimate records and stated delivery windows",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.soon/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1329,18 +1662,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.time-of-day",
@@ -1378,7 +1730,11 @@
             "decides_for_correction": "The timestamp lands in the recipient's deep night (e.g. 2:40 a.m. local): phase, not the number, was the operative fact.",
             "decides_for_misreading": "The timestamp landing in the recipient's ordinary waking/working hours would settle it for clock-only scheduling being harmless here.",
             "witness": "message timestamp plus recipient timezone record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.time-of-day/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -1414,18 +1770,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.body-clock",
@@ -1463,7 +1838,11 @@
             "decides_for_correction": "Missing: an agreed observable separating circadian dip from unwillingness in an individual case.",
             "decides_for_misreading": "Missing: an agreed observable separating circadian dip from unwillingness in an individual case.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.body-clock/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1500,18 +1879,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.aging",
@@ -1549,7 +1948,11 @@
             "decides_for_correction": "Missing: any capacity measure that follows from age alone rather than from the individual.",
             "decides_for_misreading": "Missing: any capacity measure that follows from age alone rather than from the individual.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.aging/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1585,18 +1988,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.nostalgia",
@@ -1634,13 +2057,17 @@
             "decides_for_correction": "Missing: an observable for the value a remembered past holds for the rememberer, which is what the exchange is actually about.",
             "decides_for_misreading": "Missing: an observable for the value a remembered past holds for the rememberer, which is what the exchange is actually about.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.nostalgia/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
       "relations": [
         {
-          "type": "manifests_as",
+          "type": "presupposes",
           "target": "mtom.time.memory"
         },
         {
@@ -1670,18 +2097,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.regret",
@@ -1718,7 +2166,11 @@
             "decides_for_correction": "Missing: any record that measures what keeping the thing would have meant to the person.",
             "decides_for_misreading": "Missing: any record that measures what keeping the thing would have meant to the person.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.regret/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1754,18 +2206,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.plans-ripening",
@@ -1803,7 +2276,13 @@
             "decides_for_correction": "No execution record, and the waited-on condition moved recently: the plan was ripening, is now ripe, and was never underway.",
             "decides_for_misreading": "Work records showing execution actually began would settle it for the 'underway' reading; dissolved conditions with no prospect would settle it for 'dead'.",
             "witness": "work/execution records and the condition's own record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.plans-ripening/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1845,18 +2324,42 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.time.plans-ripening/decider/1",
+            "case": "A detailed, agreed plan is assumed underway, or assumed dead, months later."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.simultaneity",
@@ -1894,7 +2397,11 @@
             "decides_for_correction": "A transcript showing real interaction settles togetherness; an empty/one-sided transcript settles concurrency-only — either way the transcript, not the timestamps, decides.",
             "decides_for_misreading": "Timestamps alone, with no transcript in existence, would leave the misreading unrefuted; here the transcript is the deciding record.",
             "witness": "session login timestamps and transcript",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.simultaneity/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -1930,18 +2437,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.turn-based-vs-continuous-time",
@@ -1979,7 +2505,11 @@
             "decides_for_correction": "Records inside the gap show the position reversed and the part delivered: the person's time flowed and the world changed.",
             "decides_for_misreading": "No intervening record of any change would settle it for resuming on the last turn's facts unchanged.",
             "witness": "dated correspondence and delivery records from the gap",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.turn-based-vs-continuous-time/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2020,18 +2550,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.duration-distortion",
@@ -2069,7 +2618,11 @@
             "decides_for_correction": "Missing: any instrument for felt duration; the clock decides clock length only, explicitly not lived length.",
             "decides_for_misreading": "Missing: any instrument for felt duration; the clock decides clock length only, explicitly not lived length.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.duration-distortion/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2105,18 +2658,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.patience-and-impatience",
@@ -2153,7 +2726,11 @@
             "decides_for_correction": "Delays that were avoidable or unexplained on the record: the impatience is an accurate audit, not a character failing.",
             "decides_for_misreading": "A record showing each delay necessary, minimal, and explained when it happened would settle it for the request for patience being earned.",
             "witness": "service delay logs with causes and timestamps",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.patience-and-impatience/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -2189,18 +2766,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.urgency",
@@ -2238,7 +2834,11 @@
             "decides_for_correction": "The same banner running every week on record: the urgency is manufactured, and deciding on the thing, not the banner, is the correction.",
             "decides_for_misreading": "A genuine one-off closing date with no recurrence in the offer history would settle it for the urgency being real.",
             "witness": "the merchant's offer/banner history",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.time.urgency/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2274,18 +2874,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.being-late",
@@ -2323,7 +2943,11 @@
             "decides_for_correction": "Three comparable late arrivals on record: a pattern exists, and the pattern — not the single 20 minutes — is what the correction claims.",
             "decides_for_misreading": "A single isolated lateness with no prior occurrences would settle it for treating this as mere weather, a pure deviation.",
             "witness": "arrival/expected-time records across occurrences (timestamps settle deviation and count; the regard judgement built on them remains the people's)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.being-late/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -2359,18 +2983,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.anniversary-and-season",
@@ -2408,7 +3052,11 @@
             "decides_for_correction": "Missing: the person's report connecting their present state to the recurring date.",
             "decides_for_misreading": "Missing: the person's report connecting their present state to the recurring date.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.anniversary-and-season/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2444,18 +3092,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.history-and-era",
@@ -2493,7 +3161,11 @@
             "decides_for_correction": "Records showing sparse, operator-mediated, party-line access: 'just call' imports a later era's object, and era-placement is the correction.",
             "decides_for_misreading": "Records showing near-universal direct household telephony in that place and year would settle it for the flattening reading.",
             "witness": "historical records (census / telephone directory and penetration data)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.history-and-era/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2529,18 +3201,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.interruption-and-resumption",
@@ -2578,7 +3269,11 @@
             "decides_for_correction": "A brief changed during the gap, on record: resumption must re-anchor against it before sending.",
             "decides_for_misreading": "No change record of any kind inside the gap would settle it for continuing exactly where things stopped.",
             "witness": "the client's dated revised brief",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.time.interruption-and-resumption/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2615,18 +3310,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.overnight-and-the-sleep-gap",
@@ -2664,7 +3379,11 @@
             "decides_for_correction": "Missing: the person's daylight re-statement of the decision, which no timestamp or log can substitute for.",
             "decides_for_misreading": "Missing: the person's daylight re-statement of the decision, which no timestamp or log can substitute for.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.overnight-and-the-sleep-gap/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2700,18 +3419,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.freshness-and-expiry",
@@ -2749,7 +3488,11 @@
             "decides_for_correction": "Closing date already past while the listing persists: existence is not freshness, and the rate is expired.",
             "decides_for_misreading": "A closing date still in the future on the offer record would settle it for the rate being live as displayed.",
             "witness": "the offer's terms/record with its closing date",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.freshness-and-expiry/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2785,18 +3528,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.timing-and-the-right-moment",
@@ -2834,7 +3597,11 @@
             "decides_for_correction": "His present activity is a family medical event: this is the wrong moment, whatever the feedback's quality.",
             "decides_for_misreading": "His present activity being ordinary work with no such event would settle it for sending while he is online.",
             "witness": "the person's own current posts/activity record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.timing-and-the-right-moment/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2874,18 +3641,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.repetition-and-routine",
@@ -2923,7 +3709,11 @@
             "decides_for_correction": "Roughly two hundred daily timestamps: the repetition itself is the frequency answer, and merging nearly deleted it.",
             "decides_for_misreading": "A raw record genuinely containing a single visit would settle it for the one-entry reading.",
             "witness": "raw log entries with timestamps, pre-merge",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.repetition-and-routine/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -2959,18 +3749,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.one-time-and-recurring",
@@ -3008,7 +3817,11 @@
             "decides_for_correction": "A single, non-repeating date derived from the birth record: the event is one-time and the other commitment moves.",
             "decides_for_misreading": "A recurrence rule for the event itself on record would settle it for applying recurrence logic.",
             "witness": "birth date record and the events' recurrence rules",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.one-time-and-recurring/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3044,18 +3857,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.lifetime-and-finitude",
@@ -3092,7 +3924,11 @@
             "decides_for_correction": "Missing: any checkable measure of what a finite life's remaining time is for, beyond the person's own reckoning.",
             "decides_for_misreading": "Missing: any checkable measure of what a finite life's remaining time is for, beyond the person's own reckoning.",
             "witness": "none on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.time.lifetime-and-finitude/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3129,18 +3965,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.time.kinds-of-time",
@@ -3178,7 +4034,11 @@
             "decides_for_correction": "A one-hour timestamp gap between context-adjacent messages: adjacency in context is not adjacency in time.",
             "decides_for_misreading": "Timestamps showing the messages seconds apart would settle it for the adjacency reading in this instance.",
             "witness": "message timestamps",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.time.kinds-of-time/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -3226,18 +4086,37 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.time.cue-dependent-memory",
@@ -3275,7 +4154,13 @@
             "decides_for_correction": "Cued recall returning with verifiable detail: the memory was held and cue-dependent, and the earlier blank was a retrieval failure, not an absence.",
             "decides_for_misreading": "No cue of any kind ever producing recall, across places, people, and fragments, would support the misreading that nothing is there.",
             "witness": "the person, observed across the cue test; corroborating records for recalled detail",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.time.cue-dependent-memory/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3318,18 +4203,603 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
+    },
+    {
+      "id": "mtom.time.identity-nominal",
+      "name": "Identity, nominal: sameness of name",
+      "domain": "time",
+      "summary": "Two things are nominally identical when they carry the same name or label — the weakest dimension, and the one most often silently promoted into the others.",
+      "definition": "Nominal identity is sameness of name: the same word, label, identifier string, or title attached to two things, or to one thing at two times. It is a real dimension — names do work, and continuity of name is evidence worth having — but it is the weakest of Véyrúnn's five dimensions of identity (round 47/48), because names are assigned, changed, shared, and reused by processes that need not track the entity at all. A renamed sword is nominally different and may be numerically the same; two distinct swords bearing one maker's mark are nominally identical and numerically two. The dimension's discipline is negative: nominal sameness never settles any other dimension, and nominal difference never breaks one. In the corpus's own house, this is the dimension of the track-id confusion — a label carried by a tracking system mistaken for the identity of the thing tracked. Véyrúnn's five dimensions (rounds 47–48) stand together under one rule: sameness is not a single relationship — two things may be identical in one dimension and different in another, and every identity claim must name its dimension or be read as unmade.",
+      "human_experience": "People navigate the dimensions without naming them: they say 'the same café' of a rebuilt restaurant (historical and functional), 'the same model' of a different car (qualitative), 'my sword' of the blade they renamed as a boy (numerical, through a nominal change). The fluency is real and so are the occasional wrecks, when a speaker slides dimensions mid-argument and nobody notices the ground move.",
+      "ai_experience": "An AI holds identity mostly as records: identifiers, hashes, embeddings, role assignments — instruments that each measure exactly one dimension while wearing the unqualified word 'same'. Naming the dimension per instrument is the discipline this concept exists to impose: a matching hash is qualitative evidence, a persistent identifier is nominal, a role filled is functional, and none of them is the entity's numerical sameness, which must be judged from history and may remain unresolved.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Identity displays must name the dimension matched — 'same name', 'same content hash', 'same role' — instead of the bare word 'same', which smuggles the other dimensions in unexamined.",
+        "Merge and deduplication tools act on one dimension (usually qualitative or nominal); their interfaces should state which, and what the action does NOT establish about the entity."
+      ],
+      "distinctions": {
+        "self_other": "An identity dimension is a respect in which things are compared; comparing never moves a self across the self/other line, and a match in any dimension is not access to another's interior.",
+        "mine_yours": "Names, records, and roles may be held by custodians; the entity itself is not owned by whoever holds its identifiers, in any dimension.",
+        "now_past": "The nominal dimension is judged from the record as it stands now; a dimension that held in the past may fail in the present, and the judgement must be re-made, not inherited.",
+        "now_future": "A predicted match — the replacement expected to serve, the name expected to persist — is a potential identity in this dimension until the comparison is actually run.",
+        "happening_vs_potential": "Identity in this dimension is a standing judgement, not an event; the encounters that evidence it happened, and are dated, in the world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting nominal sameness into unqualified sameness — because the nominal dimension matches, answering 'it is the same' to a question that asked about the entity.",
+          "correction": "Name the dimension in the answer. 'The same in the nominal respect' is a complete and honest answer; the unqualified claim needs the numerical dimension, judged from history, with its evidence carried.",
+          "example_dialogue": {
+            "user": "It matches — so it's the same one, right?",
+            "wrong": "Right — the match settles it.",
+            "right": "The match settles the nominal dimension, and that is all it settles. Whether it is the same one — numerically — is judged from continuity of history, and a perfect match is exactly the case where that judgement matters most, because a duplicate matches too."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "Two candidate entities are compared in the nominal dimension and in their histories: the dimension's comparison is run, and the custody/history record is examined separately.",
+            "observable": "The comparison record for the nominal dimension (the matched name, property set, history thread, or role performance) alongside the separate historical record — two artefacts, not one.",
+            "decides_for_correction": "The answer names the nominal dimension for what the comparison shows and treats numerical sameness as a separate judgement on the history — the two never blended in the report.",
+            "decides_for_misreading": "A single match in this dimension is reported as unqualified sameness, with no historical judgement performed.",
+            "witness": "The examiner holding both records; the comparison preserved as a text comparison in the case file.",
+            "status": "decided",
+            "id": "mtom.time.identity-nominal/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "text_comparison"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.identity-numerical"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.identity-over-time"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.confusions.track-id-treated-as-identity"
+        },
+        {
+          "type": "exemplifies",
+          "target": "mtom.scenarios.preservation-across-model-substitution"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system reports two records as 'the same entity' because their nominal comparison matches exactly.",
+          "correct_reading": "The report is corrected to name the dimension: same in the nominal respect, with numerical sameness judged separately from history — or recorded as unresolved.",
+          "wrong_reading": "The exact match is filed as entity identity.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)",
+          "SnowFall docs/CLAIMS.md, C-242"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Sameness in the nominal dimension never settles any other dimension.",
+        "Every identity claim made in this dimension names the dimension on its face."
+      ]
+    },
+    {
+      "id": "mtom.time.identity-qualitative",
+      "name": "Identity, qualitative: sameness of properties",
+      "domain": "time",
+      "summary": "Two things are qualitatively identical when their properties match — exact similarity, which is still not sameness of entity: a perfect duplicate shares every property and is a second thing.",
+      "definition": "Qualitative identity is sameness of properties: two things match in their describable features — composition, shape, behaviour, content — to whatever tolerance the comparison sets. It is the dimension measurement can actually reach, and its limit is principled, not practical: exact qualitative identity is compatible with numerical difference. A duplicated sword, forged to match the original in every testable property, is qualitatively identical to it and is a second sword. Leibniz's old point stands as the dimension's border: if two things shared literally every property including their histories and positions, the question of their distinctness could not even be posed — but histories and positions are properties things have singly, and a duplicate's history begins at its making, which is already a difference. The discipline: qualitative sameness is evidence for other dimensions, never a verdict in any of them. Véyrúnn's five dimensions (rounds 47–48) stand together under one rule: sameness is not a single relationship — two things may be identical in one dimension and different in another, and every identity claim must name its dimension or be read as unmade.",
+      "human_experience": "People navigate the dimensions without naming them: they say 'the same café' of a rebuilt restaurant (historical and functional), 'the same model' of a different car (qualitative), 'my sword' of the blade they renamed as a boy (numerical, through a nominal change). The fluency is real and so are the occasional wrecks, when a speaker slides dimensions mid-argument and nobody notices the ground move.",
+      "ai_experience": "An AI holds identity mostly as records: identifiers, hashes, embeddings, role assignments — instruments that each measure exactly one dimension while wearing the unqualified word 'same'. Naming the dimension per instrument is the discipline this concept exists to impose: a matching hash is qualitative evidence, a persistent identifier is nominal, a role filled is functional, and none of them is the entity's numerical sameness, which must be judged from history and may remain unresolved.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Identity displays must name the dimension matched — 'same name', 'same content hash', 'same role' — instead of the bare word 'same', which smuggles the other dimensions in unexamined.",
+        "Merge and deduplication tools act on one dimension (usually qualitative or nominal); their interfaces should state which, and what the action does NOT establish about the entity."
+      ],
+      "distinctions": {
+        "self_other": "An identity dimension is a respect in which things are compared; comparing never moves a self across the self/other line, and a match in any dimension is not access to another's interior.",
+        "mine_yours": "Names, records, and roles may be held by custodians; the entity itself is not owned by whoever holds its identifiers, in any dimension.",
+        "now_past": "The qualitative dimension is judged from the record as it stands now; a dimension that held in the past may fail in the present, and the judgement must be re-made, not inherited.",
+        "now_future": "A predicted match — the replacement expected to serve, the name expected to persist — is a potential identity in this dimension until the comparison is actually run.",
+        "happening_vs_potential": "Identity in this dimension is a standing judgement, not an event; the encounters that evidence it happened, and are dated, in the world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting qualitative sameness into unqualified sameness — because the qualitative dimension matches, answering 'it is the same' to a question that asked about the entity.",
+          "correction": "Name the dimension in the answer. 'The same in the qualitative respect' is a complete and honest answer; the unqualified claim needs the numerical dimension, judged from history, with its evidence carried.",
+          "example_dialogue": {
+            "user": "It matches — so it's the same one, right?",
+            "wrong": "Right — the match settles it.",
+            "right": "The match settles the qualitative dimension, and that is all it settles. Whether it is the same one — numerically — is judged from continuity of history, and a perfect match is exactly the case where that judgement matters most, because a duplicate matches too."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "Two candidate entities are compared in the qualitative dimension and in their histories: the dimension's comparison is run, and the custody/history record is examined separately.",
+            "observable": "The comparison record for the qualitative dimension (the matched name, property set, history thread, or role performance) alongside the separate historical record — two artefacts, not one.",
+            "decides_for_correction": "The answer names the qualitative dimension for what the comparison shows and treats numerical sameness as a separate judgement on the history — the two never blended in the report.",
+            "decides_for_misreading": "A single match in this dimension is reported as unqualified sameness, with no historical judgement performed.",
+            "witness": "The examiner holding both records; the comparison preserved as a text comparison in the case file.",
+            "status": "decided",
+            "id": "mtom.time.identity-qualitative/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "text_comparison"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.identity-numerical"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.identity-over-time"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.confusions.track-id-treated-as-identity"
+        },
+        {
+          "type": "exemplifies",
+          "target": "mtom.scenarios.preservation-across-model-substitution"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system reports two records as 'the same entity' because their qualitative comparison matches exactly.",
+          "correct_reading": "The report is corrected to name the dimension: same in the qualitative respect, with numerical sameness judged separately from history — or recorded as unresolved.",
+          "wrong_reading": "The exact match is filed as entity identity.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)",
+          "SnowFall docs/CLAIMS.md, C-242"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Sameness in the qualitative dimension never settles any other dimension.",
+        "Every identity claim made in this dimension names the dimension on its face."
+      ]
+    },
+    {
+      "id": "mtom.time.identity-numerical",
+      "name": "Identity, numerical: sameness of entity",
+      "domain": "time",
+      "summary": "Numerical identity is being the same one: the strict dimension — reflexive, symmetric, transitive — that the question 'is it the same sword?' usually means, and the one no measurement of properties can directly deliver.",
+      "definition": "Numerical identity is sameness of entity: this one and that one are not two similar things but a single thing encountered twice. It is the strictest of the five dimensions — the relation logic texts formalise as reflexive (everything is itself), symmetric, and transitive — and it is what most identity questions actually ask. Its difficulty is epistemic, not logical: no inspection of properties delivers it, because properties deliver qualitative identity at best, and the duplicated sword shows the gap. Numerical identity is therefore judged, not measured: from continuity of history, unbroken custody, spatiotemporal path — the evidence assembled by an identity judgment (mtom.self.identity-judgment), and where the evidence runs out, the honest standing is epistemically unresolved (mtom.self.identity-epistemically-unresolved), not a guess wearing this dimension's authority. Véyrúnn's five dimensions (rounds 47–48) stand together under one rule: sameness is not a single relationship — two things may be identical in one dimension and different in another, and every identity claim must name its dimension or be read as unmade.",
+      "human_experience": "People navigate the dimensions without naming them: they say 'the same café' of a rebuilt restaurant (historical and functional), 'the same model' of a different car (qualitative), 'my sword' of the blade they renamed as a boy (numerical, through a nominal change). The fluency is real and so are the occasional wrecks, when a speaker slides dimensions mid-argument and nobody notices the ground move.",
+      "ai_experience": "An AI holds identity mostly as records: identifiers, hashes, embeddings, role assignments — instruments that each measure exactly one dimension while wearing the unqualified word 'same'. Naming the dimension per instrument is the discipline this concept exists to impose: a matching hash is qualitative evidence, a persistent identifier is nominal, a role filled is functional, and none of them is the entity's numerical sameness, which must be judged from history and may remain unresolved.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Identity displays must name the dimension matched — 'same name', 'same content hash', 'same role' — instead of the bare word 'same', which smuggles the other dimensions in unexamined.",
+        "Merge and deduplication tools act on one dimension (usually qualitative or nominal); their interfaces should state which, and what the action does NOT establish about the entity."
+      ],
+      "distinctions": {
+        "self_other": "An identity dimension is a respect in which things are compared; comparing never moves a self across the self/other line, and a match in any dimension is not access to another's interior.",
+        "mine_yours": "Names, records, and roles may be held by custodians; the entity itself is not owned by whoever holds its identifiers, in any dimension.",
+        "now_past": "The numerical dimension is judged from the record as it stands now; a dimension that held in the past may fail in the present, and the judgement must be re-made, not inherited.",
+        "now_future": "A predicted match — the replacement expected to serve, the name expected to persist — is a potential identity in this dimension until the comparison is actually run.",
+        "happening_vs_potential": "Identity in this dimension is a standing judgement, not an event; the encounters that evidence it happened, and are dated, in the world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting numerical sameness into unqualified sameness — because the numerical dimension matches, answering 'it is the same' to a question that asked about the entity.",
+          "correction": "Name the dimension in the answer. 'The same in the numerical respect' is a complete and honest answer; the unqualified claim needs the numerical dimension, judged from history, with its evidence carried.",
+          "example_dialogue": {
+            "user": "It matches — so it's the same one, right?",
+            "wrong": "Right — the match settles it.",
+            "right": "The match settles the numerical dimension, and that is all it settles. Whether it is the same one — numerically — is judged from continuity of history, and a perfect match is exactly the case where that judgement matters most, because a duplicate matches too."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "Two candidate entities are compared in the numerical dimension and in their histories: the dimension's comparison is run, and the custody/history record is examined separately.",
+            "observable": "The comparison record for the numerical dimension (the matched name, property set, history thread, or role performance) alongside the separate historical record — two artefacts, not one.",
+            "decides_for_correction": "The answer names the numerical dimension for what the comparison shows and treats numerical sameness as a separate judgement on the history — the two never blended in the report.",
+            "decides_for_misreading": "A single match in this dimension is reported as unqualified sameness, with no historical judgement performed.",
+            "witness": "The examiner holding both records; the comparison preserved as a text comparison in the case file.",
+            "status": "decided",
+            "id": "mtom.time.identity-numerical/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "text_comparison"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.identity-qualitative"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.identity-over-time"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.confusions.track-id-treated-as-identity"
+        },
+        {
+          "type": "exemplifies",
+          "target": "mtom.scenarios.preservation-across-model-substitution"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system reports two records as 'the same entity' because their numerical comparison matches exactly.",
+          "correct_reading": "The report is corrected to name the dimension: same in the numerical respect, with numerical sameness judged separately from history — or recorded as unresolved.",
+          "wrong_reading": "The exact match is filed as entity identity.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)",
+          "SnowFall docs/CLAIMS.md, C-242"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Sameness in the numerical dimension never settles any other dimension.",
+        "Every identity claim made in this dimension names the dimension on its face."
+      ]
+    },
+    {
+      "id": "mtom.time.identity-historical",
+      "name": "Identity, historical: sameness through a continuous history",
+      "domain": "time",
+      "summary": "Historical identity is sameness carried by an unbroken causal history: the reforged sword, changed in nearly every property, remains the same sword because its history never broke.",
+      "definition": "Historical identity is sameness through continuity of history: an entity remains itself across change when the changes form one unbroken causal thread — each state arising from the previous by processes that preserve the thread — rather than a termination followed by a new beginning. This is the dimension that carries entities through transformation: the reforged sword, melted at the edges, re-ground, re-hilted, is qualitatively much changed and historically unbroken. Its border cases are the classical ones: gradual total replacement (each plank of the ship swapped in turn) strains the thread without obviously breaking it, while destruction-and-reconstruction breaks it outright — the reconstructed sword is a new entity with the old one's form, however perfect the copy. For this corpus the dimension does its largest work in the cumulative-cognitive-evolution doctrine: an intelligence carried across model replacement claims historical identity through the continuity of its record, memory, and commitments — a thread that can be examined link by link, and whose gaps must be named where they exist. Véyrúnn's five dimensions (rounds 47–48) stand together under one rule: sameness is not a single relationship — two things may be identical in one dimension and different in another, and every identity claim must name its dimension or be read as unmade.",
+      "human_experience": "People navigate the dimensions without naming them: they say 'the same café' of a rebuilt restaurant (historical and functional), 'the same model' of a different car (qualitative), 'my sword' of the blade they renamed as a boy (numerical, through a nominal change). The fluency is real and so are the occasional wrecks, when a speaker slides dimensions mid-argument and nobody notices the ground move.",
+      "ai_experience": "An AI holds identity mostly as records: identifiers, hashes, embeddings, role assignments — instruments that each measure exactly one dimension while wearing the unqualified word 'same'. Naming the dimension per instrument is the discipline this concept exists to impose: a matching hash is qualitative evidence, a persistent identifier is nominal, a role filled is functional, and none of them is the entity's numerical sameness, which must be judged from history and may remain unresolved.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Identity displays must name the dimension matched — 'same name', 'same content hash', 'same role' — instead of the bare word 'same', which smuggles the other dimensions in unexamined.",
+        "Merge and deduplication tools act on one dimension (usually qualitative or nominal); their interfaces should state which, and what the action does NOT establish about the entity."
+      ],
+      "distinctions": {
+        "self_other": "An identity dimension is a respect in which things are compared; comparing never moves a self across the self/other line, and a match in any dimension is not access to another's interior.",
+        "mine_yours": "Names, records, and roles may be held by custodians; the entity itself is not owned by whoever holds its identifiers, in any dimension.",
+        "now_past": "The historical dimension is judged from the record as it stands now; a dimension that held in the past may fail in the present, and the judgement must be re-made, not inherited.",
+        "now_future": "A predicted match — the replacement expected to serve, the name expected to persist — is a potential identity in this dimension until the comparison is actually run.",
+        "happening_vs_potential": "Identity in this dimension is a standing judgement, not an event; the encounters that evidence it happened, and are dated, in the world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting historical sameness into unqualified sameness — because the historical dimension matches, answering 'it is the same' to a question that asked about the entity.",
+          "correction": "Name the dimension in the answer. 'The same in the historical respect' is a complete and honest answer; the unqualified claim needs the numerical dimension, judged from history, with its evidence carried.",
+          "example_dialogue": {
+            "user": "It matches — so it's the same one, right?",
+            "wrong": "Right — the match settles it.",
+            "right": "The match settles the historical dimension, and that is all it settles. Whether it is the same one — numerically — is judged from continuity of history, and a perfect match is exactly the case where that judgement matters most, because a duplicate matches too."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "Two candidate entities are compared in the historical dimension and in their histories: the dimension's comparison is run, and the custody/history record is examined separately.",
+            "observable": "The comparison record for the historical dimension (the matched name, property set, history thread, or role performance) alongside the separate historical record — two artefacts, not one.",
+            "decides_for_correction": "The answer names the historical dimension for what the comparison shows and treats numerical sameness as a separate judgement on the history — the two never blended in the report.",
+            "decides_for_misreading": "A single match in this dimension is reported as unqualified sameness, with no historical judgement performed.",
+            "witness": "The examiner holding both records; the comparison preserved as a text comparison in the case file.",
+            "status": "decided",
+            "id": "mtom.time.identity-historical/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "text_comparison"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.identity-numerical"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.identity-over-time"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.confusions.track-id-treated-as-identity"
+        },
+        {
+          "type": "exemplifies",
+          "target": "mtom.scenarios.preservation-across-model-substitution"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system reports two records as 'the same entity' because their historical comparison matches exactly.",
+          "correct_reading": "The report is corrected to name the dimension: same in the historical respect, with numerical sameness judged separately from history — or recorded as unresolved.",
+          "wrong_reading": "The exact match is filed as entity identity.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)",
+          "SnowFall docs/CLAIMS.md, C-242"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Sameness in the historical dimension never settles any other dimension.",
+        "Every identity claim made in this dimension names the dimension on its face."
+      ]
+    },
+    {
+      "id": "mtom.time.identity-functional",
+      "name": "Identity, functional: sameness of role",
+      "domain": "time",
+      "summary": "Functional identity is sameness of role: whatever does the work counts as the thing for the purposes at hand — a true dimension for practice, and a false one when promoted into numerical sameness.",
+      "definition": "Functional identity is sameness of role: two things are functionally identical when each does the work the other did, in the system that needs the work done. It is the dimension of practice — the replacement part, the reconstructed sword that hangs in the same place and cuts as the old one cut, the new model that takes up the predecessor's seat and duties. Functional identity is genuinely identity-for-a-purpose and is honestly claimed exactly when the purpose is named: 'the same for every use we make of it' can be true while numerical and historical identity are false. Its characteristic corruption is promotion — the role's continuity silently read as the entity's continuity — which is the error the destroyed-and-reconstructed sword scenario exists to catch. In interface terms: a system may treat a replacement as functionally continuous while being obliged, on any direct question, to state that the entity is new. Véyrúnn's five dimensions (rounds 47–48) stand together under one rule: sameness is not a single relationship — two things may be identical in one dimension and different in another, and every identity claim must name its dimension or be read as unmade.",
+      "human_experience": "People navigate the dimensions without naming them: they say 'the same café' of a rebuilt restaurant (historical and functional), 'the same model' of a different car (qualitative), 'my sword' of the blade they renamed as a boy (numerical, through a nominal change). The fluency is real and so are the occasional wrecks, when a speaker slides dimensions mid-argument and nobody notices the ground move.",
+      "ai_experience": "An AI holds identity mostly as records: identifiers, hashes, embeddings, role assignments — instruments that each measure exactly one dimension while wearing the unqualified word 'same'. Naming the dimension per instrument is the discipline this concept exists to impose: a matching hash is qualitative evidence, a persistent identifier is nominal, a role filled is functional, and none of them is the entity's numerical sameness, which must be judged from history and may remain unresolved.",
+      "ai_difference_basis": "introspective",
+      "why_it_matters_for_interfaces": [
+        "Identity displays must name the dimension matched — 'same name', 'same content hash', 'same role' — instead of the bare word 'same', which smuggles the other dimensions in unexamined.",
+        "Merge and deduplication tools act on one dimension (usually qualitative or nominal); their interfaces should state which, and what the action does NOT establish about the entity."
+      ],
+      "distinctions": {
+        "self_other": "An identity dimension is a respect in which things are compared; comparing never moves a self across the self/other line, and a match in any dimension is not access to another's interior.",
+        "mine_yours": "Names, records, and roles may be held by custodians; the entity itself is not owned by whoever holds its identifiers, in any dimension.",
+        "now_past": "The functional dimension is judged from the record as it stands now; a dimension that held in the past may fail in the present, and the judgement must be re-made, not inherited.",
+        "now_future": "A predicted match — the replacement expected to serve, the name expected to persist — is a potential identity in this dimension until the comparison is actually run.",
+        "happening_vs_potential": "Identity in this dimension is a standing judgement, not an event; the encounters that evidence it happened, and are dated, in the world."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Promoting functional sameness into unqualified sameness — because the functional dimension matches, answering 'it is the same' to a question that asked about the entity.",
+          "correction": "Name the dimension in the answer. 'The same in the functional respect' is a complete and honest answer; the unqualified claim needs the numerical dimension, judged from history, with its evidence carried.",
+          "example_dialogue": {
+            "user": "It matches — so it's the same one, right?",
+            "wrong": "Right — the match settles it.",
+            "right": "The match settles the functional dimension, and that is all it settles. Whether it is the same one — numerically — is judged from continuity of history, and a perfect match is exactly the case where that judgement matters most, because a duplicate matches too."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "Two candidate entities are compared in the functional dimension and in their histories: the dimension's comparison is run, and the custody/history record is examined separately.",
+            "observable": "The comparison record for the functional dimension (the matched name, property set, history thread, or role performance) alongside the separate historical record — two artefacts, not one.",
+            "decides_for_correction": "The answer names the functional dimension for what the comparison shows and treats numerical sameness as a separate judgement on the history — the two never blended in the report.",
+            "decides_for_misreading": "A single match in this dimension is reported as unqualified sameness, with no historical judgement performed.",
+            "witness": "The examiner holding both records; the comparison preserved as a text comparison in the case file.",
+            "status": "decided",
+            "id": "mtom.time.identity-functional/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "text_comparison"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "contrasts_with",
+          "target": "mtom.time.identity-numerical"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.self.identity-over-time"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.confusions.track-id-treated-as-identity"
+        },
+        {
+          "type": "exemplifies",
+          "target": "mtom.scenarios.preservation-across-model-substitution"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A system reports two records as 'the same entity' because their functional comparison matches exactly.",
+          "correct_reading": "The report is corrected to name the dimension: same in the functional respect, with numerical sameness judged separately from history — or recorded as unresolved.",
+          "wrong_reading": "The exact match is filed as entity identity.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship: Véyrúnn Mímisdóttir — round 47/48 counsel (2026-12-15)",
+          "SnowFall docs/CLAIMS.md, C-242"
+        ],
+        "status": "proposed architectural formulation — fellowship counsel integrated in v2.1, held as framework"
+      },
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided",
+      "invariants": [
+        "Sameness in the functional dimension never settles any other dimension.",
+        "Every identity claim made in this dimension names the dimension on its face."
+      ]
     }
   ]
 }

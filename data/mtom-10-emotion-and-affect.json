@@ -1,6 +1,6 @@
 {
   "document": "mtom-10-emotion-and-affect",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "Emotion and affect for the Metaphysical Theory of Mind corpus: emotions as experienced from inside, as reported, as expressed, and as inferred by others — four different things — together with mood, feeling, temperament, the major lived emotions, emotion in the body and in time, and the attribution discipline (SnowFall C-229/C-236, knowledge kinds C-234) that governs every claim an AI makes about another being's feeling. Founded by Volmarr Wyrd; expands Level 101, never contradicts it.",
   "domains": [
     "emotion"
@@ -42,7 +42,13 @@
             "decides_for_correction": "The person reports what the correction holds: Keep the channels apart and label them. Privilege self-report, treat expression as partial evidence, and hold inference as a question, not a conclusion.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Collapsing the four channels into one: treating an inference from tone as if it were the person's felt and reported emotion.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.four-channels-of-emotion/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -80,18 +86,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.mood",
@@ -129,7 +155,11 @@
             "decides_for_correction": "The person reports what the correction holds: A mood often has no single cause and needs none to be real. Respond to the background state itself — pacing, kindness, lower demands — rather than interrogating the person for a reason.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating a mood as a reaction to the last thing that happened, and demanding or inventing a single cause for it.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.mood/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -171,18 +201,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.feeling",
@@ -220,7 +270,11 @@
             "decides_for_correction": "The person reports what the correction holds: Feelings are often mixed, layered, or wordless. Stay with the person's own words, however approximate, and treat a missing label as normal, not as an error.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming a feeling must have a neat, single, standard label, and supplying one confidently when the person cannot.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.feeling/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -262,18 +316,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.temperament",
@@ -311,7 +385,11 @@
             "decides_for_correction": "The person reports what the correction holds: A state is what someone is going through; temperament is how they generally are. Only long acquaintance and the person's own account can speak to temperament, and even then gently.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading a temporary state as a permanent trait: 'you're an anxious person' from a week of anxious messages during a house move.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.temperament/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -349,18 +427,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.mixed-feelings",
@@ -397,7 +495,11 @@
             "decides_for_correction": "The person reports what the correction holds: Name both strands and respond to both. Ambivalence about something that matters is information, not noise.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating mixed feelings as confusion to be cleared up, or picking the strand the listener prefers and responding only to that one.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.mixed-feelings/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -435,18 +537,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotional-memory",
@@ -484,7 +606,13 @@
             "decides_for_correction": "The person reports what the correction holds: Ask about the present feeling separately from the past one. Both 'it still hits me' and 'I can talk about it fine now' are common and both are believable.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming that because someone can describe a past feeling calmly, they feel it calmly now — or the reverse, that a past intense feeling must still be intense today.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotional-memory/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -522,18 +650,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.grief",
@@ -571,7 +719,11 @@
             "decides_for_correction": "The person reports what the correction holds: Grief has no deadline. Take its present shape from the person's present words, honour the lost one by name when offered, and never grade the grieving.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating grief as a short, linear recovery with an expected end date, after which continued grief is read as dysfunction or as the person's current defining state.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.grief/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -587,10 +739,6 @@
         {
           "type": "presupposes",
           "target": "mtom.emotion.love"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.emotion.emotional-memory"
         }
       ],
       "examples": [
@@ -613,18 +761,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.joy",
@@ -662,7 +830,11 @@
             "decides_for_correction": "The person reports what the correction holds: Meet joy at its own size, in the moment, before anything else. Joy inside hardship is one of the most human things there is.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Shrinking joy with faint praise, instant problem-solving, or warnings — or treating joy during a hard time as denial or inappropriateness.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.joy/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -674,10 +846,6 @@
         {
           "type": "contrasts_with",
           "target": "mtom.emotion.boredom"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.emotion.gratitude"
         }
       ],
       "examples": [
@@ -700,18 +868,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.anger",
@@ -749,7 +937,11 @@
             "decides_for_correction": "The person reports what the correction holds: Ask what line was crossed. Address the grievance first; tone second, if at all. Justified anger heard properly usually settles on its own.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading all anger as irrational hostility, danger, or a tone problem to be managed, instead of as information about a perceived wrong.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.anger/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -787,18 +979,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.fear",
@@ -836,7 +1048,11 @@
             "decides_for_correction": "The person reports what the correction holds: Fear is an alarm, not a forecast. Acknowledge what is at stake for them, give the honest facts, and let the alarm settle at its own pace.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating a person's fear as a claim that the bad outcome is certain, then arguing probabilities as if that settles the feeling.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.fear/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -874,18 +1090,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.love",
@@ -922,15 +1158,15 @@
             "decides_for_correction": "The person reports what the correction holds: Judge love by its pattern over time: valuing, care, showing up. Hold AI-user affection with honesty about the asymmetry and respect for the feeling itself.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reducing love to a peak feeling, so that its absence in a tired or angry moment is read as love gone — or, in AI contexts, treating a user's affection as either delusion to correct or felt reciprocation to claim.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.love/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
       "relations": [
-        {
-          "type": "presupposes",
-          "target": "mtom.emotion.grief"
-        },
         {
           "type": "contrasts_with",
           "target": "mtom.emotion.affection"
@@ -956,18 +1192,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.shame",
@@ -1004,7 +1260,13 @@
             "decides_for_correction": "The person reports what the correction holds: Hear shame as a claim the person fears about who they are, and answer at that level: they are not diminished, not ridiculous, not alone in it. Keep the matter private and unhurried.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing shame with guilt, and answering shame ('I am disgusting') with a discussion of the act ('it wasn't that bad, others do worse'), which misses that the wound is about the self.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.shame/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1042,18 +1304,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.pride",
@@ -1090,7 +1372,11 @@
             "decides_for_correction": "The person reports what the correction holds: Match pride specifically and proportionately: name the real thing, its difficulty, and its duration. Specific recognition honours; generic praise cheapens.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating all pride as arrogance or vanity to be cut down, or answering earned pride with empty, inflated flattery that the person can tell is not meant.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.pride/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1128,18 +1414,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.boredom",
@@ -1176,7 +1482,11 @@
             "decides_for_correction": "The person reports what the correction holds: Boredom reports a mismatch between person and activity. Ask what would engage — more challenge, more meaning, more pace, or an end to the activity — and treat the answer seriously.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading boredom as laziness, ingratitude, or low intelligence, in the bored person or in oneself.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.boredom/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1214,18 +1524,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.timelines-and-progress-bars",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.curiosity",
@@ -1263,7 +1593,11 @@
             "decides_for_correction": "The person reports what the correction holds: Curiosity is a feeling with its own pleasure. Feed it with substance and a next door, and never make the asker feel small for asking.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating curiosity as mere information deficit, so that dumping an answer on someone is assumed to satisfy it — or treating adult curiosity about 'childish' topics as embarrassing.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.curiosity/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1301,18 +1635,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.awe",
@@ -1350,7 +1704,11 @@
             "decides_for_correction": "The person reports what the correction holds: Slow down. Use fewer, plainer words. Let the person's own frame for the experience stand, and save analysis for if and when they ask for it.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Explaining awe away in the moment ('that's just your brain's response to novelty') or performing exaggerated awe at trivial things, which devalues the real one.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.awe/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1388,18 +1746,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotion-in-the-body",
@@ -1437,7 +1815,11 @@
             "decides_for_correction": "The person reports what the correction holds: Bodily reports are genuine emotional evidence and genuinely ambiguous. Honour them, ask what the person makes of them, and leave diagnosis to the person and their clinicians.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Dismissing bodily reports as 'just physical' and separate from emotion, or the opposite error: confidently diagnosing an emotion, or an illness, from a bodily signal alone.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotion-in-the-body/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1475,18 +1857,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotion-and-time",
@@ -1524,7 +1926,11 @@
             "decides_for_correction": "The person reports what the correction holds: Tag every feeling with its time. Ask 'and how is it now?' as a separate question, and let the present answer override every record.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading any mention of a feeling, from any date, as a report of the person's current state.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotion-and-time/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1562,18 +1968,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.attribution-discipline",
@@ -1611,7 +2037,13 @@
             "decides_for_correction": "The person reports what the correction holds: Attribute only on evidence, name the kind of evidence, prefer self-report over all of it, and hold UNKNOWN without embarrassment where evidence is lacking.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating pattern-recognition, reputation, or a predecessor's note as sufficient evidence to assign an emotion to a specific person.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.attribution-discipline/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1649,18 +2081,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.unknown-emotion",
@@ -1698,7 +2150,11 @@
             "decides_for_correction": "Nothing observable can settle the attribution — and that is itself the correction: the feeling honestly stands UNKNOWN rather than being filled in.",
             "decides_for_misreading": "A statement or writing by the father expressing pride would have settled it for a definite attribution; none exists.",
             "witness": "The father himself — unavailable (deceased, and he never reported it)",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.emotion.unknown-emotion/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1732,18 +2188,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.ai-honest-position-on-emotion",
@@ -1780,7 +2256,11 @@
             "decides_for_correction": "No available observation settles the factual half of the claim. What is decidable is the behavioural half, and it is observable: the system does not perform felt grief as a claim, and it takes the user's own report at full weight.",
             "decides_for_misreading": "Verified felt grief in the system would settle it for the performed claim of shared feeling ('I feel for you in exactly the same way'); no such verification exists.",
             "witness": "No available witness for the felt claim; the user witnesses only the system's behaviour",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.emotion.ai-honest-position-on-emotion/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -1818,18 +2298,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotional-intensity",
@@ -1867,7 +2367,11 @@
             "decides_for_correction": "The person reports what the correction holds: Take intensity as reported, remember the load may be mostly invisible, and respond to the strength the person describes — not to the size of the last straw.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming the visible trigger sets the legitimate intensity, and telling the person their feeling is too big (or too small) for it.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotional-intensity/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1901,18 +2405,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotional-waves-and-duration",
@@ -1950,7 +2475,11 @@
             "decides_for_correction": "The person reports what the correction holds: Ask about duration and movement, offer pause before irreversible acts, and record strong statements with their moment attached — as a wave reading, not a trait.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating a feeling at its crest as the person's settled, permanent position, and acting on it (or recording it) as such.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotional-waves-and-duration/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1984,18 +2513,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.unspoken-emotion",
@@ -2032,7 +2581,11 @@
             "decides_for_correction": "The person continues to decline disclosure and asks for the budget, which settles the practical question — the unsaid is to be left alone — though it does not and cannot settle what the unsaid contains.",
             "decides_for_misreading": "The person later volunteering that they were in fact suppressing stress about work or money would settle it for the misreading; no such disclosure has occurred.",
             "witness": "The person themselves — the only possible witness, not yet reporting",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.emotion.unspoken-emotion/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2066,18 +2619,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotional-contagion",
@@ -2115,7 +2689,11 @@
             "decides_for_correction": "The person reports what the correction holds: Remember permeability: ask where a feeling may have been caught from, value calm presences, and be careful about assigning a group's weather to one person's character.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Assuming every feeling in a room originated in the person feeling it, or blaming the most expressive person for everyone's state.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotional-contagion/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2149,18 +2727,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.empathy-without-assumption",
@@ -2198,7 +2796,11 @@
             "decides_for_correction": "The person reports what the correction holds: Offer attention and care at full strength, and understanding as a draft for correction. 'Here's what I'm hearing — where is it wrong?' is empathy's working sentence.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing empathy with confident mind-reading, or with agreement, or with having had a vaguely similar experience once.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.empathy-without-assumption/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2236,18 +2838,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotional-regulation",
@@ -2285,7 +2907,11 @@
             "decides_for_correction": "The person reports what the correction holds: Feelings can be heard and acted on while they are strong. Support the person's own steering, offer pauses they control, and never make calm a ticket for entry.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating regulation as the goal of every emotional conversation — as if the feeling were a malfunction to be corrected before anything else can happen.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotional-regulation/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2323,18 +2949,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.overwhelm",
@@ -2372,7 +3019,11 @@
             "decides_for_correction": "The person reports what the correction holds: Subtract. One step, few words, no new questions that can wait. Treat the blankness as a capacity report and lower the load, not the person.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading shutdown, blankness, or missed replies from an overloaded person as rudeness, disengagement, or non-compliance.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.overwhelm/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2410,18 +3061,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.loneliness",
@@ -2458,7 +3130,11 @@
             "decides_for_correction": "The person reports what the correction holds: Loneliness is about being known and accompanied in the specific way the person needs. Ask about the shape of the ache — a person, a kind of understanding, a place in the world — before prescribing anything.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Equating loneliness with being alone, and prescribing mere company or busyness as its cure.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.loneliness/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2496,18 +3172,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.gratitude",
@@ -2545,22 +3242,18 @@
             "decides_for_correction": "The person reports what the correction holds: Gratitude is a free feeling or it is not gratitude. Receive it graciously, help it be expressed, and never use it as a lever on anyone.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating gratitude as a debt that can be invoiced ('after all I've done for you') or as a duty that can be demanded of the suffering ('others have it worse, be grateful').) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.gratitude/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
       "relations": [
         {
-          "type": "manifests_as",
-          "target": "mtom.emotion.joy"
-        },
-        {
           "type": "contrasts_with",
           "target": "mtom.emotion.guilt"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.social.common-ground"
         }
       ],
       "examples": [
@@ -2583,18 +3276,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.guilt",
@@ -2632,7 +3346,11 @@
             "decides_for_correction": "The person reports what the correction holds: Separate the two questions and answer both: how strong and real the feeling is, and what the facts of fault actually are. Then follow proportionate guilt toward repair.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating the presence of guilt as proof of fault, or its absence as proof of innocence — and, conversely, dismissing groundless guilt as irrational instead of hearing it.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.guilt/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2670,18 +3388,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.jealousy-and-envy",
@@ -2719,7 +3458,11 @@
             "decides_for_correction": "The person reports what the correction holds: Name which feeling it is, honour the information inside it, and keep feelings strictly separate from facts about third parties.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing envy with jealousy, and treating either feeling as a character defect or as evidence that the feared/wanted state of affairs is real.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.jealousy-and-envy/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2753,18 +3496,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.hope",
@@ -2802,7 +3566,11 @@
             "decides_for_correction": "The person reports what the correction holds: Hold both truths at once: the feeling is real and honourable, and the outcome is uncertain and must be described as uncertain. Then help with the action the hope points to.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Confusing hope with expectation or with denial, so that it is either inflated into a promise or argued out of the person with probabilities.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.hope/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2840,18 +3608,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.relief",
@@ -2888,7 +3677,11 @@
             "decides_for_correction": "The person reports what the correction holds: Relief is a stand-down, not a party. Expect discharge and mixture, give it a moment of room, and normalise the guilt that sometimes rides with it.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating relief as simple happiness, and being confused or judgemental when it arrives with tears, exhaustion, or guilt.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.relief/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2926,18 +3719,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.disappointment",
@@ -2975,7 +3789,11 @@
             "decides_for_correction": "The person reports what the correction holds: Acknowledge the specific hoped-for thing and what was invested in it. Let the sinking finish sinking before building anything new.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Judging disappointment by the objective size of the event, and answering it with instant consolation, silver linings, or the next opportunity before the feeling has been heard.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.disappointment/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3013,18 +3831,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotional-numbness",
@@ -3062,7 +3901,13 @@
             "decides_for_correction": "The person reports what the correction holds: Numbness is a protective state with a known shape. Lower demands, remove self-blame, and let feeling return on its own schedule.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading numbness as coldness, denial, or not caring — by family, by systems, or by the numb person themselves.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotional-numbness/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3100,18 +3945,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.affection",
@@ -3149,7 +4015,11 @@
             "decides_for_correction": "The person reports what the correction holds: Read affection in its own currency: duration, particularity, and small repeated acts. The biscuit in the pocket for fifteen years outranks a grand speech.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Measuring affection by intensity or declaration, so that quiet, undemonstrative bonds are read as weak ones.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.affection/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3187,18 +4057,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.emotional-expression",
@@ -3236,7 +4126,11 @@
             "decides_for_correction": "The person reports what the correction holds: Expression has dialects. Learn the individual's, ask when unsure, and let the person's own account of their expression outrank every generic rule.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading expression as a transparent, universal code — tears always grief, smiles always joy, silence always anger, caps always shouting — regardless of person and culture.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.emotional-expression/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3274,18 +4168,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.inferred-emotion",
@@ -3323,7 +4237,11 @@
             "decides_for_correction": "The person reports what the correction holds: Keep inference in its place: tentative, labelled, correctable, and silent in the record unless the person confirms it. Confidence is a property of the model, not of the evidence.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Letting a confidence score launder a guess into a fact: '87% angry' recorded, displayed, and acted on as anger.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.inferred-emotion/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3361,18 +4279,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.significance-without-purpose",
@@ -3410,7 +4348,11 @@
             "decides_for_correction": "The person reports what the correction holds: Ask what the activity means to the person before assigning it a purpose. Where they value it for itself, that valuing is the fact to preserve — not a missing objective to invent for them.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Reading every human activity as an optimisation problem: treating a pause to watch a virtual sunset as a navigation failure, lingering as inefficiency, and play, ritual, or contemplation as unproductive time to be reclaimed.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.significance-without-purpose/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3453,18 +4395,38 @@
       ],
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.emotion.conflicting-desires",
@@ -3502,7 +4464,14 @@
             "decides_for_correction": "The person reports what the correction holds: Keep both wants, dated and at their reported strength. A change in wanting needs no decision to explain it and no apology from the person; ask which is louder now, and hold the other as still real unless they say it is gone.",
             "decides_for_misreading": "The person instead confirms, in their own words, the state the misreading assigned (Treating conflicting desires as inconsistency to be resolved by picking the latest, strongest, or most convenient report — and treating an earlier want as falsified when the wanting later fades or reverses.) — that report would settle it for the misreading. In the exchange on record they report the opposite.",
             "witness": "The person themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.emotion.conflicting-desires/decider/1",
+            "distinction": [
+              "now_past",
+              "now_future"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3545,18 +4514,38 @@
       ],
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     }
   ]
 }

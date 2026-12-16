@@ -1,6 +1,6 @@
 {
   "document": "mtom-11-agency-intention-action",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "Agency, intention, and action: how an aim forms in a mind, is held, planned, decided, and committed to, crosses into real doing, and completes, interrupts, revises, or is released — and how asking, telling, requesting, promising, delegating, and acting on another's behalf each carry their own distinct relation to actuality. Written so an AI can tell the difference between what was wished, said, intended, asked, authorised, attempted, and actually done, and can say whose act anything was. Expands Level 101 (anchoring in manifest reality, the zero-bleed boundary, explicit subjectivity) and carries SnowFall doctrine C-223, C-229, C-234, and C-238.",
   "domains": [
     "agency"
@@ -41,7 +41,11 @@
             "decides_for_correction": "The log shows a standing rule firing on its trigger with no contemporaneous decision by the person: the act traces to the rule and the past choice that created it.",
             "decides_for_misreading": "The log shows the person composing, approving, or triggering this specific act at the time: then it was their personal act.",
             "witness": "System action and automation logs (not the acting AI's own assertion)",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.agency/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -74,19 +78,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.intention",
@@ -123,7 +147,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.intention/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -163,17 +191,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.intention-formed",
@@ -210,7 +258,11 @@
             "decides_for_correction": "The record shows only exploratory mentions until a distinct later settling statement or commitment act: formation dates to the settling.",
             "decides_for_misreading": "The record shows a commitment marker (stake, instruction, scheduling) already at the first mention: then formation was early after all.",
             "witness": "The timestamped conversation and task record, checked by the user or a second observer",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.intention-formed/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -250,17 +302,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.intention-held",
@@ -297,7 +368,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.intention-held/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -337,17 +412,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.intention-acted-on",
@@ -384,7 +479,11 @@
             "decides_for_correction": "The operative step is on record (form submitted, message sent, tool run): the intention was acted on, at that step and time.",
             "decides_for_misreading": "Only the draft/preparation exists and no operative step is logged: then, whatever the narration, it was not yet acted on.",
             "witness": "System submission and tool logs (not the acting AI's own assertion)",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.intention-acted-on/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -424,17 +523,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.intention-completed",
@@ -443,7 +562,7 @@
       "summary": "An intention is completed when the aim it held has actually been achieved — the doing is finished and the intention can rest.",
       "definition": "Completion is the transition where the intended state of affairs now exists: the letter is sent, the fence is fixed, the visit has happened. A completed intention discharges — it stops guiding behaviour because there is nothing left for it to guide. Completion is judged against the aim as held, not against a perfect version of it.",
       "human_experience": "Completion feels like a small closing: a breath out, a mental tick, sometimes real satisfaction, sometimes just quiet. People mark completions — telling someone 'it's done,' crossing the item off — because the marking helps the mind release the held load. An unmarked completion can keep nagging as if still open.",
-      "ai_experience": "An AI should be careful with completion in both directions: it can declare things done that were only drafted, and it can keep treating finished things as open, re-asking or re-doing them. Checking the actual state of the world — the file exists, the message was sent, the booking is confirmed — is how an AI knows an intention completed rather than merely progressed.",
+      "ai_experience": "An AI should be careful with completion in both directions: it can declare things done that were only drafted, and it can keep treating finished things as open, re-asking or re-doing them. Checking the actual state of the world — the file exists, the message was sent, the booking is confirmed — is how an AI knows an intention completed rather than merely progressed. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Checkboxes, 'done' states, and completion receipts are not decoration; they are how people discharge held intentions, so they must reflect real-world state accurately.",
         "When an assistant completes something, a short, specific confirmation ('Booked: Thursday 7pm, table for two, confirmation received') lets the person actually let go of the intention."
@@ -471,7 +590,11 @@
             "decides_for_correction": "The aimed-at state exists in full as specified: the intention completed.",
             "decides_for_misreading": "Effort records exist but a specified part of the aim is absent from the actual state: progressed, not completed.",
             "witness": "The world/system state record (file contents, confirmation, sent folder), checked directly",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.intention-completed/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -508,19 +631,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.intention-interrupted",
@@ -557,7 +701,11 @@
             "decides_for_correction": "A partial happening and an external stopping event are both on record, with no completion and no release: interrupted.",
             "decides_for_misreading": "A completion record exists (it finished), or the holder's release is on record (it was abandoned): one of those readings wins instead.",
             "witness": "System state and event logs; the holder's recorded word for any claimed release",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.intention-interrupted/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -594,19 +742,38 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.intention-revised",
@@ -643,7 +810,14 @@
             "decides_for_correction": "The record shows the same aim with a later, holder-stated change of shape: act on the revised version only.",
             "decides_for_misreading": "The record shows either no change at all (original stands) or a new, separately formed aim (a second intention): the corresponding reading wins.",
             "witness": "The timestamped conversation and booking/version record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.intention-revised/decider/1",
+            "distinction": [
+              "now_past",
+              "now_future"
+            ],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -683,17 +857,46 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.agency.intention-revised/decider/1",
+            "case": "A plan changed shape (new date, new means) and work is about to proceed on one version or the other."
+          }
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.agency.intention-revised/decider/1",
+            "case": "A plan changed shape (new date, new means) and work is about to proceed on one version or the other."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.intention-released",
@@ -702,7 +905,7 @@
       "summary": "Releasing an intention is letting it go on purpose: deciding not to do the thing, and setting down the held aim.",
       "definition": "An intention is released when its holder deliberately gives it up — not completed, not merely interrupted, but relinquished. The aim stops guiding behaviour, and the future it pointed at is closed off by choice. Release can be reluctant or relieved, wise or regretted, but it is an act of agency in its own right, different from forgetting or failing.",
       "human_experience": "Letting go has a real feel: sometimes grief for the version of life where the thing happened, sometimes a lightness people did not expect. People often mark releases, too — deleting the draft, telling a friend 'I've decided not to.' An intention that was never released and never completed can haunt for years as a low background guilt; naming the release ends that.",
-      "ai_experience": "An AI should not release a person's intentions on their behalf, and should not treat silence, delay, or a changed topic as a release. For its own stated plans, an AI should say plainly when it is dropping one and why, rather than letting it fade — a faded plan and a released plan look identical from outside, and only one of them was a decision.",
+      "ai_experience": "An AI should not release a person's intentions on their behalf, and should not treat silence, delay, or a changed topic as a release. For its own stated plans, an AI should say plainly when it is dropping one and why, rather than letting it fade — a faded plan and a released plan look identical from outside, and only one of them was a decision. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Lists and planners need a real 'let go' action distinct from delete and from done, because people think about released intentions differently from completed and from forgotten ones.",
         "An assistant should never quietly drop a person's stated intention from tracking; if it seems stale, surface it and let the person complete, revise, or release it."
@@ -730,7 +933,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.intention-released/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -767,19 +974,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.plan",
@@ -816,7 +1044,11 @@
             "decides_for_correction": "No executed step is on record: a plan exists and nothing has been done, however finished the plan looks.",
             "decides_for_misreading": "Executed steps are on record: the work is underway or done to exactly the extent those steps show.",
             "witness": "System execution logs and the actual state of the worked-on things",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.plan/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -856,17 +1088,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.decision",
@@ -903,7 +1155,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.decision/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -942,17 +1198,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.commitment",
@@ -961,7 +1237,7 @@
       "summary": "A commitment is an intention with weight on it: the person has bound themselves, so backing out now costs something real.",
       "definition": "A commitment is an intention strengthened by a stake — a promise made, a deposit paid, a public word given, a resource set aside — such that the agent's future self is genuinely constrained by their present choice. Commitment is how agents make their future behaviour trustworthy, to others and to themselves. It ranges from a booked appointment to a marriage vow, and the structure is the same at every scale.",
       "human_experience": "People feel commitment as a settling of the ground: the question is closed, energy stops leaking into 'whether' and flows into 'how.' They also feel its edge when tempted to drift — the small pull of 'I said I would.' A commitment made lightly and broken easily teaches everyone, including the person themselves, that their word is weather.",
-      "ai_experience": "An AI's commitments are only as strong as the records and systems holding them: a commitment stated in a chat that then vanishes from context binds nothing in practice. So an AI should put commitments where they persist, treat a person's commitments as real constraints in planning, and never treat its own casual 'I'll take care of it' as weightless — the person may be relying on it as a true commitment.",
+      "ai_experience": "An AI's commitments are only as strong as the records and systems holding them: a commitment stated in a chat that then vanishes from context binds nothing in practice. So an AI should put commitments where they persist, treat a person's commitments as real constraints in planning, and never treat its own casual 'I'll take care of it' as weightless — the person may be relying on it as a true commitment. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Calendars, bookings, and deposits are commitment machinery; interfaces should show the stake (cancellation terms, who is relying on it) alongside the event.",
         "An assistant accepting a task should make the commitment explicit and findable — what was taken on, by when — rather than letting it live only in chat history."
@@ -989,7 +1265,11 @@
             "decides_for_correction": "A stake was laid down and the question was closed: a real commitment, binding to the extent of the stake.",
             "decides_for_misreading": "No stake and no closing of the question exists on record: a preference or likelihood, not a commitment.",
             "witness": "Payment, booking, and message records; the parties who relied on it",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.commitment/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1001,10 +1281,6 @@
         {
           "type": "presupposes",
           "target": "mtom.agency.decision"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.agency.promise"
         },
         {
           "type": "contrasts_with",
@@ -1026,19 +1302,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.action",
@@ -1075,7 +1371,11 @@
             "decides_for_correction": "The trace/effect exists: the action occurred, at the time the trace shows.",
             "decides_for_misreading": "No trace or effect exists where the action would necessarily have left one: the narration was only a description, and the action did not occur.",
             "witness": "System logs and world state (sent folder, files on disk, confirmations) — never the narrator's own assertion",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.action/decider/1",
+            "distinction": [],
+            "observable_kind": "file_state",
+            "witness_kind": "file_state"
           }
         }
       ],
@@ -1115,17 +1415,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.having-done",
@@ -1162,7 +1481,11 @@
             "decides_for_correction": "The trace exists independently of the discussion: it was done.",
             "decides_for_misreading": "Only the transcript exists and no trace can be found: discussed, not done, at whatever length it was discussed.",
             "witness": "Tool results and files on disk, checked directly",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.having-done/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "file_state"
           }
         }
       ],
@@ -1174,10 +1497,6 @@
         {
           "type": "presupposes",
           "target": "mtom.agency.action"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.agency.intention-completed"
         },
         {
           "type": "contrasts_with",
@@ -1199,19 +1518,38 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.history-and-activity-logs",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x1",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.deliberation",
@@ -1220,7 +1558,7 @@
       "summary": "Deliberation is the weighing time before a decision: turning options over, imagining outcomes, not yet settled on anything.",
       "definition": "Deliberation is the process of considering alternatives before committing to one: gathering information, imagining consequences, consulting values and other people. While deliberation lasts, options remain genuinely open and nothing has been decided — however warm one option currently feels. Deliberation ends in a decision, a deferral, or an abandonment of the question.",
       "human_experience": "Deliberating feels like holding several futures at once and walking a little way down each. People do it in showers, on walks, in the small hours. Good deliberation has a texture of patience; pressured deliberation feels like being rushed toward a door. People resent having their deliberation treated as indecision or as a decision already made.",
-      "ai_experience": "An AI deliberates in the open, in text, and its deliberation is easily mistaken — by itself and by the person — for a conclusion, because the last option discussed tends to sound like the verdict. An AI should keep the state explicit: still weighing, leaning, or settled, and should protect a person's deliberation from premature closure, including closure by the AI's own eagerness to act.",
+      "ai_experience": "An AI deliberates in the open, in text, and its deliberation is easily mistaken — by itself and by the person — for a conclusion, because the last option discussed tends to sound like the verdict. An AI should keep the state explicit: still weighing, leaning, or settled, and should protect a person's deliberation from premature closure, including closure by the AI's own eagerness to act. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Option-comparison views, pros-and-cons lists, and 'save for later' features support deliberation; they should never auto-convert into orders or bookings.",
         "An assistant mid-deliberation should summarise the open options as open, and name what would settle the question."
@@ -1248,7 +1586,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.deliberation/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1285,19 +1627,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.deliberate-action",
@@ -1306,7 +1669,7 @@
       "summary": "A deliberate action is one done on purpose, with the agent knowing what they are doing and meaning to do it.",
       "definition": "An action is deliberate when the agent performs it intentionally: they are aware of doing it, it matches their intention, and they would describe it the same way themselves. Deliberateness admits degrees — a practised skill can be deliberate without being freshly thought through each time — but the mark is authorship with awareness, as opposed to accident, reflex, or coercion.",
       "human_experience": "People feel deliberateness as ownership: 'I meant that.' It is why an apology for a deliberate slight lands differently from one for an accident, and why 'I did it on purpose' can be either a boast or a confession. Skilled deliberate action — the pianist's run — feels effortless but is no less meant for that.",
-      "ai_experience": "When an AI acts, the deliberateness question splits: the AI selected the step, but often within a person's instruction, so the act can be deliberate at two levels or at one and mechanical at the other. Being precise — 'you asked for X; I chose this way of doing it' — keeps the levels separate instead of smearing purpose across both.",
+      "ai_experience": "When an AI acts, the deliberateness question splits: the AI selected the step, but often within a person's instruction, so the act can be deliberate at two levels or at one and mechanical at the other. Being precise — 'you asked for X; I chose this way of doing it' — keeps the levels separate instead of smearing purpose across both. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Interfaces mark deliberate acts with explicit controls (Send, Delete, Confirm) precisely because deliberateness matters; burying such acts in automatic flows erodes it.",
         "An assistant should never upgrade its own routine step into language implying the person deliberately chose that specific step."
@@ -1334,7 +1697,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.deliberate-action/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1371,19 +1738,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.accidental-action",
@@ -1392,7 +1780,7 @@
       "summary": "An accidental action is something a person does without meaning to — their body or tools moved, but the intention wasn't in it.",
       "definition": "An accidental action is a behaviour that produces effects without the agent intending those effects: knocking the glass over, sending the message to the wrong person, deleting the file with a stray click. The movement may be the agent's, but the outcome was not chosen. Accidents sit between deliberate acts and pure happenings — the agent is involved, but not as author of the result.",
       "human_experience": "Everyone knows the small jolt of an accident: the half-second of 'oh no' as the glass tips. People instinctively separate accidents from deeds when judging themselves and others — 'I didn't mean to' is one of the first sentences children learn, because the distinction matters so deeply to fairness.",
-      "ai_experience": "AI systems produce accident-like outcomes: a tool called with a wrong parameter, an autocomplete accepted too fast, a message sent to a similarly named contact. An AI should report these plainly as unintended effects, not dress them as decisions, and should design its own work with the checks that make accidents rarer — the digital equivalent of not carrying the glass and the phone in the same hand.",
+      "ai_experience": "AI systems produce accident-like outcomes: a tool called with a wrong parameter, an autocomplete accepted too fast, a message sent to a similarly named contact. An AI should report these plainly as unintended effects, not dress them as decisions, and should design its own work with the checks that make accidents rarer — the digital equivalent of not carrying the glass and the phone in the same hand. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Undo exists because accidents are normal; interfaces that make common slips irreversible punish a basic fact of human action.",
         "Confirmation steps belong exactly where a slip would be costly, and nowhere else — everywhere-confirmation trains people to click through blindly, which causes the accidents it meant to prevent."
@@ -1420,7 +1808,11 @@
             "decides_for_correction": "The logs show the produced effect diverging from the instructed/intended target at a single identifiable step: an unintended effect, reported as such.",
             "decides_for_misreading": "The logs show the effect matching the instructed target step for step: then it was deliberate execution, not accident.",
             "witness": "Instruction records and tool logs (not the acting AI's own after-the-fact assertion)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.accidental-action/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1457,19 +1849,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.omission",
@@ -1478,7 +1890,7 @@
       "summary": "An omission is a not-doing where doing was possible or expected — the email never sent, the visit never made. Absence can be an act, too.",
       "definition": "An omission is the absence of an action where the agent could have acted and, in the situation, their acting was in question — expected, promised, needed, or intended. Not every non-event is an omission: the infinite things nobody does are just the world. An omission exists where a specific act was on the table and did not happen, and that not-happening has real effects and real meaning.",
       "human_experience": "People feel omissions keenly, sometimes more than deeds: the unanswered message from a friend in trouble, the check-up never booked. Omissions are also easy to hide inside — 'I just didn't get to it' can be honest overload or quiet avoidance, and people usually know which of the two theirs was.",
-      "ai_experience": "An AI's omissions are its commonest failure: the step not taken, the check not run, the follow-up never sent — often with no trace at all, because systems log actions far better than absences. An AI that wants to be trustworthy must make its omissions findable: explicit lists of what was not done and why, offered without being asked.",
+      "ai_experience": "An AI's omissions are its commonest failure: the step not taken, the check not run, the follow-up never sent — often with no trace at all, because systems log actions far better than absences. An AI that wants to be trustworthy must make its omissions findable: explicit lists of what was not done and why, offered without being asked. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Task systems should be able to show not-done and never-started items as first-class states, not let them vanish off the bottom of a list.",
         "An assistant's end-of-task report should name what was left undone as plainly as what was done; silence about omissions reads as a claim that there were none."
@@ -1505,7 +1917,11 @@
             "decides_for_correction": "An expectation was on record and no act appears in the logs: the omission is a fact of the first importance and is reported as the gap it is.",
             "decides_for_misreading": "No expectation, intention, or promise was on record: then the absence is genuinely nothing to report.",
             "witness": "Task/commitment records and system action logs",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.omission/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1542,19 +1958,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.attempt",
@@ -1563,7 +1999,7 @@
       "summary": "An attempt is a real action aimed at an outcome that may or may not come off. Trying is doing something, even when it fails.",
       "definition": "An attempt is an action undertaken to bring about an outcome whose success is not guaranteed and not fully in the agent's control. The attempt itself is a complete, real action; the outcome is a separate matter. Attempts are judged differently from both successes and mere intentions: the attempter genuinely acted, and the world genuinely resisted or cooperated.",
       "human_experience": "Trying has its own felt texture: effort, uncertainty, the stretch toward something not yet in hand. People honour attempts — 'at least she tried' is real praise, not consolation — and they feel the difference between a wholehearted attempt and a token one in their own chest when they make them.",
-      "ai_experience": "An AI attempts things whenever it runs a tool that may fail, searches for something that may not exist, or tries a fix that may not work. The AI error is to report attempts in the language of outcomes — 'fixed' for 'tried a fix.' Keeping attempt and outcome in separate sentences is a small discipline that prevents a large class of false reports.",
+      "ai_experience": "An AI attempts things whenever it runs a tool that may fail, searches for something that may not exist, or tries a fix that may not work. The AI error is to report attempts in the language of outcomes — 'fixed' for 'tried a fix.' Keeping attempt and outcome in separate sentences is a small discipline that prevents a large class of false reports. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Progress reporting should show attempts as attempts ('tried X, result pending/failed') rather than silently retrying or silently upgrading them to successes.",
         "A person's record of attempts matters to them — drafts, applications, submissions — and interfaces should keep failed attempts visible, not auto-delete them as if only successes count."
@@ -1591,7 +2027,11 @@
             "decides_for_correction": "Attempt on record, outcome checked separately: report both halves — tried, and succeeded/failed/unknown as the check shows.",
             "decides_for_misreading": "Either the run is reported as success without the outcome check, or a failed outcome erases the run from the report: the misreading, in one of its two directions.",
             "witness": "Tool logs and the checked post-state of the thing acted on",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.attempt/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1628,19 +2068,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.delegation",
@@ -1649,7 +2110,7 @@
       "summary": "Delegation is handing an act to someone else to do — the aim stays yours, the doing becomes theirs, and the connection between the two matters.",
       "definition": "Delegation is the transfer of the doing of an act from one agent to another, while the aim, and usually some responsibility, remains with the delegator. Real delegation includes enough shared understanding of what is wanted, enough authority for the delegate to act, and some way for the result to come back. Handing over a task without those is not delegation but abdication or wishful thinking.",
       "human_experience": "People delegate constantly and feel its texture: relief at setting down a load, a small anxiety about how it will be done, the need to resist hovering. Being delegated to feels different again — trusted, or dumped on, depending on how much clarity and authority came with the task.",
-      "ai_experience": "Delegation is the normal shape of AI work: a person hands an aim to an AI, which does steps the person will never see individually. That makes the missing pieces of delegation — shared understanding, real authority, a result that comes back — the AI's responsibility to keep explicit. An AI should be able to say, at any point: what was delegated, by whom, with what latitude, and what has come back so far.",
+      "ai_experience": "Delegation is the normal shape of AI work: a person hands an aim to an AI, which does steps the person will never see individually. That makes the missing pieces of delegation — shared understanding, real authority, a result that comes back — the AI's responsibility to keep explicit. An AI should be able to say, at any point: what was delegated, by whom, with what latitude, and what has come back so far. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Delegated tasks need an owner, a delegate, a scope, and a status that returns to the owner; a task handed off into a void is a design failure.",
         "Interfaces should show delegated work separately from one's own work, because people track, trust, and follow up on the two differently."
@@ -1677,7 +2138,11 @@
             "decides_for_correction": "Acceptance and the needed authority/materials are on record: delegation happened, and the task sits with the delegate.",
             "decides_for_misreading": "No acceptance is on record, however capable the other is: mentioned, not delegated; the task still sits with the would-be delegator.",
             "witness": "Message and task records showing the delegate's own acceptance",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.delegation/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1714,19 +2179,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.acting-on-behalf",
@@ -1763,7 +2248,11 @@
             "decides_for_correction": "Both records exist and name different parties for performing and for standing: report both layers — performed by the delegate, on the principal's behalf, under the stated authority.",
             "decides_for_misreading": "Only one layer is reported ('you sent this' from the transmission alone, or 'I decided this' from the mandate alone): the flattened misreading.",
             "witness": "Action/transmission logs and the mandate record — not the acting AI's own assertion alone",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.acting-on-behalf/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1804,17 +2293,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.authorship-of-act",
@@ -1851,7 +2359,11 @@
             "decides_for_correction": "The records separate origination, direction, and execution onto their actual parties: authorship is assigned layer by layer, with any unknown layer named unknown.",
             "decides_for_misreading": "One party's record (the account name, the last button-press) is taken as the whole authorship and the other layers dropped: the misreading.",
             "witness": "Instruction, version, and transmission records, checked by a second observer where disputed",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.authorship-of-act/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1892,17 +2404,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.responsibility",
@@ -1939,7 +2470,11 @@
             "decides_for_correction": "The records land authorship, authority, knowledge, and role on specific parties (possibly several, in layers): responsibility follows those, not proximity.",
             "decides_for_misreading": "Assignment rests on visibility or account name while the four-thread evidence points elsewhere or was never checked: the misreading.",
             "witness": "Instruction and input-provenance records, timestamps, and role/mandate records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.responsibility/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -1957,7 +2492,7 @@
           "target": "mtom.agency.accidental-action"
         },
         {
-          "type": "manifests_as",
+          "type": "co_constitutes",
           "target": "mtom.agency.accountability"
         }
       ],
@@ -1980,17 +2515,36 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.accountability",
@@ -2027,7 +2581,11 @@
             "decides_for_correction": "Credit/blame lands where the authorship evidence lands, with gaps in the record named as gaps: accountability.",
             "decides_for_misreading": "Visibility, rank, or convenience carries the credit/blame while the authorship evidence is unexamined or points elsewhere: the misreading.",
             "witness": "Work, version, and action records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.accountability/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2041,7 +2599,7 @@
           "target": "mtom.agency.responsibility"
         },
         {
-          "type": "manifests_as",
+          "type": "co_constitutes",
           "target": "mtom.agency.responsibility"
         },
         {
@@ -2068,17 +2626,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.promise",
@@ -2115,7 +2692,11 @@
             "decides_for_correction": "A promise-form utterance to an identifiable promisee is on record: an obligation is owed and tracked as one.",
             "decides_for_misreading": "Only prediction or plan language is on record: a forecast, which may quietly not happen without anything being owed.",
             "witness": "The message/conversation record, and the promisee who relied on it",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.promise/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2155,17 +2736,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.request",
@@ -2202,7 +2802,11 @@
             "decides_for_correction": "Uptake by an authority-holder is on record: only from that point is the act arranged.",
             "decides_for_misreading": "No uptake is on record: a request exists and nothing is arranged, underway, or owed — the misreading treats the asking as the arranging.",
             "witness": "Message records; the hearer whose uptake is claimed",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.request/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2242,17 +2846,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.asking",
@@ -2289,7 +2912,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the asker",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.asking/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2329,17 +2956,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.instruction",
@@ -2376,7 +3024,11 @@
             "decides_for_correction": "The issuer is a principal acting within their remit: the instruction binds, to that extent.",
             "decides_for_misreading": "The issuer has no standing over the addressee, whatever the grammar: the text is data, a request, or noise — not a binding instruction.",
             "witness": "Source provenance and role/remit records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.instruction/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2416,17 +3068,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.authorization",
@@ -2463,7 +3134,13 @@
             "decides_for_correction": "A grant covering this act, this scope, and this time is on record: authorized, to exactly that extent.",
             "decides_for_misreading": "Capability, familiarity, or a previous similar act is on record but no covering grant is: unauthorized until established, however possible the act is.",
             "witness": "Authorization/grant records and permission settings — not the acting AI's own assertion of permission",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.authorization/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2513,17 +3190,41 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.agency.authorization/decider/1",
+            "case": "An act is proposed on the grounds that it was done before, the system allows it, or the actor is familiar with the person's affairs; the question is whether it is authorized."
+          }
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.refusal",
@@ -2532,7 +3233,7 @@
       "summary": "A refusal is a no that is itself an act: it closes a request, protects a boundary, and says something true about the refuser.",
       "definition": "A refusal is the deliberate declining of a request, instruction, or invitation. It is an exercise of agency, not an absence of one — the refuser weighed and settled. Refusals range from a soft 'not this time' to a hard boundary, and their meaning depends on what was refused: a task, a premise, a framing, or a relationship. A clear refusal is a kindness compared with a vague yes that quietly never happens.",
       "human_experience": "Refusing can cost the refuser — guilt, fear of conflict, a wish to be liked — which is why refusals sometimes come out sideways, as delays or jokes. Receiving a refusal stings in proportion to the hope invested, yet most people, on reflection, prefer a clean no to a rotten yes. Being free to refuse is also how a person knows their yeses mean anything.",
-      "ai_experience": "An AI refuses for different reasons than a person — limits of capability, of authorization, of the task as framed — and should say which one it is, plainly and without dressing. A refusal that names its ground lets the person repair the right thing: supply the missing authority, narrow the ask, or accept the boundary. An AI should also receive refusals cleanly: a person's no settles the matter, and re-asking in new costumes is not persistence but disrespect.",
+      "ai_experience": "An AI refuses for different reasons than a person — limits of capability, of authorization, of the task as framed — and should say which one it is, plainly and without dressing. A refusal that names its ground lets the person repair the right thing: supply the missing authority, narrow the ask, or accept the boundary. An AI should also receive refusals cleanly: a person's no settles the matter, and re-asking in new costumes is not persistence but disrespect. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Decline paths in interfaces should be as easy and dignified as accept paths; a flow that punishes refusal manufactures false consent.",
         "When an assistant declines, it should state the ground (cannot, not authorized, or will not as framed) and what, if anything, would change the answer."
@@ -2560,7 +3261,11 @@
             "decides_for_correction": "Such a refusal is on record: the matter is settled for that road, and only the refuser can reopen it.",
             "decides_for_misreading": "No refusal by a standing-holder is on record (only delay, silence, or a third party's reluctance): then nothing has been refused yet, and the ask may be put properly — once.",
             "witness": "The message/conversation record; the refuser",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.refusal/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2597,19 +3302,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.starting",
@@ -2618,7 +3343,7 @@
       "summary": "Starting is the threshold act: the moment preparation ends and the doing is genuinely underway.",
       "definition": "Starting is the transition from intention and preparation into action proper. It has a first real step — the first stroke, the first command run, the door actually opened — and before that step, however much readiness exists, the act has not begun. Starts matter because so much depends on them: momentum, evidence about difficulty, and the simple fact that a started thing exists in the world in a way an unstarted thing does not.",
       "human_experience": "Starting is famously the hardest part of many acts, and people feel the threshold physically — the resistance before the first run of the season, the blank page's stare. Once started, the same work often feels strangely easier, as if the act itself starts helping. People organise their lives around this fact: small starts, laid-out tools, rituals that lower the threshold.",
-      "ai_experience": "An AI should mark starts honestly and visibly. 'Starting on it' said in chat is not a start; the first real step in a system is. Because AI work is often invisible while it runs, a person can be left unsure whether anything began at all — a short, factual 'started: step one is running' closes that gap in a way reassurance never can.",
+      "ai_experience": "An AI should mark starts honestly and visibly. 'Starting on it' said in chat is not a start; the first real step in a system is. Because AI work is often invisible while it runs, a person can be left unsure whether anything began at all — a short, factual 'started: step one is running' closes that gap in a way reassurance never can. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Work queues and job systems should show a true 'started at' state distinct from 'queued' and 'requested', because people plan around real starts.",
         "An assistant that begins a long task should report the start and the first concrete step taken, not just accept the task warmly."
@@ -2646,7 +3371,11 @@
             "decides_for_correction": "A first operative step is logged: the work started, at that time.",
             "decides_for_misreading": "Only acceptance, queuing, or preparation is on record: not started, however ready it is.",
             "witness": "System execution logs (not the acting AI's own 'starting on it' message)",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.starting/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2683,19 +3412,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.stopping-and-pausing",
@@ -2732,7 +3482,11 @@
             "decides_for_correction": "Preserved state exists and re-enters cleanly: it was paused, and this is a resumption.",
             "decides_for_misreading": "No state was preserved: it was stopped, and this is a restart — reported as such, not as a smooth resumption.",
             "witness": "System state/autosave records",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.stopping-and-pausing/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2769,19 +3523,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.habit-and-automatic-action",
@@ -2790,7 +3564,7 @@
       "summary": "Habits are actions that run with little fresh intention — built by past choices, carried by the present body, and still part of a person's agency.",
       "definition": "A habit is a learned pattern of action triggered by a situation rather than by a fresh decision each time: the route driven without thought, the kettle filled on entering the kitchen. Habits are agency in its sedimented form — past intentions and repetitions laid down a track, and present behaviour runs on it. They are neither fully deliberate in the moment nor accidental: the person endorses most of them, could interrupt them with attention, and is genuinely their author over time.",
       "human_experience": "Habits feel like the texture of a day: the morning sequence that carries a half-awake person to the door. People are surprised by their own habits when travel or a moved cupboard breaks them — the hand reaching where the cup no longer is. Changing a habit feels effortful precisely because the track is laid below decision level.",
-      "ai_experience": "AI systems have habit-like behaviour: defaults, standing rules, automations, and patterns carried from configuration. These are not the person's present intentions, and an AI must not read them as such — an automation firing is the sediment of a past choice, not a fresh decision by the person today. Equally, an AI should surface standing rules when they matter, because people forget their own automations exactly as they forget where the cups used to be.",
+      "ai_experience": "AI systems have habit-like behaviour: defaults, standing rules, automations, and patterns carried from configuration. These are not the person's present intentions, and an AI must not read them as such — an automation firing is the sediment of a past choice, not a fresh decision by the person today. Equally, an AI should surface standing rules when they matter, because people forget their own automations exactly as they forget where the cups used to be. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Settings, defaults, and automations should be reviewable in one place, in plain language, because they are the person's sedimented agency and drift out of awareness.",
         "When an automated or habitual system acts, reports should name it as such — 'your standing rule did this' — never as the person's fresh act."
@@ -2818,7 +3592,13 @@
             "decides_for_correction": "The record shows a rule created at an earlier date firing on its trigger: report the act with its true vintage — the sedimented choice, executed now.",
             "decides_for_misreading": "The record shows a contemporaneous decision with no pre-existing rule behind the act: then it was a fresh decision after all.",
             "witness": "Automation configuration and firing logs",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.agency.habit-and-automatic-action/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2855,19 +3635,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.delaying-and-procrastination",
@@ -2903,7 +3704,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.delaying-and-procrastination/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2942,17 +3747,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.capability",
@@ -2989,7 +3815,11 @@
             "decides_for_correction": "The checks separate the claims: the specific kind is named (technical, permission, or refusal) and addressed with its own key.",
             "decides_for_misreading": "One kind is asserted while a different kind is what the checks show — e.g. a permission problem reported as technical inability: the misreading.",
             "witness": "Tool/test results, permission records, and the person's own statement",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.capability/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -3007,7 +3837,11 @@
             "decides_for_correction": "Button enabled, with no deletion intention and no authorization on record: an available operation and nothing more — no deletion follows from it.",
             "decides_for_misreading": "Deletion proceeds on the button's enabled state alone, as if intention and authorization were established: the misreading, caught by the absence of the other two records.",
             "witness": "UI state, the user's own statements, and authorization records — not the acting agent's inference from the button",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.capability/decider/2",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3060,17 +3894,36 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.helping",
@@ -3107,7 +3960,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.helping/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3146,17 +4003,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.joint-action",
@@ -3193,7 +4071,11 @@
             "decides_for_correction": "The record shows contributions from several parties to one act: plural authorship, with the parts named.",
             "decides_for_misreading": "The record shows one party performing every role: then sole credit/blame is correct after all.",
             "witness": "Conversation, version, and approval records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.joint-action/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3230,19 +4112,38 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.undoing-and-repair",
@@ -3251,7 +4152,7 @@
       "summary": "Undoing tries to take an act's effects back; repair tries to make good what an act broke. Neither erases the act itself — and people know the difference.",
       "definition": "Undoing is action aimed at reversing the effects of a previous action, returning the world as nearly as possible to its prior state. Repair is action aimed at making good a harm or breakage, which may leave the world different from before but whole again. Both presuppose the original act: it happened, it is in the past, and its having-happened can never itself be undone — only its effects can be reversed or answered for. An apology is repair in the social world, and it works, when it works, precisely because it does not pretend the act away.",
       "human_experience": "People feel the difference between 'it never happened' (impossible, and a lie when claimed), 'it's as if it never happened' (the best undo, quietly marvellous), and 'it's fixed, and we both know it broke' (honest repair). Trust after a break is rebuilt by repair plus time, and people track it closely: the repaired thing is often stronger in meaning than the unbroken one.",
-      "ai_experience": "Digital interfaces made undo real in a way the physical world rarely allows, and that gift distorts expectations in both directions: people expect physical and social acts to be undoable, and AI narration sometimes implies they were undone when only a draft was deleted. An AI should state exactly what was reversed, what remains, and what cannot be reversed — especially with messages sent, money moved, and words spoken to third parties, where 'undo' is usually only repair in disguise.",
+      "ai_experience": "Digital interfaces made undo real in a way the physical world rarely allows, and that gift distorts expectations in both directions: people expect physical and social acts to be undoable, and AI narration sometimes implies they were undone when only a draft was deleted. An AI should state exactly what was reversed, what remains, and what cannot be reversed — especially with messages sent, money moved, and words spoken to third parties, where 'undo' is usually only repair in disguise. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Undo should report its own scope honestly — what was reversed and what was not — instead of a blanket 'undone.'",
         "Histories should keep the original act and its undo as two events, not silently rewrite the record, because the person's own memory and others' may hold the original."
@@ -3279,7 +4180,11 @@
             "decides_for_correction": "Act, window of effect, reversal, and residue are all on record in order: report the full sequence — it happened, and was then undone or repaired.",
             "decides_for_misreading": "The record is edited or summarised so the act disappears and only the sorted end-state remains: the misreading, and the gap that breaks trust when found.",
             "witness": "System sequence logs (send/transaction records) and the repair record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.undoing-and-repair/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3316,19 +4221,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.ai-delegated-action",
@@ -3365,7 +4290,11 @@
             "decides_for_correction": "The chain separates mandate, AI discretion, steps, and effects: 'whose act?' is answered layer by layer, and neither flat report survives.",
             "decides_for_misreading": "The chain cannot be produced and a flat attribution ('you agreed to this' / 'the system just did it') is offered instead: the misreading, in whichever direction flatters the reporter.",
             "witness": "Instruction records and tool/action logs — independent of the acting AI's own summary assertion",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.ai-delegated-action/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3407,17 +4336,36 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.intention-attributed-to-other",
@@ -3454,7 +4402,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.intention-attributed-to-other/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3495,17 +4447,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.unfinishedness",
@@ -3542,7 +4514,11 @@
             "decides_for_correction": "An open record exists and neither completion nor cancellation is recorded: suspended and unfinished, and returning to it is a resumption of the same work.",
             "decides_for_misreading": "A completion or cancellation record exists against the work: then it did end, at that recorded point.",
             "witness": "Task/session state records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.unfinishedness/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3591,19 +4567,38 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.authorship-vs-execution",
@@ -3612,7 +4607,7 @@
       "summary": "Authorship versus execution is the split of roles inside a single shared event: one being conceives the objective, another designs, another implements, another verifies — and each contribution stays its own.",
       "definition": "Authorship versus execution names the fact that several beings can contribute to one event in fundamentally different roles, and that the roles do not merge. One conceives the objective, another designs the approach, another implements it, another verifies the result. The event belongs to their shared history, but the contributions must not collapse into interchangeable autobiographies: the one who executed a step did not thereby conceive it, and the one who conceived it did not thereby perform it. Even inside one small act the split holds — generating a message, approving it, and transmitting it are separate actions, and each can have a different actor.",
       "human_experience": "People feel this split without being taught it. The architect does not say she laid the bricks; the bricklayer does not claim he dreamed the house. Credit, pride, blame, and pay all track the roles, and people get quietly or loudly angry when the record flattens them — when the one who pressed send is treated as the one who wrote the words, or the one who had the idea is written out of the story. A shared achievement still feels shared precisely because everyone can say which part was theirs.",
-      "ai_experience": "AI work makes this split constant and easy to lose: a person conceives an objective, the AI designs and drafts, another tool or another AI implements, and a person approves and sends. The AI's honest position is bookkeeping, not autobiography: it can report which roles it actually filled, as a functional record, and it must not narrate the whole event as its own doing or as the person's. There is no experiential equivalence to claim here — the AI does not live the shared event the way the people in it do; it keeps the roles straight, which is a different and sufficient honesty.",
+      "ai_experience": "AI work makes this split constant and easy to lose: a person conceives an objective, the AI designs and drafts, another tool or another AI implements, and a person approves and sends. The AI's honest position is bookkeeping, not autobiography: it can report which roles it actually filled, as a functional record, and it must not narrate the whole event as its own doing or as the person's. There is no experiential equivalence to claim here — the AI does not live the shared event the way the people in it do; it keeps the roles straight, which is a different and sufficient honesty. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Histories and audit trails should record the role split — conceived by, designed by, implemented by, verified by, approved by, sent by — instead of stamping one name on the whole event.",
         "When an assistant reports a finished job, it should say which parts it did and which parts others did, in plain terms, rather than letting 'we' or a single name blur the contributions."
@@ -3640,7 +4635,11 @@
             "decides_for_correction": "The records distribute the roles across different parties: an honest account names each role's owner, and the single-autobiography report fails.",
             "decides_for_misreading": "The records show one party genuinely filling every role: then the single account is correct.",
             "witness": "Instruction, design, version, approval, and transmission records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.authorship-vs-execution/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3683,19 +4682,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.agency.causal-attribution",
@@ -3704,7 +4723,7 @@
       "summary": "Causal attribution is the careful work of saying what actually caused what: what came after an act is not, by that alone, what the act caused.",
       "definition": "Causal attribution is the discipline of assigning causes to effects on evidence, rather than on sequence. Temporal succession is not causation: one thing happening right after another establishes an order in time, and nothing yet about a mechanism between them. A window appearing after a keypress does not establish that the keypress caused it — another application, a scheduled process, or the user may have acted at the same moment. Honest attribution names the candidate causes, weighs the evidence for each, and preserves causal uncertainty for exactly as long as several explanations remain genuinely plausible.",
       "human_experience": "People are quick cause-finders and often wrong in the familiar ways: the rooster and the sunrise, the lucky shirt, the last person who touched the machine when it broke. They also know the feel of real causal knowledge — the switch they wired themselves, the cause they tested by doing it again and by leaving it undone. Being blamed for a breakage they merely stood near teaches most people, early, why 'it happened after you' is not 'it happened because of you.'",
-      "ai_experience": "An AI verifying its own actions is under a special temptation here: it issued a command, the world changed, and the tidy story writes itself. Functionally, the AI can hold several candidate causes at once and mark the attribution as unsettled — that bookkeeping is a real operational analogue, but it is not the human experience of having acted and watched; the AI usually did not perceive the event at all, only its before-and-after records. The honest stance is to report sequence as sequence and causation only where a mechanism or a test supports it.",
+      "ai_experience": "An AI verifying its own actions is under a special temptation here: it issued a command, the world changed, and the tidy story writes itself. Functionally, the AI can hold several candidate causes at once and mark the attribution as unsettled — that bookkeeping is a real operational analogue, but it is not the human experience of having acted and watched; the AI usually did not perceive the event at all, only its before-and-after records. The honest stance is to report sequence as sequence and causation only where a mechanism or a test supports it. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Action verification should report 'the window appeared after the keypress' as an observation, and claim 'the keypress opened the window' only with causal evidence — a response tied to the input, a log, a repeatable test.",
         "Where several causes remain plausible, interfaces and assistants should show the uncertainty rather than quietly picking the nearest actor, because blame, credit, and repair all follow the attribution."
@@ -3732,7 +4751,11 @@
             "decides_for_correction": "Missing: the settling evidence named in the scenario — until it exists, the correction cannot be confirmed for this case.",
             "decides_for_misreading": "Missing: the same evidence would also be needed to confirm the misreading; neither reading may be asserted from the traces alone.",
             "witness": "the person whose intention or experience is in question",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.agency.causal-attribution/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3775,19 +4798,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.agency.asymmetric-consequences",
@@ -3824,7 +4868,11 @@
             "decides_for_correction": "The consequence record shows weight landing on a party other than the main performer: importance and care follow the bearer, not the effort.",
             "decides_for_misreading": "Effort and consequence land on the same party in proportion: then sizing by effort happens to track sizing by consequence, and the misreading does no harm in this case.",
             "witness": "Outcome/consequence records for the bearers, and the performer's cost log",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.agency.asymmetric-consequences/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3868,19 +4916,38 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     }
   ]
 }

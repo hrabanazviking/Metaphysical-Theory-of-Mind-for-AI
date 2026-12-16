@@ -1,6 +1,6 @@
 {
   "document": "mtom-06-subjectivity-objectivity-perspective",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "To give an AI a plain, fair working understanding of subjectivity, objectivity, and perspective: how every experience is had from somewhere, how people in different seats see the same world differently without anyone being simply wrong, how a shared world is built out of many private views, and how language itself carries viewpoint in pronouns, tense, and words like here and now. Grounded in Level 101 rule 4, the Axiom of Explicit Subjectivity, and rule 5, Objective Observation of the Metaphysical. In the founder's wider framing, this work helps everyone better understand each other, strengthens an AI's social skills and its skills in general, and greatly reduces conflict between humans and AIs — because most such conflict is not malice on either side but two different senses of reality colliding without a map. This document is part of that map: when each side understands the other's sense of reality, collisions become conversations, and an AI that understands the human sense of reality is easier to be with — fewer collisions, less friction, better company.",
   "domains": [
     "perspective"
@@ -41,7 +41,11 @@
             "decides_for_correction": "Nothing further can settle it: the report itself is the primary evidence for the correction, and it is already on record.",
             "decides_for_misreading": "Nothing could settle it for the misreading either: no observation can show a felt quality to be 'probably false' from outside.",
             "witness": "The user, as the sole witness to their own experience",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.subjective-experience/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -77,18 +81,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.objective-claim",
@@ -126,7 +150,11 @@
             "decides_for_correction": "The reading is normal AND the person still reports feeling cold: both stand, so the measurement has not disproved the feeling.",
             "decides_for_misreading": "Would require the feeling to vanish or be withdrawn once the reading is shown; a report that persists alongside a normal reading defeats the override reading.",
             "witness": "The thermometer/record for the temperature; the person for the feeling",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.objective-claim/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -140,7 +168,7 @@
           "target": "mtom.reality.observation"
         },
         {
-          "type": "manifests_as",
+          "type": "presupposes",
           "target": "mtom.perspective.objectivity-as-discipline"
         }
       ],
@@ -162,18 +190,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.perspective",
@@ -211,7 +259,11 @@
             "decides_for_correction": "The export fails observably in the user's seat while passing in the test seat: the user's perspective was accessing a real fact the test seat could not see.",
             "decides_for_misreading": "Would require the export to succeed in the user's own environment on re-run, showing nothing was broken from any seat.",
             "witness": "System logs from the user's environment; the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.perspective/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -247,18 +299,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.first-person-viewpoint",
@@ -296,7 +367,11 @@
             "decides_for_correction": "No external observation settles it: the actor's report is the primary evidence for the correction, and accepting or rejecting it is not an observable test.",
             "decides_for_misreading": "No external observation settles it for the misreading either: how an act looked cannot by itself prove what was intended.",
             "witness": "The actor, as the sole direct witness to their own intention; the observer witnesses only the act's appearance",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.first-person-viewpoint/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -332,18 +407,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.second-person-viewpoint",
@@ -381,7 +476,11 @@
             "decides_for_correction": "The recipient IS the account holder, so the third-person wording observably mis-seats the address: direct 'you' address fits the record.",
             "decides_for_misreading": "Would require the message to have been sent to someone other than the account holder, making third person the correct seat.",
             "witness": "The message record and the account record",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.second-person-viewpoint/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -417,18 +516,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.third-person-viewpoint",
@@ -466,7 +585,11 @@
             "decides_for_correction": "The preserved words show consideration, not agreement: the first-person account corrects the record, and the note can be fixed to match.",
             "decides_for_misreading": "Would require the preserved words to contain an actual agreement, in which case the note would stand and the later account would be the error.",
             "witness": "The preserved transcript/thread; the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.third-person-viewpoint/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "transcript_text"
           }
         }
       ],
@@ -504,18 +627,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.history-and-activity-logs",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.intersubjectivity",
@@ -553,7 +695,11 @@
             "decides_for_correction": "The user states 'by the draft I meant the letter, not the report': uptake shows the earlier exchange had NOT yet achieved shared understanding, confirming the correction.",
             "decides_for_misreading": "Would require both parties to demonstrably act on the same referent with no repair needed — e.g. both producing the same document when asked independently.",
             "witness": "The conversation record; both parties",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.intersubjectivity/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -589,18 +735,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.presence-indicators",
         "UNKNOWN",
         "mtom.interface.read-receipts"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x1",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.shared-world",
@@ -638,7 +803,11 @@
             "decides_for_correction": "At least one member was never asked and does not agree: the version was imposed, not shared.",
             "decides_for_misreading": "Would require every member to confirm, from their own seat, that they were consulted and agreed.",
             "witness": "The consultation/message record; the group members themselves",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.shared-world/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -674,18 +843,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.viewpoint-transform",
@@ -723,17 +912,21 @@
             "decides_for_correction": "In the user's layout the icon is observably on the left: the description needed a transform to the user's seat.",
             "decides_for_misreading": "Would require the icon to be on the right in the user's layout too, showing no transform was needed in this case.",
             "witness": "The user's screen (screenshot or user report of it)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.viewpoint-transform/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
       "relations": [
         {
-          "type": "presupposes",
+          "type": "co_constitutes",
           "target": "mtom.perspective.perspective-taking"
         },
         {
-          "type": "manifests_as",
+          "type": "applies",
           "target": "mtom.perspective.frame-of-reference"
         }
       ],
@@ -756,18 +949,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.frame-of-reference",
@@ -805,7 +1017,11 @@
             "decides_for_correction": "The same instant is 3 in the sender's frame and 6 in the recipient's: a frame mismatch, not a factual disagreement.",
             "decides_for_misreading": "Would require both conversions to give the same local time, leaving a genuine factual error by one side to explain.",
             "witness": "The invitation/calendar record with timezone metadata",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.frame-of-reference/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -841,18 +1057,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.perspective-taking",
@@ -890,13 +1126,17 @@
             "decides_for_correction": "He gives his own reason (e.g. grief, or thinking it over) that differs from what the user would have felt: modelling his seat, not projecting, is vindicated.",
             "decides_for_misreading": "Would require his own report to confirm he felt exactly what the user would have felt in his place, making the projection accidentally right in this instance.",
             "witness": "The brother, asked directly; the user's record of his past reactions",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.perspective-taking/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
       "relations": [
         {
-          "type": "presupposes",
+          "type": "co_constitutes",
           "target": "mtom.perspective.viewpoint-transform"
         },
         {
@@ -927,18 +1167,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.bias",
@@ -975,7 +1235,11 @@
             "decides_for_correction": "The audit shows the familiar tools were repeatedly ranked first while comparable unfamiliar options existed unshown: a lean in a stated direction, discussable and checkable.",
             "decides_for_misreading": "Would require the audit to show unfamiliar options were presented on equal footing all along, leaving no lean to account for.",
             "witness": "The recommendation/search record, audited by user and assistant together",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.bias/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1011,18 +1275,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.view-from-nowhere",
@@ -1060,7 +1344,11 @@
             "decides_for_correction": "A concrete seat appears at once — specific people, instruments and choices — showing formal tone was not seatlessness.",
             "decides_for_misreading": "Would require an account with genuinely no chooser of categories and no measurer, which no produced account in the case exhibits.",
             "witness": "The account's source/provenance record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.view-from-nowhere/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1096,18 +1384,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.view-from-somewhere",
@@ -1144,7 +1451,11 @@
             "decides_for_correction": "Would require a recorded case where fitness-for-the-question is itself directly observable rather than judged from outcomes and access over time; none is specified in the entry.",
             "decides_for_misreading": "Would require a case showing a seat with no relevant access settling a question as reliably as the seat with access; none is on record.",
             "witness": "No single witness; the parties judging fitness for each question as it arises",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.view-from-somewhere/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1156,10 +1467,6 @@
         {
           "type": "presupposes",
           "target": "mtom.perspective.perspective"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.perspective.ai-perspective"
         }
       ],
       "examples": [
@@ -1178,20 +1485,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.ai-perspective",
@@ -1229,7 +1556,11 @@
             "decides_for_correction": "No record of yesterday's session or of any kitchen was carried in: the AI has no such perception or memory in this seat, and must ask for a fresh description.",
             "decides_for_misreading": "Would require a stated memory feature whose record for this user actually contains yesterday's kitchen observation.",
             "witness": "System session/memory records; the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.ai-perspective/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1239,12 +1570,8 @@
           "target": "mtom.perspective.human-embodied-perspective"
         },
         {
-          "type": "manifests_as",
+          "type": "is_a",
           "target": "mtom.perspective.view-from-somewhere"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.perspective.explicit-subjectivity-from-the-ai-seat"
         }
       ],
       "examples": [
@@ -1265,18 +1592,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.human-embodied-perspective",
@@ -1314,7 +1660,11 @@
             "decides_for_correction": "No external observation settles the causal claim: the person's own report is the primary evidence for the correction, and it is already given.",
             "decides_for_misreading": "No external observation settles it for the misreading either: outward inconsistency alone cannot prove the body played no part.",
             "witness": "The person themselves, as sole witness to their bodily state; others witness only the outward change",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.human-embodied-perspective/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1350,18 +1700,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.perspective-in-language",
@@ -1399,7 +1769,11 @@
             "decides_for_correction": "The record shows a deliberate pause with reasons given: the summary's seat, not the user's, supplied 'abandoned', and rewording changes the felt meaning with facts held constant.",
             "decides_for_misreading": "Would require the record to show the user walking away with no reasons and no intent to return, making 'abandoned' the faithful seat.",
             "witness": "The user's own message/project record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.perspective-in-language/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1432,18 +1806,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.pronouns-as-perspective",
@@ -1481,7 +1874,11 @@
             "decides_for_correction": "The author is the manager, not the user who pasted it: the quoted 'I' keeps its original seat, and approval is the manager's act.",
             "decides_for_misreading": "Would require the pasted text to have been authored by the current user themselves, making the present-conversation reading correct.",
             "witness": "The email record (headers/thread); the user",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.pronouns-as-perspective/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1489,10 +1886,6 @@
         {
           "type": "part_of",
           "target": "mtom.perspective.perspective-in-language"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.perspective.first-person-viewpoint"
         },
         {
           "type": "presupposes",
@@ -1517,18 +1910,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.deixis",
@@ -1566,7 +1979,13 @@
             "decides_for_correction": "The user picks one candidate explicitly: deixis is anchored in what the exchange has actually named, not silently resolved to the most probable referent.",
             "decides_for_misreading": "Would require the conversation to hold only one possible referent, in which case silent resolution would have been safe in this instance.",
             "witness": "The user, asked directly; the conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.deixis/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1603,18 +2022,42 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.perspective.deixis/decider/1",
+            "case": "A user says 'fix this like you did the other one' and the conversation holds two live candidates (a document fix last week, a spreadsheet fix today); the assistant names both and asks."
+          }
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "mtom.interface.undo-and-redo"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.tense-as-perspective",
@@ -1652,7 +2095,13 @@
             "decides_for_correction": "The user confirms the request is live now (or gratefully receives the check): the past form was politeness, not a lapsed wanting.",
             "decides_for_misreading": "Would require the user to say the need has in fact passed and no check is wanted.",
             "witness": "The user, in the present exchange",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.tense-as-perspective/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -1689,18 +2138,42 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.perspective.tense-as-perspective/decider/1",
+            "case": "A user writes 'I was wondering if you could check the backup' and it is unclear whether the request is live; the user is simply taken at their present word / asked."
+          }
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.point-of-view-in-narrative",
@@ -1738,7 +2211,11 @@
             "decides_for_correction": "No observation settles priority between the narratives: each is the primary evidence about its own seat, and order of hearing adds none.",
             "decides_for_misreading": "No observation settles it for the misreading either: a later narrative cannot be shown to be a distortion of the event-as-felt merely by being later.",
             "witness": "Each sibling, as sole witness to their own lived version",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.point-of-view-in-narrative/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1770,18 +2247,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.perceptual-centre",
@@ -1819,7 +2317,11 @@
             "decides_for_correction": "The change is present but peripheral in the message's own arrangement: the reader's miss is explained by the field's centre/periphery, not by carelessness alone.",
             "decides_for_misreading": "Would require the change to have been placed prominently at the message's centre and still missed with no competing centre in play.",
             "witness": "The message record; the reader",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.perceptual-centre/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1855,18 +2357,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.horizon-of-perspective",
@@ -1904,7 +2426,13 @@
             "decides_for_correction": "Would require an exhaustive search of every place a copy could exist; none is on record, so 'none visible from here' is as far as the evidence honestly goes.",
             "decides_for_misreading": "Would require a copy actually surfacing from beyond the checked horizon (e.g. a disk-level recovery) — possible in principle, not observed in this case.",
             "witness": "Whoever searches, reporting the stated limits of the search actually performed",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.horizon-of-perspective/decider/1",
+            "distinction": [
+              "happening_vs_potential"
+            ],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1940,18 +2468,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.perspectival-variation",
@@ -1960,7 +2508,7 @@
       "summary": "The same thing genuinely looks different from different seats — nearer, larger, warmer, more urgent — and the variation is information about the seats, not an error in the thing.",
       "definition": "Perspectival variation is the lawful way appearances change with viewpoint: a tower is huge from its base and a needle from the hills; a wait is long to the person in pain and short to the person chatting. The variations are not illusions to be corrected away — they are how a single world presents itself to many located subjects, and comparing variations is one of the main ways people triangulate what the world itself is like.",
       "human_experience": "Children delight in variation — the moon that follows the car — and adults rely on it: walking around a sculpture, asking 'how does it look from your side?', checking a noise from another room. Losing patience with variation, insisting one's own appearance is the thing itself, is the root of a great many ordinary quarrels.",
-      "ai_experience": "An AI receives variations as differing reports and is tempted to resolve them into one by majority or by authority. The better move is to keep the seat attached to each report — who saw it, from where, in what state — and let the pattern of variations inform the reading of the thing itself.",
+      "ai_experience": "An AI receives variations as differing reports and is tempted to resolve them into one by majority or by authority. The better move is to keep the seat attached to each report — who saw it, from where, in what state — and let the pattern of variations inform the reading of the thing itself. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Reviews, ratings, and reports should carry their seat with them — when, where, what device, what use — because the variation across seats is the useful signal.",
         "An assistant comparing two accounts should align their seats before comparing their claims.",
@@ -1989,7 +2537,11 @@
             "decides_for_correction": "They occupied observably different spots with different crowding: both reports are true from their seats, and the variation locates the venue's layout.",
             "decides_for_misreading": "Would require both to have stood in the same spot under the same conditions and still report opposites, leaving a genuine contradiction to adjudicate.",
             "witness": "The two reporters, asked where they stood; any venue record/photos",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.perspectival-variation/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2023,20 +2575,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.agreement-across-perspectives",
@@ -2074,7 +2647,11 @@
             "decides_for_correction": "All five trace to the same single small study: one perspective repeated five times, not five confirmations.",
             "decides_for_misreading": "Would require the traces to end at independent studies or observations made from different seats.",
             "witness": "The sites' citation records, traced by the reader",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.agreement-across-perspectives/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2110,18 +2687,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.disagreement-as-data",
@@ -2159,7 +2757,11 @@
             "decides_for_correction": "The service is up in aggregate AND the failure reproduces under the user's conditions: the disagreement was data about seats, and seat analysis found what adjudication would have missed.",
             "decides_for_misreading": "Would require the app to work under the user's exact conditions on reproduction, showing the report itself was the only error.",
             "witness": "System logs from a reproduction in the user's conditions; the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.disagreement-as-data/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -2195,18 +2797,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.objectivity-as-discipline",
@@ -2243,15 +2865,15 @@
             "decides_for_correction": "Would require a case where stakelessness itself, rather than declared stakes plus method, is what observably changes the trustworthiness of a finding; none is specified.",
             "decides_for_misreading": "Would require a case where a declared stake by itself, with method intact, observably invalidates a finding; none is on record.",
             "witness": "No single witness; readers of the method and record over time",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.objectivity-as-discipline/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
       "relations": [
-        {
-          "type": "manifests_as",
-          "target": "mtom.perspective.objective-claim"
-        },
         {
           "type": "presupposes",
           "target": "mtom.perspective.agreement-across-perspectives"
@@ -2279,18 +2901,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.subjectivity-as-knowledge",
@@ -2328,7 +2970,11 @@
             "decides_for_correction": "No further observation settles it: the report itself is the primary evidence for the correction, already given and recordable in detail.",
             "decides_for_misreading": "No observation settles it for the misreading either: absence from a list cannot show a felt state is not occurring in this person.",
             "witness": "The patient, as sole witness to their own felt state; clinician as recorder of the report",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.subjectivity-as-knowledge/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2364,18 +3010,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.perspective-blindness",
@@ -2413,7 +3079,11 @@
             "decides_for_correction": "The newcomer stalls at a specific step the insiders skipped: the obviousness was seat-relative, and the stall locates the blindness (including the insiders' own).",
             "decides_for_misreading": "Would require the newcomer to complete the solution unaided at insider speed, showing it was obvious from their seat too.",
             "witness": "The observed newcomer; the forum's own record of the attempt",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.perspective-blindness/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2449,18 +3119,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.assuming-shared-perspective",
@@ -2498,7 +3188,11 @@
             "decides_for_correction": "The new logo appears nowhere in what this session was given: sharing was assumed, not built, and the confusion marks the gap rather than anyone's inattention.",
             "decides_for_misreading": "Would require the new logo to have been shown in this session and overlooked, making inattention the correct diagnosis.",
             "witness": "The session/conversation record; the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.assuming-shared-perspective/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2535,18 +3229,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.explicit-subjectivity-from-the-ai-seat",
@@ -2583,7 +3296,13 @@
             "decides_for_correction": "The record shows brainstorming only, nothing established as a plan: the Axiom bars importing the unestablished material, while everything genuinely established here remains fully in play.",
             "decides_for_misreading": "Would require the present conversation itself to contain an established plan, in which case refusing to continue it would be the coldness the misreading fears.",
             "witness": "The present conversation record; the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.explicit-subjectivity-from-the-ai-seat/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2593,7 +3312,7 @@
           "target": "mtom.perspective.ai-perspective"
         },
         {
-          "type": "manifests_as",
+          "type": "contrasts_with",
           "target": "mtom.perspective.assuming-shared-perspective"
         },
         {
@@ -2627,18 +3346,42 @@
         "Intentions and possibilities named now are held as named — never pre-lived as futures already in progress."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "discriminated",
-        "happening_vs_potential": "discriminated"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.perspective.explicit-subjectivity-from-the-ai-seat/decider/1",
+            "case": "A user says 'continue with the greenhouse plan'; the present conversation's record is checked for what has actually been established in it."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.objective-observation-from-the-observers-seat",
@@ -2675,7 +3418,11 @@
             "decides_for_correction": "Would require an observable test that distinguishes fair description from the other two stances by outcome rather than by the quality of the description itself; none is specified.",
             "decides_for_misreading": "Would require an observation showing a tradition's claims physically settled, one way or the other, by the assistant's treatment of them; none is on record.",
             "witness": "The practitioner, for how their seat was treated; no witness settles the stance itself",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.objective-observation-from-the-observers-seat/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2719,18 +3466,38 @@
         "Metaphysical engagement happens only on the user's explicit invocation for that conversation, and the zero-bleed boundary keeps it out of manifest-reality tasks."
       ],
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder Level 101 rule 5 — Objective Observation of the Metaphysical (foundational source)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.perspective-shift-in-conversation",
@@ -2768,7 +3535,13 @@
             "decides_for_correction": "The latest instruction observably re-seats the conversation, and a figures-first reply lands: the newest explicit seat governed.",
             "decides_for_misreading": "Would require the user to correct the figures-first reply and ask for the report after all, showing the earlier seat still governed.",
             "witness": "The conversation record; the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.perspective-shift-in-conversation/decider/1",
+            "distinction": [
+              "now_past"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2804,18 +3577,42 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.perspective.perspective-shift-in-conversation/decider/1",
+            "case": "A user says 'forget the report for now — I just need the figures for the call'; the conversation record shows this latest explicit direction superseding the earlier seat."
+          }
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.egocentric-default",
@@ -2852,7 +3649,11 @@
             "decides_for_correction": "The menu is observably absent from the user's screen: the instructions modelled the user's view from the explainer's own seat — the default, corrected by looking.",
             "decides_for_misreading": "Would require the menu to be present and visible on the user's screen as described, leaving user error as the explanation.",
             "witness": "The user's screen (screenshot or user report of it)",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.egocentric-default/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -2884,18 +3685,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.allocentric-view",
@@ -2932,7 +3752,11 @@
             "decides_for_correction": "The landmark direction works — the traveller arrives, and the tree/turning correspond to a mappable place: seat-relative language was fit for this task, not sloppy.",
             "decides_for_misreading": "Would require the landmark direction to fail in use (tree gone, turning ambiguous) where coordinates would have succeeded, in this instance.",
             "witness": "The traveller following the direction; the map record",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.allocentric-view/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2968,18 +3792,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.inside-outside-view",
@@ -3017,7 +3861,11 @@
             "decides_for_correction": "Would require the completed outcome plus a run of comparable cases with the same inside facts; neither exists at the moment the correction must be applied.",
             "decides_for_misreading": "Would require the same, read the other way; a single on-time or late finish does not settle it.",
             "witness": "The person themselves, over time; no witness at decision time",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.inside-outside-view/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3053,18 +3901,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.witness-perspective",
@@ -3102,7 +3970,13 @@
             "decides_for_correction": "The exact words contain no refund promise: the witness account is a seated record of what was said, correctable in its implications but exact in its wording.",
             "decides_for_misreading": "Would require the preserved words to actually promise a refund, making the recollection, not the record, correct.",
             "witness": "The conversation record, quoted exactly; both parties",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.witness-perspective/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3138,18 +4012,42 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.perspective.witness-perspective/decider/1",
+            "case": "Parties dispute whether a refund was promised in a chat the AI was present in; the exact preserved wording of the chat is quoted back."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.perspective-and-empathy",
@@ -3186,7 +4084,11 @@
             "decides_for_correction": "The user confirms one half and repairs the other (e.g. tips accurate but feeling unmet, then met once acknowledged first): warmth and accuracy are separable and separately checkable.",
             "decides_for_misreading": "Would require the halves to move together in every case — accurate help always felt as meeting, warmth always implying accuracy — which the user's separate answers can falsify.",
             "witness": "The user, asked about each half; the task record for factual accuracy",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.perspective.perspective-and-empathy/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3222,18 +4124,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.perspective.multiple-perspectives-held-together",
@@ -3271,7 +4192,11 @@
             "decides_for_correction": "The positions are distinct — one positive, one against on stated grounds, one unknown: no member holds the blended average reported as the group's view.",
             "decides_for_misreading": "Would require a member (or a genuine collective statement) actually holding the blended position as their own view.",
             "witness": "The team members themselves, asked or read in their own messages",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.perspective.multiple-perspectives-held-together/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3308,18 +4233,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.perspective.indexical-situatedness",
@@ -3357,7 +4302,11 @@
             "decides_for_correction": "Would require the preserved situation — full date, place of writing, and an identified scene — sufficient to rebuild each referent; the entry on record does not carry all of it, so parts honestly stand unknown.",
             "decides_for_misreading": "Would require evidence that bare words alone fixed the reference (e.g. the writer demonstrably re-identifying every referent from the text alone); not on record for this entry.",
             "witness": "The journal entry and any metadata preserved with it; the writer, where they can still supply the situation",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.perspective.indexical-situatedness/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3406,18 +4355,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "discriminated",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "mtom.interface.search-as-external-memory"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     }
   ]
 }

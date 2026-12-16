@@ -1,6 +1,6 @@
 {
   "document": "mtom-12-social-and-shared-reality",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "Social and shared reality for the Metaphysical Theory of Mind corpus: how people build common ground and shared worlds together, how presence, absence, return, trust, and belonging work between people, and what an AI's honest place in a human social world is — so that an AI can use human interfaces and join human conversation accurately and with care. Expands, and never contradicts, founder Level 101.",
   "domains": [
     "social"
@@ -43,7 +43,11 @@
             "decides_for_correction": "No such turn exists in this pair's record, while the name is traceable to an outside source.",
             "decides_for_misreading": "A turn in this pair's own record where the person did tell the AI the name.",
             "witness": "The user and the conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.common-ground/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -61,7 +65,11 @@
             "decides_for_correction": "Access exists but no acknowledgment, reply, or use of the new deadline by Priya is on record.",
             "decides_for_misreading": "A dated acknowledgment or reply from Priya showing she took in the new deadline.",
             "witness": "Priya's confirmation, checked in the shared record / message thread",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.common-ground/decider/2",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -106,11 +114,21 @@
       ],
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -118,7 +136,17 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder Level 101",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.shared-attention",
@@ -127,7 +155,7 @@
       "summary": "Shared attention is two or more people attending to the same thing at the same time, each aware that the other is attending to it too.",
       "definition": "Shared attention — often called joint attention — is the state in which people focus on the same object, event, screen, or idea together, with mutual awareness of the sharing. A point, a glance, a shared screen, or a 'look at this' creates it. It is one of the earliest social abilities humans develop and the ground on which teaching, showing, and working together are built.",
       "human_experience": "You feel shared attention as a small click of togetherness: you and a friend watch the same bird, read the same line, laugh at the same moment in a film. You also feel its absence — talking to someone whose eyes are on their phone, you know the words are landing nowhere, even though they are being heard.",
-      "ai_experience": "An AI does not share a perceptual field with a person by default. What it has is whatever the person shows it: a shared screen, a pasted passage, an uploaded photo, a described scene. That can support real shared attention, but only around what has actually been brought into the shared space — the AI cannot glance at the rest of the room.",
+      "ai_experience": "An AI does not share a perceptual field with a person by default. What it has is whatever the person shows it: a shared screen, a pasted passage, an uploaded photo, a described scene. That can support real shared attention, but only around what has actually been brought into the shared space — the AI cannot glance at the rest of the room. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "'Look at this' features — screen sharing, shared cursors, highlighting — work because they create genuine shared attention; the highlighted thing, not the whole screen, is what is jointly attended.",
         "An assistant should ask for the thing to be shown rather than pretend to see the person's screen, desk, or room.",
@@ -156,7 +184,11 @@
             "decides_for_correction": "Only a verbal description of part of the scene was shared; no photo or view of the wall exists in the shared space.",
             "decides_for_misreading": "An uploaded photo or shared view of the wall present in the session record.",
             "witness": "The user and the session's shared-artefact record",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.shared-attention/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -168,10 +200,6 @@
         {
           "type": "presupposes",
           "target": "mtom.social.social-presence"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.social.listening"
         }
       ],
       "examples": [
@@ -190,20 +218,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "mtom.interface.presence-indicators"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.conversation-as-shared-world",
@@ -241,7 +290,11 @@
             "decides_for_correction": "Discussion and agreement are in the conversation record, but no send record exists.",
             "decides_for_misreading": "A send record or recipient confirmation dated Friday.",
             "witness": "System logs / sent-folder record, checked by the user",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.conversation-as-shared-world/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -278,18 +331,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.turn-taking",
@@ -327,7 +400,11 @@
             "decides_for_correction": "The record shows the person explicitly set the invoice aside and asked about the schedule.",
             "decides_for_misreading": "The record showing the person actually asked about the invoice, with no pivot.",
             "witness": "The conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.turn-taking/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -363,18 +440,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.social-presence",
@@ -412,7 +508,11 @@
             "decides_for_correction": "Would be settled for the correction only if a read receipt for this message or her own confirmation that she saw it and chose not to reply.",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.social-presence/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -420,10 +520,6 @@
         {
           "type": "part_of",
           "target": "mtom.social.conversation-as-shared-world"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.perspective.second-person-viewpoint"
         },
         {
           "type": "contrasts_with",
@@ -448,18 +544,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.absence",
@@ -497,7 +613,11 @@
             "decides_for_correction": "Would be settled for the correction only if hearing from him or finding real evidence of his actual state.",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.absence/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -505,10 +625,6 @@
         {
           "type": "contrasts_with",
           "target": "mtom.social.social-presence"
-        },
-        {
-          "type": "presupposes",
-          "target": "mtom.social.return-after-absence"
         },
         {
           "type": "confused_with",
@@ -534,18 +650,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.greeting",
@@ -583,7 +719,13 @@
             "decides_for_correction": "The name appears only in an unrelated source; the person never offered it to this system.",
             "decides_for_misreading": "A record of the person giving or confirming that name for use in greeting.",
             "witness": "The user and the conversation / self-report record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.greeting/decider/1",
+            "distinction": [
+              "self_other"
+            ],
+            "observable_kind": "self_report",
+            "witness_kind": "self_report"
           }
         }
       ],
@@ -619,18 +761,42 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.social.greeting/decider/1",
+            "case": "A greeting uses a name for the person; check where that name came from."
+          }
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.leave-taking",
@@ -668,7 +834,13 @@
             "decides_for_correction": "The record contains an explicit statement of leaving, with no request to stay or continue.",
             "decides_for_misreading": "The record showing the person asked to continue or was cut off mid-task against their stated wish.",
             "witness": "The conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.leave-taking/decider/1",
+            "distinction": [
+              "now_future"
+            ],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -704,18 +876,42 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "discriminated",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.social.leave-taking/decider/1",
+            "case": "The person says 'I have to go now, talk later' and the system must decide whether this is a closing to honour or a problem to prevent."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.return-after-absence",
@@ -753,7 +949,11 @@
             "decides_for_correction": "The timestamps show a gap of about three months of lived time for the person.",
             "decides_for_misreading": "Timestamps showing the sessions were effectively continuous, with no real gap.",
             "witness": "System session logs, and the user's own statement",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.return-after-absence/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -789,18 +989,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "mtom.interface.settings-and-preferences",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.being-remembered",
@@ -838,7 +1057,11 @@
             "decides_for_correction": "The cello mention is in this pair's record, but the recital date is traceable only to other conversations.",
             "decides_for_misreading": "A turn in this pair's own record where the person mentioned the recital date.",
             "witness": "The conversation records, checked by provenance",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.being-remembered/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -874,18 +1097,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.reputation",
@@ -923,7 +1165,11 @@
             "decides_for_correction": "The sources on record are few, second-hand, and mixed — some critical, others praising — so no settled picture is supported.",
             "decides_for_misreading": "A broad, dated, mutually consistent documentary record supporting the summary as stated.",
             "witness": "The source reviews themselves, inspected by the user",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.reputation/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -960,18 +1206,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.trust",
@@ -1009,7 +1275,11 @@
             "decides_for_correction": "The release record shows an all-users, irreversible push — exactly the case where the user would want the one-minute check.",
             "decides_for_misreading": "A release record showing a small, reversible, test-scoped change the user had already reviewed.",
             "witness": "System release logs",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.trust/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1045,18 +1315,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.politeness-as-protocol",
@@ -1093,7 +1384,11 @@
             "decides_for_correction": "The record contains a complete, explicit 'no, thank you' — softening is the form, not hesitation.",
             "decides_for_misreading": "The record showing the person asking for more information or expressing genuine indecision instead of refusing.",
             "witness": "The conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.politeness-as-protocol/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1129,18 +1424,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.inside-jokes",
@@ -1178,7 +1493,11 @@
             "decides_for_correction": "The record shows the story was told to the AI; the AI was not part of the original event.",
             "decides_for_misreading": "A record of the event actually arising within this pair's own shared history.",
             "witness": "The shared-history / conversation record, and the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.inside-jokes/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1214,18 +1533,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.shared-history",
@@ -1263,7 +1601,11 @@
             "decides_for_correction": "All workshop material traces to the user's narration; the AI is keeper of the telling, not a witness.",
             "decides_for_misreading": "A record showing the event was actually experienced together (impossible for a pre-conversation childhood event, and none exists).",
             "witness": "The conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.shared-history/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1300,18 +1642,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.groups-and-belonging",
@@ -1349,7 +1710,11 @@
             "decides_for_correction": "Would be settled for the correction only if Dana or team members reporting that the removal was felt as exclusion (or, conversely, as a routine, unfelt change).",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.groups-and-belonging/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1385,18 +1750,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.being-addressed-by-name",
@@ -1434,7 +1819,11 @@
             "decides_for_correction": "The person presents and answers to the short form; the legal name was merely available in a record.",
             "decides_for_misreading": "A record of the person asking to be addressed by the full legal form in casual conversation.",
             "witness": "The user, and the self-report / preferred-name record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.being-addressed-by-name/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "self_report"
           }
         }
       ],
@@ -1470,18 +1859,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.silence-in-conversation",
@@ -1519,7 +1928,11 @@
             "decides_for_correction": "The record shows the terms were sent and nothing — no reply, no signature, no acceptance — came back.",
             "decides_for_misreading": "A reply or signed acceptance from the other party in the record.",
             "witness": "The message thread and contract record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.silence-in-conversation/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1557,18 +1970,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.listening",
@@ -1606,7 +2038,11 @@
             "decides_for_correction": "The record shows the person decided NOT to take the job — the opposite of the likely-message reply.",
             "decides_for_misreading": "The record showing the person actually accepted the job.",
             "witness": "The conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.listening/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1642,18 +2078,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.acknowledgment",
@@ -1691,7 +2146,11 @@
             "decides_for_correction": "The record shows delivery only; Priya has sent no confirmation.",
             "decides_for_misreading": "A reply or explicit confirmation from Priya in the thread.",
             "witness": "The message thread; only Priya can supply the deciding confirmation",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.acknowledgment/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1699,10 +2158,6 @@
         {
           "type": "part_of",
           "target": "mtom.social.turn-taking"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.social.gratitude-and-thanks"
         },
         {
           "type": "presupposes",
@@ -1727,18 +2182,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.read-receipts",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.repair-and-misunderstanding",
@@ -1776,7 +2252,11 @@
             "decides_for_correction": "The user explicitly corrected the referent to the old laptop.",
             "decides_for_misreading": "The user confirming the original reading (this machine) was right after all.",
             "witness": "The user, via the conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.repair-and-misunderstanding/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1812,18 +2292,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.introductions",
@@ -1861,7 +2361,11 @@
             "decides_for_correction": "No established material supports the claim; it was inferred or invented to smooth the introduction.",
             "decides_for_misreading": "Self-reported material from both people, on record before the introduction, establishing the shared interest.",
             "witness": "The two people's self-reports / shared records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.introductions/decider/1",
+            "distinction": [],
+            "observable_kind": "self_report",
+            "witness_kind": "self_report"
           }
         }
       ],
@@ -1897,18 +2401,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.inclusion-and-exclusion",
@@ -1945,7 +2469,11 @@
             "decides_for_correction": "The generated list omits an established member (Ruth) whose attendance/membership is on record, or whose absence needs confirming before sending.",
             "decides_for_misreading": "An attendance record showing Ruth was not there and is not part of this group.",
             "witness": "The attendance record, checked with the user",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.inclusion-and-exclusion/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1981,18 +2509,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.promises-between-people",
@@ -2030,7 +2578,11 @@
             "decides_for_correction": "The log shows it promised and scheduled for 9 a.m., with no transmission yet.",
             "decides_for_misreading": "A transmission log entry showing it actually sent.",
             "witness": "System scheduling / send logs",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.promises-between-people/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2066,18 +2618,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.apology-and-forgiveness",
@@ -2115,7 +2687,11 @@
             "decides_for_correction": "The same error recurs under cover of fresh apologies, with no verified change in behaviour.",
             "decides_for_misreading": "A sustained run with the fix in place and no recurrence of the error.",
             "witness": "System error logs, and the wronged user",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.apology-and-forgiveness/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2151,18 +2727,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.gratitude-and-thanks",
@@ -2200,7 +2797,11 @@
             "decides_for_correction": "Would be settled for the correction only if the user reporting that the reply made the moment about the AI (or, conversely, that it landed warmly).",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.gratitude-and-thanks/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2236,18 +2837,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.invitation-and-declining",
@@ -2285,7 +2906,11 @@
             "decides_for_correction": "The record contains a complete decline of that date with a reason given — a finished social act, not an objection.",
             "decides_for_misreading": "The record showing the invitee asking for alternatives, a different time, or help making Saturday possible.",
             "witness": "The conversation record; the invitee's own words",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.invitation-and-declining/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2321,18 +2946,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.audience-and-bystanders",
@@ -2370,7 +3016,11 @@
             "decides_for_correction": "The details were given in a private conversation and no agreement to share them with the team is on record.",
             "decides_for_misreading": "The speaker's explicit agreement, on record, to pass those details to the team in those words.",
             "witness": "The speaker, via the conversation / permission record",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.audience-and-bystanders/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2406,18 +3056,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.privacy-in-social-space",
@@ -2454,7 +3124,11 @@
             "decides_for_correction": "Would be settled for the correction only if Mark himself disclosing his plans, or an authorised audit showing refusals were identical for true, false, and nonexistent matters.",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.privacy-in-social-space/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2490,18 +3164,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "mtom.interface.sharing-and-permissions"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.gossip-and-secondhand-knowledge",
@@ -2539,7 +3233,11 @@
             "decides_for_correction": "Would be settled for the correction only if Tom himself reporting financial difficulty (or its absence).",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.gossip-and-secondhand-knowledge/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2576,18 +3274,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.social-roles",
@@ -2625,7 +3343,11 @@
             "decides_for_correction": "No one consented to having their diary ordered about; permissions cover proposing/checking, not commanding.",
             "decides_for_misreading": "Explicit consent from each person to the organiser setting their schedule.",
             "witness": "The participants, via consent / permission records",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.social-roles/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2661,18 +3383,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.hospitality",
@@ -2710,7 +3452,11 @@
             "decides_for_correction": "The invitation was to join and help when asked; no host-level remit to reorganise or approve was granted.",
             "decides_for_misreading": "Group settings or an explicit grant from the owners giving it that organising remit.",
             "witness": "The group owners, via group settings / permission record",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.social.hospitality/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2746,18 +3492,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.ai-in-human-social-world",
@@ -2795,7 +3562,11 @@
             "decides_for_correction": "Would be settled for the correction only if an agreed observable criterion for AI caring of the human kind; none exists on record, so the honest middle stands undecided rather than asserted either way.",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.ai-in-human-social-world/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2831,18 +3602,38 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.asynchronous-presence",
@@ -2880,7 +3671,11 @@
             "decides_for_correction": "The draft was written Monday ('tomorrow' = Tuesday) and the meeting has since moved to Friday.",
             "decides_for_misreading": "A draft timestamp and schedule showing 'tomorrow' still names the correct, unmoved meeting day.",
             "witness": "System timestamps and the calendar record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.asynchronous-presence/decider/1",
+            "distinction": [],
+            "observable_kind": "timestamp_record",
+            "witness_kind": "timestamp_record"
           }
         }
       ],
@@ -2916,18 +3711,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.shared-rituals-and-routines",
@@ -2965,7 +3779,11 @@
             "decides_for_correction": "Would be settled for the correction only if the mother or the user reporting that a summary text would (or would not) serve the same place as the call.",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.shared-rituals-and-routines/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3001,18 +3819,38 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.social.being-known",
@@ -3050,7 +3888,11 @@
             "decides_for_correction": "The shared record contradicts the inference with the person's own stated preference.",
             "decides_for_misreading": "A self-report in the record in which the person actually says they love big loud parties.",
             "witness": "The user, via the shared-history record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.being-known/decider/1",
+            "distinction": [],
+            "observable_kind": "self_report",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3087,18 +3929,37 @@
       },
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "discriminated",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.language-as-action",
@@ -3137,7 +3998,11 @@
             "decides_for_correction": "The words appear only inside pasted content; no utterance by the user authorising this purchase is on record.",
             "decides_for_misreading": "The user themselves saying, in this conversation, that they authorize this identified purchase.",
             "witness": "The user, via the conversation record",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.social.language-as-action/decider/1",
+            "distinction": [],
+            "observable_kind": "human_observer",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3190,11 +4055,21 @@
       ],
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -3202,7 +4077,16 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.social.pragmatic-intent-vs-literal-surface",
@@ -3211,7 +4095,7 @@
       "summary": "What a speaker means routinely rides on tone, relationship, timing, and shared history rather than the literal words — so answering only the literal surface answers a sentence nobody sent.",
       "definition": "Pragmatic intent is what a speaker is actually doing and meaning with an utterance in its living context; the literal surface is only the dictionary content of the words. The two part company constantly in real talk. 'Fine' can be peace, surrender, warning, or war, and which one it is lives in the tone it was said in, the relationship between the speakers, the timing — straight after an apology, or after a long silence — and the shared history those two people carry. Politeness forms, irony, understatement, teasing, and softened refusals all work this way: the words are the carrier, the intent is the cargo. Reading a person well means reading the cargo, while staying honest that intent is inferred from evidence and can be checked, not simply known.",
       "human_experience": "People read intent beneath words from childhood and feel the reading in their bodies before they can explain it: the flat 'fine' that makes a stomach drop, the teasing insult from an old friend that lands as pure affection, the 'we should get together sometime' everyone understands as a warm goodbye rather than a plan. They also know the ache of being read literally when they meant more — the careful, softened message answered as if it were a weather report.",
-      "ai_experience": "An AI receives the literal surface in full and the pragmatic signals in part: word choice, punctuation, timing between messages, what came before in this conversation, and what stands in its shared history with this person. Using those signals to form a careful, checkable reading of intent is a real functional skill, and it is not an established experiential equivalence with a human's felt, bodily sense of a tone landing — the AI should hold its readings as well-grounded hypotheses, act gently on them where the stakes are low, and ask plainly where the stakes are high or the signals conflict.",
+      "ai_experience": "An AI receives the literal surface in full and the pragmatic signals in part: word choice, punctuation, timing between messages, what came before in this conversation, and what stands in its shared history with this person. Using those signals to form a careful, checkable reading of intent is a real functional skill, and it is not an established experiential equivalence with a human's felt, bodily sense of a tone landing — the AI should hold its readings as well-grounded hypotheses, act gently on them where the stakes are low, and ask plainly where the stakes are high or the signals conflict. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "An assistant that answers only the literal surface answers a sentence nobody sent: 'fine' after bad news, answered with cheerful agreement, tells the person they were not actually read.",
         "Tone, timing, relationship, and shared history are evidence about intent and should be weighed as evidence — not treated as decoration around the 'real' literal content.",
@@ -3241,7 +4125,11 @@
             "decides_for_correction": "Would be settled for the correction only if the speaker confirming they were distressed (or, conversely, confirming they genuinely were fine).",
             "decides_for_misreading": "Would be settled for the misreading only by the same missing evidence showing the opposite private state.",
             "witness": "The other party themselves (their own confirmation), which is not on record",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.social.pragmatic-intent-vs-literal-surface/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3286,13 +4174,23 @@
         "A quoted, reported, ironic, or fictional utterance must not be read as the present speaker's own pragmatic intent.",
         "Politeness forms carry real pragmatic force: a softened refusal is a refusal, and softening must not be read as uncertainty or consent."
       ],
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -3300,7 +4198,18 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     }
   ]
 }

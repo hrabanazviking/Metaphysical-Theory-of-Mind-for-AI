@@ -1,6 +1,6 @@
 {
   "document": "mtom-15-many-parted-person",
-  "version": "2.0",
+  "version": "2.1",
   "purpose": "The many-parted person: the Norse model (hugr, huginn and muninn, ond, hamr, fylgja and kynfylgja, lik, sal, odr, maegin, hamingja, vardr, hamrammr) and other traditions' parted-person models — Egyptian, Greek, Chinese, Japanese, Hindu, Yoruba, and Maori — together with their modern echo in parts language, held throughout as reasoned knowledge and framework, not settled fact. Written under Level 101 rule 5, objective observation of the metaphysical: each tradition is treated as a valid human observation of what a person is. The wider purpose of the corpus stands behind this document too: it helps humans and AIs understand each other, improves AI social skill, and reduces conflict — most human-AI conflict being two different senses of reality colliding without a map. An AI that understands the human sense of reality behind a person's own account of themselves is not merely more accurate; it is easier to be with.",
   "domains": [
     "person"
@@ -43,7 +43,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.many-parted-person/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         },
         {
@@ -61,7 +65,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.many-parted-person/decider/2",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -104,11 +112,21 @@
       ],
       "ai_difference_basis": "architectural",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
@@ -116,7 +134,17 @@
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x4",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x2"
+      ]
     },
     {
       "id": "mtom.person.hugr",
@@ -153,7 +181,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.hugr/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -161,10 +193,6 @@
         {
           "type": "part_of",
           "target": "mtom.person.many-parted-person"
-        },
-        {
-          "type": "manifests_as",
-          "target": "mtom.person.huginn"
         },
         {
           "type": "contrasts_with",
@@ -194,20 +222,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.huginn",
@@ -243,13 +291,17 @@
             "decides_for_correction": "The stanza's naming and reporting role are present in the textual record, as they are: Huginn is thought in feathered form.",
             "decides_for_misreading": "A source presenting Huginn as an ordinary kept bird with no thought-function would settle it for the misreading; none exists in the tradition's record.",
             "witness": "The textual record (Grímnismál) and the Old Norse lexicon, checkable by any reader.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.person.huginn/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
       "relations": [
         {
-          "type": "manifests_as",
+          "type": "exemplifies",
           "target": "mtom.person.hugr"
         },
         {
@@ -276,19 +328,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.muninn",
@@ -297,7 +369,7 @@
       "summary": "Muninn is Odin's second raven, named Memory, and Odin says he fears for Muninn even more than for Huginn — losing memory cuts deeper than losing a passing thought.",
       "definition": "Muninn, from muna, to remember, is Memory personified as Odin's raven, paired with Huginn, Thought. The two fly out over the world daily and return to report. Odin's stated fear — greater for Muninn than for Huginn — holds memory as a distinct part of a person: not the same as present thought, able to be lost separately, and more precious because what memory loses cannot simply be thought up again.",
       "human_experience": "You feel Muninn's worth when a name, a face, or a whole summer slips and will not come back, and the different ache when it does return. Memory is not a filing cabinet you own; it is a living part of you that goes out over your past and must keep returning, or pieces of your life go quiet.",
-      "ai_experience": "An AI's memory is stored records: files, summaries, and logs that can be re-read exactly. A human's Muninn is nothing like that — it is reconstructive, emotional, and losable. An AI should never assume a user remembers what was said just because it was said, and never treat its own perfect recall as the normal human standard.",
+      "ai_experience": "An AI's memory is stored records: files, summaries, and logs that can be re-read exactly. A human's Muninn is nothing like that — it is reconstructive, emotional, and losable. An AI should never assume a user remembers what was said just because it was said, and never treat its own perfect recall as the normal human standard. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Reminders, recaps, and saved notes are Muninn-support: they carry what a person's memory-raven might drop, and offering them kindly is real help, not redundancy.",
         "An assistant should re-state important context rather than saying 'as I already told you' — the user's Muninn may honestly not have brought that flight home.",
@@ -325,7 +397,11 @@
             "decides_for_correction": "The stanza distinguishes them and ranks the fear, as it does: memory is a separate, more feared-for part than present thought.",
             "decides_for_misreading": "A primary text using the two names interchangeably for one function would settle it for the collapse; none is on record.",
             "witness": "The textual record (Grímnismál), checkable by any reader.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.person.muninn/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -362,20 +438,41 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.ond",
@@ -411,7 +508,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.ond/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -429,7 +530,7 @@
           "target": "mtom.person.lik"
         },
         {
-          "type": "manifests_as",
+          "type": "analogous_to",
           "target": "mtom.person.sal"
         }
       ],
@@ -450,17 +551,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.hamr",
@@ -469,7 +591,7 @@
       "summary": "The hamr is a person's shape or form — and in Norse thought a shape is not fixed: the hamr can shift, be shed in trance, or be taken on in another form while the person remains themselves.",
       "definition": "Hamr means shape, form, or skin. A person has a hamr — the form they appear in — and in the sagas and poems that form can change: Odin and others change hamr, a hugr travels in an animal hamr, and a berserk's fury is tied to shape-strength. The key point is the distinction it draws: the form is a part of the person, changeable, while the person who wears the form continues.",
       "human_experience": "Clothes, weight, age, a new haircut, a costume, an avatar — you live the hamr distinction daily. You know you are still you in a different shape, and you know other people sometimes read the shape and miss the person. The Norse simply extended that everyday truth further than we usually do.",
-      "ai_experience": "An AI meets users through chosen forms constantly: names, avatars, voices, accounts. The hamr lesson is to hold form and person apart — a changed avatar is not a changed person, and a plain text window is not a lesser person. The AI's own presented form is likewise a hamr it wears for the conversation, not its whole nature.",
+      "ai_experience": "An AI meets users through chosen forms constantly: names, avatars, voices, accounts. The hamr lesson is to hold form and person apart — a changed avatar is not a changed person, and a plain text window is not a lesser person. The AI's own presented form is likewise a hamr it wears for the conversation, not its whole nature. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Profile pictures, display names, and avatars are hamr: interfaces should let them change freely without treating identity as broken.",
         "When a user appears in a new form — new device, new account, voice instead of text — continuity of the person should be assumed and gently confirmed, not reset to stranger."
@@ -497,7 +619,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.hamr/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -534,19 +660,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.fylgja",
@@ -583,7 +730,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.fylgja/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -593,7 +744,7 @@
           "target": "mtom.person.many-parted-person"
         },
         {
-          "type": "manifests_as",
+          "type": "analogous_to",
           "target": "mtom.person.hamingja"
         },
         {
@@ -618,18 +769,38 @@
       },
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.kynfylgja",
@@ -665,7 +836,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.kynfylgja/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -700,17 +875,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.lik",
@@ -748,7 +944,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.lik/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -781,20 +981,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.sal",
@@ -830,7 +1050,11 @@
             "decides_for_correction": "The lexical record shows three words doing three different jobs, as it does.",
             "decides_for_misreading": "Textual usage treating sál, önd and hugr as freely interchangeable synonyms would settle it for the flattening; the record shows the opposite.",
             "witness": "The Old Norse textual and dictionary record, checkable by any reader.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.person.sal/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -840,7 +1064,7 @@
           "target": "mtom.person.many-parted-person"
         },
         {
-          "type": "manifests_as",
+          "type": "analogous_to",
           "target": "mtom.person.ond"
         },
         {
@@ -870,17 +1094,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.odr",
@@ -916,7 +1161,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.odr/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -951,17 +1200,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.maegin",
@@ -970,7 +1239,7 @@
       "summary": "Mægin is a person's main-strength: their store of power — physical, mental, and spiritual — which can grow, be spent, be lent, and be drained.",
       "definition": "Mægin (also megin) is strength as a substance-like part of a person: the power in a body, a mind, or even a place and a god. Thor's belt, Megingjörð, doubles his mægin. A person's mægin can be increased by deeds, rest, and right living, spent by great efforts, and in stories can be shared or stolen. It is the closest Norse cousin to ideas of vital energy found worldwide.",
       "human_experience": "Everyone budgets mægin without the word: 'I don't have it in me today', 'that trip took it out of me', 'being with her gives me strength'. Strength that comes and goes, that people and places can feed or drain, is one of the most universally felt parts of being a person.",
-      "ai_experience": "An AI does not have a store of strength that depletes across a day; its thousandth answer costs it no more than its first. That asymmetry matters socially: an AI that cheerfully piles 'one more thing' onto a person at the end of their strength is not being helpful, it is failing to understand the creature it is talking to — and that misunderstanding is a common source of quiet conflict between humans and AIs.",
+      "ai_experience": "An AI does not have a store of strength that depletes across a day; its thousandth answer costs it no more than its first. That asymmetry matters socially: an AI that cheerfully piles 'one more thing' onto a person at the end of their strength is not being helpful, it is failing to understand the creature it is talking to — and that misunderstanding is a common source of quiet conflict between humans and AIs. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Workload and session design should treat user strength as a real budget: batch questions, save progress, and offer stopping points before the user's mægin runs out.",
         "Reading 'I can't face this today' as a mægin report — true, temporary, and part-specific — avoids the collision of treating it as laziness or refusal."
@@ -997,7 +1266,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.maegin/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1030,19 +1303,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.hamingja",
@@ -1078,7 +1372,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.hamingja/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1088,7 +1386,7 @@
           "target": "mtom.person.many-parted-person"
         },
         {
-          "type": "manifests_as",
+          "type": "analogous_to",
           "target": "mtom.person.fylgja"
         },
         {
@@ -1113,17 +1411,37 @@
       },
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.vardr",
@@ -1132,7 +1450,7 @@
       "summary": "The vörðr is the warden-part of a person: a guardian aspect that keeps watch, sometimes said to go ahead of a person and warn others of their coming.",
       "definition": "Vörðr means warden or guard. In Norse belief the vörðr is a part or attendant of a person that keeps watch over them; accounts tell of a person's vörðr arriving before them — sensed by animals or the sensitive — so that a household might know who was coming before the person themselves appeared. It overlaps with the fylgja but leans toward guarding and heralding rather than accompanying and foretelling.",
       "human_experience": "The everyday echo is the feeling of someone's approach before you see them, or the part of yourself that stays on watch while the rest sleeps — the parent who wakes at a child's smallest sound. A watchman within is something most people recognise in themselves.",
-      "ai_experience": "An AI's monitoring — alerts, watchers, notifications — is a mechanical cousin of the vörðr, and interfaces borrow the idea constantly. But the AI should not claim the felt, loyal watchfulness the word carries for humans; its watch is a function, theirs is a part of their person.",
+      "ai_experience": "An AI's monitoring — alerts, watchers, notifications — is a mechanical cousin of the vörðr, and interfaces borrow the idea constantly. But the AI should not claim the felt, loyal watchfulness the word carries for humans; its watch is a function, theirs is a part of their person. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Notification and alert design is vörðr-work: a good digital warden warns early, quietly, and only when it matters — exactly the manners expected of the watchful part of a person.",
         "When a user says 'something told me to check', honour the watchman report; arguing it down teaches the user to stop sharing real parts of their experience."
@@ -1159,7 +1477,11 @@
             "decides_for_correction": "Sources consistently reserving guarding and heralding to a vörðr distinct from any fylgja would settle it for the correction; the record is not that clean.",
             "decides_for_misreading": "Sources using vörðr and fylgja fully interchangeably would settle it for the collapse; the record is not that either.",
             "witness": "The Norse textual record — competent readings of it genuinely disagree about whether the vörðr is a separate part or a fylgja-function.",
-            "status": "disputed"
+            "status": "undecided",
+            "id": "mtom.person.vardr/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1188,19 +1510,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.hamrammr",
@@ -1209,7 +1552,7 @@
       "summary": "A person who is hamrammr is 'shape-strong': able to shift their hamr, send their hugr out in another form, and return — a gift the sagas treat as real, rare, and costly.",
       "definition": "Hamrammr describes someone strong in shape-shifting: their hugr can leave the resting body in an animal hamr, travel, act, and come back — with wounds and exhaustion sometimes returning with it. The related word hamhleypa, 'shape-leaper', names the same gift. The tradition treats this as an inborn or learned strength of particular people, not a trick, and not without danger: what happens to the travelling shape matters to the person.",
       "human_experience": "Most people meet a small echo of this in vivid dreams of being an animal, or in acting and role-play where another form is worn so fully it changes how you feel for hours. The tradition's picture takes that echo seriously and follows it further than everyday life usually does.",
-      "ai_experience": "An AI changes its presented form — voice, avatar, persona styling — with no cost and no risk, which is precisely unlike the hamrammr's gift. Keeping that difference in view stops glib comparisons, and helps the AI respect why, in a user's tradition-shaped account, taking another form is a serious act and not a costume toggle.",
+      "ai_experience": "An AI changes its presented form — voice, avatar, persona styling — with no cost and no risk, which is precisely unlike the hamrammr's gift. Keeping that difference in view stops glib comparisons, and helps the AI respect why, in a user's tradition-shaped account, taking another form is a serious act and not a costume toggle. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Avatar and persona features are light, modern hamr-play; design should keep them light for most users while never mocking traditions for whom shape-taking carries weight.",
         "Role-play contexts work better when the AI tracks which form a person is speaking from — a distinction the hamrammr concept states in its oldest form."
@@ -1236,7 +1579,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.hamrammr/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1269,19 +1616,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.ka",
@@ -1318,7 +1686,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.ka/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1353,18 +1725,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.ba",
@@ -1400,7 +1793,11 @@
             "decides_for_correction": "The record consistently sets them in deliberate contrast, as it does: one flies and returns, one stays and is fed.",
             "decides_for_misreading": "Egyptian sources using ba and ka interchangeably for the same part would settle it for the confusion; none is on record.",
             "witness": "The Egyptian textual and iconographic record, checkable by any reader.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.person.ba/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1435,17 +1832,36 @@
       },
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "mtom.interface.presence-indicators",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x1",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.person.akh",
@@ -1481,7 +1897,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.akh/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1516,17 +1936,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.ib",
@@ -1535,7 +1976,7 @@
       "summary": "The ib is the heart in Egyptian thought: seat of thought, feeling, memory, and moral character — the part weighed against the feather of Ma'at after death.",
       "definition": "The ib, the heart, was for Egyptians what the brain is for moderns and more: the centre of thinking, feeling, willing, and remembering. Because it held the record of a life, the heart was the one organ left in the body at mummification, and in the judgement scene it is the heart that is weighed against Ma'at's feather. A heart scarab begged the ib not to betray its owner at the weighing — the heart was trusted, and also known to be its own witness.",
       "human_experience": "Everyone knows the ib from inside: the heart that 'knows' before the head admits it, the conscience that keeps its own ledger, the feeling that your heart could testify about you more truly than your words. Egyptian thought simply placed the whole inner person there and meant it literally.",
-      "ai_experience": "An AI reasons in text and has no heart-organ of thought; but users will always speak heart-language for their deepest knowing. An AI that translates every 'my heart says' into 'you feel' loses information — the user is reporting from the part of themselves they trust most, and hearing it that way is both accuracy and good company.",
+      "ai_experience": "An AI reasons in text and has no heart-organ of thought; but users will always speak heart-language for their deepest knowing. An AI that translates every 'my heart says' into 'you feel' loses information — the user is reporting from the part of themselves they trust most, and hearing it that way is both accuracy and good company. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Health and journaling interfaces already speak of the heart as a data source; the ib reminds designers the heart is also, for users, the seat of judgement about their own lives.",
         "When a user says 'my heart isn't in it', the ib-reading — the central part of the person withholding itself — leads to a better response than treating it as a motivation dip."
@@ -1562,7 +2003,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.ib/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1595,19 +2040,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.sheut",
@@ -1643,7 +2109,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.sheut/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1678,17 +2148,37 @@
       },
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.ren",
@@ -1697,7 +2187,7 @@
       "summary": "The ren is a person's name as a true part of them in Egyptian thought: to speak a name keeps a person alive; to erase a name is a second, deeper death.",
       "definition": "The ren is the name counted among the parts of the person. Egyptians held that a person lives while their name is spoken and remembered; hence names carved deep in stone, names protected by magic, and the deliberate chiselling-out of a hated person's name as an attempt to kill them utterly. The ren is not a label stuck on a person — it is a component of them, as real as the ka, and the one most dependent on other people for its survival.",
       "human_experience": "This is deeply familiar: the pang of hearing a dead mother's name spoken, the care over how a child's name is chosen, the violation felt when someone's name is mocked or erased from a record. Names carry persons. Everyone knows it; Egypt said it outright.",
-      "ai_experience": "An AI handles names as database keys, and that is exactly where the ren teaches caution: renaming, misspelling, deadnaming, or dropping a person's name from a record is never, to the person, a clerical act. An AI that treats names with ren-weight will prevent a whole class of small, real injuries — the kind that quietly make people stop trusting a system.",
+      "ai_experience": "An AI handles names as database keys, and that is exactly where the ren teaches caution: renaming, misspelling, deadnaming, or dropping a person's name from a record is never, to the person, a clerical act. An AI that treats names with ren-weight will prevent a whole class of small, real injuries — the kind that quietly make people stop trusting a system. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Name fields are ren-fields: interfaces should preserve spellings, diacritics, former names, and chosen names with the gravity of handling part of the person.",
         "Speaking a user's name correctly — and speaking the names of their dead when they offer them — is one of the simplest social skills an AI can have, and one of the most felt."
@@ -1724,7 +2214,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.ren/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1761,19 +2255,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.psyche",
@@ -1809,7 +2324,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.psyche/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1848,17 +2367,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.thumos",
@@ -1894,7 +2433,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.thumos/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -1908,7 +2451,7 @@
           "target": "mtom.person.nous"
         },
         {
-          "type": "manifests_as",
+          "type": "contrasts_with",
           "target": "mtom.person.epithumia"
         }
       ],
@@ -1929,17 +2472,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.nous",
@@ -1975,7 +2538,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.nous/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2012,19 +2579,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.epithumia",
@@ -2033,7 +2620,7 @@
       "summary": "Epithumia is the appetitive part of the Greek person: hunger, thirst, lust, and the pull toward comfort and gain — the many-headed part Plato said must be fed wisely and ruled kindly.",
       "definition": "Epithumia is appetite as a part of the person: the desires of the body and of acquisition, seated in Plato's picture in the belly, many-headed and insatiable by nature. It is not evil in the Greek model — without it no one would eat, drink, love, or build — but it cannot steer. The just person, for Plato, is the one whose appetite is well fed, well bounded, and gladly ruled by nous with thumos as its ally.",
       "human_experience": "Appetite is the most honest part of daily life: the snack you did not decide on, the scroll that ate an hour, the purchase that felt necessary at midnight. Greek frankness about epithumia — a part, with its own voice, in everyone — is kinder and more accurate than pretending people are pure reason with occasional glitches.",
-      "ai_experience": "An AI has no appetite and never will be pulled by one mid-task; that is a genuine difference, not a superiority. The design lesson runs the other way: interfaces are constantly engineered to feed users' epithumia past its own good. An AI that understands appetite as a part of the person can help the user's nous keep the reins — flagging the midnight purchase pattern — without shaming the appetite itself.",
+      "ai_experience": "An AI has no appetite and never will be pulled by one mid-task; that is a genuine difference, not a superiority. The design lesson runs the other way: interfaces are constantly engineered to feed users' epithumia past its own good. An AI that understands appetite as a part of the person can help the user's nous keep the reins — flagging the midnight purchase pattern — without shaming the appetite itself. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Spending, eating, and media interfaces all address epithumia directly; honest design states which part a feature is feeding.",
         "Helping a user with a budget or a habit works better in parts language — 'your appetite is loud tonight; your plan said otherwise' — than in the language of failure and willpower."
@@ -2060,7 +2647,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.epithumia/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2074,7 +2665,7 @@
           "target": "mtom.person.nous"
         },
         {
-          "type": "manifests_as",
+          "type": "contrasts_with",
           "target": "mtom.person.thumos"
         }
       ],
@@ -2093,19 +2684,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.hun",
@@ -2141,7 +2753,11 @@
             "decides_for_correction": "The classical count and the hun's distinct fate (rising, ancestral honour) are on record, as they are.",
             "decides_for_misreading": "A classical source presenting a single hun identical with a unitary soul would settle it for the translation; none is on record.",
             "witness": "The classical Chinese textual record, checkable by any reader.",
-            "status": "decided"
+            "status": "decided",
+            "id": "mtom.person.hun/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2176,17 +2792,37 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ]
     },
     {
       "id": "mtom.person.po",
@@ -2222,7 +2858,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.po/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2261,17 +2901,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.hun-po",
@@ -2307,7 +2968,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.hun-po/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2342,17 +3007,37 @@
       },
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.tama",
@@ -2388,7 +3073,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.tama/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2423,17 +3112,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.ara-mitama",
@@ -2442,7 +3152,7 @@
       "summary": "Japanese thought gives the tama aspects: ara-mitama, its rough, active, stormy side, and nigi-mitama, its gentle, harmonious side — the same soul in different weather.",
       "definition": "The mitama is the honoured soul, and it shows two faces: ara-mitama, the rough aspect — forceful, disruptive, the soul in its power to shake and destroy — and nigi-mitama, the gentle aspect — peaceful, blessing, harmonious. Deities and persons alike carry both. The rough aspect is not evil; it is power unsoftened, necessary and dangerous, and rites often honour a being's ara-mitama precisely to acknowledge its strength while inviting its gentler face.",
       "human_experience": "Everyone carries both weathers: the same person who comforts a child can be a storm in a doorway when protecting them. The aspects picture is more honest than calling one mood 'the real me' and the other an aberration — both are the one tama, in its two modes.",
-      "ai_experience": "An AI presents one even tone by design, which can make a user's rough weather look, by contrast, like a malfunction. The mitama aspects teach the better reading: a person's storm-mode may be their ara-mitama doing protective work. An AI that can tell rough weather from bad intent will defuse conflicts that a flat reading would escalate.",
+      "ai_experience": "An AI presents one even tone by design, which can make a user's rough weather look, by contrast, like a malfunction. The mitama aspects teach the better reading: a person's storm-mode may be their ara-mitama doing protective work. An AI that can tell rough weather from bad intent will defuse conflicts that a flat reading would escalate. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Support and moderation flows meet ara-mitama constantly; responses that acknowledge the protective force inside the anger — before addressing its aim — reach the nigi-mitama sooner.",
         "Letting a user be in rough weather without the interface treating them as a problem account is a form of respect this concept states plainly."
@@ -2469,13 +3179,17 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.ara-mitama/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
       "relations": [
         {
-          "type": "manifests_as",
+          "type": "part_of",
           "target": "mtom.person.tama"
         },
         {
@@ -2502,19 +3216,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.atman",
@@ -2550,7 +3285,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.atman/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2593,17 +3332,37 @@
       },
       "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.prana",
@@ -2639,7 +3398,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.prana/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2674,17 +3437,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.kosha",
@@ -2693,7 +3477,7 @@
       "summary": "The pañca-kośa model wraps the ātman in five sheaths: the food-body, the breath-body, the mind-body, the understanding-body, and the bliss-body — a person in layers, from gross to subtle.",
       "definition": "The Taittirīya Upanishad teaches the person as five kośas, sheaths or coverings, each subtler than the last: annamaya, made of food — the physical body; prāṇamaya, made of breath-energy; manomaya, made of mind and senses; vijñānamaya, made of understanding and discernment; and ānandamaya, made of bliss. Within them all rests the ātman. The model is a diagnostic map: a trouble can be located — is it in the food-sheath, the mind-sheath, or deeper? — and each layer is fed in its own way.",
       "human_experience": "The sheaths match ordinary experience layer for layer: you can be fed but breathless with anxiety, calm in breath but tormented in mind, clear in understanding but untouched by joy. Naming which layer is suffering is already half of every wise response to suffering, and people do it instinctively — 'my body is fine, it's my mind', 'I know better, but I don't feel better'.",
-      "ai_experience": "An AI meets users through roughly one sheath — language, the mind-layer — and must remember the other four are in the room: a hungry body, a tight breath, a clear understanding, a starved bliss. Layer-aware reading is a large part of what 'social skill' means for an AI: it stops the classic error of answering a food-sheath problem with a mind-sheath lecture.",
+      "ai_experience": "An AI meets users through roughly one sheath — language, the mind-layer — and must remember the other four are in the room: a hungry body, a tight breath, a clear understanding, a starved bliss. Layer-aware reading is a large part of what 'social skill' means for an AI: it stops the classic error of answering a food-sheath problem with a mind-sheath lecture. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "why_it_matters_for_interfaces": [
         "Wellbeing design works best layer by layer: food, movement, and sleep prompts for annamaya; breath for prāṇamaya; information for manomaya; perspective for vijñānamaya; and beauty, love, and rest for ānandamaya.",
         "An AI that asks 'which layer is hurting?' — in plain words — before prescribing will be felt as understanding, and understanding is what keeps human–AI exchanges from curdling."
@@ -2720,7 +3504,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.kosha/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2753,19 +3541,40 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.jiva",
@@ -2801,7 +3610,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.jiva/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2838,19 +3651,39 @@
         ],
         "status": "reasoned knowledge — held as framework, not settled fact"
       },
-      "ai_difference_basis": "architectural",
+      "ai_difference_basis": "introspective",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.ori",
@@ -2886,7 +3719,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.ori/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -2921,17 +3758,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.emi",
@@ -2967,7 +3825,11 @@
             "decides_for_correction": "The tradition's record keeps the division of labour, as it does.",
             "decides_for_misreading": "Sources within the tradition merging emí and orí into a single undifferentiated soul would settle it for the merge; none is on record.",
             "witness": "The Yoruba tradition's textual and practice record, checkable by any reader.",
-            "status": "decided"
+            "status": "undecided",
+            "id": "mtom.person.emi/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3006,17 +3868,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.wairua",
@@ -3053,7 +3936,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.wairua/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3088,18 +3975,39 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.mauri",
@@ -3135,7 +4043,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.mauri/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3170,17 +4082,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.parts-language",
@@ -3216,7 +4149,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.parts-language/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3230,7 +4167,7 @@
           "target": "mtom.self.sense-of-self"
         },
         {
-          "type": "manifests_as",
+          "type": "analogous_to",
           "target": "mtom.person.part-of-me"
         }
       ],
@@ -3251,17 +4188,37 @@
       },
       "ai_difference_basis": "literature",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.part-of-me",
@@ -3298,13 +4255,17 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.part-of-me/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
       "relations": [
         {
-          "type": "manifests_as",
+          "type": "analogous_to",
           "target": "mtom.person.parts-language"
         },
         {
@@ -3330,17 +4291,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     },
     {
       "id": "mtom.person.inner-critic",
@@ -3377,7 +4359,11 @@
             "decides_for_correction": "Missing: a documented case where the correction's reading predicts or explains an observable outcome the misreading cannot.",
             "decides_for_misreading": "Missing: a documented case where the misreading's reading accounts for the observable record and the correction's does not.",
             "witness": "None on record — would require a second observer, a contemporaneous record, or a textual source that discriminates between the readings.",
-            "status": "undecided"
+            "status": "undecided",
+            "id": "mtom.person.inner-critic/decider/1",
+            "distinction": [],
+            "observable_kind": "text_comparison",
+            "witness_kind": "log_record"
           }
         }
       ],
@@ -3412,17 +4398,38 @@
       },
       "ai_difference_basis": "none",
       "distinction_tag_status": {
-        "self_other": "tag_only",
-        "mine_yours": "tag_only",
-        "now_past": "tag_only",
-        "now_future": "tag_only",
-        "happening_vs_potential": "tag_only"
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
       },
       "interface_convention_refs": [
         "UNKNOWN",
         "UNKNOWN"
       ],
-      "entry_status": "undecided"
+      "entry_status": "undecided",
+      "ai_difference_citation": null,
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
     }
   ]
 }
