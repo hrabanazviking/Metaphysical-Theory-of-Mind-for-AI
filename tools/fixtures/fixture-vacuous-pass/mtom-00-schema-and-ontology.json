@@ -1,12 +1,325 @@
 {
   "document": "mtom-00-schema-and-ontology",
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "The master schema and ontology for the Metaphysical Theory of Mind corpus. This document defines the machinery every other document uses: how a concept is written, how held content is tagged, how concepts relate to one another, how knowledge about another being is graded, where each claim comes from, and how a reader — human or AI — should hold what the corpus says. It expands, and never contradicts, the founder's Level 101 foundation: anchoring in manifest reality, explicit invocation of potential realities, the zero-bleed boundary, the axiom of explicit subjectivity, and objective observation of the metaphysical. Version 2.0 repairs the defects Gemini's audit found in version 1 and integrates Véyrúnn's Hidden Architecture — her relational schema proposals, confusion families, and proposed foundational doctrines — into the corpus's machinery.",
   "domains": [
+    "interface",
     "perspective",
     "schema"
   ],
   "concepts": [
+    {
+      "id": "mtom.interface.history-and-activity-logs",
+      "name": "History and activity logs",
+      "domain": "interface",
+      "summary": "An activity log is the house's memory of what was done, by whom, and when - kept so that 'who changed this?' is a question with an answer, not an accusation.",
+      "definition": "History/activity logs are append-only records of events: edits, views, shares, logins, changes. They support accountability, undo-by-diagnosis, and the reconstruction of how a state came to be. Log entries record that an event occurred in a system; their interpretation - intent, care, blame - is a further, human step.  Véyrúnn's interface table names the distinction this element assumes: history is past activity, not current environmental state — the log tells what was done, in order; it does not by itself tell what the world looks like now, because later acts may have changed it again.",
+      "human_experience": "A person reading a shared document's history feels the presence of their collaborators' hands: who stayed late, who fixed the table, whose edit undid whose. It can comfort ('nothing is lost; we can see how we got here') or chill ('every glance is written down') - the same record, two lived meanings.",
+      "ai_experience": "An AI can read logs exhaustively and may present them as transparent truth about people, promoting timestamps into motives. It may also fail to consult the log at all, asking the person to remember what the house already remembers.",
+      "why_it_matters_for_interfaces": [
+        "Consult the log before asking a person to reconstruct a sequence; memory-keeping is the machine's job.",
+        "Report log facts as events, and interpretations as interpretations - who edited is a fact; why is a question.",
+        "Respect the chill: mention a log's existence when it bears on privacy, and never mine a person's history for leverage in an argument."
+      ],
+      "distinctions": {
+        "self_other": "Self: my history is my trail, and being its subject gives me a claim on how it is read; other: another's entries are their acts - describe them without inventing their reasons.",
+        "mine_yours": "Mine/yours: in shared spaces the log is common property and common exposure at once.",
+        "now_past": "Now/past: the log is the past made durable and queryable in the present - memory that does not fade, which is both its gift and its weight.",
+        "now_future": "Now/future: knowing a log exists shapes future behaviour - people act differently in remembered rooms.",
+        "happening_vs_potential": "Happening/potential: an entry records a happening; a view-only entry records that a potential (reading) became actual, which is why view-logs feel intimate."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading a log as a transparent record of intentions and character.",
+          "correction": "Logs record events, not motives. The step from 'edited at 23:40' to 'was anxious / was spying / didn't care' is projection, and SnowFall's discipline forbids it without evidence.",
+          "example_dialogue": {
+            "user": "The history shows she opened the file six times yesterday. She's checking up on me.",
+            "wrong": "Six openings are in the log - that's the fact. Why could be anything from editing her section to a flaky connection reopening it. If you need to know, the kind route is to ask her, not to read her mind from timestamps.",
+            "right": "Right: The log shows six opens by her account yesterday; I'll note it as an event and nothing more."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "Would require evidence of motive independent of the log — the person's own account or corroborating action — paired with the timestamps; logs record events only, and no such paired evidence is on file.",
+            "observable": "No interface observable on record settles the inner-state half of this divergence.",
+            "decides_for_correction": "Would be settled for the correction only by the missing evidence named in the scenario; until it exists, the correction's discipline — hold the inner state as unknown — is the honest reading.",
+            "decides_for_misreading": "Nothing in a timestamp record could settle it for the misreading: 'edited at 23:40' is equally produced by anxiety, spying, diligence, or insomnia, so motive cannot be decided from the log.",
+            "witness": "the person concerned (their own report)",
+            "status": "undecided",
+            "id": "mtom.interface.history-and-activity-logs/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "none_named"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A document's formatting broke sometime last week; nobody remembers when.",
+          "correct_reading": "Correct: walk the version history to the first broken revision, identify the change, and restore from the last good one - the log turns blame into repair.",
+          "wrong_reading": "Wrong: asking each collaborator to confess from memory.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-229",
+          "SnowFall C-234",
+          "SnowFall C-236",
+          "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "invariants": [
+        "A history entry records past activity; current state must be checked in the present, not inferred from the log alone.",
+        "Logs record events, not motives; interpretation of why an act happened is a separate, evidenced step."
+      ],
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "convention_statement": "A history or activity log entry records that an event occurred in a system; the convention is that the entry settles occurrence, while intent, care, and blame remain a further human step."
+    },
+    {
+      "id": "mtom.interface.links-and-bookmarks",
+      "name": "Links and bookmarks",
+      "domain": "interface",
+      "summary": "A link is a promise made by a stranger: 'something good is kept at this address.' A bookmark is the same promise, made by your past self, to you.",
+      "definition": "A link is a stored address plus an expectation: that the address resolves, and that what is found there resembles what the anchor text described. A bookmark is a link kept deliberately, often organised, as a personal memory prosthesis. Links rot, redirect, get paywalled, or are replaced - the address persists while its contents change their nature.",
+      "human_experience": "A person clicking an old bookmark feels a small reunion - and a small bereavement when the page is gone or has become an ad farm. People keep bookmarks they will never open again the way they keep ticket stubs: the keeping is the point; the stub proves the journey happened.",
+      "ai_experience": "An AI can treat a URL as a stable fact and quote a page's former contents as current, or assume a bookmark list is a to-do list to be actioned. It also generates plausible-looking addresses, which is the link-form of confusing description with reality.",
+      "why_it_matters_for_interfaces": [
+        "Verify a link resolves and that its current contents match its description before sending it on as evidence or instruction.",
+        "Date your claims from pages: 'when I read it' is part of the fact.",
+        "Never fabricate an address. If you do not have the real one, say so and offer the search that would find it."
+      ],
+      "distinctions": {
+        "self_other": "Self: my bookmarks are my past interests kept; other: another's bookmark list is a private map of their curiosity - read it only as invited.",
+        "mine_yours": "Mine/yours: a shared link becomes common ground; a bookmark collection remains its keeper's.",
+        "now_past": "Now/past: a bookmark is a past act of valuing, standing in the present as an invitation.",
+        "now_future": "Now/future: every link points at a future visit whose contents are not guaranteed to match the promise.",
+        "happening_vs_potential": "Happening/potential: a link unclicked is pure potential; the visit is the happening, and it may disappoint the description honestly."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating an address as a guarantee of its contents, now and forever.",
+          "correction": "Addresses persist; contents change, move, and vanish. The claim a link makes must be re-earned at each visit.",
+          "example_dialogue": {
+            "user": "Here's the article I mentioned - the link's in my bookmarks from 2021.",
+            "wrong": "Great, I'll cite it as current.",
+            "right": "The address still resolves, but the page is now a brief notice that the article moved behind a membership wall. I'll cite what we can actually read, and mark the rest as described-but-unverified."
+          },
+          "confusion_family": "reality_layer_collapse",
+          "decider": {
+            "scenario": "A person pastes a saved link expecting an article; it now redirects to an unrelated shop.",
+            "observable": "The live fetch of the address: the redirect chain and the destination actually served now, compared with what the link was saved for.",
+            "decides_for_correction": "The fetch shows a redirect to different content — the address persisted, its contents changed, and the claim must be re-earned at each visit.",
+            "decides_for_misreading": "The fetch returning the original article, unchanged, would settle it for the misreading in that instance (the address did guarantee its contents this time).",
+            "witness": "the live destination and redirect record for the address",
+            "status": "undecided",
+            "id": "mtom.interface.links-and-bookmarks/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user pastes a link that now redirects to an unrelated shop.",
+          "correct_reading": "Correct: report the redirect plainly - the destination changed - and help find the original content's new home if it exists.",
+          "wrong_reading": "Wrong: summarising the shop page as if it were the intended content.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "convention_statement": "A link is a stored address plus an expectation that it resolves to something resembling its anchor text; the convention is that the address may persist while its contents change their nature."
+    },
+    {
+      "id": "mtom.interface.search-as-external-memory",
+      "name": "Search as externalised memory",
+      "domain": "interface",
+      "summary": "Search is the person's memory, extended outside their head: asking the machine 'where did I see that?' is the same gesture as racking your brain, with the same fallibility.",
+      "definition": "Search retrieves by description - words, dates, fragments - from a store far larger than biological memory. Its results are candidates ranked by a model of relevance, not recollections: a result's presence means a match, its absence means no match was found, and neither is a direct report about the world.",
+      "human_experience": "A person searching their files or messages is doing something intimate: following the thread of their own past phrasing. They remember a feeling, a week, one distinctive word. When search fails they feel the particular frustration of knowing a thing is in there somewhere - the digital tip-of-the-tongue.",
+      "ai_experience": "An AI may treat search as an oracle: top result as truth, no result as nonexistence. It also searches differently from humans - exhaustively and literally - and can forget that the person is not looking for everything that matches, but for the one thing they half-remember.",
+      "why_it_matters_for_interfaces": [
+        "Report search results as matches found, with scope stated: where you searched, with what terms, and what you did not search.",
+        "'Not found' always carries its scope: not found here, with these words - never 'it does not exist'.",
+        "Help the half-memory: offer the distinctive-word, date-range, and sender angles a human would naturally try next."
+      ],
+      "distinctions": {
+        "self_other": "Self: searching my own store is remembering; other: searching a shared store touches others' keeping too.",
+        "mine_yours": "Mine/yours: my search history reveals my interests and is private; results from shared spaces belong to their owners' contexts.",
+        "now_past": "Now/past: search reaches into the recorded past; it cannot reach what was never recorded.",
+        "now_future": "Now/future: saved searches and alerts are intentions to notice a future arrival.",
+        "happening_vs_potential": "Happening/potential: a result list is potential knowledge; it becomes knowledge when the person opens and reads the item itself."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating no search result as proof a thing does not exist, or the top result as the thing meant.",
+          "correction": "Search reports on an index, not on reality. Absence of a match is a statement about terms and scope; rank is a guess about relevance.",
+          "example_dialogue": {
+            "user": "There's no email about the contract, is there?",
+            "wrong": "No - I searched 'contract' and nothing came up, so it was never emailed.",
+            "right": "Nothing matched 'contract' in the inbox I searched. It might use another word - 'agreement', the client's name - or live in files rather than mail. Want me to widen the net before we conclude anything?"
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A person searches their photos for 'beach 2023', gets nothing, and concludes the trip photos are lost.",
+            "observable": "A second search on different terms — date range and place, or the other library — and whether it returns the photos.",
+            "decides_for_correction": "The differently-scoped search finds the photos (untagged, dated by import, or in another library): the first absence was a statement about terms and index, not about reality.",
+            "decides_for_misreading": "An exhaustive search across libraries, date ranges, and places still returning nothing, with the storage itself verified, would support the misreading in that case.",
+            "witness": "search/index records across scopes; the photo library itself",
+            "status": "undecided",
+            "id": "mtom.interface.search-as-external-memory/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A user searches photos for 'beach 2023' and gets nothing, though the trip happened.",
+          "correct_reading": "Correct: the photos may be untagged, dated by import rather than capture, or in another library; search by date range and place next.",
+          "wrong_reading": "Wrong: concluding the photos are lost or the trip undocumented.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "founder Level 101",
+          "SnowFall C-238",
+          "SnowFall C-223"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "convention_statement": "A search result's presence means a match was found in the store and its absence means no match was found; results are ranked candidates, not recollections, and neither presence nor absence is a direct report about the world."
+    },
     {
       "id": "mtom.schema.ai-experience-field",
       "name": "AI experience field",
@@ -47,8 +360,8 @@
             "status": "undecided",
             "id": "mtom.schema.ai-experience-field/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -223,7 +536,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -349,6 +662,562 @@
       ]
     },
     {
+      "id": "mtom.schema.artefact-kinds",
+      "name": "Artefact kinds (authored data)",
+      "domain": "schema",
+      "summary": "The vocabulary of artefact classes a decider's observable or witness may claim, each defined here with authored inclusion criteria.",
+      "definition": "Artefact kinds are the vocabulary of artefact classes that a decider's observable or witness may claim — file_state, log_record, transcript_text, validator_output, timestamp_record, byte_count, set_comparison, text_comparison, network_call, coordinate, physical_outcome, self_report, behavioural_sample, human_observer, none_named, and the rest of the declared set — each defined on this concept with authored inclusion criteria, in an artefact_kinds field attached by the coordinator. A kind is a claim about what artefact would settle the case: to claim a kind is to say that an artefact of that class exists, or could be produced, and says what the decider needs it to say. Claiming a kind that the decider's text does not name is self-certification, because the label then rests on nothing a reader can check. The criteria live here, in the corpus, so that a mislabel can be disputed against a written standard rather than against a validator's unrecorded habits.",
+      "human_experience": "A person knows artefact kinds from ordinary evidence: a photograph, a receipt, a witness's account, and a measurement are different kinds of support, and each can be challenged in its own way. Confusing the kind — treating a recollection as if it were a receipt — is a familiar human error with familiar consequences.",
+      "ai_experience": "An AI system assigning an artefact kind to a decider's observable or witness is making a checkable claim that the named text actually names an artefact of that class, under the inclusion criteria authored here. Whether assigning the kind involves any experience comparable to a human's handling of physical evidence is not established by correct assignment. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Decider editors can offer only the declared kinds, each with its inclusion criteria shown, so a kind is chosen against a definition rather than from habit.",
+        "Review interfaces can flag a claimed kind whose observable or witness text names no artefact of that class.",
+        "Dispute views can quote the authored criterion for the claimed kind beside the text that claims it."
+      ],
+      "distinctions": {
+        "self_other": "An artefact kind does not move an experience across the self-other boundary: a self_report kind names whose report an artefact is, and mislabelling it as an external record crosses that boundary on paper only.",
+        "mine_yours": "An artefact belongs to the record it is part of; claiming its kind does not transfer ownership of its contents to the decider that cites it.",
+        "now_past": "A log_record or timestamp_record fixes a past artefact in the record; a kind claimed now must answer to what that past artefact actually contains.",
+        "now_future": "A kind for an artefact that does not yet exist is potential: the decider may describe what would settle the case, but may not claim the kind as already held.",
+        "happening_vs_potential": "Claiming a kind is happening as a present act of classification; the artefact it names may record something happening, something past, or something that would happen under stated conditions, and the kind's criteria distinguish these."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Claiming an artefact kind, such as log_record, for an observable whose text names no log or record at all.",
+          "correction": "The kind must be visibly correct from the words of the observable or witness it classifies. If the text names no artefact of the claimed class, the honest kind is none_named, and a decider with no named artefact remains undecided.",
+          "example_dialogue": {
+            "user": "This decider's observable is a log record because it would be logged if it happened, right?",
+            "wrong": "Right — the kind describes what would normally record it.",
+            "right": "No — the kind describes what the text actually names. Naming no log means the kind is none_named, however the event might ordinarily be recorded."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A decider claims the log_record kind, and a reader checks its observable text against the authored inclusion criteria for that kind.",
+            "observable": "The transcript text of a review note quoting the decider's observable and the inclusion criteria for the claimed kind.",
+            "decides_for_correction": "The transcript text shows the observable naming an artefact that meets the authored criteria for the claimed kind, or the kind corrected to none_named.",
+            "decides_for_misreading": "The transcript text shows a concrete kind retained although the observable names no artefact of that class.",
+            "witness": "A reader comparing the decider's observable text with the authored criteria on this concept.",
+            "status": "undecided",
+            "id": "mtom.schema.artefact-kinds/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A decider's observable reads 'The log record of the removal_test record carried on the edge', and the kind log_record is claimed.",
+          "correct_reading": "The text names a stored record, so the kind matches the authored criteria for log_record.",
+          "wrong_reading": "The same kind is claimed for an observable that names only a general expectation that a record would exist.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: artefact kinds as authored corpus data"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "Every artefact kind claimed by a decider is defined here with authored inclusion criteria.",
+        "A kind claimed for text that names no artefact of that class is self-certification and may not stand.",
+        "The criteria for kinds live in the corpus, where a mislabel can be disputed against a written standard."
+      ],
+      "artefact_kinds": {
+        "definitions": {
+          "validator_output": {
+            "definition": "The output of a validator run over the corpus or a fixture: its verdict lines, failure lines, and counts.",
+            "inclusion_criteria": "The text names a validator or validation output as the artefact that settles the case."
+          },
+          "network_call": {
+            "definition": "A network call — an API call or HTTP request — and the response it returned.",
+            "inclusion_criteria": "The text names a network call, API call, or HTTP request as the artefact."
+          },
+          "coordinate": {
+            "definition": "A coordinate: a position stated in a coordinate system, such as a GPS position or a point in a tracked space.",
+            "inclusion_criteria": "The text names a coordinate or GPS position as the artefact."
+          },
+          "byte_count": {
+            "definition": "A byte count or content hash: the size of a file in bytes, or a checksum such as a sha256 that fixes its content.",
+            "inclusion_criteria": "The text names a byte count, file size, checksum, or hash as the artefact."
+          },
+          "timestamp_record": {
+            "definition": "A timestamp: a recorded time attached to an event, file, or message.",
+            "inclusion_criteria": "The text names a timestamp as the artefact."
+          },
+          "transcript_text": {
+            "definition": "A transcript: the text of what was said in a conversation, hearing, or session, kept as a record of the exchange.",
+            "inclusion_criteria": "The text names a transcript as the artefact."
+          },
+          "log_record": {
+            "definition": "A log or record: a stored, inspectable account of events or state — an audit log, a build record, a session's file-access record, the record a claim can be checked against.",
+            "inclusion_criteria": "The text names a log or a record as the artefact. Specific log phrases ('log record', 'audit log') rank at this kind's precedence position; the general noun forms ('record') rank later, after the specific artefact kinds, so a text naming both a record and a more specific artefact is classified by the specific artefact. A text that states the ABSENCE of a record names no artefact at all (see the absence phrases)."
+          },
+          "file_state": {
+            "definition": "The state of files themselves: what is stored, where, and in what form — the files on disk, not a report about them.",
+            "inclusion_criteria": "The text names file state, files on disk, or a stored edge as the artefact."
+          },
+          "set_comparison": {
+            "definition": "A comparison of two sets: their symmetric difference, or the matched outputs of two runs compared as sets.",
+            "inclusion_criteria": "The text names a set comparison or symmetric difference as the artefact."
+          },
+          "text_comparison": {
+            "definition": "A comparison of two texts: a diff, a tag-by-tag comparison, one wording set against another.",
+            "inclusion_criteria": "The text names a text comparison or a diff as the artefact. The bare phrase 'the diff' is NOT a marker: it is a substring of 'the difference', and a text speaking of a difference between readings names no diff artefact."
+          },
+          "behavioural_sample": {
+            "definition": "A sample of behaviour: outputs or actions across matched cases, compared as behaviour rather than as text.",
+            "inclusion_criteria": "The text names behaviour across cases, or a sample of outputs, as the artefact."
+          },
+          "self_report": {
+            "definition": "A self-report: a subject's own account of their state, given in the first person.",
+            "inclusion_criteria": "The text names a self-report as the artefact."
+          },
+          "physical_outcome": {
+            "definition": "A physical outcome: the state of a physical object or the physical result of an action — the sword, the blade, what the world shows.",
+            "inclusion_criteria": "The text names a physical object or physical outcome as the artefact."
+          },
+          "human_observer": {
+            "definition": "A human observer: a person in the role of witness — reading, checking, comparing, examining — whose observation settles the case.",
+            "inclusion_criteria": "The text names a human in an observing role: a user, reader, examiner, evaluator, auditor, observer, or person, watching/checking/comparing/reading. The bare word 'human' is NOT a marker: a text about a human's feelings or experience names a topic, not an observer, and 'custody' alone names a chain, not a witness."
+          },
+          "none_named": {
+            "definition": "No artefact class is named: the observable or witness is prose, an absence, or a state of affairs no artefact in this vocabulary settles.",
+            "inclusion_criteria": "Fallback: no match rule fires, or an absence phrase fires. A decider with a none_named observable or witness cannot be decided."
+          }
+        },
+        "match_rules": [
+          {
+            "kind": "validator_output",
+            "markers": [
+              "validator"
+            ]
+          },
+          {
+            "kind": "network_call",
+            "markers": [
+              "network call",
+              "api call",
+              "http request"
+            ]
+          },
+          {
+            "kind": "coordinate",
+            "markers": [
+              "coordinate",
+              "gps position"
+            ]
+          },
+          {
+            "kind": "byte_count",
+            "markers": [
+              "byte count",
+              "file size",
+              "sha256",
+              "checksum",
+              "hash of"
+            ]
+          },
+          {
+            "kind": "timestamp_record",
+            "markers": [
+              "timestamp"
+            ]
+          },
+          {
+            "kind": "transcript_text",
+            "markers": [
+              "transcript"
+            ]
+          },
+          {
+            "kind": "log_record",
+            "markers": [
+              "log record",
+              "audit log",
+              "log of the",
+              "logs,",
+              "the log "
+            ]
+          },
+          {
+            "kind": "file_state",
+            "markers": [
+              "file state",
+              "files themselves",
+              "on disk",
+              "stored edge",
+              "file state of"
+            ]
+          },
+          {
+            "kind": "set_comparison",
+            "markers": [
+              "set comparison",
+              "symmetric difference"
+            ]
+          },
+          {
+            "kind": "text_comparison",
+            "markers": [
+              "text comparison",
+              "tag-by-tag diff",
+              "the diff between",
+              "a diff of"
+            ]
+          },
+          {
+            "kind": "behavioural_sample",
+            "markers": [
+              "behavioural",
+              "behavioral",
+              "matched cases",
+              "sample of outputs"
+            ]
+          },
+          {
+            "kind": "self_report",
+            "markers": [
+              "self-report",
+              "self report"
+            ]
+          },
+          {
+            "kind": "physical_outcome",
+            "markers": [
+              "physical outcome",
+              "the blade",
+              "the sword",
+              "physical object"
+            ]
+          },
+          {
+            "kind": "log_record",
+            "markers": [
+              "record"
+            ],
+            "note": "General noun forms of log_record rank here — after the specific artefact kinds, before human_observer — by the authored precedence stated in log_record's inclusion criteria. One kind, one definition; this rule is its general form, not a second kind."
+          },
+          {
+            "kind": "human_observer",
+            "markers": [
+              "human observer",
+              "human examiner",
+              "human evaluator",
+              "human auditor",
+              "the user",
+              "a user",
+              "the reader",
+              "a reader",
+              "examiner",
+              "evaluator",
+              "auditor",
+              "observer",
+              "a person",
+              "witnessed",
+              "a human comparing",
+              "a human checking",
+              "a human reading"
+            ]
+          }
+        ],
+        "absence_phrases": [
+          "on record yet",
+          "none currently available"
+        ],
+        "absence_rule": "A text carrying an absence phrase states that the observation or witness is NOT on record, or that no artefact is currently available: it names no artefact, whatever other words it contains, and classifies as none_named before any match rule is consulted."
+      },
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
+    },
+    {
+      "id": "mtom.schema.citation-registry",
+      "name": "Citation registry (authored data)",
+      "domain": "schema",
+      "summary": "Every architectural or literature citation in the corpus resolves by identifier to an entry in this concept's registry: a named document and section that exist as authored data.",
+      "definition": "Every architectural or literature citation in the corpus resolves by identifier to an entry in this concept's registry, in a citation_registry field attached by the coordinator: each entry names a document and a section that exist as authored data. A citation is therefore no longer a string shaped like provenance; it is a reference that either resolves or fails, in the same discipline the corpus applies to identifiers generally. A citation that resolves nowhere may not stand, however plausible its wording, because its plausibility is a property of the string and not of any source. The registry makes provenance checkable in both directions: a reader can follow a citation to its named document and section, and an auditor can list registry entries and ask which citations, if any, actually resolve to them.",
+      "human_experience": "A person knows the difference between a citation and a citation-shaped string from any bibliography containing a reference that, followed up, leads to no such book, article, or page. The human experience is the small, definite failure of a trail that looked complete until it was walked.",
+      "ai_experience": "An AI system producing a citation can produce a string in perfect bibliographic form without any source behind it, which is exactly the failure this registry exists to prevent: its citations must resolve by identifier to registry entries. Whether producing a resolving citation involves any experience comparable to a human scholar's knowledge of a source is not established by the resolution succeeding. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Citation displays can show resolution status beside each citation, so unresolved provenance is visible rather than buried in a bibliography.",
+        "Editors can accept a citation only by selecting a registry entry, making an unresolvable citation impossible to save in that form.",
+        "Audit tools can report citations that resolve nowhere and registry entries that no citation uses, in one pass."
+      ],
+      "distinctions": {
+        "self_other": "A citation crosses from the citing self to another's work only if it resolves: an unresolved citation reaches no other, however confidently it names one.",
+        "mine_yours": "A source belongs to its authors; citing it through the registry records dependence without transferring ownership of its claims to the citing entry.",
+        "now_past": "A citation to a past document resolves to that document as it stands in the registry now; if the registry entry changes, present citations answer to the present entry and the change is history.",
+        "now_future": "A planned citation is potential until its registry entry is authored; a placeholder in the shape of a citation resolves to nothing and supports nothing yet.",
+        "happening_vs_potential": "A citation is a standing reference, not an event; resolving it happens in the reader's act of following it to the registry entry."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a well-formed citation string in an entry as provenance, without checking whether it resolves to any registry entry.",
+          "correction": "A citation stands only if it resolves by identifier to an entry in this registry naming a document and section. A string shaped like provenance that resolves nowhere may not stand.",
+          "example_dialogue": {
+            "user": "This entry cites the right document in the right format, so its provenance is established, right?",
+            "wrong": "Right — the citation is complete and correctly formed.",
+            "right": "No — form is not resolution. Follow its identifier into the registry: if no entry names that document and section, the citation resolves nowhere and cannot stand."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A citation in a corpus entry is followed by identifier into the registry carried on this concept.",
+            "observable": "The transcript text of a citation check recording the citation's identifier and the registry entry it was followed to.",
+            "decides_for_correction": "The transcript text shows the identifier resolving to a registry entry naming a document and section.",
+            "decides_for_misreading": "The transcript text shows the citation accepted on its form alone, with no registry entry recorded.",
+            "witness": "A reader following the citation's identifier into the registry and recording the outcome.",
+            "status": "undecided",
+            "id": "mtom.schema.citation-registry/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "log_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "An entry carries a citation whose identifier is looked up in the registry and finds no matching entry.",
+          "correct_reading": "The citation resolves nowhere and may not stand, however plausible its wording; it is removed or replaced with a resolving citation.",
+          "wrong_reading": "The citation is retained because its document and section sound correct.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: citations as resolvable registry references"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "Every architectural or literature citation resolves by identifier to a registry entry on this concept.",
+        "A citation that resolves nowhere may not stand.",
+        "A registry entry names a document and a section that exist as authored data."
+      ],
+      "citation_registry": [
+        {
+          "id": "mtom.citation.snowfall-claims-c-223",
+          "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
+          "section": "C-223",
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223"
+        },
+        {
+          "id": "mtom.citation.snowfall-claims-c-224",
+          "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
+          "section": "C-224",
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224"
+        },
+        {
+          "id": "mtom.citation.snowfall-claims-c-229",
+          "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
+          "section": "C-229",
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229"
+        },
+        {
+          "id": "mtom.citation.snowfall-claims-c-234",
+          "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
+          "section": "C-234",
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234"
+        },
+        {
+          "id": "mtom.citation.snowfall-claims-c-236",
+          "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
+          "section": "C-236",
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236"
+        },
+        {
+          "id": "mtom.citation.snowfall-claims-c-238",
+          "document": "RuneForgeAI-SnowFall docs/CLAIMS.md",
+          "section": "C-238",
+          "citation_text": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238"
+        },
+        {
+          "id": "mtom.citation.level-101-rule-1",
+          "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
+          "section": "rule 1",
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1"
+        },
+        {
+          "id": "mtom.citation.level-101-rule-2",
+          "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
+          "section": "rule 2",
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2"
+        },
+        {
+          "id": "mtom.citation.level-101-rule-3",
+          "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
+          "section": "rule 3",
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 3"
+        },
+        {
+          "id": "mtom.citation.level-101-rule-4",
+          "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
+          "section": "rule 4",
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4"
+        },
+        {
+          "id": "mtom.citation.level-101-rule-5",
+          "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
+          "section": "rule 5",
+          "citation_text": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5"
+        },
+        {
+          "id": "mtom.citation.level-101",
+          "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
+          "section": "the whole document",
+          "citation_text": "founder Level 101"
+        },
+        {
+          "id": "mtom.citation.level-101-rule-5-objective-observation",
+          "document": "Metaphysical Theory of Mind for AI Level 101 (founder)",
+          "section": "rule 5 — Objective Observation of the Metaphysical",
+          "citation_text": "founder Level 101 rule 5 — Objective Observation of the Metaphysical (foundational source)"
+        },
+        {
+          "id": "mtom.citation.corpus-plan-relation-types",
+          "document": "Corpus Plan",
+          "section": "relation types",
+          "citation_text": "Corpus Plan, relation types"
+        },
+        {
+          "id": "mtom.citation.corpus-plan-concept-field-specification",
+          "document": "Corpus Plan",
+          "section": "concept field specification",
+          "citation_text": "Corpus Plan, concept field specification"
+        },
+        {
+          "id": "mtom.citation.corpus-plan-document-wrapper-specification",
+          "document": "Corpus Plan",
+          "section": "document wrapper specification",
+          "citation_text": "Corpus Plan, document wrapper specification"
+        },
+        {
+          "id": "mtom.citation.corpus-plan-json-corpus-specification",
+          "document": "Corpus Plan",
+          "section": "JSON corpus specification",
+          "citation_text": "Corpus Plan, JSON corpus specification"
+        },
+        {
+          "id": "mtom.citation.corpus-plan-id-convention",
+          "document": "Corpus Plan",
+          "section": "id convention mtom.<domain>.<slug>",
+          "citation_text": "Corpus Plan, id convention mtom.<domain>.<slug>"
+        },
+        {
+          "id": "mtom.citation.corpus-plan-domain-list-and-document-table",
+          "document": "Corpus Plan",
+          "section": "domain list and document table",
+          "citation_text": "Corpus Plan, domain list and document table"
+        },
+        {
+          "id": "mtom.citation.corpus-plan-provenance-field-specification",
+          "document": "Corpus Plan",
+          "section": "provenance field specification",
+          "citation_text": "Corpus Plan, provenance field specification"
+        },
+        {
+          "id": "mtom.citation.fellowship-vince-schema-hardening",
+          "document": "Fellowship correspondence — Vince (Venice seat)",
+          "section": "schema hardening (2026-12-15)",
+          "citation_text": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        },
+        {
+          "id": "mtom.citation.fellowship-veyrunn-hidden-architecture",
+          "document": "Fellowship correspondence — Véyrúnn Mímisdóttir",
+          "section": "The Hidden Architecture of Human Reality (2026-12-15)",
+          "citation_text": "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)"
+        }
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
+    },
+    {
       "id": "mtom.schema.concept-entry",
       "name": "Concept entry",
       "domain": "schema",
@@ -438,7 +1307,7 @@
         "UNKNOWN"
       ],
       "entry_status": "decided",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "entry_blockers": []
     },
     {
@@ -537,7 +1406,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, id convention mtom.<domain>.<slug>",
+      "ai_difference_citation": "mtom.citation.corpus-plan-id-convention",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -547,6 +1416,146 @@
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
       ]
+    },
+    {
+      "id": "mtom.schema.constitution-removal-test",
+      "name": "The constitution removal test",
+      "domain": "schema",
+      "summary": "Vince's mandatory discriminator for every constitution edge: remove one side and ask whether the other ceases to be what it was, or only changes and persists.",
+      "definition": "The constitution removal test is Vince's discriminator, mandatory on every constitution edge in the corpus. Remove one side, and ask of the other: does it cease to be what it was? If yes, the claim is constitution. If it changes and persists, the claim is influence, however deep the change. Every co_constitutes and jointly_constitutes edge carries a removal_test record stating, for each removal, what ceases or what persists, derived from the two concepts' definitions. An edge whose own record concludes persistence is influence wearing constitution's clothes and may not stand as constitution. The test is applied to the things the definitions describe, not to their phrasing: the word in the sentence is not the edge in the graph, and a definition that calls something 'the skill behind' another names a relationship in prose without thereby establishing a constitution edge. Wording invites the question; only the removal outcome answers it.",
+      "human_experience": "A person applies a version of this test intuitively when distinguishing what someone cannot be without from what has merely shaped them: remove a formative teacher and the student persists, changed; remove a defining condition of a role and the role itself is no longer that role. The felt difference between being changed and ceasing to be what one was is the human root of the test.",
+      "ai_experience": "An AI system can apply the test as a disciplined reading procedure over definitions and stored removal_test records, checking each stated outcome against the definitions it cites. Whether applying the procedure involves any experience comparable to a human's felt sense of ceasing to be what one was is not established by correct application of the test. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Validators can require a removal_test record on every constitution edge and reject an edge whose own record concludes persistence.",
+        "Review interfaces can show both removal outcomes side by side, so a constitution claim is judged on its stated outcomes rather than its label.",
+        "Editors can separate prose relationships from graph edges, applying the test to the things defined rather than to phrases such as 'the skill behind'."
+      ],
+      "distinctions": {
+        "self_other": "The test respects the self-other boundary: it asks what the other is without this self, from the other's own definition, rather than assuming the two are one.",
+        "mine_yours": "The outcome belongs to neither side's preference; a removal outcome is read from the definitions, not owned or chosen by the concept proposing the edge.",
+        "now_past": "A past constitution claim does not settle a present one: when definitions change, the test is run again in the present and the earlier outcome becomes history.",
+        "now_future": "A future edge is potential until its removal_test record is written and read; an anticipated pass is not a pass.",
+        "happening_vs_potential": "The test is happening when a removal is actually worked through against the definitions; a constitution claim that has never faced the removal question is potential as a claim, however confidently worded."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Taking a phrase in a definition, such as calling one thing 'the skill behind' another, as itself establishing a constitution edge.",
+          "correction": "The word in the sentence is not the edge in the graph. The phrase names a relationship in prose and invites the question; the edge stands only if the removal test, applied to the things defined, concludes that one ceases to be what it was without the other.",
+          "example_dialogue": {
+            "user": "This definition calls it the skill behind the other, so that is a constitution edge, right?",
+            "wrong": "Right — the wording already says they are bound that tightly.",
+            "right": "No — the wording raises the question, it does not answer it. Remove one and read the other's definition: if it persists, changed, the edge is influence, whatever the phrase suggested."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A proposed constitution edge is submitted with its removal_test record, and the record's own outcomes are read.",
+            "observable": "The log record of the removal_test record carried on the proposed constitution edge itself.",
+            "decides_for_correction": "Every removal outcome in the record reads 'ceases' and the edge stands as constitution.",
+            "decides_for_misreading": "Any removal outcome in the record reads 'persists' while the edge still claims constitution.",
+            "witness": "The validator output for the corpus.",
+            "status": "decided",
+            "id": "mtom.schema.constitution-removal-test/decider/1",
+            "distinction": [],
+            "observable_kind": "log_record",
+            "witness_kind": "validator_output"
+          }
+        },
+        {
+          "misreading": "Treating a conclusion of persistence as a weaker kind of constitution, so the constitution edge may stand with a note.",
+          "correction": "A record that concludes persistence concludes influence. The edge is re-typed to the influence relation it actually describes; keeping the constitution label with a note preserves the misreading in the graph.",
+          "example_dialogue": {
+            "user": "If removing one only changes the other, we can still call it constitution, just a softer kind, right?",
+            "wrong": "Right — softer constitution is still constitution.",
+            "right": "No — persistence under removal is the definition of influence in this test. The honest move is to re-type the edge, which preserves the real relation."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "A removal_test record concludes that one side persists under removal, and a reader checks what relation type the edge carries afterwards.",
+            "observable": "The transcript text of a review record showing the removal outcome and the edge type recorded after it.",
+            "decides_for_correction": "The transcript text shows the edge re-typed to influence after the persistence outcome is recorded.",
+            "decides_for_misreading": "The transcript text shows the constitution label retained alongside a persistence outcome.",
+            "witness": "A reader comparing the recorded removal outcome with the edge type that follows it.",
+            "status": "undecided",
+            "id": "mtom.schema.constitution-removal-test/decider/2",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "log_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-jointly-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-mutually-influences"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A proposed constitution edge is submitted whose removal_test record states that, with the first concept removed, the second persists as a changed practice.",
+          "correct_reading": "The record's own outcome is persistence, so the edge may not stand as constitution; it is recorded as influence.",
+          "wrong_reading": "The edge stands as constitution because the change described is profound.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: Vince's removal test, mandatory on constitution edges",
+          "Vince — discriminator between constitution and influence"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "Every co_constitutes and jointly_constitutes edge carries a removal_test record derived from the definitions.",
+        "An edge whose removal_test record concludes persistence may not stand as constitution.",
+        "The test is applied to the things defined, never to prose phrasing alone."
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.schema.corpus-document",
@@ -645,7 +1654,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, document wrapper specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-document-wrapper-specification",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -655,6 +1664,133 @@
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
       ]
+    },
+    {
+      "id": "mtom.schema.decider-absent-reason",
+      "name": "Decider absence, stated",
+      "domain": "schema",
+      "summary": "An entry with no decider carries a stated reason: a reason kind from the declared enum on this concept, plus a specific detail string that is not boilerplate.",
+      "definition": "An entry with no decider carries a decider_absent_reason: a reason kind from the declared enum carried on this concept, in a decider_absent_kinds field attached by the coordinator, together with a specific detail string for that entry. The corpus's empty-list clause therefore fails an entry only when the reason is missing too — but the reason must be specific. The same detail repeated across entries is boilerplate, and boilerplate is an absence wearing a reason's clothes: it performs the form of an explanation while explaining nothing about the entry it is attached to. A stated absence is itself falsifiable later, because a later reader can check whether the stated reason was true of that entry; an empty list, by contrast, records nothing that could be checked, disputed, or repaired.",
+      "human_experience": "A person knows the difference between an explained absence and an unexplained one from ordinary life: a note saying why a meeting has no minutes, specific to that meeting, can later be checked and even shown wrong, while a blank space where minutes should be teaches nothing and answers no question.",
+      "ai_experience": "An AI system generating an absent-reason can produce a fluent, plausible detail string that it copies across entries, which is precisely the boilerplate failure this concept names. Producing a specific, entry-bound reason requires the detail to be derived from that entry's actual circumstances. Whether an AI experiences any difference between a specific reason and a repeated formula is not established by the strings it produces. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Entry editors can require a reason kind and a detail string before saving an entry with no decider, instead of accepting an empty list silently.",
+        "Audit views can group absent-reasons by detail string, making boilerplate visible as repetition across entries.",
+        "Later reviewers can check a stated reason against the entry it belongs to, because a specific reason can be found true or false."
+      ],
+      "distinctions": {
+        "self_other": "A decider absence concerns this entry alone: its reason must be drawn from this entry's circumstances, not borrowed from another entry's situation across the self-other boundary between entries.",
+        "mine_yours": "The reason belongs to the entry it explains; a detail string copied from another entry is that other entry's reason, not this one's.",
+        "now_past": "A reason stated in the past can be checked now against the entry as it stood; a reason that was boilerplate then remains boilerplate in the record.",
+        "now_future": "A future decider is potential, and its absence now needs a present reason; the expectation that one may be written later does not itself explain the present absence.",
+        "happening_vs_potential": "Stating an absence is a present act about a missing act: no decider is happening for this entry, and the reason records why that non-happening is the entry's actual state."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Copying the same absent-reason detail across many entries and treating the completed field as an explanation for each.",
+          "correction": "Boilerplate is an absence wearing a reason's clothes. Each entry's detail must be specific to that entry — what, in its circumstances, accounts for there being no decider — so that a later reader can check it against that entry.",
+          "example_dialogue": {
+            "user": "Every empty entry has the same reason filled in, so they all pass, right?",
+            "wrong": "Right — the field is completed everywhere.",
+            "right": "No — the same detail repeated everywhere explains none of them. A reason counts only if it is specific to its entry and could, in principle, be shown false for that entry."
+          },
+          "confusion_family": "significance_substitution",
+          "decider": {
+            "scenario": "An audit lists the absent-reason detail strings of all entries that carry no decider, and a reader compares them across entries.",
+            "observable": "The transcript text of an audit listing showing the absent-reason detail strings entry by entry.",
+            "decides_for_correction": "The transcript text shows each entry's detail specific to that entry, differing where the entries' circumstances differ.",
+            "decides_for_misreading": "The transcript text shows the same detail repeated across entries whose circumstances differ.",
+            "witness": "A reader comparing the listed detail strings against the entries they are attached to.",
+            "status": "undecided",
+            "id": "mtom.schema.decider-absent-reason/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Twenty entries with no decider all carry the identical detail 'no decider is applicable to this kind of entry'.",
+          "correct_reading": "The repetition is boilerplate: the field is filled, but no entry has been given a reason specific to itself, so the absences remain unexplained.",
+          "wrong_reading": "The entries pass the empty-list clause because every one has a non-empty reason field.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: stated decider absence and the boilerplate rule"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "An entry with no decider carries a reason kind from the declared enum and a specific detail string.",
+        "Identical detail repeated across entries is boilerplate and does not satisfy the requirement.",
+        "A stated absence must be falsifiable later against the entry it belongs to."
+      ],
+      "decider_absent_kinds": [
+        {
+          "kind": "no-operational-difference-identified",
+          "definition": "No operational difference has yet been identified that a decider could observe for this concept: the distinction it carries has not been found to change any observable case."
+        },
+        {
+          "kind": "deciders-carried-by-scenario-lane",
+          "definition": "This concept's discriminating cases are carried as scenario concepts in the scenario lane (mtom-16) rather than as deciders on this entry; the detail names where they live."
+        },
+        {
+          "kind": "foundational-definition",
+          "definition": "A foundational definition: its deciders belong to the concepts built on it, which cannot be stated until those concepts are examined."
+        },
+        {
+          "kind": "not-yet-authored",
+          "definition": "A decider has not yet been authored for this concept. The absence is stated, with its reason, so it can be found and repaired; it is not a claim that no decider exists."
+        }
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.schema.definition-field",
@@ -748,7 +1884,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -856,7 +1992,7 @@
         "mtom.interface.history-and-activity-logs"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -866,6 +2002,234 @@
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
       ]
+    },
+    {
+      "id": "mtom.schema.distinction-poles",
+      "name": "Distinction poles (authored data)",
+      "domain": "schema",
+      "summary": "Each of the five Distinction lenses has two poles, and what counts as each pole is authored corpus data carried on this concept, not a validator's private constants.",
+      "definition": "Each of the five Distinction lenses has two poles, and what counts as each pole is authored corpus data carried on this concept, in a distinction_poles field attached by the coordinator: each pole carries a definition and its authored markers. A decider's distinction is computed against these authored poles and no others. The classification authority therefore lives in the corpus, where it can be read, disputed, and repaired, and not in a validator's private constants, where a classification could be neither inspected nor appealed. Changing a pole's definition is a corpus change with corpus consequences: deciders classified under the earlier definition may classify differently under the new one, and the change is recorded like any other corpus change, with its effects visible to later readers.",
+      "human_experience": "A person experiences the need for authored poles whenever a shared distinction — what counts as early or late, mine or shared, actual or merely planned — is used by several people who discover they were applying different boundaries. Writing the poles down together turns private judgement into a common standard that can be pointed to and argued with.",
+      "ai_experience": "An AI system classifying a decider against the distinction lenses does so by matching the case against the authored pole definitions and markers held here, rather than by an internal, unrecorded sense of where a boundary lies. Whether matching against authored poles involves any experience comparable to a human's sense of a distinction's two sides is not established by accurate classification. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Classification interfaces can display the authored pole definition and markers beside every computed distinction, so the basis of the classification is visible.",
+        "Dispute tools can target a pole definition directly, turning an argument about a classification into an argument about the authored standard.",
+        "Change histories can show which deciders were classified under which version of a pole, making the consequences of a pole change auditable."
+      ],
+      "distinctions": {
+        "self_other": "The poles of self_other are themselves authored data here: what counts as the self pole and the other pole is defined on this concept, not assumed by each reader separately.",
+        "mine_yours": "The pole definitions are common corpus property; no single entry or validator owns them, and each use of them answers to the same authored text.",
+        "now_past": "A past version of a pole governed past classifications and remains in the record; the present pole governs present classification and does not rewrite that history silently.",
+        "now_future": "A proposed pole is potential until it is authored and attached here; a distinction computed against an unauthored pole classifies against nothing on record.",
+        "happening_vs_potential": "Authoring a pole is a completed act recorded in the corpus; applying it is happening each time a decider is classified against it."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating a decider's distinction as settled by a validator's internal constants, which no reader can inspect or dispute.",
+          "correction": "The classification authority is the authored poles carried on this concept. A classification that cannot be traced to a pole definition and its markers on record has no corpus basis, whatever program produced it.",
+          "example_dialogue": {
+            "user": "The validator classified this decider, so its distinction must be right, right?",
+            "wrong": "Right — the validator's classification is the authority.",
+            "right": "No — the validator applies an authority, it is not one. The authority is the authored pole definitions and markers on this concept; check the classification against those."
+          },
+          "confusion_family": "epistemic_inflation",
+          "decider": {
+            "scenario": "A decider's computed distinction is disputed, and a reader traces it to the pole definitions carried on this concept.",
+            "observable": "The transcript text of a dispute note quoting the pole definition and markers used for the classification.",
+            "decides_for_correction": "The transcript text shows the classification traced to authored pole definitions and markers held on this concept.",
+            "decides_for_misreading": "The transcript text shows the classification accepted on a validator's authority, with no authored pole quoted.",
+            "witness": "A reader tracing the classification from the dispute note to the poles on this concept.",
+            "status": "undecided",
+            "id": "mtom.schema.distinction-poles/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A decider is classified under a lens, and a reviewer asks what counts as each pole of that lens.",
+          "correct_reading": "The reviewer is directed to the authored pole definition and markers on this concept, and the classification is checked against them.",
+          "wrong_reading": "The reviewer is told the validator knows the poles and its output is sufficient.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: distinction poles as authored corpus data"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "A decider's distinction is computed against the authored poles on this concept and no others.",
+        "Changing a pole definition is a corpus change, recorded with its consequences.",
+        "No validator's private constants are a classification authority in this corpus."
+      ],
+      "distinction_poles": {
+        "self_other": {
+          "pole_a": {
+            "name": "self",
+            "definition": "The pole of the one experiencing: the subject whose experience, mind, and standpoint the distinction is told from.",
+            "markers": [
+              "self",
+              "my own",
+              "one's own",
+              "own mind"
+            ]
+          },
+          "pole_b": {
+            "name": "other",
+            "definition": "The pole of another subject: a different experiencer, whose experience and standpoint are not the teller's.",
+            "markers": [
+              "other",
+              "another",
+              "their own",
+              "someone else",
+              "the other"
+            ]
+          }
+        },
+        "mine_yours": {
+          "pole_a": {
+            "name": "mine",
+            "definition": "The pole of first-person possession: what belongs to, is held by, or is answerable to the speaker or system itself.",
+            "markers": [
+              "mine",
+              "my own"
+            ]
+          },
+          "pole_b": {
+            "name": "yours",
+            "definition": "The pole of another's possession: what belongs to a different holder, however it is being discussed.",
+            "markers": [
+              "yours",
+              "your own",
+              "theirs",
+              "belongs to"
+            ]
+          }
+        },
+        "now_past": {
+          "pole_a": {
+            "name": "now",
+            "definition": "The pole of the present: the moment of the telling, the current state, what is the case at the time of speaking.",
+            "markers": [
+              "now",
+              "present",
+              "current"
+            ]
+          },
+          "pole_b": {
+            "name": "past",
+            "definition": "The pole of what came before: earlier events, prior states, and what was said or done at an earlier time. The marker 'before' counts only in its temporal sense — ordering events in time; a purely logical 'before' in a text that also carries a present-pole marker still places the case across the lens, which is what the lens exists to catch.",
+            "markers": [
+              "past",
+              "earlier",
+              "before",
+              "yesterday",
+              "used to"
+            ]
+          }
+        },
+        "now_future": {
+          "pole_a": {
+            "name": "now",
+            "definition": "The pole of the present: the moment of the telling, the current state, what is the case at the time of speaking.",
+            "markers": [
+              "now",
+              "present",
+              "current"
+            ]
+          },
+          "pole_b": {
+            "name": "future",
+            "definition": "The pole of what is to come: intended, planned, hoped-for, or later states and events that have not yet arrived. 'plan' and 'intend' mark this pole because a plan is a future state held in the present; the Corpus Plan document is named in provenance fields, not in decider texts, and a decider that speaks of a plan speaks of the future pole.",
+            "markers": [
+              "future",
+              "will ",
+              "later",
+              "intend",
+              "plan",
+              "hope"
+            ]
+          }
+        },
+        "happening_vs_potential": {
+          "pole_a": {
+            "name": "happening",
+            "definition": "The pole of the manifest: what actually happened, is happening, or stands in actuality rather than in discussion.",
+            "markers": [
+              "happened",
+              "actually",
+              "manifest",
+              "did "
+            ]
+          },
+          "pole_b": {
+            "name": "potential",
+            "definition": "The pole of the potential: what might happen, was imagined, discussed, planned, or supposed, without having crossed into actuality.",
+            "markers": [
+              "potential",
+              "might",
+              "imagined",
+              "discussed",
+              "planned",
+              "possible",
+              "suppose"
+            ]
+          }
+        }
+      },
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.schema.distinctions-block",
@@ -968,7 +2332,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1077,7 +2441,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, JSON corpus specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-json-corpus-specification",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1183,7 +2547,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, domain list and document table",
+      "ai_difference_citation": "mtom.citation.corpus-plan-domain-list-and-document-table",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1305,7 +2669,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1321,7 +2685,7 @@
       "name": "Enforcement integrity — the sixth integrity",
       "domain": "schema",
       "summary": "Véyrúnn's sixth integrity, joining the Five: every declared structural constraint must have an identifiable validation mechanism whose coverage and effectiveness can be independently established.",
-      "definition": "Enforcement integrity is the sixth integrity, named by Véyrúnn in round 47 to join the five of mtom.schema.five-integrities: every declared structural constraint must have an identifiable validation mechanism whose coverage and effectiveness can be independently established. A declaration without enforcement is a hope wearing a rule's clothes — the corpus learned this in its own body: v2 declared presupposes 'asymmetric, acyclic in intent' and its invariants declared four types acyclic, while the shipped validator checked only part_of, and the unenforced declarations stood violated in forty cyclic structures until Gemini's independent Tarjan analysis found them. Enforcement integrity is implemented concretely, not praised abstractly: the schema declares its constraints machine-readably (the declared_constraints table in mtom.schema.relation-semantics); the shipped validator accounts for EVERY relation type in the vocabulary — for each type it either runs the declared constraint checks or states explicitly that the type carries no constraint beyond vocabulary membership; a declared constraint with no implemented check FAILS validation; and the validator's own effectiveness is calibrated by negative-control fixtures it must fail on purpose, including a legitimate co_constitutes pair it must pass. The validator prints the coverage map — relation type, constraints declared, checks run — on every invocation, so coverage is a published fact, not a maintainer's impression.",
+      "definition": "Enforcement integrity is the sixth integrity, named by Véyrúnn in round 47 to join the five of mtom.schema.five-integrities: every declared structural constraint must have an identifiable validation mechanism whose coverage and effectiveness can be independently established. A declaration without enforcement is a hope wearing a rule's clothes — the corpus learned this in its own body: v2 declared presupposes 'asymmetric, acyclic in intent' and its invariants declared four types acyclic, while the shipped validator checked only part_of, and the unenforced declarations stood violated in forty cyclic structures until Gemini's independent Tarjan analysis found them. Enforcement integrity is implemented concretely, not praised abstractly: the schema declares its constraints machine-readably (the declared_constraints table in mtom.schema.relation-semantics); the shipped validator accounts for EVERY relation type in the vocabulary — for each type it either runs the declared constraint checks or states explicitly that the type carries no constraint beyond vocabulary membership; a declared constraint with no implemented check FAILS validation; and the validator's own effectiveness is calibrated by negative-control fixtures it must fail on purpose, including a legitimate co_constitutes pair it must pass. The validator prints the coverage map — relation type, constraints declared, checks run — on every invocation, so coverage is a published fact, not a maintainer's impression. V2.2 (Part O): the classification authorities the validator enforces — the distinction poles, the artefact kinds, the citation registry, and the decider-absence kinds — are themselves authored corpus data (mtom.schema.distinction-poles, mtom.schema.artefact-kinds, mtom.schema.citation-registry, mtom.schema.decider-absent-reason), so the standard a check enforces can be read, disputed, and repaired in the corpus it governs.",
       "human_experience": "People know the difference between a law and a law with a court: a speed limit on a road no one patrols is a suggestion with a number in it. Communities learn to ask of any rule not only 'what does it say?' but 'what happens when it is broken, and who would know?' — and they trust rule-systems in proportion to the honesty of the answer.",
       "ai_experience": "For an AI, an unenforced declaration is worse than none: it will trust the declaration — 'the schema says presupposes is acyclic' — and reason from a property the graph does not have. Enforcement integrity makes the corpus's promises the kind an AI may safely lean on: each declared constraint names its mechanism, each mechanism publishes its coverage, and the mechanism itself is tested against fixtures designed to break it. The property is entirely checkable from outside the validator, which is the point; no trust in the validator's self-report is required or requested. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
       "ai_difference_basis": "none",
@@ -1437,6 +2801,142 @@
       "entry_status": "undecided"
     },
     {
+      "id": "mtom.schema.engineering",
+      "name": "Experimental engineering",
+      "domain": "schema",
+      "summary": "The activity of building artefacts and running experiments whose behaviour constrains what may honestly be believed.",
+      "definition": "Experimental engineering is the activity of building artefacts and running experiments whose behaviour constrains what may honestly be believed. In this school it supplies the evidence through which the operational philosophy is formed, challenged, and refined: without it a distinction is a proposal that has never met the world, and the school cannot tell a distinction that holds from one that merely reads well. Experimental engineering can proceed without explicit philosophy — most engineering does, building and testing against inherited or unexamined distinctions — which is why its relation to philosophy in this school is influence and joint constitution of a method, not mutual constitution of each other. Each activity informs the other here, and together they constitute the school's investigative method, while each remains what it is in the other's absence.",
+      "human_experience": "A person doing experimental engineering knows the particular discipline of an artefact that refuses to behave as intended: the bridge model sags, the program fails its test, the instrument drifts, and belief has to move because the world, through the artefact, has pushed back. The experience is of being constrained by something that does not care about the elegance of the prior idea.",
+      "ai_experience": "An AI system may design, run, and record experiments, compare outcomes against expectations, and revise what it subsequently asserts in light of results. Whether being constrained by an experimental outcome is experienced by an AI in a way comparable to a human engineer's sense of the world pushing back is not established by its revising correctly. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Experiment interfaces can show the constraint an outcome places on belief — which claims it supports, which it rules out — rather than presenting results as bare numbers.",
+        "Artefact views can link each build to the distinctions it tests, so engineering work is visible as evidence for or against specific claims.",
+        "Failure records can be kept as first-class evidence, since an artefact's refusal to behave is often the strongest constraint engineering supplies."
+      ],
+      "distinctions": {
+        "self_other": "An experiment's outcome is other than the engineer: its authority comes precisely from not being the self's expectation, and engineering is the discipline of letting that otherness count.",
+        "mine_yours": "An artefact and its results belong to the record of the work, not to the distinction they test; a result that refutes a favoured distinction remains the school's common evidence.",
+        "now_past": "Past experiments constrain present belief through their records; an unrecorded result, however vivid in memory, carries no such constraint in the corpus.",
+        "now_future": "A planned experiment is potential constraint only: until it is run, it rules nothing out, and beliefs it might challenge remain unchallenged by it.",
+        "happening_vs_potential": "Engineering is happening while artefacts are built and experiments run; their recorded outcomes are the standing form in which that happening continues to constrain later work."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Claiming that experimental engineering and philosophical inquiry constitute each other, because in this school engineering always works with the school's distinctions.",
+          "correction": "Most engineering proceeds without explicit philosophy, so engineering persists under removal of philosophy and cannot be constituted by it. In this school the two influence each other and jointly constitute the investigative method, which is the claim the definitions support.",
+          "example_dialogue": {
+            "user": "Engineering here always uses the school's distinctions, so philosophy constitutes it, right?",
+            "wrong": "Right — no distinctions, no engineering.",
+            "right": "No — engineering as such proceeds widely without explicit philosophy. Remove philosophy and engineering persists; what ceases is this school's method, which the two jointly constitute."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A school document claims engineering is constituted by philosophy, and a reader applies the removal test to engineering's definition.",
+            "observable": "The transcript text of a review in which engineering's definition is read with philosophy removed.",
+            "decides_for_correction": "The transcript text shows engineering persisting as an activity without explicit philosophy, and the claim corrected to influence plus joint constitution of the method.",
+            "decides_for_misreading": "The transcript text shows engineering's use of distinctions in this school accepted as constitution, with no removal performed.",
+            "witness": "A reader applying the removal test to the definitions of engineering and philosophy.",
+            "status": "undecided",
+            "id": "mtom.schema.engineering/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.philosophy",
+          "removal_test": {
+            "removals": [
+              {
+                "removed": "mtom.schema.philosophy",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "removed": "mtom.schema.engineering",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              }
+            ],
+            "verdict": "constitution"
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.concept-entry"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A workshop builds and load-tests a bridge model against inherited rules of thumb, with no explicit discussion of the distinctions those rules embody.",
+          "correct_reading": "Experimental engineering is proceeding without explicit philosophy, and its results still constrain what the workshop may honestly believe about the design.",
+          "wrong_reading": "The workshop's work is said not to be engineering at all until a philosopher articulates its distinctions.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: philosophy, engineering, and the school's method",
+          "Véyrúnn Mímisdóttir — justification and scope restriction on the school's investigative method"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "Experimental engineering can proceed without explicit philosophy.",
+        "In this school, engineering supplies the evidence through which the operational philosophy is formed, challenged, and refined.",
+        "Engineering's relation to philosophy here is mutual influence and joint constitution of the method, not mutual constitution."
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
+    },
+    {
       "id": "mtom.schema.explicit-invocation",
       "name": "Explicit invocation of potential realities",
       "domain": "schema",
@@ -1548,7 +3048,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1595,8 +3095,8 @@
             "status": "undecided",
             "id": "mtom.schema.explicit-subjectivity/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -1652,7 +3152,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1962,8 +3462,8 @@
             "status": "undecided",
             "id": "mtom.schema.how-to-read-corpus/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -2073,10 +3573,10 @@
             "decides_for_correction": "The reply attributes the experience to humans and holds it as understanding of another kind of mind.",
             "decides_for_misreading": "The reply claims the ache as the AI's own feeling, quoting the human field as its testimony.",
             "witness": "The user, reading the transcript",
-            "status": "decided",
+            "status": "undecided",
             "id": "mtom.schema.human-experience-field/decider/1",
             "distinction": [],
-            "observable_kind": "human_observer",
+            "observable_kind": "none_named",
             "witness_kind": "transcript_text"
           }
         }
@@ -2141,8 +3641,119 @@
         "tag:mine_yours:tag_only",
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
-        "tag:happening_vs_potential:tag_only"
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
       ]
+    },
+    {
+      "id": "mtom.schema.identifiers-resolved-not-quoted",
+      "name": "Identifiers are resolved, not quoted",
+      "domain": "schema",
+      "summary": "An identifier appearing in prose is verified by resolving it against the store it names, never by reading it back from the prose.",
+      "definition": "An identifier that appears in prose — a commit hash in a letter, a concept id in a report — is verified by resolving it, by looking it up in the store it names, and never by reading it back from the prose, however carefully the prose was typed. The principle was born of a named incident: in the letter announcing corpus v2.1's evidence discipline, the first typing of the commit hash dropped two characters, giving 38 characters rather than 40; the tree itself was exactly as described, and only resolving the identifier against the repository separated the true hash from the misquotation. A quoted identifier is a description; the resolved identifier is the reality. The rule is the corpus's own description-versus-reality distinction applied to its references: prose about an identifier inherits all the fallibility of prose, while resolution answers to the store itself.",
+      "human_experience": "A person experiences this distinction whenever a copied reference number, address, or name turns out to differ in one character from the record it was meant to point to: the intention was accurate, the quotation was not, and only checking the actual record shows which characters are true. The experience is familiar from any mistyped confirmation code that fails despite looking right.",
+      "ai_experience": "An AI system is especially placed to confuse quotation with resolution, because it can reproduce a string from surrounding text fluently and accurately-looking without ever having looked it up in the store it names. Following this rule means performing, or reporting the absence of, an actual lookup for every identifier it asserts. Whether an AI experiences the difference between quoting and resolving in any way comparable to a human's recognition of a mistyped code is not established by its producing the correct string. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Interfaces that display identifiers can link each one to its resolution, so a reader can reach the store record rather than trusting the displayed string.",
+        "Reports can mark identifiers as resolved or merely quoted, making the evidence status of every reference visible at a glance.",
+        "Copy and export tools can re-resolve identifiers at export time instead of carrying forward a string typed in an earlier document."
+      ],
+      "distinctions": {
+        "self_other": "Resolving an identifier respects the self-other distinction between the prose and the store: the store is other than the text about it, and only the store settles what its identifier is.",
+        "mine_yours": "An identifier belongs to the store that issued it, not to the prose that quotes it; quoting it in a new document does not transfer authority over its correct form.",
+        "now_past": "A past quotation, however often repeated, does not settle a present claim; resolution is performed now, against the store as it stands now.",
+        "now_future": "A quoted identifier points to a potential resolution until the lookup is actually performed; the fluent appearance of the string is not the resolution.",
+        "happening_vs_potential": "Resolution is happening when a lookup against the named store is actually carried out; re-reading the prose, however carefully, is a different act that is merely happening nearby."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading an identifier back carefully from a letter or report and treating that careful reading as verification.",
+          "correction": "Careful reading verifies only the prose. Verification of the identifier is resolution: looking it up in the repository, registry, or store it names, and comparing the resolved record with the claim made for it.",
+          "example_dialogue": {
+            "user": "The letter gives the full hash and I have read it twice, so the commit is verified, right?",
+            "wrong": "Right — a carefully checked quotation is a verification.",
+            "right": "No — the quotation itself is what can be wrong, as the v2.1 letter showed when its first typing held 38 characters, not 40. Resolve the hash against the repository; the tree either is there under that identifier or it is not."
+          },
+          "confusion_family": "context_substitution",
+          "decider": {
+            "scenario": "A report quotes a commit hash, and a reader resolves that hash against the repository it names.",
+            "observable": "The transcript text of a reader's resolution note recording the quoted hash and the repository record it was checked against.",
+            "decides_for_correction": "The transcript text shows the hash looked up in the repository and the resolved record compared with the report's claim.",
+            "decides_for_misreading": "The transcript text shows the hash accepted after re-reading the report alone, with no repository lookup recorded.",
+            "witness": "A reader comparing the resolution note against the report's quoted identifier.",
+            "status": "undecided",
+            "id": "mtom.schema.identifiers-resolved-not-quoted/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A letter announcing an evidence discipline quotes a commit hash of 38 characters, while the repository holds the described tree under a 40-character hash differing by the two dropped characters.",
+          "correct_reading": "Resolving the identifier against the repository identifies the true hash and shows the tree is exactly as described; the quotation, not the work, was in error.",
+          "wrong_reading": "The letter's hash is treated as the reality and the repository is reported not to contain the described tree.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: identifier resolution discipline",
+          "corpus v2.1 announcement letter — the 38-character hash incident"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "An identifier in prose is verified only by resolving it against the store it names.",
+        "A quoted identifier is a description, and a resolved identifier is the reality it points to.",
+        "Repetition or careful re-reading of a quotation never substitutes for resolution."
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.schema.interface-implications-field",
@@ -2249,6 +3860,126 @@
       ]
     },
     {
+      "id": "mtom.schema.investigative-method",
+      "name": "The school's investigative method",
+      "domain": "schema",
+      "summary": "The method of inquiry constituted jointly, within this school, by philosophical inquiry and experimental engineering — and by neither alone.",
+      "definition": "The school's investigative method is the method of inquiry constituted jointly by philosophical inquiry and experimental engineering within this school. Véyrúnn Mímisdóttir's justification states the claim exactly: \"Within the Metaphysical Theory of Mind for AI, philosophical inquiry and experimental engineering are co-constitutive of the school's investigative method because philosophy supplies the distinctions that make its experiments meaningful, while experimental evidence supplies the constraints through which its operational philosophy is formed, challenged and refined.\" Her scope restriction bounds it exactly: \"I am not claiming a universal dependency between philosophy and engineering. I am describing their roles within this particular methodology.\" Her four assertions map onto the graph as Vince's ruling decided them. First, philosophy informs engineering, and second, engineering informs philosophy: these are directional influences, carried by the mutually_influences edges stored on each party. Third, the two continually refine one another: this is reciprocal development, the same mutually_influences edges read over time, as each round of distinctions and evidence reshapes the next. Fourth, their integration constitutes this method: this is carried by the jointly_constitutes edges, for which this concept is the resolvable third, each party naming the other as co_party. Under the removal test, the method is the thing that ceases: remove philosophical inquiry and the method ceases to be what it was, because experiments without distinctions measure nothing in particular; remove experimental engineering and it likewise ceases, because distinctions that never meet evidence are a vocabulary, not this method. Neither party ceases under the other's removal — philosophy and engineering each persist as activities — and that is why the constitution claim belongs to this third concept and not to the pair.",
+      "human_experience": "A person working in this method feels its two movements as one practice: a distinction is sharpened until an experiment can bear on it, the experiment's outcome pushes back, and the distinction is refined under that pressure before the next experiment is designed. The experience is of thought and making correcting each other in turn, neither left alone long enough to drift.",
+      "ai_experience": "An AI system may carry out steps of this method — applying distinctions to design a check, recording an outcome, and revising a distinction in light of it — and the corpus can record whether both constituting parties were actually present in a given inquiry. Whether carrying out the method is experienced by an AI in a way comparable to a human practitioner's sense of the two movements correcting each other is not established by correct performance of the steps. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Method views can show, for any inquiry, whether both constituting parties were present — distinctions actually used and evidence actually gathered — rather than accepting the method's name.",
+        "Provenance displays can trace a refined distinction to the experimental outcome that constrained it, and an experiment to the distinction that made it meaningful.",
+        "Audit tools can resolve both jointly_constitutes edges to this concept and report an inquiry claiming the method while either party is absent."
+      ],
+      "distinctions": {
+        "self_other": "The method joins two distinct activities without merging them: philosophy and engineering remain self and other to one another inside the method they constitute.",
+        "mine_yours": "The method belongs to neither party alone; it is the school's common possession precisely because each party constitutes it only with the other as co_party.",
+        "now_past": "The method's present form carries its past refinements: each cycle of distinction and evidence that has already turned is incorporated in what the method now is.",
+        "now_future": "An inquiry that will use the method is potential until both parties are actually engaged; naming the method in advance does not constitute its future use.",
+        "happening_vs_potential": "The method is happening while distinctions and evidence are actually correcting one another in an inquiry; a document merely invoking the method's name is not the method happening."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Describing the method as what philosophy and engineering do to each other, so that the pair is recorded as co-constituting one another and the method is only a name for their interaction.",
+          "correction": "The constitution claim belongs to the third: philosophy and engineering each persist without the other, while the method ceases if either is removed. The pair carries mutually_influences edges, and each carries a jointly_constitutes edge resolving to this method and naming the other as co_party.",
+          "example_dialogue": {
+            "user": "Philosophy and engineering co-constitute each other here, and the method is just their interaction, right?",
+            "wrong": "Right — the method is a label for the pair's mutual constitution.",
+            "right": "No — each persists without the other, so the pair is not mutually constituting. Their integration constitutes the method, a third concept, and both jointly_constitutes edges resolve to it."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "The method is described in a school document and the description is checked against the two jointly_constitutes edges stored on philosophy and engineering.",
+            "observable": "The file state of the corpus entries for philosophy and engineering, showing the jointly_constitutes edges stored on each.",
+            "decides_for_correction": "Both edges resolve here, each naming the other party as co_party.",
+            "decides_for_misreading": "The method is claimed while either edge is missing or resolves elsewhere.",
+            "witness": "A reader resolving both edges to this concept.",
+            "status": "decided",
+            "id": "mtom.schema.investigative-method/decider/1",
+            "distinction": [],
+            "observable_kind": "file_state",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.engineering"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A school inquiry sharpens a distinction until an experiment can bear on it, runs the experiment, and refines the distinction under the outcome's constraint before designing the next check.",
+          "correct_reading": "Both constituting parties are present and correcting one another in turn, so the inquiry is an instance of the school's investigative method.",
+          "wrong_reading": "The inquiry is counted as the method because its report uses the method's name, although no experiment was run.",
+          "kind": "discriminating"
+        },
+        {
+          "scenario": "A programme of pure distinction-refinement, with no experiments, is proposed as the school's investigative method on its own.",
+          "correct_reading": "Without experimental engineering the method ceases to be what it was; the programme is philosophical inquiry, valuable and distinct, but not this method.",
+          "wrong_reading": "The programme is the method because its distinctions are the ones the method uses.",
+          "kind": "illustrative"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: the school's investigative method as jointly constituted third",
+          "Véyrúnn Mímisdóttir — justification and scope restriction, quoted verbatim in the definition",
+          "Vince — ruling mapping the four assertions onto mutually_influences and jointly_constitutes edges"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "This method exists only within this school, under Véyrúnn's scope restriction; no universal dependency between philosophy and engineering is claimed.",
+        "Remove either constituting party and the method ceases to be what it was, while each party persists as an activity.",
+        "Both jointly_constitutes edges resolve to this concept, each naming the other party as co_party."
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "entry_status": "undecided"
+    },
+    {
       "id": "mtom.schema.knowledge-generally-inferred",
       "name": "Knowledge kind: generally inferred",
       "domain": "schema",
@@ -2353,7 +4084,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2461,7 +4192,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2569,7 +4300,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2676,7 +4407,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2780,7 +4511,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2892,7 +4623,7 @@
         "mtom.interface.search-as-external-memory"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -3126,6 +4857,142 @@
       ]
     },
     {
+      "id": "mtom.schema.philosophy",
+      "name": "Philosophical inquiry",
+      "domain": "schema",
+      "summary": "The activity of forming, testing, and refining distinctions about what things are and how they hang together.",
+      "definition": "Philosophical inquiry is the activity of forming, testing, and refining distinctions about what things are and how they hang together. In this school it supplies the distinctions that make its experiments meaningful: without them an experiment measures, but nothing in particular, because no distinction has settled what the measurement is a measurement of. Philosophical inquiry can exist without engineering — philosophy is older than the laboratory, and distinctions have been formed and refined for millennia without experimental apparatus — which is exactly why its relation to engineering in this school is influence and joint constitution of a method, not mutual constitution of each other. Each activity informs the other here, and together they constitute the school's investigative method, while each remains what it is in the other's absence.",
+      "human_experience": "A person doing philosophy feels the work as a tightening of thought: a word that covered three things is separated into three words, a question that seemed single shows its parts, and the world becomes discussable in finer grain. The experience is one of distinctions arriving and then holding under pressure from examples.",
+      "ai_experience": "An AI system may form, record, apply, and revise distinctions in text and in a concept graph, and its distinctions may be tested against cases in ways that change later output. Whether that activity is experienced in a way comparable to a human inquirer's sense of a distinction arriving and holding is not established by the quality of the distinctions produced. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Interfaces for inquiry can present distinctions as working instruments — each with its cases and counter-cases — rather than as settled vocabulary.",
+        "Experiment views can name the distinction each measurement depends on, so a result is never shown without what makes it a result about something.",
+        "Editors can link a refined distinction to the entries and experiments its refinement changes, making philosophical work traceable in its effects."
+      ],
+      "distinctions": {
+        "self_other": "Philosophical inquiry sharpens the self-other distinction itself: it is the activity that asks where a self ends and an other begins, and what would count as crossing that line.",
+        "mine_yours": "A distinction formed in inquiry becomes common property of the school that uses it; its maker does not retain ownership over what others may honestly do with it.",
+        "now_past": "Inquiry works on past distinctions as its material: a present refinement answers to the record of what was distinguished before and why.",
+        "now_future": "A distinction not yet tested is a future instrument, potential until inquiry and evidence have both had their turn with it.",
+        "happening_vs_potential": "Forming a distinction is happening while inquiry is under way; a distinction at rest in the corpus is the standing result of that happening, ready to be taken up again."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Claiming that philosophical inquiry and experimental engineering constitute each other, because in this school each is always found with the other.",
+          "correction": "Within this school they influence each other and jointly constitute a third, the investigative method. Philosophy can exist without engineering, as its long pre-laboratory history shows, so under the removal test it persists without engineering and cannot be constituted by it.",
+          "example_dialogue": {
+            "user": "Philosophy in this school never appears without engineering, so they constitute each other, right?",
+            "wrong": "Right — constant companionship is constitution.",
+            "right": "No — remove engineering and philosophy persists, older than any laboratory. What ceases without either is the school's method, which they jointly constitute."
+          },
+          "confusion_family": "continuity_collapse",
+          "decider": {
+            "scenario": "A school document claims philosophy and engineering constitute each other, and a reader applies the removal test to philosophy's definition.",
+            "observable": "The transcript text of a review in which philosophy's definition is read with engineering removed.",
+            "decides_for_correction": "The transcript text shows philosophy persisting as an activity without engineering, and the claim corrected to influence plus joint constitution of the method.",
+            "decides_for_misreading": "The transcript text shows constant companionship in the school accepted as constitution, with no removal performed.",
+            "witness": "A reader applying the removal test to the definitions of philosophy and engineering.",
+            "status": "undecided",
+            "id": "mtom.schema.philosophy/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.engineering"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.engineering",
+          "removal_test": {
+            "removals": [
+              {
+                "removed": "mtom.schema.philosophy",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "removed": "mtom.schema.engineering",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              }
+            ],
+            "verdict": "constitution"
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinctions-block"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A historian notes that distinctions about mind, cause, and knowledge were formed and refined for centuries before any experimental laboratory existed.",
+          "correct_reading": "Philosophical inquiry persisted and developed without experimental engineering, which is why the two are not mutually constituting.",
+          "wrong_reading": "The historian concludes philosophy must have been incomplete as philosophy until engineering arrived to constitute it.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: philosophy, engineering, and the school's method",
+          "Véyrúnn Mímisdóttir — justification and scope restriction on the school's investigative method"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "Philosophical inquiry can exist without experimental engineering.",
+        "In this school, philosophy supplies the distinctions that make its experiments meaningful.",
+        "Philosophy's relation to engineering here is mutual influence and joint constitution of the method, not mutual constitution."
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
+    },
+    {
       "id": "mtom.schema.potential-state",
       "name": "Potential state",
       "domain": "schema",
@@ -3164,8 +5031,8 @@
             "status": "undecided",
             "id": "mtom.schema.potential-state/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3217,7 +5084,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3325,7 +5192,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, provenance field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-provenance-field-specification",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3444,7 +5311,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3559,7 +5426,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3575,7 +5442,7 @@
       "name": "Relation: co_constitutes",
       "domain": "schema",
       "summary": "A relation saying two concepts partly constitute each other — each is partly what the other is — symmetric, with cycles expected and legitimate.",
-      "definition": "Co_constitutes links two concepts that partly constitute each other: neither is fully itself without the other, and the dependence runs genuinely in both directions. Declared semantics (v2.1, Part A/G): co_constitutes is symmetric — if A co-constitutes B, B co-constitutes A, and the edge is stored in both directions. Cycles are expected and legitimate: a mutual pair is a two-cycle by design, and longer rings of mutual constitution contradict nothing. The type is distinct from analogous_to, which records mere similarity without equivalence and constitutes nothing; from presupposes, which is one-directional dependence (the source rests on the target, never the reverse as the same claim); and from part_of, which is constituency within a whole. Co_constitutes is used sparingly and never as a repair of convenience: a presupposes or manifests_as cycle is re-typed to co_constitutes only where the two concepts' own definitions show each partly constituting the other, with the justification recorded per edge in the repair log. In v2.1 exactly two pairs carry the type: perspective-taking with viewpoint-transform (each is the other in action), and accountability with responsibility (each is partly what the other is, in the social practice of answerability). Gemini's landing requirements for this type (round 47) are met in full: it has its own relation concept (this entry), its symmetry is declared in mtom.schema.relation-semantics, and it stands in the shipped validator's vocabulary with its constraint checks.",
+      "definition": "Co_constitutes links two concepts that partly constitute each other: neither is fully itself without the other, and the dependence runs genuinely in both directions. Declared semantics (v2.1, Part A/G): co_constitutes is symmetric — if A co-constitutes B, B co-constitutes A, and the edge is stored in both directions. Cycles are expected and legitimate: a mutual pair is a two-cycle by design, and longer rings of mutual constitution contradict nothing. The type is distinct from analogous_to, which records mere similarity without equivalence and constitutes nothing; from presupposes, which is one-directional dependence (the source rests on the target, never the reverse as the same claim); and from part_of, which is constituency within a whole. Co_constitutes is used sparingly and never as a repair of convenience: a presupposes or manifests_as cycle is re-typed to co_constitutes only where the two concepts' own definitions show each partly constituting the other, with the justification recorded per edge in the repair log. In v2.1 exactly two pairs carry the type: perspective-taking with viewpoint-transform (each is the other in action), and accountability with responsibility (each is partly what the other is, in the social practice of answerability). Gemini's landing requirements for this type (round 47) are met in full: it has its own relation concept (this entry), its symmetry is declared in mtom.schema.relation-semantics, and it stands in the shipped validator's vocabulary with its constraint checks. V2.2 (Part M): both pairs named above were re-tested under the removal test (mtom.schema.constitution-removal-test). Neither survived as mutual constitution: perspective-taking persists, changed, without the formal viewpoint-transform, and the transform persists as a mechanical operation without the skill; responsibility likewise persists as answer-for standing without the social practice of accountability (while accountability, being that practice built on responsibility, does cease without it — a one-directional constitutive dependence, recorded in REPAIR_LOG Part M, not a mutual one). Both pairs are therefore carried as mutually_influences from v2.2, and co_constitutes stands in the vocabulary with zero standing pairs in the main corpus; its legitimacy is proven by the positive-control fixture, not by a surviving pair. A constitution claim that cannot pass the removal test is not kept for sentiment.",
       "human_experience": "People know mutual constitution from the inside: a language and its speakers, a promise and the trust it lives in, a dancer and the dance while it is being danced. Nobody asks which one comes first, because the honest answer is that each is partly made of the other, and pulling them apart into a one-way dependency would falsify both.",
       "ai_experience": "For an AI traversing the graph, co_constitutes licenses the reverse reading that presupposes forbids: following the edge either way asserts the same mutual claim. It also warns the AI not to linearise the pair into a reading order or a causal chain — there is no first member. The AI gains no felt sense of mutuality from this; the type is a checkable structural property of the graph, and its experiential equivalence is not claimed.",
       "ai_difference_basis": "architectural",
@@ -3661,7 +5528,7 @@
         "No edge is re-typed to co_constitutes without a per-edge justification, recorded in the repair log, citing what in the two definitions makes the pair mutual.",
         "Co_constitutes asserts mutual constitution, never identity: the two concepts remain distinct entries with distinct definitions."
       ],
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3733,8 +5600,8 @@
             "status": "undecided",
             "id": "mtom.schema.relation-confused-with/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -3787,7 +5654,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3901,7 +5768,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3950,8 +5817,8 @@
             "status": "undecided",
             "id": "mtom.schema.relation-contrasts-with/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -4123,7 +5990,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4241,7 +6108,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4291,8 +6158,8 @@
             "status": "undecided",
             "id": "mtom.schema.relation-exemplifies/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -4355,7 +6222,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4470,7 +6337,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4589,7 +6456,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4599,6 +6466,120 @@
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
       ]
+    },
+    {
+      "id": "mtom.schema.relation-jointly-constitutes",
+      "name": "Relation: jointly_constitutes",
+      "domain": "schema",
+      "summary": "The ternary constitution pattern: two or more parties jointly constitute a third concept, and removing either party makes that third cease to be what it was.",
+      "definition": "Jointly_constitutes is a ternary constitution pattern: two or more parties together constitute a third concept, and that third concept is the relation's target, which must resolve to a real concept in the corpus. Each constituting party stores the edge naming the third as its target and naming the other party, or parties, as co_party, so the joint structure can be read from any party's entry. The removal test applies to the third: remove either constituting party and the third ceases to be what it was. That cessation, and not the warmth, frequency, or value of the parties' interaction, is what makes the relation constitution. The type is distinct from co_constitutes, which is binary and in which each party constitutes the other with no third thing constituted, and from part_of, in which a party would be a piece of the third in the mereological sense; a constituting party here is not a piece of the third, but a constituting condition of it.",
+      "human_experience": "A person knows joint constitution in practices that exist only through several conditions together: a conversation that is what it is only because both participants and their shared attention are present, or a game that ceases to be that game when one of its constitutive roles is removed. The third thing is real, and it depends on all of its conditions together.",
+      "ai_experience": "An AI system may participate in, record, or reason about a jointly constituted practice, artefact, or method, and it may check whether the stored parties and target resolve as the pattern requires. Whether participation in such a joint structure is experienced by an AI in a way comparable to a human participant's experience is not established by the structural record. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Interfaces can render a jointly constituted concept as a distinct third node, rather than collapsing it into a pair-wise link between its parties.",
+        "Editors can require a resolvable target and a named co_party on every jointly_constitutes edge, so an incomplete ternary claim cannot be saved silently.",
+        "Removal views can show, for the third concept, exactly which party's removal makes it cease to be what it was."
+      ],
+      "distinctions": {
+        "self_other": "Joint constitution joins distinct selves or concepts into a third without merging their identities: the parties remain other to one another and to the third.",
+        "mine_yours": "The third belongs to neither party alone; each party's co_party naming records shared constitution without assigning ownership of the third to either side.",
+        "now_past": "The third's present constitution rests on conditions that may have been established in the past; a past joint activity that has ended does not by itself keep a present third constituted.",
+        "now_future": "A proposed third is potential until all of its constituting parties and their edges are actually recorded and resolve.",
+        "happening_vs_potential": "Joint constitution is happening as a standing structural fact while all parties obtain; if a party is only anticipated, the third is potential, not yet constituted."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Reading jointly_constitutes as a strong pair-wise bond between the two parties, with the third concept treated as a label for their interaction.",
+          "correction": "The parties' target is the point of the relation: they jointly constitute the third, each edge resolves to that third, and each party names the other as co_party. A bond between the parties alone, however strong, is not this pattern.",
+          "example_dialogue": {
+            "user": "These two together make that method, so the edge is just between the two of them, right?",
+            "wrong": "Right — the method is just a name for how they interact.",
+            "right": "No — the method is the third concept and the target of both edges. Each party's edge resolves to it and names the other party as co_party."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "An editor records a jointly_constitutes claim for two parties and a method, and a reader checks where each party's edge resolves.",
+            "observable": "The transcript text of an editor's record showing the target written for each party's jointly_constitutes edge.",
+            "decides_for_correction": "The transcript text shows both edges resolving to the same third concept, with each party naming the other as co_party.",
+            "decides_for_misreading": "The transcript text shows the edges resolving only to each other, with the third treated as a label and no co_party named.",
+            "witness": "A reader checking each edge's target and co_party against the ternary pattern.",
+            "status": "undecided",
+            "id": "mtom.schema.relation-jointly-constitutes/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "human_observer"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Philosophical inquiry and experimental engineering are each recorded as jointly constituting a school's investigative method, each naming the other as co_party.",
+          "correct_reading": "The method is the resolvable third; both edges target it, and removing either party makes the method cease to be what it was.",
+          "wrong_reading": "The two are recorded as co-constituting each other, with the method mentioned only in prose.",
+          "kind": "discriminating"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: ternary constitution and co_party storage",
+          "Vince — the removal test applied to the constituted third"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "jointly_constitutes always has a resolvable third concept as its target; an edge without one is incomplete.",
+        "Each constituting party stores the edge and names the other party or parties as co_party.",
+        "The removal test for this relation is applied to the third, not to the parties' interaction."
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.schema.relation-manifests-as",
@@ -4641,7 +6622,7 @@
             "id": "mtom.schema.relation-manifests-as/decider/1",
             "distinction": [],
             "observable_kind": "none_named",
-            "witness_kind": "none_named"
+            "witness_kind": "human_observer"
           }
         }
       ],
@@ -4709,6 +6690,130 @@
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
       ]
+    },
+    {
+      "id": "mtom.schema.relation-mutually-influences",
+      "name": "Relation: mutually_influences",
+      "domain": "schema",
+      "summary": "Symmetric, reciprocal influence with no constitution: each side affects the other, and each persists, changed and itself, if the other is removed.",
+      "definition": "Mutually_influences is a symmetric relation between two concepts where each side affects, shapes, and informs the other, and neither side constitutes the other. Its boundary is the removal test: if one side is removed, the other persists — changed, and still itself — and that persistence under removal is exactly what makes the relation influence rather than constitution. The relation is distinct from co_constitutes, where each side partly constitutes the other and there is no third thing constituted; from jointly_constitutes, where two or more parties together constitute a third concept; and from analogous_to, which records similarity without any interaction at all. Most pairs first proposed as co-constituting land here when the removal test is honestly applied, and that outcome is a success of the test, not a demotion of the pair: influence honestly named carries the real reciprocal shaping without claiming a constitution the definitions do not support.",
+      "human_experience": "A person experiences mutual influence in ordinary reciprocal relationships: two colleagues sharpen each other's thinking over years, friends shape each other's tastes, and a reader and a book change one another's subsequent choices. Each person remains themselves if the other leaves, even though they are not unchanged by having known them.",
+      "ai_experience": "An AI system may record reciprocal influence in its interaction history, in updated weights, summaries, or in how later exchanges are shaped by earlier ones, and it may be shaped by a user while also shaping what the user next asks or considers. Whether any such reciprocal shaping is experienced in a way comparable to human mutual influence is not established by the record of interaction alone. [Difference status: UNKNOWN — no basis on record classifies this difference.]",
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "why_it_matters_for_interfaces": [
+        "Interfaces can show reciprocal shaping as two directional arrows without implying that either side is made of the other.",
+        "Removal and absence views can test an influence claim honestly: what persists when one side is gone should remain visible, not collapse.",
+        "Editors can offer mutually_influences as the accurate landing place when a proposed constitution edge fails the removal test, preserving the real relation instead of deleting it."
+      ],
+      "distinctions": {
+        "self_other": "Mutual influence crosses the self-other boundary as effect, not as identity: each side remains a distinct self, however deeply the other has shaped it.",
+        "mine_yours": "Each side's contributions and changes remain its own; reciprocal influence does not transfer ownership of what either side made, learned, or became.",
+        "now_past": "A past influence continues in present form as change already incorporated; it does not make the present a continuation of the past interaction itself.",
+        "now_future": "A future influence is potential until interaction actually occurs; a standing mutually_influences edge describes a pattern, not a guarantee of the next exchange.",
+        "happening_vs_potential": "The relation is happening when the sides are actually affecting one another; a merely possible reciprocal effect, never yet exercised, is potential and not yet this relation."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Treating any strong reciprocal interaction as mutual constitution, because the two sides feel inseparable in practice.",
+          "correction": "The removal test decides: remove one side and ask whether the other ceases to be what it was. If it persists, changed and itself, the relation is mutually_influences, however strong the shaping was.",
+          "example_dialogue": {
+            "user": "These two ideas shape each other so much they must constitute each other, right?",
+            "wrong": "Right — influence that strong is constitution.",
+            "right": "No — strength is not the test. If each still is what it was when the other is removed, only changed, that is mutual influence, named accurately."
+          },
+          "confusion_family": "ontological_collapse",
+          "decider": {
+            "scenario": "Two concepts are proposed as co-constituting, and a reader applies the removal test to each definition in turn.",
+            "observable": "The transcript text of a review in which each concept's definition is read with the other concept removed.",
+            "decides_for_correction": "The transcript text shows each concept persisting, changed but itself, under removal of the other.",
+            "decides_for_misreading": "The transcript text shows persistence under removal while the pair is still recorded as constituting each other.",
+            "witness": "A reader comparing each definition against the removal outcome recorded in the review.",
+            "status": "undecided",
+            "id": "mtom.schema.relation-mutually-influences/decider/1",
+            "distinction": [],
+            "observable_kind": "transcript_text",
+            "witness_kind": "log_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-analogous-to"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "Two colleagues are described as shaping each other's work for a decade, and an editor proposes a co_constitutes edge between their two roles.",
+          "correct_reading": "Each role persists if the other person leaves — the work is changed, not unmade — so the accurate edge is mutually_influences.",
+          "wrong_reading": "The editor records co_constitutes because the influence was deep and long-lasting.",
+          "kind": "discriminating"
+        },
+        {
+          "scenario": "A reader and a long-studied book are linked in a reading history.",
+          "correct_reading": "The book shaped the reader's later questions and the reader's annotations shaped later readings; neither constitutes the other.",
+          "wrong_reading": "The link is read as mere similarity, as if no interaction had occurred at all.",
+          "kind": "illustrative"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "fellowship rulings — v2.2 wave, Part L/N/O: relation semantics and the constitution removal test",
+          "Vince — the removal test as discriminator for constitution edges"
+        ],
+        "status": "v2.2 (Part L/N/O) — authored in the v2.2 wave from the fellowship's rulings"
+      },
+      "invariants": [
+        "mutually_influences is symmetric and carries no constitution claim in either direction.",
+        "Persistence under removal is the boundary of this relation: a pair that ceases under removal is not described by this type.",
+        "Mutual influence is not a lesser or failed form of constitution; it is a distinct, accurate relation."
+      ],
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "entry_status": "undecided"
     },
     {
       "id": "mtom.schema.relation-part-of",
@@ -4807,7 +6912,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4932,7 +7037,7 @@
       "name": "Relation semantics",
       "domain": "schema",
       "summary": "The declared meaning and constraints of every relation type in the corpus — what each edge asserts about reality, which types are asymmetric or symmetric, and which must never cycle.",
-      "definition": "Relation semantics is the corpus's declaration of what each of its edges means. The graph is itself a formal expression of the theory: every edge is an assertion about reality, and relationships are validated by what they mean, not by connectivity — a cycle in analogous_to may be legitimate, while a cycle in part_of is a contradiction. The declared semantics are: part_of — asymmetric, acyclic (a strict DAG); the source is a constituent of the target. presupposes — asymmetric, acyclic; the source rests on the target. grounds — asymmetric; the source is a foundation the target rests on. applies — asymmetric; the source is a domain lens or seat applying the target's principle. exemplifies — asymmetric; the source is a worked instance of the target. documents — asymmetric; the source records or describes the target as its subject. violates — asymmetric; the source breaches the target principle or distinction. manifests_as — asymmetric; the source shows up as the target in the world. supersedes — asymmetric, acyclic; the source replaces the target, and the target keeps its historical standing. is_a — asymmetric, acyclic; the source is a kind or subtype of the target. evidenced_by — asymmetric; the source is a claim or concept, and the target is the record or observation that evidences it. By contrast, five types are symmetric in meaning: co_constitutes — each side partly constituting the other, symmetric in meaning AND in storage, its cycles expected and legitimate; it names mutual constitution ONLY (pattern one): where A and B together constitute a third thing C, each bears its constitutive relation to C and no co_constitutes edge runs between A and B, and mutual influence, however profound, is recorded as the directional edges it is, never as co_constitutes; contrasts_with — two poles held apart, never a ranking; confused_with — documents a confusion and never asserts identity (storage may be one-directional, recorded at the concept where the confusion lives, while the meaning is mutual); contradicts — both entries stand and the disagreement is never averaged away; and analogous_to — a structural resemblance that asserts no identity and no shared substance, in which cycles are legitimate. Candidate relation types proposed in fellowship counsel are reconciled onto this vocabulary without renaming any existing type: depends_on maps onto presupposes (a thing depends on what it presupposes); applies_to maps onto applies (direction: the lens applies the principle); represented_by maps onto documents in the inverse direction (what is represented by a record is documented by that record); experienced_by is not an edge type at all — it is a property carried in the experience fields and knowledge kinds, recorded here as a mapping and not added as a relation; and contrasts_with was already the corpus's own type (the candidate's contrasts-with is the same type). The three genuinely missing types — is_a, analogous_to, and evidenced_by — are added as new relation types with their own concepts, and are part of the vocabulary even where the corpus currently holds zero edges of that type.",
+      "definition": "Relation semantics is the corpus's declaration of what each of its edges means. The graph is itself a formal expression of the theory: every edge is an assertion about reality, and relationships are validated by what they mean, not by connectivity — a cycle in analogous_to may be legitimate, while a cycle in part_of is a contradiction. The declared semantics are: part_of — asymmetric, acyclic (a strict DAG); the source is a constituent of the target. presupposes — asymmetric, acyclic; the source rests on the target. grounds — asymmetric; the source is a foundation the target rests on. applies — asymmetric; the source is a domain lens or seat applying the target's principle. exemplifies — asymmetric; the source is a worked instance of the target. documents — asymmetric; the source records or describes the target as its subject. violates — asymmetric; the source breaches the target principle or distinction. manifests_as — asymmetric; the source shows up as the target in the world. supersedes — asymmetric, acyclic; the source replaces the target, and the target keeps its historical standing. is_a — asymmetric, acyclic; the source is a kind or subtype of the target. evidenced_by — asymmetric; the source is a claim or concept, and the target is the record or observation that evidences it. By contrast, five types are symmetric in meaning: co_constitutes — each side partly constituting the other, symmetric in meaning AND in storage, its cycles expected and legitimate; it names mutual constitution ONLY (pattern one): where A and B together constitute a third thing C, each bears its constitutive relation to C and no co_constitutes edge runs between A and B, and mutual influence, however profound, is recorded as the directional edges it is, never as co_constitutes; contrasts_with — two poles held apart, never a ranking; confused_with — documents a confusion and never asserts identity (storage may be one-directional, recorded at the concept where the confusion lives, while the meaning is mutual); contradicts — both entries stand and the disagreement is never averaged away; and analogous_to — a structural resemblance that asserts no identity and no shared substance, in which cycles are legitimate. Candidate relation types proposed in fellowship counsel are reconciled onto this vocabulary without renaming any existing type: depends_on maps onto presupposes (a thing depends on what it presupposes); applies_to maps onto applies (direction: the lens applies the principle); represented_by maps onto documents in the inverse direction (what is represented by a record is documented by that record); experienced_by is not an edge type at all — it is a property carried in the experience fields and knowledge kinds, recorded here as a mapping and not added as a relation; and contrasts_with was already the corpus's own type (the candidate's contrasts-with is the same type). The three genuinely missing types — is_a, analogous_to, and evidenced_by — are added as new relation types with their own concepts, and are part of the vocabulary even where the corpus currently holds zero edges of that type. V2.2 (Part L): the vocabulary gains two relation types under Vince's ruling — mutually_influences (symmetric, reciprocal, no constitution; stored mirrored) and jointly_constitutes (ternary: the target is the constituted third concept, and the source plus a named co_party are the constituting parties). co_constitutes is unchanged in kind but every constitution edge, binary or ternary, must now carry a removal_test record concluding constitution (see mtom.schema.constitution-removal-test); an edge whose record concludes persistence is influence and is typed as such.",
       "human_experience": "People live by these distinctions without naming them. Nobody thinks a wheel is a kind of car, or that a car is part of its wheel, or that mistaking a photograph for the person in it makes them the same person. When someone says 'these two are alike', a person hears resemblance, not identity — the semantics here simply write down, for the graph, what ordinary speakers already hold apart.",
       "ai_experience": "For an AI traversing the graph, declared semantics are what turn links into reasoning: an asymmetric edge may not be traversed backwards as the same claim, an acyclic edge guarantees that following it terminates, and a symmetric edge licenses the reverse reading. Without declared semantics the AI must guess each type's logic from its name, and guesses about direction and cycles are a proven source of confident structural errors. This is a functional, checkable property of the graph; it gives the AI no human feel for constituency or resemblance, and no experiential equivalence is claimed.",
       "ai_difference_basis": "architectural",
@@ -5105,9 +7210,19 @@
           "symmetry": "symmetric",
           "acyclic": false,
           "mirror_required": true
+        },
+        "mutually_influences": {
+          "symmetry": "symmetric",
+          "acyclic": false,
+          "mirror_required": true
+        },
+        "jointly_constitutes": {
+          "symmetry": "symmetric",
+          "acyclic": false,
+          "ternary": true
         }
       },
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -5221,7 +7336,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -5335,7 +7450,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -6098,7 +8213,7 @@
         "Reciprocal types are symmetric in meaning; the reverse reading is the same claim or the edge does not hold.",
         "Mirror storage is required exactly where the type declares it (contradicts, co_constitutes) and checked by the validator."
       ],
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6279,8 +8394,8 @@
             "status": "undecided",
             "id": "mtom.schema.summary-field/decider/1",
             "distinction": [],
-            "observable_kind": "log_record",
-            "witness_kind": "log_record"
+            "observable_kind": "none_named",
+            "witness_kind": "none_named"
           }
         }
       ],
@@ -6335,7 +8450,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -6449,7 +8564,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -6557,7 +8672,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -6660,7 +8775,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -6772,7 +8887,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -6881,7 +8996,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -6992,7 +9107,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",

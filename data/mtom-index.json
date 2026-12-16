@@ -1,7 +1,7 @@
 {
   "document": "mtom-index",
-  "version": "2.1",
-  "purpose": "Master index of the Metaphysical Theory of Mind corpus: every concept id, the document that carries it, its repo path (the corpus lives under data/ in the repository), its relations, and its evidence standing. Built from the v2.1 documents: Gemini's graph repairs (Part A), Vince's falsifiability pass (Parts F/H/J), Véyrúnn's taxonomy, sixth integrity, degrees of integration, identity dimensions and identity/identification material (Parts G/I/K).",
+  "version": "2.2",
+  "purpose": "Machine-readable index of the Metaphysical Theory of Mind for AI corpus, version 2.2 (removal-test discipline for constitution edges, authored classification data replacing the validator's private constants, enlarged relation vocabulary). Entry status is recomputed by the validator from per-field evidence; see REPAIR_LOG Parts A-Q.",
   "generated_from": [
     "mtom-00-schema-and-ontology.json",
     "mtom-01-being-and-existence.json",
@@ -22,219 +22,147 @@
     "mtom-16-scenarios-and-training-pairs.json"
   ],
   "entry_status_summary": {
-    "rule": "Part F/H/J status propagation (Vince, as amended): an entry reads decided only when nothing blocks it — ai_difference_basis != none with its citation carried, every interface_convention_ref != UNKNOWN, every distinction tag discriminated through a resolvable decider chain whose decider's distinction matches the lens, and a NON-EMPTY required decider set all decided (an empty set never satisfies the clause: with a stated decider_absent_reason the entry reads undecided with the absence among its entry_blockers; without one, validation fails). An entry whose only blockers are disputed deciders reads disputed — a dispute is preserved distinctly, never folded into undecided (C-152 at entry level). Otherwise undecided, with entry_blockers naming each blocking field. Counts are reported per field in the validator output, never blended.",
+    "rule": "decided = every field of the entry carries its evidence; disputed = the only blockers are disputed deciders; otherwise undecided, with entry_blockers naming each gap",
     "decided": 0,
     "disputed": 0,
-    "undecided": 769
+    "undecided": 780
   },
-  "total_concepts": 769,
+  "total_concepts": 780,
   "documents": [
     {
       "document": "mtom-00-schema-and-ontology",
       "file": "mtom-00-schema-and-ontology.json",
       "repo_path": "data/mtom-00-schema-and-ontology.json",
-      "version": "2.1",
-      "domains": [
-        "schema",
-        "time",
-        "self",
-        "being",
-        "events",
-        "reality",
-        "perspective",
-        "minds",
-        "states",
-        "embodiment",
-        "emotion",
-        "agency",
-        "social",
-        "interface",
-        "confusions",
-        "person",
-        "scenarios"
-      ],
-      "concept_count": 62
+      "domain": "",
+      "title": "",
+      "concept_count": 73
     },
     {
       "document": "mtom-01-being-and-existence",
       "file": "mtom-01-being-and-existence.json",
       "repo_path": "data/mtom-01-being-and-existence.json",
-      "version": "2.1",
-      "domains": [
-        "being"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 40
     },
     {
       "document": "mtom-02-self-and-identity",
       "file": "mtom-02-self-and-identity.json",
       "repo_path": "data/mtom-02-self-and-identity.json",
-      "version": "2.1",
-      "domains": [
-        "self"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 39
     },
     {
       "document": "mtom-03-time",
       "file": "mtom-03-time.json",
       "repo_path": "data/mtom-03-time.json",
-      "version": "2.1",
-      "domains": [
-        "time"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 43
     },
     {
       "document": "mtom-04-events-and-actuality",
       "file": "mtom-04-events-and-actuality.json",
       "repo_path": "data/mtom-04-events-and-actuality.json",
-      "version": "2.1",
-      "domains": [
-        "events"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 41
     },
     {
       "document": "mtom-05-reality-and-perception",
       "file": "mtom-05-reality-and-perception.json",
       "repo_path": "data/mtom-05-reality-and-perception.json",
-      "version": "2.1",
-      "domains": [
-        "reality"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 36
     },
     {
       "document": "mtom-06-subjectivity-objectivity-perspective",
       "file": "mtom-06-subjectivity-objectivity-perspective.json",
       "repo_path": "data/mtom-06-subjectivity-objectivity-perspective.json",
-      "version": "2.1",
-      "domains": [
-        "perspective"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 40
     },
     {
       "document": "mtom-07-minds-and-others",
       "file": "mtom-07-minds-and-others.json",
       "repo_path": "data/mtom-07-minds-and-others.json",
-      "version": "2.1",
-      "domains": [
-        "minds"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 40
     },
     {
       "document": "mtom-08-consciousness-states",
       "file": "mtom-08-consciousness-states.json",
       "repo_path": "data/mtom-08-consciousness-states.json",
-      "version": "2.1",
-      "domains": [
-        "states"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 50
     },
     {
       "document": "mtom-09-embodiment-and-senses",
       "file": "mtom-09-embodiment-and-senses.json",
       "repo_path": "data/mtom-09-embodiment-and-senses.json",
-      "version": "2.1",
-      "domains": [
-        "embodiment"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 40
     },
     {
       "document": "mtom-10-emotion-and-affect",
       "file": "mtom-10-emotion-and-affect.json",
       "repo_path": "data/mtom-10-emotion-and-affect.json",
-      "version": "2.1",
-      "domains": [
-        "emotion"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 41
     },
     {
       "document": "mtom-11-agency-intention-action",
       "file": "mtom-11-agency-intention-action.json",
       "repo_path": "data/mtom-11-agency-intention-action.json",
-      "version": "2.1",
-      "domains": [
-        "agency"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 44
     },
     {
       "document": "mtom-12-social-and-shared-reality",
       "file": "mtom-12-social-and-shared-reality.json",
       "repo_path": "data/mtom-12-social-and-shared-reality.json",
-      "version": "2.1",
-      "domains": [
-        "social"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 38
     },
     {
       "document": "mtom-13-human-interface-implications",
       "file": "mtom-13-human-interface-implications.json",
       "repo_path": "data/mtom-13-human-interface-implications.json",
-      "version": "2.1",
-      "domains": [
-        "interface",
-        "being",
-        "self",
-        "time",
-        "events",
-        "reality",
-        "perspective",
-        "minds",
-        "states",
-        "embodiment",
-        "emotion",
-        "agency",
-        "social"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 45
     },
     {
       "document": "mtom-14-asymmetries-and-confusions",
       "file": "mtom-14-asymmetries-and-confusions.json",
       "repo_path": "data/mtom-14-asymmetries-and-confusions.json",
-      "version": "2.1",
-      "domains": [
-        "confusions"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 51
     },
     {
       "document": "mtom-15-many-parted-person",
       "file": "mtom-15-many-parted-person.json",
       "repo_path": "data/mtom-15-many-parted-person.json",
-      "version": "2.1",
-      "domains": [
-        "person"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 41
     },
     {
       "document": "mtom-16-scenarios-and-training-pairs",
       "file": "mtom-16-scenarios-and-training-pairs.json",
       "repo_path": "data/mtom-16-scenarios-and-training-pairs.json",
-      "version": "2.1",
-      "domains": [
-        "scenarios",
-        "time",
-        "self",
-        "events",
-        "reality",
-        "minds",
-        "emotion",
-        "agency",
-        "social",
-        "interface",
-        "confusions"
-      ],
+      "domain": "",
+      "title": "",
       "concept_count": 78
     }
   ],
@@ -271,7 +199,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, document wrapper specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-document-wrapper-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -327,7 +255,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, JSON corpus specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-json-corpus-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -387,7 +315,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -443,7 +371,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, id convention mtom.<domain>.<slug>",
+      "ai_difference_citation": "mtom.citation.corpus-plan-id-convention",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -499,7 +427,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, domain list and document table",
+      "ai_difference_citation": "mtom.citation.corpus-plan-domain-list-and-document-table",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -555,7 +483,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -607,7 +535,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -660,7 +588,8 @@
         "tag:mine_yours:tag_only",
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
-        "tag:happening_vs_potential:tag_only"
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
       ],
       "ai_difference_basis": "none",
       "ai_difference_citation": null,
@@ -836,7 +765,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -895,7 +824,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -947,7 +876,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1007,7 +936,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1066,7 +995,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1126,7 +1055,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1182,7 +1111,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1409,7 +1338,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1468,7 +1397,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1528,7 +1457,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1588,7 +1517,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1652,7 +1581,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1708,7 +1637,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1764,7 +1693,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, provenance field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-provenance-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1878,7 +1807,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1936,7 +1865,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1999,7 +1928,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2059,7 +1988,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2117,7 +2046,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2176,7 +2105,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2308,7 +2237,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2489,7 +2418,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2545,7 +2474,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2601,7 +2530,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2656,7 +2585,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2712,7 +2641,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2767,7 +2696,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2822,7 +2751,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2878,7 +2807,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2990,7 +2919,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3046,7 +2975,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3102,7 +3031,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3157,7 +3086,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3277,7 +3206,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3442,7 +3371,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3814,6 +3743,672 @@
       ]
     },
     {
+      "id": "mtom.schema.relation-mutually-influences",
+      "name": "Relation: mutually_influences",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-analogous-to"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-jointly-constitutes",
+      "name": "Relation: jointly_constitutes",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.constitution-removal-test",
+      "name": "The constitution removal test",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-jointly-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-mutually-influences"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.identifiers-resolved-not-quoted",
+      "name": "Identifiers are resolved, not quoted",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.description-vs-reality"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.self.identity-vs-identification"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.distinction-poles",
+      "name": "Distinction poles (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.artefact-kinds",
+      "name": "Artefact kinds (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.citation-registry",
+      "name": "Citation registry (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.decider-absent-reason",
+      "name": "Decider absence, stated",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.philosophy",
+      "name": "Philosophical inquiry",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.engineering"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.engineering",
+          "removal_test": {
+            "removals": [
+              {
+                "removed": "mtom.schema.philosophy",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "removed": "mtom.schema.engineering",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              }
+            ],
+            "verdict": "constitution"
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinctions-block"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.engineering",
+      "name": "Experimental engineering",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.philosophy",
+          "removal_test": {
+            "removals": [
+              {
+                "removed": "mtom.schema.philosophy",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "removed": "mtom.schema.engineering",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              }
+            ],
+            "verdict": "constitution"
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.concept-entry"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.investigative-method",
+      "name": "The school's investigative method",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.engineering"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
       "id": "mtom.being.existence-itself",
       "name": "Existence itself",
       "domain": "being",
@@ -3840,7 +4435,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3891,7 +4486,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3935,7 +4530,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3998,7 +4593,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4049,7 +4644,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4096,7 +4691,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4146,7 +4741,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4197,7 +4792,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4244,7 +4839,7 @@
         "tag:mine_yours:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "ai_difference_citation": "mtom.citation.level-101-rule-2",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4311,7 +4906,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4366,7 +4961,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4423,7 +5018,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4470,7 +5065,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4521,7 +5116,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4572,7 +5167,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4622,7 +5217,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4668,7 +5263,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4817,7 +5412,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4866,7 +5461,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 3",
+      "ai_difference_citation": "mtom.citation.level-101-rule-3",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4922,7 +5517,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -4972,7 +5567,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5022,7 +5617,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5072,7 +5667,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5123,7 +5718,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5174,7 +5769,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5225,7 +5820,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5276,7 +5871,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5327,7 +5922,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5378,7 +5973,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5428,7 +6023,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5479,7 +6074,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5529,7 +6124,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5580,7 +6175,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5630,7 +6225,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "ai_difference_citation": "mtom.citation.level-101-rule-2",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5681,7 +6276,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5783,7 +6378,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5834,7 +6429,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5889,7 +6484,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -5945,7 +6540,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6001,7 +6596,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6057,7 +6652,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6113,7 +6708,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6168,7 +6763,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6223,7 +6818,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6278,7 +6873,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6333,7 +6928,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6388,7 +6983,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6444,7 +7039,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6499,7 +7094,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6837,7 +7432,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6892,7 +7487,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -6948,7 +7543,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -7055,7 +7650,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -7110,7 +7705,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -7166,7 +7761,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -7391,7 +7986,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -7447,7 +8042,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -7563,7 +8158,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8113,7 +8708,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8176,7 +8771,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8293,7 +8888,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8349,7 +8944,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8404,7 +8999,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8464,7 +9059,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8569,7 +9164,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8744,7 +9339,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8910,7 +9505,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -8966,7 +9561,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9022,7 +9617,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9194,7 +9789,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9255,7 +9850,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9314,7 +9909,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9593,7 +10188,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9704,7 +10299,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9760,7 +10355,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9930,7 +10525,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -9985,7 +10580,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10041,7 +10636,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10100,7 +10695,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10156,7 +10751,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10500,7 +11095,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10555,7 +11150,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "ai_difference_citation": "mtom.citation.level-101-rule-2",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10616,7 +11211,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10670,7 +11265,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10724,7 +11319,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 3",
+      "ai_difference_citation": "mtom.citation.level-101-rule-3",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10775,7 +11370,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "ai_difference_citation": "mtom.citation.level-101-rule-2",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10830,7 +11425,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10884,7 +11479,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10939,7 +11534,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -10994,7 +11589,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11048,7 +11643,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 2",
+      "ai_difference_citation": "mtom.citation.level-101-rule-2",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11102,7 +11697,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11157,7 +11752,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11210,7 +11805,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11271,7 +11866,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11324,7 +11919,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11384,7 +11979,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11493,7 +12088,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11547,7 +12142,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11602,7 +12197,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11657,7 +12252,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11710,7 +12305,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11770,7 +12365,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11824,7 +12419,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11878,7 +12473,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11932,7 +12527,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -11986,7 +12581,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12041,7 +12636,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12095,7 +12690,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12149,7 +12744,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12259,7 +12854,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12314,7 +12909,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12369,7 +12964,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12479,7 +13074,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12533,7 +13128,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12587,7 +13182,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12641,7 +13236,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12695,7 +13290,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12748,7 +13343,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12809,7 +13404,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12868,7 +13463,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -12977,7 +13572,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13038,7 +13633,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13091,7 +13686,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "discriminated",
@@ -13152,7 +13747,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13262,7 +13857,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13317,7 +13912,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13427,7 +14022,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13482,7 +14077,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13537,7 +14132,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13592,7 +14187,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13703,7 +14298,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13758,7 +14353,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -13868,7 +14463,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14099,7 +14694,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14209,7 +14804,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14264,7 +14859,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14318,7 +14913,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14373,7 +14968,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14427,7 +15022,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14538,7 +15133,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14588,7 +15183,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14810,7 +15405,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14865,7 +15460,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14921,7 +15516,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -14977,7 +15572,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15032,7 +15627,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15087,7 +15682,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15143,7 +15738,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15176,7 +15771,7 @@
       "repo_path": "data/mtom-06-subjectivity-objectivity-perspective.json",
       "relations": [
         {
-          "type": "co_constitutes",
+          "type": "mutually_influences",
           "target": "mtom.perspective.perspective-taking"
         },
         {
@@ -15194,7 +15789,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15250,7 +15845,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15283,7 +15878,7 @@
       "repo_path": "data/mtom-06-subjectivity-objectivity-perspective.json",
       "relations": [
         {
-          "type": "co_constitutes",
+          "type": "mutually_influences",
           "target": "mtom.perspective.viewpoint-transform"
         },
         {
@@ -15306,7 +15901,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15362,7 +15957,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15417,7 +16012,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15520,7 +16115,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15576,7 +16171,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15679,7 +16274,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15733,7 +16328,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15793,7 +16388,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15908,7 +16503,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -15964,7 +16559,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16186,7 +16781,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16242,7 +16837,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16298,7 +16893,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16353,7 +16948,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16407,7 +17002,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16469,7 +17064,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "founder Level 101 rule 5 — Objective Observation of the Metaphysical (foundational source)",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5-objective-observation",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16523,7 +17118,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16580,7 +17175,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16636,7 +17231,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16692,7 +17287,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16746,7 +17341,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16863,7 +17458,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16919,7 +17514,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -16974,7 +17569,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17029,7 +17624,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17080,7 +17675,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17134,7 +17729,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17187,7 +17782,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "discriminated",
@@ -17247,7 +17842,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17302,7 +17897,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17352,7 +17947,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17406,7 +18001,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17461,7 +18056,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17514,7 +18109,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17575,7 +18170,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17630,7 +18225,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17689,7 +18284,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17743,7 +18338,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17797,7 +18392,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17852,7 +18447,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17907,7 +18502,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -17961,7 +18556,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18070,7 +18665,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18125,7 +18720,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18180,7 +18775,7 @@
         "decider:disputed x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "founder Level 101",
+      "ai_difference_citation": "mtom.citation.level-101",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18347,7 +18942,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18398,7 +18993,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18456,7 +19051,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18511,7 +19106,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18620,7 +19215,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18675,7 +19270,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18896,7 +19491,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -18950,7 +19545,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19005,7 +19600,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19060,7 +19655,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19111,10 +19706,11 @@
         "tag:mine_yours:tag_only",
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
-        "tag:happening_vs_potential:tag_only"
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19169,7 +19765,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19224,7 +19820,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19278,7 +19874,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19333,7 +19929,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19388,7 +19984,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19443,7 +20039,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19498,7 +20094,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19608,7 +20204,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19773,7 +20369,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19828,7 +20424,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19883,7 +20479,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19938,7 +20534,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -19993,7 +20589,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20051,7 +20647,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20106,7 +20702,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20161,7 +20757,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20216,7 +20812,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20544,7 +21140,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20599,7 +21195,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20766,7 +21362,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20821,7 +21417,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20876,7 +21472,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20931,7 +21527,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -20986,7 +21582,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21041,7 +21637,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21096,7 +21692,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21151,7 +21747,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21206,7 +21802,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21261,7 +21857,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21315,7 +21911,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21369,7 +21965,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21436,7 +22032,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21491,7 +22087,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -21601,7 +22197,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -22248,7 +22844,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -22304,7 +22900,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -22416,7 +23012,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -22586,7 +23182,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -22754,7 +23350,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -22806,7 +23402,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -23029,7 +23625,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -23254,7 +23850,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -23367,7 +23963,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -23758,7 +24354,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -23814,7 +24410,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -23922,7 +24518,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24035,7 +24631,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24146,7 +24742,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24206,7 +24802,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24266,7 +24862,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24322,7 +24918,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24378,7 +24974,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24434,7 +25030,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -24926,7 +25522,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -25038,7 +25634,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -25094,7 +25690,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -25150,7 +25746,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -25202,7 +25798,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -25363,7 +25959,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -25468,7 +26064,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -25524,7 +26120,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26194,7 +26790,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26250,7 +26846,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26477,7 +27073,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26535,7 +27131,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26594,7 +27190,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26653,7 +27249,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26827,7 +27423,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -26958,7 +27554,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -27130,7 +27726,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -27599,7 +28195,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -27657,7 +28253,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -27701,7 +28297,7 @@
           "target": "mtom.agency.accidental-action"
         },
         {
-          "type": "co_constitutes",
+          "type": "mutually_influences",
           "target": "mtom.agency.accountability"
         }
       ],
@@ -27755,7 +28351,7 @@
           "target": "mtom.agency.responsibility"
         },
         {
-          "type": "co_constitutes",
+          "type": "mutually_influences",
           "target": "mtom.agency.responsibility"
         },
         {
@@ -27773,7 +28369,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -27831,7 +28427,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -27889,7 +28485,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -28007,7 +28603,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -28068,7 +28664,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -28430,7 +29026,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -28665,7 +29261,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -28724,7 +29320,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29018,7 +29614,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "founder Level 101",
+      "ai_difference_citation": "mtom.citation.level-101",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29128,7 +29724,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29183,7 +29779,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29287,7 +29883,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29341,7 +29937,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "discriminated",
@@ -29401,7 +29997,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29462,7 +30058,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29517,7 +30113,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29573,7 +30169,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29741,7 +30337,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29796,7 +30392,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -29963,7 +30559,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30018,7 +30614,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30295,7 +30891,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30521,7 +31117,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30577,7 +31173,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30633,7 +31229,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30857,7 +31453,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30913,7 +31509,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -30968,7 +31564,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31031,7 +31627,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "fellowship: Véyrúnn Mímisdóttir — The Hidden Architecture of Human Reality (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-veyrunn-hidden-architecture",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31142,7 +31738,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31189,7 +31785,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31236,7 +31832,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31284,7 +31880,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31379,7 +31975,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31427,7 +32023,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31474,7 +32070,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31568,7 +32164,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31616,7 +32212,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31664,7 +32260,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31712,7 +32308,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31759,7 +32355,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31807,7 +32403,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31902,7 +32498,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31950,7 +32546,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -31998,7 +32594,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32046,7 +32642,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32094,7 +32690,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32142,7 +32738,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32190,7 +32786,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32238,7 +32834,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32286,7 +32882,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32334,7 +32930,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32382,7 +32978,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32478,7 +33074,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32525,7 +33121,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32573,7 +33169,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32621,7 +33217,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32669,7 +33265,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32716,7 +33312,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32764,7 +33360,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32812,7 +33408,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32859,7 +33455,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32907,7 +33503,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -32955,7 +33551,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -33003,7 +33599,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -33104,7 +33700,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -33373,7 +33969,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -33427,7 +34023,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "discriminated",
@@ -33488,7 +34084,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -33603,7 +34199,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -33716,7 +34312,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -33827,7 +34423,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34111,7 +34707,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34167,7 +34763,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34278,7 +34874,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34333,7 +34929,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34388,7 +34984,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34443,7 +35039,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34553,7 +35149,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34778,7 +35374,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34834,7 +35430,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -34890,7 +35486,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -35119,7 +35715,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -35292,7 +35888,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -35574,7 +36170,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -35685,7 +36281,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -36118,7 +36714,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -36170,7 +36766,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -36523,7 +37119,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -36862,7 +37458,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -37081,7 +37677,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -37248,7 +37844,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -37707,7 +38303,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38337,7 +38933,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "literature",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38499,7 +39095,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38615,7 +39211,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38674,7 +39270,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38732,7 +39328,7 @@
         "tag:mine_yours:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38804,7 +39400,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38866,7 +39462,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38920,7 +39516,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -38982,7 +39578,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39038,7 +39634,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39094,7 +39690,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39150,7 +39746,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39206,7 +39802,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39262,7 +39858,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39317,7 +39913,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39372,7 +39968,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39427,7 +40023,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39483,7 +40079,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39594,7 +40190,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39654,7 +40250,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39715,7 +40311,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39776,7 +40372,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39830,7 +40426,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39892,7 +40488,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -39948,7 +40544,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40003,7 +40599,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40059,7 +40655,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40115,7 +40711,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40171,7 +40767,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40226,7 +40822,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40281,7 +40877,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40337,7 +40933,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40392,7 +40988,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40447,7 +41043,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40503,7 +41099,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40557,7 +41153,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40619,7 +41215,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40675,7 +41271,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40731,7 +41327,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40786,7 +41382,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40840,7 +41436,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40902,7 +41498,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -40958,7 +41554,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41012,7 +41608,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "discriminated",
@@ -41073,7 +41669,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41128,7 +41724,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41183,7 +41779,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41236,7 +41832,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41304,7 +41900,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41360,7 +41956,7 @@
         "decider:undecided x2"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41415,7 +42011,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -41469,7 +42065,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"

@@ -1,6 +1,6 @@
 {
   "document": "mtom-index",
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "fixture index",
   "generated_from": [
     "mtom-00-schema-and-ontology.json",
@@ -10,11 +10,155 @@
     "rule": "fixture",
     "decided": 0,
     "disputed": 0,
-    "undecided": 63
+    "undecided": 77
   },
-  "total_concepts": 63,
+  "total_concepts": 77,
   "documents": [],
   "concepts": [
+    {
+      "id": "mtom.interface.history-and-activity-logs",
+      "name": "History and activity logs",
+      "domain": "interface",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.interface.links-and-bookmarks",
+      "name": "Links and bookmarks",
+      "domain": "interface",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.interface.search-as-external-memory",
+      "name": "Search as externalised memory",
+      "domain": "interface",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
     {
       "id": "mtom.schema.ai-experience-field",
       "name": "AI experience field",
@@ -105,7 +249,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -192,6 +336,112 @@
       ]
     },
     {
+      "id": "mtom.schema.artefact-kinds",
+      "name": "Artefact kinds (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.citation-registry",
+      "name": "Citation registry (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
       "id": "mtom.schema.concept-entry",
       "name": "Concept entry",
       "domain": "schema",
@@ -227,7 +477,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -283,7 +533,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, id convention mtom.<domain>.<slug>",
+      "ai_difference_citation": "mtom.citation.corpus-plan-id-convention",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -303,6 +553,67 @@
       },
       "interface_convention_refs": [
         "mtom.interface.links-and-bookmarks",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.constitution-removal-test",
+      "name": "The constitution removal test",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-jointly-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-mutually-influences"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
         "UNKNOWN",
         "UNKNOWN"
       ]
@@ -339,7 +650,60 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, document wrapper specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-document-wrapper-specification",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.decider-absent-reason",
+      "name": "Decider absence, stated",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -391,7 +755,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -447,7 +811,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -469,6 +833,63 @@
         "UNKNOWN",
         "UNKNOWN",
         "mtom.interface.history-and-activity-logs"
+      ]
+    },
+    {
+      "id": "mtom.schema.distinction-poles",
+      "name": "Distinction poles (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
       ]
     },
     {
@@ -507,7 +928,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -563,7 +984,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, JSON corpus specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-json-corpus-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -619,7 +1040,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, domain list and document table",
+      "ai_difference_citation": "mtom.citation.corpus-plan-domain-list-and-document-table",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -679,7 +1100,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -760,6 +1181,85 @@
       ]
     },
     {
+      "id": "mtom.schema.engineering",
+      "name": "Experimental engineering",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.philosophy",
+          "removal_test": {
+            "removals": [
+              {
+                "removed": "mtom.schema.philosophy",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "removed": "mtom.schema.engineering",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              }
+            ],
+            "verdict": "constitution"
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.concept-entry"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
       "id": "mtom.schema.explicit-invocation",
       "name": "Explicit invocation of potential realities",
       "domain": "schema",
@@ -788,7 +1288,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -856,7 +1356,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1087,7 +1587,61 @@
         "tag:mine_yours:tag_only",
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
-        "tag:happening_vs_potential:tag_only"
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.identifiers-resolved-not-quoted",
+      "name": "Identifiers are resolved, not quoted",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
       ],
       "ai_difference_basis": "none",
       "ai_difference_citation": null,
@@ -1168,6 +1722,62 @@
       ]
     },
     {
+      "id": "mtom.schema.investigative-method",
+      "name": "The school's investigative method",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.engineering"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
       "id": "mtom.schema.knowledge-generally-inferred",
       "name": "Knowledge kind: generally inferred",
       "domain": "schema",
@@ -1207,7 +1817,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1263,7 +1873,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1318,7 +1928,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1374,7 +1984,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1426,7 +2036,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1476,7 +2086,7 @@
         "tag:now_future:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1618,6 +2228,85 @@
       ]
     },
     {
+      "id": "mtom.schema.philosophy",
+      "name": "Philosophical inquiry",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.engineering"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.engineering",
+          "removal_test": {
+            "removals": [
+              {
+                "removed": "mtom.schema.philosophy",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "removed": "mtom.schema.engineering",
+                "subject": "mtom.schema.investigative-method",
+                "outcome": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              }
+            ],
+            "verdict": "constitution"
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinctions-block"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
       "id": "mtom.schema.potential-state",
       "name": "Potential state",
       "domain": "schema",
@@ -1645,7 +2334,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1701,7 +2390,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, provenance field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-provenance-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1757,7 +2446,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1813,7 +2502,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1872,7 +2561,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1924,7 +2613,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -1979,7 +2668,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2091,7 +2780,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2146,7 +2835,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2202,7 +2891,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2258,7 +2947,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2314,7 +3003,64 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-jointly-constitutes",
+      "name": "Relation: jointly_constitutes",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2396,6 +3142,67 @@
       ]
     },
     {
+      "id": "mtom.schema.relation-mutually-influences",
+      "name": "Relation: mutually_influences",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-analogous-to"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
       "id": "mtom.schema.relation-part-of",
       "name": "Relation: part_of",
       "domain": "schema",
@@ -2427,7 +3234,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2544,7 +3351,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2599,7 +3406,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -2655,7 +3462,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3052,7 +3859,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, relation types",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3164,7 +3971,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "Corpus Plan, concept field specification",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3224,7 +4031,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3279,7 +4086,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3331,7 +4138,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3390,7 +4197,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3446,7 +4253,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3505,7 +4312,7 @@
         "tag:happening_vs_potential:tag_only"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"
@@ -3553,7 +4360,7 @@
         "decider:undecided x1"
       ],
       "ai_difference_basis": "architectural",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "distinction_tag_status": {
         "self_other": {
           "status": "tag_only"

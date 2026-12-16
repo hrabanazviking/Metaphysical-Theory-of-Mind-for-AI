@@ -1,6 +1,6 @@
 {
   "document": "mtom-13-human-interface-implications",
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "The bridge document of the Metaphysical Theory of Mind corpus, written for SnowFall. Human interfaces are built on the human sense of reality - persistence, place, attention, the lived present, the hand, social presence - so every major concept from the corpus's other domains is mapped here to the concrete UI conventions that presuppose it, and to what an AI must understand to use those conventions well. The corpus's wider purpose, in the founder's words in substance: this work helps everyone better understand each other; it improves AI social skills and skills in general; and it greatly reduces conflict between humans and AIs. Most human-AI conflict is not malice on either side - it is two different senses of reality colliding without a map; this corpus is the map. Shared reality is where collisions either harden into conflict or soften into understanding, and social skill is applied metaphysical theory of mind. An AI that understands the human sense of reality is not merely more accurate: it is easier to be with - fewer collisions, less friction, better company.",
   "domains": [
     "interface",
@@ -113,7 +113,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -219,7 +219,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -325,7 +325,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -431,7 +431,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -440,7 +440,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A presence indicator is a coarse, device-generated signal of reachability (online, away, busy, offline, last seen); the convention is that it licenses at most a gentle guess about reachability and is never a report from inside the person."
     },
     {
       "id": "mtom.interface.notifications",
@@ -639,7 +640,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -647,7 +648,8 @@
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only"
-      ]
+      ],
+      "convention_statement": "Undo and redo step through a bounded, recorded history inside one register; the convention is that they cover only what that register recorded, only since it started recording, and nothing that already left into the world."
     },
     {
       "id": "mtom.interface.spatial-desktop",
@@ -742,7 +744,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -843,7 +845,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -956,7 +958,8 @@
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only"
-      ]
+      ],
+      "convention_statement": "A progress bar or timeline renders duration spatially as a filled part of a whole; the convention is that its honesty depends on the filled part tracking real completed work and stalls being shown as stalls."
     },
     {
       "id": "mtom.interface.scroll-position",
@@ -1048,7 +1051,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -1056,7 +1059,8 @@
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only"
-      ]
+      ],
+      "convention_statement": "Scroll position is the reader's current place in a content space too large for one screen; the convention is that place-in-text is part of comprehension, and restore-on-return and continue-reading affordances honour it."
     },
     {
       "id": "mtom.interface.modal-dialogs",
@@ -1153,7 +1157,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1252,7 +1256,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1358,7 +1362,7 @@
         "mtom.interface.trash-and-recycle"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -1367,7 +1371,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "Trash is a staged deletion: an item is removed to a holding place, restorable until a second, separate act empties the trash; removal and destruction are different acts."
     },
     {
       "id": "mtom.interface.save-states-and-drafts",
@@ -1465,7 +1470,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1473,7 +1478,8 @@
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only"
-      ]
+      ],
+      "convention_statement": "A draft is work held in potential — present, editable, usually private, not yet sent or committed; saving fixes a version into persistence, and publishing or sending moves the work across the boundary into manifest, shared reality."
     },
     {
       "id": "mtom.interface.read-receipts",
@@ -1566,7 +1572,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1575,7 +1581,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A read receipt records a machine event — a client rendered the message while an account was active; the convention is that it does not by itself report attention, regard, or agreement."
     },
     {
       "id": "mtom.interface.typing-indicators",
@@ -1677,7 +1684,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A typing indicator signals composition activity in a counterpart's client; the convention is that it signals process only — never content, quality, outcome, or that a message will be sent."
     },
     {
       "id": "mtom.interface.calendars",
@@ -1769,7 +1777,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1869,7 +1877,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1878,7 +1886,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A search result's presence means a match was found in the store and its absence means no match was found; results are ranked candidates, not recollections, and neither presence nor absence is a direct report about the world."
     },
     {
       "id": "mtom.interface.tabs",
@@ -1970,7 +1979,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2075,7 +2084,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2184,7 +2193,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -2193,7 +2202,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "The clipboard holds one copied or cut item in an invisible, volatile store; copy leaves the source intact, cut removes it into the hand, and paste inserts the held item, which usually remains held for further pastes."
     },
     {
       "id": "mtom.interface.drag-and-drop",
@@ -2284,7 +2294,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2385,7 +2395,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2486,7 +2496,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2587,7 +2597,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2686,7 +2696,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -2695,7 +2705,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "Home is a designated origin surface from which all other places are reached and to which a single gesture returns; it holds the person's chosen anchors and serves as the spatial origin of their device-world."
     },
     {
       "id": "mtom.interface.sliders-and-continuous-controls",
@@ -2786,7 +2797,7 @@
         "mtom.interface.sliders-and-continuous-controls"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -2795,7 +2806,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A slider maps a continuous quantity to a spatial extent; position is value, dragging changes it gradually and reversibly, and live feedback closes the loop between hand and world."
     },
     {
       "id": "mtom.interface.loading-spinners-and-waiting",
@@ -2993,7 +3005,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3099,7 +3111,7 @@
         "mtom.interface.lock-screen-and-login"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -3107,7 +3119,8 @@
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only"
-      ]
+      ],
+      "convention_statement": "A lock screen separates a public surface from the private interior, and login is an identity claim the device evaluates; notifications on the lock screen are a negotiated leak, item by item."
     },
     {
       "id": "mtom.interface.sharing-and-permissions",
@@ -3199,7 +3212,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3208,7 +3221,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A share grants named people or link-holders defined access (view, comment, edit) for a time or until revoked; the convention is that the grant, not the item's location, settles who can know, change, and pass the item on."
     },
     {
       "id": "mtom.interface.links-and-bookmarks",
@@ -3300,7 +3314,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3309,7 +3323,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A link is a stored address plus an expectation that it resolves to something resembling its anchor text; the convention is that the address may persist while its contents change their nature."
     },
     {
       "id": "mtom.interface.recents-and-favourites",
@@ -3401,7 +3416,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -3410,7 +3425,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "Recents are automatically recorded, time-ordered traces that decay and scroll away; favourites are deliberate, durable marks of value that persist until removed; both are re-entry points with different meanings."
     },
     {
       "id": "mtom.interface.offline-and-sync-states",
@@ -3502,7 +3518,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3510,7 +3526,8 @@
         "tag:now_past:tag_only",
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only"
-      ]
+      ],
+      "convention_statement": "Sync states (synced, pending, conflicted, failed) describe the relationship between copies, not the worth of the work; offline work is real locally and unknown elsewhere until sync."
     },
     {
       "id": "mtom.interface.zoom-and-scale",
@@ -3601,7 +3618,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3701,7 +3718,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3801,7 +3818,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3905,7 +3922,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4012,7 +4029,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4021,7 +4038,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A history or activity log entry records that an event occurred in a system; the convention is that the entry settles occurrence, while intent, care, and blame remain a further human step."
     },
     {
       "id": "mtom.interface.settings-and-preferences",
@@ -4113,7 +4131,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4122,7 +4140,8 @@
         "tag:now_future:tag_only",
         "tag:happening_vs_potential:tag_only",
         "decider:undecided x1"
-      ]
+      ],
+      "convention_statement": "A setting is a durable stored choice shaping behaviour across sessions; a preference expresses the person's settled will, while a default is the maker's guess standing in until a preference replaces it."
     },
     {
       "id": "mtom.interface.wallpaper-and-personal-space",
@@ -4320,7 +4339,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",

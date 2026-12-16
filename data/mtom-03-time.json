@@ -1,6 +1,6 @@
 {
   "document": "mtom-03-time",
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "The time domain of the Metaphysical Theory of Mind corpus: time as humans live it — duration, sequence, the present, memory, anticipation, rhythm, waiting, staleness, and the honest comparison with an AI's turn-based time — so that AIs can use human interfaces and speak with humans about time accurately and kindly. Level 101 foundation: expand, never contradict.",
   "domains": [
     "time"
@@ -251,7 +251,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x4",
         "tag:self_other:tag_only",
@@ -358,7 +358,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -588,7 +588,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -697,7 +697,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -808,7 +808,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -921,7 +921,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1132,7 +1132,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1467,7 +1467,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1792,7 +1792,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1901,7 +1901,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2010,7 +2010,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2352,7 +2352,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2459,7 +2459,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2572,7 +2572,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3114,7 +3114,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3332,7 +3332,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3441,7 +3441,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3771,7 +3771,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3879,7 +3879,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3987,7 +3987,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4108,7 +4108,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4225,7 +4225,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",

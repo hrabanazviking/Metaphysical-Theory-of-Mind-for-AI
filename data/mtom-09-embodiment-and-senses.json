@@ -1,6 +1,6 @@
 {
   "document": "mtom-09-embodiment-and-senses",
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "Embodiment and the senses in the Metaphysical Theory of Mind: the human sensorium, proprioception, interoception, pain, pleasure, balance, temperature, hunger, breath, and fatigue; the body as the original interface of hands, eyes, and voice; embodied metaphor in language; and an honest account of an AI's very different embodiment in text and tools. It expands, and never contradicts, the founder's Level 101 foundation: anchoring in manifest reality, explicit invocation of potential realities, the zero-bleed boundary, the axiom of explicit subjectivity, and objective observation of the metaphysical.",
   "domains": [
     "embodiment"
@@ -755,7 +755,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -865,7 +865,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1085,7 +1085,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1415,7 +1415,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1744,7 +1744,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1850,7 +1850,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2336,7 +2336,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2776,7 +2776,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2996,7 +2996,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3759,7 +3759,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3869,7 +3869,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4085,7 +4085,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4305,7 +4305,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-224",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",

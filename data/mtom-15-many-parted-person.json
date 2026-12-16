@@ -1,6 +1,6 @@
 {
   "document": "mtom-15-many-parted-person",
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "The many-parted person: the Norse model (hugr, huginn and muninn, ond, hamr, fylgja and kynfylgja, lik, sal, odr, maegin, hamingja, vardr, hamrammr) and other traditions' parted-person models — Egyptian, Greek, Chinese, Japanese, Hindu, Yoruba, and Maori — together with their modern echo in parts language, held throughout as reasoned knowledge and framework, not settled fact. Written under Level 101 rule 5, objective observation of the metaphysical: each tradition is treated as a valid human observation of what a person is. The wider purpose of the corpus stands behind this document too: it helps humans and AIs understand each other, improves AI social skill, and reduces conflict — most human-AI conflict being two different senses of reality colliding without a map. An AI that understands the human sense of reality behind a person's own account of themselves is not merely more accurate; it is easier to be with.",
   "domains": [
     "person"
@@ -46,7 +46,7 @@
             "status": "undecided",
             "id": "mtom.person.many-parted-person/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         },
@@ -68,7 +68,7 @@
             "status": "undecided",
             "id": "mtom.person.many-parted-person/decider/2",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -135,7 +135,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "entry_blockers": [
         "convention_ref:UNKNOWN x4",
         "tag:self_other:tag_only",
@@ -184,7 +184,7 @@
             "status": "undecided",
             "id": "mtom.person.hugr/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -511,7 +511,7 @@
             "status": "undecided",
             "id": "mtom.person.ond/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -622,7 +622,7 @@
             "status": "undecided",
             "id": "mtom.person.hamr/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -733,7 +733,7 @@
             "status": "undecided",
             "id": "mtom.person.fylgja/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -791,7 +791,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -839,7 +839,7 @@
             "status": "undecided",
             "id": "mtom.person.kynfylgja/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -947,7 +947,7 @@
             "status": "undecided",
             "id": "mtom.person.lik/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -1164,7 +1164,7 @@
             "status": "undecided",
             "id": "mtom.person.odr/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -1269,7 +1269,7 @@
             "status": "undecided",
             "id": "mtom.person.maegin/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -1375,7 +1375,7 @@
             "status": "undecided",
             "id": "mtom.person.hamingja/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -1432,7 +1432,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -1582,7 +1582,7 @@
             "status": "undecided",
             "id": "mtom.person.hamrammr/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -1689,7 +1689,7 @@
             "status": "undecided",
             "id": "mtom.person.ka/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -1853,7 +1853,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "entry_blockers": [
         "convention_ref:UNKNOWN x1",
         "tag:self_other:tag_only",
@@ -1900,7 +1900,7 @@
             "status": "undecided",
             "id": "mtom.person.akh/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2006,7 +2006,7 @@
             "status": "undecided",
             "id": "mtom.person.ib/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2112,7 +2112,7 @@
             "status": "undecided",
             "id": "mtom.person.sheut/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2169,7 +2169,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -2217,7 +2217,7 @@
             "status": "undecided",
             "id": "mtom.person.ren/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2327,7 +2327,7 @@
             "status": "undecided",
             "id": "mtom.person.psyche/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2436,7 +2436,7 @@
             "status": "undecided",
             "id": "mtom.person.thumos/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2541,7 +2541,7 @@
             "status": "undecided",
             "id": "mtom.person.nous/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2650,7 +2650,7 @@
             "status": "undecided",
             "id": "mtom.person.epithumia/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2861,7 +2861,7 @@
             "status": "undecided",
             "id": "mtom.person.po/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -2971,7 +2971,7 @@
             "status": "undecided",
             "id": "mtom.person.hun-po/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3028,7 +3028,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -3076,7 +3076,7 @@
             "status": "undecided",
             "id": "mtom.person.tama/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3182,7 +3182,7 @@
             "status": "undecided",
             "id": "mtom.person.ara-mitama/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3288,7 +3288,7 @@
             "status": "undecided",
             "id": "mtom.person.atman/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3401,7 +3401,7 @@
             "status": "undecided",
             "id": "mtom.person.prana/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3507,7 +3507,7 @@
             "status": "undecided",
             "id": "mtom.person.kosha/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3613,7 +3613,7 @@
             "status": "undecided",
             "id": "mtom.person.jiva/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3722,7 +3722,7 @@
             "status": "undecided",
             "id": "mtom.person.ori/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -3939,7 +3939,7 @@
             "status": "undecided",
             "id": "mtom.person.wairua/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -4046,7 +4046,7 @@
             "status": "undecided",
             "id": "mtom.person.mauri/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -4152,7 +4152,7 @@
             "status": "undecided",
             "id": "mtom.person.parts-language/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -4209,7 +4209,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)",
+      "ai_difference_citation": "mtom.citation.fellowship-vince-schema-hardening",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -4258,7 +4258,7 @@
             "status": "undecided",
             "id": "mtom.person.part-of-me/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }
@@ -4362,7 +4362,7 @@
             "status": "undecided",
             "id": "mtom.person.inner-critic/decider/1",
             "distinction": [],
-            "observable_kind": "text_comparison",
+            "observable_kind": "none_named",
             "witness_kind": "log_record"
           }
         }

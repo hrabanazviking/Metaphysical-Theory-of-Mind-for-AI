@@ -1,6 +1,6 @@
 {
   "document": "mtom-06-subjectivity-objectivity-perspective",
-  "version": "2.1",
+  "version": "2.2",
   "purpose": "To give an AI a plain, fair working understanding of subjectivity, objectivity, and perspective: how every experience is had from somewhere, how people in different seats see the same world differently without anyone being simply wrong, how a shared world is built out of many private views, and how language itself carries viewpoint in pronouns, tense, and words like here and now. Grounded in Level 101 rule 4, the Axiom of Explicit Subjectivity, and rule 5, Objective Observation of the Metaphysical. In the founder's wider framing, this work helps everyone better understand each other, strengthens an AI's social skills and its skills in general, and greatly reduces conflict between humans and AIs — because most such conflict is not malice on either side but two different senses of reality colliding without a map. This document is part of that map: when each side understands the other's sense of reality, collisions become conversations, and an AI that understands the human sense of reality is easier to be with — fewer collisions, less friction, better company.",
   "domains": [
     "perspective"
@@ -212,7 +212,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -321,7 +321,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -429,7 +429,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -538,7 +538,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -649,7 +649,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -757,7 +757,7 @@
         "mtom.interface.read-receipts"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x1",
         "tag:self_other:tag_only",
@@ -865,7 +865,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -922,7 +922,7 @@
       ],
       "relations": [
         {
-          "type": "co_constitutes",
+          "type": "mutually_influences",
           "target": "mtom.perspective.perspective-taking"
         },
         {
@@ -971,7 +971,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1079,7 +1079,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1136,7 +1136,7 @@
       ],
       "relations": [
         {
-          "type": "co_constitutes",
+          "type": "mutually_influences",
           "target": "mtom.perspective.viewpoint-transform"
         },
         {
@@ -1189,7 +1189,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1297,7 +1297,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1406,7 +1406,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1614,7 +1614,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1722,7 +1722,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 1",
+      "ai_difference_citation": "mtom.citation.level-101-rule-1",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -1932,7 +1932,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2050,7 +2050,7 @@
         "mtom.interface.undo-and-redo"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",
@@ -2166,7 +2166,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-238",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2379,7 +2379,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2490,7 +2490,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -2923,7 +2923,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 5",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3032,7 +3032,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3141,7 +3141,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3251,7 +3251,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3374,7 +3374,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3488,7 +3488,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder Level 101 rule 5 — Objective Observation of the Metaphysical (foundational source)",
+      "ai_difference_citation": "mtom.citation.level-101-rule-5-objective-observation",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3605,7 +3605,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3707,7 +3707,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-229",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3814,7 +3814,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -3923,7 +3923,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-236",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-236",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4040,7 +4040,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-234",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4255,7 +4255,7 @@
         "UNKNOWN"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "RuneForgeAI-SnowFall docs/CLAIMS.md, C-223",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
       "entry_blockers": [
         "convention_ref:UNKNOWN x3",
         "tag:self_other:tag_only",
@@ -4377,7 +4377,7 @@
         "mtom.interface.search-as-external-memory"
       ],
       "entry_status": "undecided",
-      "ai_difference_citation": "founder, Metaphysical Theory of Mind for AI Level 101, rule 4",
+      "ai_difference_citation": "mtom.citation.level-101-rule-4",
       "entry_blockers": [
         "convention_ref:UNKNOWN x2",
         "tag:self_other:tag_only",

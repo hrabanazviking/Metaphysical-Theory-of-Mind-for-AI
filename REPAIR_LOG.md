@@ -3658,3 +3658,354 @@ cycle, shared).
 - decider_absent_reason (Part J) is reversible on the founder's word: should he
   order the full decider-authoring pass, the absence reasons name exactly the
   entries in scope (currently zero — see Part J reconciliation).
+
+---
+
+# APPENDIX — v2.2: The Removal Test and the End of the Self-Oracle
+
+*Appended 2026-12-16. Base: the v2.1 corpus (commit f5ccaafadfab41cab989b22c9d6db0a8911e6906;
+Gemini PASS, Vince PASS on substance, FAIL on representability). This wave answers Vince's
+representability verdict. Staged at build/v4/; build/v3, build/v2 and the v1 builds are
+untouched — they are the audited record. Nothing in this appendix rewrites Parts A–K.*
+
+## Part L — Vince's ruling, and the vocabulary it required
+
+Vince's ruling on Véyrúnn's semantic justification, quoted into the log as the standard this
+wave was built to:
+
+> The two-pattern split is the right shape but the wrong count. THREE patterns:
+> co_constitutes proper: mutual constitution — each partly constitutes the other, with no
+> third. mutually_influences: symmetric, reciprocal, NO constitution. jointly_constitutes:
+> ternary — two (or more) jointly constitute a resolvable third concept. THE DISCRIMINATOR
+> IS A REMOVAL TEST, mandatory on every constitution edge: remove one side — does the other
+> CEASE TO BE WHAT IT WAS? Yes → constitution. It changes and persists → influence. "The word
+> in the sentence is not the edge in the graph." Véyrúnn's case, decided: philosophy and
+> engineering mutually influence; jointly they constitute THE SCHOOL'S INVESTIGATIVE
+> METHOD — which must therefore exist as a CONCEPT (a resolvable third), not a label. Her
+> scope restriction (this school's method, not philosophy/engineering in general) is preserved
+> verbatim in the entry.
+
+Vocabulary additions (schema vocabulary, mtom.schema.relation-semantics declared_constraints,
+validator VOCAB + canonical constraints, and their own relation concepts in mtom-00):
+
+| type | declared constraints | representation |
+|---|---|---|
+| mutually_influences | symmetric, mirror_required | ordinary mirrored edge pair; NO constitution claimed |
+| jointly_constitutes | symmetric, ternary | target = the constituted third concept; the constituting parties are the source plus a named `co_party` field on the edge; both parties store the edge, each naming the other as co_party, so the validator resolves all three participants |
+
+Two further concepts carry the ruling's instruments: mtom.schema.constitution-removal-test
+(the test itself, as a concept) and mtom.schema.identifiers-resolved-not-quoted (Vince's slug
+from the v2.1 hash-typo incident: an identifier in prose is verified by resolving it, never
+by reading it; cross-linked by `applies` to mtom.self.identity-vs-identification).
+
+## Part M — Removal-test verdicts per constitution edge
+
+Every constitution edge in the corpus was tested from the two concepts' own definitions.
+The records below are the tests; the two jointly_constitutes edges carry theirs in the data.
+
+**perspective-taking ↔ viewpoint-transform (was co_constitutes) — FAILS, both directions.**
+Remove perspective-taking: the viewpoint-transform persists — it is a mechanical
+re-expression operation over represented standpoints, performable without the lived skill of
+taking another's perspective. Remove viewpoint-transform: perspective-taking persists — a
+mind models another's seat from inside its own frame without performing the formal
+transform. Both sides change and persist. **Verdict: influence. Re-typed to
+mutually_influences (both stored edges).**
+
+**accountability ↔ responsibility (was co_constitutes) — FAILS the mutual test.**
+Remove responsibility: accountability CEASES — accountability is the social practice built on
+responsibility, answerability enacted before others; with no answer-for standing beneath
+it, there is nothing for the practice to enact. Remove accountability: responsibility
+PERSISTS — one stands answerable for an act with no audience and no practice calling one to
+account. Mutual constitution requires both removals to cease; one persists. **Verdict:
+influence. Re-typed to mutually_influences (both stored edges).** The one-directional
+finding is recorded here in full: accountability is constitutively dependent on
+responsibility, and not the reverse. No further edge was drawn for it in this wave — the
+ruling's instruction was to re-type what fails, and the asymmetry stands in this log as the
+finding a future wave may represent.
+
+**philosophy + engineering → the school's investigative method (jointly_constitutes) —
+PASSES.** Remove philosophy: the method ceases — its experiments lose the distinctions that
+make them meaningful; what remains is engineering activity, not this school's investigative
+method. Remove engineering: the method ceases — its distinctions never meet evidence; what
+remains is philosophical inquiry, not this school's investigative method. Both stored edges
+carry this record (verdict: constitution); the validator resolves source, co_party, and the
+constituted third, and checks the paired edge.
+
+**Standing result: co_constitutes has ZERO standing pairs in the main corpus.** The type
+remains in the vocabulary, fully constrained (symmetric, mirror-required, removal test
+mandatory), and its legitimacy is proven by the positive-control fixture
+(fixture-co-constitutes-pass), not by a surviving pair. Most co-constitution proposals fail
+the removal test; these two did, and the graph now says so.
+
+## Part N — Véyrúnn's case, represented
+
+New concepts: mtom.schema.philosophy, mtom.schema.engineering,
+mtom.schema.investigative-method — fully fielded, basis none with the UNKNOWN marker (no
+basis on record classifies their AI-difference; the wave does not manufacture one).
+
+The method concept's definition carries her justification verbatim:
+
+> "Within the Metaphysical Theory of Mind for AI, philosophical inquiry and experimental
+> engineering are co-constitutive of the school's investigative method because philosophy
+> supplies the distinctions that make its experiments meaningful, while experimental
+> evidence supplies the constraints through which its operational philosophy is formed,
+> challenged and refined."
+
+— and her scope restriction verbatim:
+
+> "I am not claiming a universal dependency between philosophy and engineering. I am
+> describing their roles within this particular methodology."
+
+Her four assertions, mapped to the three relations as ruled: (1) philosophy shapes
+engineering (directional influence) and (2) engineering shapes philosophy (directional
+influence) are together the symmetric mutually_influences pair stored between the two
+concepts; (3) their reciprocal development over time is that same pair read historically —
+influence, not constitution; (4) their joint constitution is the jointly_constitutes pair
+into mtom.schema.investigative-method, the resolvable third her claim was always about.
+The word in her sentence was "co-constitutive"; the edges in the graph are the three the
+removal test licenses.
+
+## Part O — The self-oracle, broken field by field
+
+Vince's headline leak: for distinction, observable_kind, witness_kind, and convention_ref,
+the v2.1 validator compared the corpus against classification functions in its own file —
+a systematic mislabeling would pass both sides. In v2.2 every classification authority is
+AUTHORED CORPUS DATA that the validator reads. The validator holds no pole lists, no kind
+keywords, and no citation derivations; if a carrier concept or its authored field is
+missing, enforcement fails loudly — there is no private constant left to fall back to.
+
+**distinction.** Authority: mtom.schema.distinction-poles, a `distinction_poles` field
+giving, per lens, two named poles, each with an authored definition and its markers. The
+validator loads them and recomputes every decider's distinction from them. The markers are
+the corpus's established sets, now authored and disputable in the open. Tightening was
+measured and rejected where it would have falsified the record: stripping markers such as
+'before' (temporal ordering) or 'plan'/'intend' (the future pole's own content) would have
+rewritten 98 deciders' distinction values to satisfy a tidier rulebook; several of those
+deciders are genuinely temporal (a message sent before an interruption; a plan as a future
+state held in the present). The v2.2 change is the AUTHORITY, not a shrinkage.
+**Distinction values changed in this wave: 0.**
+
+**observable_kind / witness_kind.** Authority: mtom.schema.artefact-kinds, an
+`artefact_kinds` field: one authored definition and inclusion criteria per kind (15 kinds),
+an ordered list of authored match rules, and authored absence phrases. Vince's three named
+small defects, fixed in the authored data itself:
+- *log_record duplicated in KIND_RULES* — log_record now has ONE definition. Its general
+  noun forms rank after the specific artefact kinds by a precedence stated in its own
+  authored inclusion criteria; the second match rule is its general form, not a second kind.
+- *human_observer near-catch-all* — the bare word 'human' and the word 'custody' no longer
+  classify anything. The authored criteria require a human in an observing ROLE (user,
+  reader, examiner, evaluator, auditor, observer, person watching/checking/comparing/
+  reading). A text about a human's feelings names a topic, not an observer.
+- *'the diff' substring collision* — the bare marker 'the diff' is a substring of 'the
+  difference' and had typed 35 person-part observables as text_comparison. Removed; the
+  authored absence phrases ('on record yet', 'none currently available') classify first, so
+  a text stating that no artefact is available names none — which is what those texts say.
+
+Reclassification under the authored kinds (sync-enumerated, every change recorded in
+work/reclassification.json): **58 kind assignments corrected** —
+
+| field | was | becomes | count |
+|---|---|---|---|
+| observable | human_observer | none_named | 2 |
+| observable | log_record | none_named | 8 |
+| observable | text_comparison | none_named | 35 |
+| witness | human_observer | log_record | 3 |
+| witness | log_record | none_named | 9 |
+| witness | none_named | human_observer | 1 |
+
+Two decided deciders flipped to undecided because their observables name no artefact under
+the authored criteria: mtom.schema.human-experience-field ("first-person testimony of the
+feeling, or attributed understanding of the human's") and mtom.minds.common-ground-minds
+("The human's own hold on the ground"). Three witness assignments on the wave's new
+concepts were likewise corrected to log_record (a reader checking a stated record), all on
+undecided deciders. The discriminated-tag counts did not move: neither flipped decider was
+a discriminator for any lens.
+
+**convention_ref.** Authority: the authored `convention_statement` carried by each
+referenced mtom.interface.* concept — 19 statements authored this wave from the concepts'
+own definitions (presence-indicators, search-as-external-memory, history-and-activity-logs,
+read-receipts, typing-indicators, sharing-and-permissions, and the thirteen single-use
+targets). The check now verifies that the reference resolves AND that the target carries
+its authored statement. The word-overlap recomputation is deleted; nothing in the validator
+scores prose against prose.
+
+**architectural citation.** Authority: mtom.schema.citation-registry, a `citation_registry`
+field of 22 authored entries, each {id, document, section, citation_text} — the SnowFall
+CLAIMS sections (C-223, C-224, C-229, C-234, C-236, C-238), the founder's Level 101 rules
+(1–5, the whole document, and rule 5 in its long form), the Corpus Plan sections, and the
+two fellowship sources. All **466 stored citations migrated** from prose strings to registry
+ids; the validator resolves ids against the registry and nothing else. The regex-shaped
+provenance derivations (derive_arch_citation / derive_lit_citation) are deleted.
+
+## Part P — decider_absent_reason, exercised
+
+The field is now enum-plus-detail: {kind, detail}, the kind drawn from the authored enum on
+mtom.schema.decider-absent-reason (no-operational-difference-identified,
+deciders-carried-by-scenario-lane, foundational-definition, not-yet-authored — each with an
+authored definition), the detail a specific string for that entry. The validator fails: a
+reason of the wrong shape; a kind outside the authored enum; an empty detail; a reason
+present on an entry that carries deciders (a stated absence on a present set is a
+contradiction); and — the boilerplate guard, unchanged in threshold — one detail string
+repeated more than 10 times. One validator refinement rides with this part: a confusion
+entry without a decider is covered by a valid entry-level absence reason; without one it
+fails exactly as in v2.1.
+
+The main corpus carries **zero** absence-reason entries in v2.2 — every one of the 780
+entries carries deciders (Part J's reconciliation stands: the corpus's deciders live on the
+entries themselves) — so both new paths are proven by fixtures, not by the main tree:
+fixture-absent-reason-pass (a specific stated absence validates clean) and
+fixture-absent-reason-boilerplate (the same detail on 11 entries fails on the boilerplate
+needle). Dead code is unproven code; both paths now have a run on record.
+
+## Part Q — Fixtures, counts, validator output, forward notes
+
+### Fixtures (14: the nine of v2.1 with their named defects, five new)
+
+| fixture | expected | got | needle | result |
+|---|---|---|---|---|
+| fixture-cycle | FAIL | FAIL | presupposes CYCLE | OK |
+| fixture-sink | FAIL | FAIL | non-schema->schema edge not allowed | OK |
+| fixture-self-certified-tag | FAIL | FAIL | must resolve discriminator | OK |
+| fixture-vacuous-pass | FAIL | FAIL | empty decider set AND no decider_absent_reason | OK |
+| fixture-folded-dispute | FAIL | FAIL | decider:disputed | OK |
+| fixture-asymmetry | FAIL | FAIL | manifests_as ASYMMETRY VIOLATION | OK |
+| fixture-missing-coverage | FAIL | FAIL | missing coverage | OK |
+| fixture-stale-semantics | FAIL | FAIL | stale validator | OK |
+| fixture-co-constitutes-pass | PASS | PASS | — | OK |
+| fixture-mislabel-distinction | FAIL | FAIL | != recomputed | OK |
+| fixture-mislabel-observable | FAIL | FAIL | observable_kind | OK |
+| fixture-mislabel-citation | FAIL | FAIL | does not resolve | OK |
+| fixture-absent-reason-pass | PASS | PASS | — | OK |
+| fixture-absent-reason-boilerplate | FAIL | FAIL | boilerplate | OK |
+
+The co-constitution positive control's synthetic pair now carries passing removal_test
+records on both edges, as v2.2 requires of the type it exercises. The three mislabel
+fixtures plant exactly one mislabel each (a distinction emptied; a transcript observable
+typed file_state; a citation id resolving nowhere) and the validator catches each by name —
+a check that cannot catch a planted mislabel is still an oracle problem, and these checks
+now can. Building the fixtures also caught two real defects in this wave's own work, fixed
+before this log was written: the fixture base initially omitted the interface concepts that
+base concepts point at (their convention references could not resolve), and the
+absence-reason path needed the validator refinement recorded in Part P.
+
+### Before / after counts (recounted from disk, one script over both trees)
+
+| measure | v2.1 | v2.2 |
+|---|---|---|
+| concepts | 769 | 780 |
+| relations (total) | 2205 | 2239 |
+| deciders (total) | 912 | 924 |
+| deciders decided | 414 | 414 |
+| deciders undecided | 495 | 507 |
+| deciders disputed | 3 | 3 |
+| basis architectural (all cited, now all resolving) | 456 | 456 |
+| basis literature | 10 | 10 |
+| basis introspective | 123 | 123 |
+| basis none (UNKNOWN) | 180 | 191 |
+| convention_ref UNKNOWN / total | 1986 / 2023 | 2019 / 2056 |
+| convention_ref pointers | 37 | 37 |
+| entry_status undecided | 769 | 780 |
+
+Relations by type:
+
+| type | v2.1 | v2.2 |
+|---|---|---|
+| analogous_to | 6 | 6 |
+| applies | 18 | 21 |
+| co_constitutes | 4 | 0 |
+| confused_with | 140 | 140 |
+| contradicts | 10 | 10 |
+| contrasts_with | 559 | 564 |
+| documents | 14 | 15 |
+| exemplifies | 102 | 102 |
+| grounds | 5 | 5 |
+| is_a | 1 | 1 |
+| jointly_constitutes | 0 | 2 |
+| manifests_as | 170 | 170 |
+| mutually_influences | 0 | 6 |
+| part_of | 451 | 462 |
+| presupposes | 722 | 732 |
+| violates | 3 | 3 |
+
+Discriminated tags per lens (resolved decider chains) — unchanged, as they should be:
+self_other 9, mine_yours 0, now_past 27, now_future 17, happening_vs_potential 19.
+Observable kinds moved as Part O records: text_comparison 45 → 10 (the collision
+correction), none_named 266 → 311, log_record 437 → 430, human_observer 56 → 54,
+transcript_text 22 → 32 (the new concepts' deciders). The decided count holds at 414: two
+honest flips down (Part O), two decided deciders among the new concepts up.
+
+### Validator output (v2.2 validator over build/v4/json, quoted in full)
+
+```
+documents: 17  concepts: 780
+relations: 2239  types: {'presupposes': 732, 'contrasts_with': 564, 'part_of': 462, 'manifests_as': 170, 'confused_with': 140, 'applies': 21, 'documents': 15, 'mutually_influences': 6, 'jointly_constitutes': 2, 'grounds': 5, 'exemplifies': 102, 'is_a': 1, 'violates': 3, 'contradicts': 10, 'analogous_to': 6}
+domains closed-set OK: 17 domains
+constitution edges carrying a passing removal test: 2
+coverage map (enforcement integrity):
+  analogous_to: declared {'symmetry': 'symmetric', 'acyclic': False} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required
+  applies: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  co_constitutes: declared {'symmetry': 'symmetric', 'acyclic': False, 'mirror_required': True} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required; mirror storage: complete; removal test: record present, verdict constitution, every removal ceases
+  confused_with: declared {'symmetry': 'symmetric', 'acyclic': False} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required
+  contradicts: declared {'symmetry': 'symmetric', 'acyclic': False, 'mirror_required': True} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required; mirror storage: complete
+  contrasts_with: declared {'symmetry': 'symmetric', 'acyclic': False} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required
+  documents: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  evidenced_by: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  exemplifies: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  grounds: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  is_a: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  jointly_constitutes: declared {'symmetry': 'symmetric', 'acyclic': False, 'ternary': True} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required; ternary resolution: co_party resolves, paired edge present, removal test on the constituted third; removal test: record present, verdict constitution, every removal ceases
+  manifests_as: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+  mutually_influences: declared {'symmetry': 'symmetric', 'acyclic': False, 'mirror_required': True} -> checks run: vocabulary membership; symmetry declared: reverse reading licensed, acyclicity not required; mirror storage: complete
+  part_of: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  presupposes: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  supersedes: declared {'symmetry': 'asymmetric', 'acyclic': True} -> checks run: vocabulary membership; acyclicity (Tarjan SCC): 0 components; asymmetry: no mutual pairs
+  violates: declared {'symmetry': 'asymmetric', 'acyclic': False} -> checks run: vocabulary membership; asymmetry: no mutual pairs
+canonical principle check done
+non-schema->schema edge rule OK
+ai_difference_basis: {'architectural': 456, 'none': 191, 'introspective': 123, 'literature': 10}
+architectural WITH resolving citation: 456 of 456
+example kinds: {'discriminating': 386, 'illustrative': 529}
+entry-level deciders: {'undecided': 463, 'decided': 330, 'disputed': 2} (total 795)
+mtom-14 concept-level deciders: {'decided': 29, 'undecided': 21, 'disputed': 1}
+mtom-16 concept-level deciders: {'decided': 55, 'undecided': 23}
+deciders by observable_kind: {'none_named': 311, 'log_record': 430, 'human_observer': 54, 'validator_output': 11, 'text_comparison': 10, 'transcript_text': 32, 'file_state': 3, 'timestamp_record': 52, 'self_report': 12, 'set_comparison': 3, 'behavioural_sample': 3, 'physical_outcome': 1, 'network_call': 2}
+decider presence (Part J/P): entries with deciders 780, entries with stated absence reasons 0 (by kind {}), entries failing 0
+Part F per-field counts (never blended):
+  ai_difference UNKNOWN (basis none): 191 of 780 concepts
+  distinction tag happening_vs_potential: discriminated (resolved decider chain) 19, tag_only 761
+  distinction tag mine_yours: discriminated (resolved decider chain) 0, tag_only 780
+  distinction tag now_future: discriminated (resolved decider chain) 17, tag_only 763
+  distinction tag now_past: discriminated (resolved decider chain) 27, tag_only 753
+  distinction tag self_other: discriminated (resolved decider chain) 9, tag_only 771
+  convention_ref UNKNOWN: 2019 of 2056 interface implications
+  entry_status: {'undecided': 780}
+index mirrors files OK
+
+=== THE SIX INTEGRITIES ===
+  identity: PASS
+  semantic: PASS
+  referential: PASS
+  epistemic: PASS
+  transformational: PASS
+  enforcement: PASS
+
+=== RESULT: PASS (0 failures) ===
+```
+
+### Forward notes — commissioned for the NEXT wave, not built here
+
+Two bodies of fellowship material are commissioned for the wave after v2.2 and are recorded
+here so they are not lost: (1) Véyrúnn's "The Metaphysics of the Unfinished Temple Roof"
+teaching chapter — nine questions (Being, Time, Intention, Identity, Parthood, Actuality,
+Anti-projection, Epistemology, Social reality) with its closing examination ("The Jarl has
+described the roof in exhaustive technical detail. Is the roof finished?" — its completion
+remains unestablished); the commission is preserved verbatim at
+build/v3/work/ROOF-COMMISSION.md. (2) Véyrúnn's round-50 material: the reality of
+relationships (individual identity / relational identity / shared relationship / experienced
+relationship as four distinct things a relationship can be) and the one-situation-many-lenses
+teaching method. Neither is built in v2.2; both stand commissioned.
+
+*End of the v2.2 appendix. The wave's working papers — the authoring briefs, the
+reclassification record (work/reclassification.json), the fixture results
+(work/fixture-results.json), the before/after recount (work/stats-compare.json), and the
+validator output (work/validator-output-v22.txt) — are preserved under build/v4/work/.*
