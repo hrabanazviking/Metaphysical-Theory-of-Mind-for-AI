@@ -4591,3 +4591,285 @@ work/blast-radius-v24.json, work/fixture-results.json,
 work/validator-output-v24.txt. The evaluation footprints artefact stands
 at tools/evaluation-footprints.json, regenerated from the final
 main-corpus run.*
+
+## Appendix — v2.5 mend wave (Parts AF–AN)
+
+*Staging: build/v7, copied from build/v6 (the audited v2.4 tree) and never
+back-written. No corpus data changed this wave: `json/` is frozen, and no
+README or `pages/` file was touched. Vince's seven items concerned the
+validator's own authority — where its committed artefact lives, what its
+traces record, and whether its replay proves anything — and the fellowship
+extension (Véyrúnn's fourth trace property, discriminability) makes eight.
+Every footprint trace is now held to four properties — **fidelity,
+completeness, replayability, discriminability**: the trace faithfully
+records the evaluation that ran, completely enough to reconstruct its
+verdict, in a form the replay can consume, and sensitively enough that
+mutating one consequential entry changes the reconstructed verdict. The
+four properties are named in the validator's docstring, in its printed
+replay output, and here.*
+
+### Part AF — Item 1: the external replay path, and silent absence
+
+The defect as Vince stated it: the v2.4 validator looked for the committed
+footprints artefact at `JSON_DIR/evaluation-footprints.json` — and on a
+main run that path is `json/evaluation-footprints.json`, which does not
+exist, because the main artefact lives beside the script at
+`tools/evaluation-footprints.json`. So on the main run the committed
+artefact was never found, never replayed, and its absence was silent: the
+guard was `if os.path.isfile(...)`, with no failure on the other branch.
+The two footprint fixtures worked only because a fixture's artefact lives
+inside the fixture directory, which is its JSON_DIR.
+
+The mend, and the reasoning for the artefact-location rule: **the artefact
+belongs to the corpus under test, never to the validator.** The validator
+is shared across corpora — every fixture run uses the same script — while
+the artefact is one corpus's own record of its evaluations. Resolving it
+relative to the script would make every corpus inherit (and be judged
+against) whichever artefact happens to sit beside the shared script, which
+is exactly the silent wrong-corpus evidence this item names. Resolution is
+therefore relative to the corpus under test, in this order: (a)
+`JSON_DIR/evaluation-footprints.json`; (b)
+`<parent dir of JSON_DIR>/tools/evaluation-footprints.json`, which covers
+both the repo layout (`data/` beside `tools/`) and the staging layout
+(`json/` beside `tools/`). There is deliberately **no** fallback to
+beside-the-script as an independent candidate: on a main run (b) reaches
+the artefact because the corpus's parent is the tree root, not because the
+script lives there. And absence is no longer silent: if the run carries
+constitution verdicts in-run (in-run constitution footprints exist) and no
+committed artefact is found at either location, the run **fails**, with a
+message naming both locations searched. Evidence: before this wave's
+closing regeneration, the main run found the v2.4 artefact via (b),
+replayed it (2/2), and failed it as stale under Part AL — the path and the
+absence rule both live. Fixture: fixture-missing-footprints-artefact (a
+co-constitution corpus carrying verdicts, artefact withheld) fails on the
+absence needle. fixture-fabricated-footprints still fails via the
+committed artefact path with its needle 'does not reconstruct'.
+
+### Part AG — Item 2: analysis footprints
+
+The defect: the constitution_analysis loop called
+`_check_constitution_form(ca, label, None)` — fp=None — so the corpus's
+one analysis record (the debt finding on mtom.social.debt-relationship)
+emitted no footprint at all, and nothing replayed it. The committed
+artefact carried 2 constitution footprints (the jointly_constitutes pair)
+for a corpus that makes 3 constitution judgments.
+
+The mend: the analysis loop now builds a real footprint record through the
+same channel as edge records — subject, a kind marker
+(`constitution_analysis`, against the edges' `edge_removal_test`),
+identity_level, scope, the break_decider where present (the form checker
+records it), the declared hypotheses, the stated verdict, and the removal
+entries in the same structured removal_tests form (grouped by removal, in
+record order) that the replay consumes — and the trace is replayed
+identically, in-run and from the committed artefact. The loop also gains
+the in-run check the corpus lacked: the record's stated verdict must be
+the hypothesis its own recorded outcomes derive (under Part AK's
+derivation). The debt record **passes**: its outcomes (creditor and debtor
+each persist on removal of the other, each ceases on removal of the
+relationship) derive `by_third`, the pattern its verdict
+`b_constituted_by_the_relationship` claims. Evidence: the constitution
+section of the committed artefact grows from **2 to exactly 3**; the third
+trace is the debt analysis, kind `constitution_analysis`, verdict
+`b_constituted_by_the_relationship`; in-run replay and artefact replay
+both report 3/3.
+
+### Part AH — Item 3: a constitution verdict requires an edge
+
+Scoping, reasoned: an analysis verdict asserts a claim whose shape is
+named by its hypothesis key. That is this corpus's authored convention,
+stated as a convention with its limit: the helper `_hypothesis_pattern`
+reads the key's own words — a key naming *mutual* constitution of the pair
+claims the pair_mutual pattern; a key naming the pair as *constituted by*
+a third thing claims by_third; a key naming *neither* claims neither. A
+hypothesis whose claim is not named in its key in one of these three
+shapes is unrecognized and fails, rather than being guessed at. Enforced:
+(i) a direct-mutual verdict requires a `co_constitutes` mirror pair
+between the two declared subjects in the graph; (ii) a by-third verdict
+requires the graph to carry that constitution's representation — for this
+corpus, `grounds` edges from the third (the removal whose removal made
+both parties cease) to both parties; (iii) a no-constitution verdict
+requires no edge. A constitution-asserting verdict with its edges absent
+fails.
+
+Why `grounds` is the representation of the by-third direction, and a
+`jointly_constitutes` ternary is not: the ternary runs the other way. In a
+jointly_constitutes judgment the two parties constitute the third — remove
+a party and the third ceases; remove the third and the parties persist.
+The debt finding is the inverse: remove the third (the relationship) and
+both parties cease *as roles*; the constitution runs from the third to
+the parties. `grounds` is the corpus's edge for exactly that direction —
+one thing standing under another as its ground — and the debt record
+already carries it: debt-relationship `grounds` creditor and
+debt-relationship `grounds` debtor. The record passes by those two edges.
+Evidence: the main run passes item 3 silently (no failure line; the
+verdict stands). Fixture: fixture-analysis-unmirrored-mutual — an analysis
+whose outcomes genuinely derive pair_mutual (each party ceases on removal
+of the other) but whose graph carries no co_constitutes mirror pair —
+fails with 'requires its edge'.
+
+### Part AI — Item 4: the declaration cannot shrink
+
+The defect: REQUIRED_CLAUSES was derived from the declaration itself, so
+a declaration that quietly dropped a mode or a construction shrank the
+clause set with it, and the only floor was `len(REQUIRED_CLAUSES) < 3` —
+a declaration could be a fraction of the evaluator and still pass.
+
+The mend: the declared marker modes must **equal** the implemented
+MATCH_MODES set, and the declared certification constructions must equal
+the implemented construction set, held in the named constant
+CERTIFICATION_CONSTRUCTIONS = {'single-field', 'branch-contrast'}. The
+length floor is replaced by these equalities; a missing/empty declaration
+still fails on its own line. One finding from disk, recorded plainly: the
+frozen declaration also names a third construction, 'non-joined'. It is
+not a certifying construction — in `distinction_detail` it is the explicit
+negative outcome (construction None, the poles not joined), implemented
+and probed as such (a distinction probe covers `distinction:non-joined`
+and expects no certification). The equality is therefore enforced on the
+certifying set, with 'non-joined' held in its own named constant
+NON_CERTIFYING_CONSTRUCTIONS as the one permitted declared extra: a
+declaration carrying any other unimplemented construction, or missing a
+certifying one, fails. The corpus data being frozen this wave, the
+alternative — failing the main corpus on a name its own declaration
+carries for a real, implemented negative case — would have recorded a
+defect where the disk shows a distinction, not a gap. Evidence: the main
+declaration's modes {word_boundary, substring} equal MATCH_MODES and its
+constructions pass the equality; clause coverage stands at 8/8.
+Fixture: fixture-declaration-missing-mode (the declaration drops
+'substring' while authored markers and probes still use it) fails with
+'do not equal the implemented MATCH_MODES'.
+
+### Part AJ — Item 5: probe covers validation
+
+The defect: probe `covers` entries were never validated against
+REQUIRED_CLAUSES — a probe could claim to cover a clause that does not
+exist, and the coverage arithmetic would silently absorb it.
+
+The mend: every covers entry of every probe must be a member of
+REQUIRED_CLAUSES; an unknown clause name fails the run, naming the clause.
+Evidence: all twelve main-corpus probes validate (their covers name only
+the eight declared clauses). Fixture: fixture-probe-unknown-clause (a
+self-consistent marker probe that also covers
+'distinction:imaginary-construction') fails with 'unknown clause'.
+
+### Part AK — Item 6: replay as independent reconstruction
+
+The defect: `_replay_verdict` re-checked `all(consequence == 'ceases')` —
+the checker's own rule re-read. A trace could reconstruct only because the
+replay applied the same shortcut the checker had, not because the verdict
+followed from the recorded removals.
+
+The mend: the derivation re-applies the removal-test semantics to the
+trace's recorded inputs — the recorded entries as (subject, removal,
+consequence) triples, the identity level, the scope, and the break-decider
+where the level requires one (a relational trace with no break-decider
+recorded derives 'fail', as does any trace recording
+unmatched_conditions). For a **pair** trace, constitution is derived iff
+for each party, the entry whose subject is the *other* party and whose
+removal is *this* party concludes 'ceases' — the pairing structure itself
+is checked, so a self-removal entry or a wrongly-paired entry does not
+count, and no extra entry may stand in the trace. For a **ternary** trace,
+the constituted third (the edge's target) must cease on removal of *each*
+party, and each party must persist or change on removal of the third,
+over exactly the four expected pairings. For an **analysis** trace, the
+derivation produces the outcome *pattern* (pair_mutual / by_third /
+neither, via the shared `_derive_analysis_pattern`) and compares it
+against the pattern the trace's stated verdict claims, read through the
+Part AH hypothesis-key convention — one shared helper for the in-run check
+and the replay alike. A derivation that disagrees with the stated verdict
+fails the replay. The same derivation runs over in-run traces and the
+committed artefact alike. Evidence: main run — in-run replay 3/3,
+committed artefact replay 3/3; fixture-footprints-replay-pass 4/4;
+fixture-fabricated-footprints (every consequence falsified) fails
+reconstruction, as before, now under a derivation that reads the entries'
+pairing rather than their aggregate.
+
+### Part AL — Item 7: artefact freshness
+
+The defect: nothing compared the committed artefact against the run that
+stood beside it — a stale artefact (the v2.4 artefact against the v2.5
+corpus, say) replayed clean and said nothing about its age.
+
+The mend: after all footprints are emitted, the in-memory footprints are
+diffed against the committed artefact (when one is found): the
+constitution, certification, and self_check sections must be identical,
+and for the run section the concepts and relations counts only. A stale
+committed artefact fails, with the differing sections named. The scope of
+the diff, stated: the run record's `json_dir` is a location stamp —
+hand-normalized to "data" in committed artefacts by standing practice —
+and is **not evidence**; it is never compared. (The run record's failure
+count likewise is not compared: it counts the freshness failure itself on
+a regeneration run, and comparing it would make a fresh artefact
+unwritable.) Evidence: the first v2.5 main run failed on exactly this —
+'committed footprints artefact is stale: sections differ … constitution'
+— against the v2.4 artefact, and no other section; after the closing
+regeneration the final run passes with the artefact fresh. Fixture
+interaction, audited: every PASS fixture whose corpus carries constitution
+verdicts in-run (all of them — the fixture base carries the
+jointly_constitutes pair) now carries a committed artefact generated by
+running the new validator on the fixture itself, never hand-composed;
+FAIL fixtures may carry additional freshness/absence failures only where
+their artefact is deliberately withheld or falsified, and every named
+needle still appears (31/31, work/fixture-results.json).
+
+### Part AM — Item 8: discriminability, the fourth trace property
+
+Véyrúnn's fourth trace property, beside fidelity, completeness, and
+replayability: **discriminability** — a trace must be sensitive enough
+that changing one consequential recorded outcome changes what the replay
+derives. A trace format in which a falsified entry still reconstructs the
+stated verdict would be evidence of nothing. The four properties are
+named in the validator's docstring, in its printed replay output ("footprint
+traces are held to four properties — fidelity, completeness,
+replayability, discriminability"), and in this appendix. Evidence /
+fixture: fixture-mutated-trace-replay — a faithful corpus whose committed
+artefact was generated by running the validator on the fixture itself
+(that run passes), after which **exactly one** consequential removal entry
+in one trace was mutated (the investigative-method trace, slot
+remove_first: removing mtom.schema.engineering from
+mtom.schema.investigative-method, 'ceases' → 'persists'). The mutated
+artefact no longer reconstructs: the run fails with 'does not reconstruct'
+(and the constitution section is named stale under Part AL). One entry,
+one changed verdict — the trace discriminates.
+
+### Part AN — Tail note and the totals
+
+**Totals, before → after.** Concepts 785 → 785. Relations 2,257 → 2,257.
+Constitution footprints 2 → **3** (the debt analysis joins the
+jointly_constitutes pair); certification 929, self-check 12 — unchanged.
+Evidenced constitution instances — co_constitutes: 0, jointly_constitutes:
+2 — unchanged; the debt finding does not reopen and stands as recorded in
+Part AG/AH. Evaluator self-check 12/12, clause coverage 8/8. Citation
+excerpts 18 verified / 4 authored-only / 0 deferred — unchanged.
+
+**Fixtures: 31/31 calibrated** (work/fixture-results.json, recorded by
+work/run_fixtures_v25.py stating expected outcome and named needle for
+each). The twenty-six v2.4 fixtures keep their named defects and needles;
+five are new: fixture-missing-footprints-artefact (FAIL, absence),
+fixture-analysis-unmirrored-mutual (FAIL, requires its edge),
+fixture-declaration-missing-mode (FAIL, modes equality),
+fixture-probe-unknown-clause (FAIL, unknown clause),
+fixture-mutated-trace-replay (FAIL, does not reconstruct). All fixture
+artefacts were (re)generated by work/build_fixtures_v25.py under the new
+validator — faithful by construction, mutated only where a fixture's
+defect is the mutation.
+
+**Validator output on the final tree** (quoted in full in
+work/validator-output-v25.txt; the footprints artefact was regenerated
+from the main-corpus run **last**, after all fixture runs, its run
+record's json_dir hand-normalized to "data" and no other hand edit, and
+its counts verified from the file itself: 3 constitution, 929
+certification, 12 self-check): PASS, 0 failures; footprint replay 3/3
+in-run and 3/3 from the committed artefact, found via the corpus-relative
+path, replayed, and fresh; THE SIX INTEGRITIES — identity PASS, semantic
+PASS, referential PASS, epistemic PASS, transformational PASS,
+enforcement PASS. The final proof run rewrote the artefact beside the
+script with the staging abspath in json_dir; json_dir was re-normalized
+to "data" afterward and the three sections verified byte-identical to
+their pre-run hash — the sections, not the stamp, are the evidence, and
+no section changed.
+
+*End of the v2.5 appendix. Working papers: work/build_fixtures_v25.py,
+work/run_fixtures_v25.py, work/fixture-results.json,
+work/validator-output-v25.txt. The evaluation footprints artefact stands
+at tools/evaluation-footprints.json, regenerated from the final
+main-corpus run.*

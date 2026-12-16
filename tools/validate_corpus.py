@@ -1,5 +1,25 @@
 #!/usr/bin/env python3
-"""MTOM corpus validator — v2.4: the evaluator made mode-true, its probes
+"""MTOM corpus validator — v2.5: the mend wave — the committed footprints
+artefact is resolved relative to the corpus under test (never relative to
+this script's location) and its absence is an enforcement failure when the
+run carries constitution verdicts; constitution_analysis records emit
+footprints through the same channel as edge records and are replayed
+identically, and a constitution-asserting analysis verdict requires its
+graph representation; the evaluator-semantics declaration cannot shrink
+the evaluator (declared marker modes and certification constructions must
+equal the implemented sets) and every probe covers entry must name a
+declared clause; footprint replay is an independent reconstruction that
+re-derives each verdict from the trace's recorded removal entries, never
+a re-read of the checker's own rule; and the committed artefact must be
+fresh — identical to this run's footprints in every section except the
+run record's location stamp. Every footprint trace is held to four
+properties — fidelity, completeness, replayability, discriminability:
+the trace faithfully records the evaluation that ran, completely enough
+to reconstruct its verdict, in a form the replay can consume, and
+sensitively enough that mutating one consequential entry changes the
+reconstructed verdict.
+
+v2.4: the evaluator made mode-true, its probes
 coverage-checked, its branch direction authored, one governed standard for
 every constitution record, and its footprints replayed.
 
@@ -86,6 +106,15 @@ KNOWN_CONSTRAINT_KINDS = {'symmetry', 'acyclic', 'mirror_required', 'ternary'}
 BOILERPLATE_THRESHOLD = 10
 CONSTITUTION_TYPES = ('co_constitutes', 'jointly_constitutes')
 MATCH_MODES = {'word_boundary', 'substring'}
+# The certification constructions distinction_detail implements: a lens is
+# certified by poles joined within a single field ('single-field', stored
+# as 'single-field:<field>') or split across the outcome branches in the
+# authored direction ('branch-contrast'). The declaration additionally
+# names 'non-joined' — the explicit NON-certifying outcome (construction
+# None), implemented as the negative case and probed as such; it is not a
+# certifying construction (v2.5, item 4; see REPAIR_LOG Part AI).
+CERTIFICATION_CONSTRUCTIONS = {'single-field', 'branch-contrast'}
+NON_CERTIFYING_CONSTRUCTIONS = {'non-joined'}
 CONSEQUENCES = {'persists', 'changes', 'ceases'}
 
 fails = []
@@ -294,10 +323,34 @@ for _p in EVAL_SEM.get('classification', {}).get('paths', []):
     REQUIRED_CLAUSES.add(f"classify:{_p.get('id')}")
 for _cn in EVAL_SEM.get('distinction_certification', {}).get('constructions', []):
     REQUIRED_CLAUSES.add(f"distinction:{_cn}")
-if EVAL_SEM and len(REQUIRED_CLAUSES) < 3:
+_decl_modes = set(EVAL_SEM.get('marker_matching', {}).get('modes', {}) or {})
+_decl_constructions = set(EVAL_SEM.get('distinction_certification', {})
+                          .get('constructions', []) or [])
+if EVAL_SEM and (not _decl_modes or not _decl_constructions or not REQUIRED_CLAUSES):
     fail("evaluator-semantics declaration is incomplete — its clauses (match modes, "
          "classification paths, certification constructions) cannot be enumerated from "
-         "the declaration, so probe coverage cannot be checked against it", 'enforcement')
+         "the declaration, so probe coverage cannot be checked against it "
+         "(missing/empty declaration)", 'enforcement')
+if EVAL_SEM and _decl_modes != MATCH_MODES:
+    fail(f"evaluator-semantics declaration: declared marker modes "
+         f"{sorted(_decl_modes)} do not equal the implemented MATCH_MODES "
+         f"{sorted(MATCH_MODES)} — the declaration cannot shrink (or grow) the "
+         f"evaluator's semantics; a mode the markers still use must remain "
+         f"declared (v2.5)", 'enforcement')
+if EVAL_SEM and _decl_constructions - NON_CERTIFYING_CONSTRUCTIONS \
+        != CERTIFICATION_CONSTRUCTIONS:
+    fail(f"evaluator-semantics declaration: declared certification constructions "
+         f"{sorted(_decl_constructions)} do not equal the implemented construction "
+         f"set {sorted(CERTIFICATION_CONSTRUCTIONS)} (apart from the declared "
+         f"non-certifying outcome {sorted(NON_CERTIFYING_CONSTRUCTIONS)}) — the "
+         f"declaration cannot shrink (or grow) the evaluator's semantics (v2.5)",
+         'enforcement')
+for _probe in EVAL_SEM.get('probes', []):
+    for _cl in (_probe.get('covers') or []):
+        if _cl not in REQUIRED_CLAUSES:
+            fail(f"evaluator probe coverage: probe covers unknown clause {_cl!r} "
+                 f"— every covers entry must name a clause of the declaration "
+                 f"(v2.5)", 'enforcement')
 _covered_clauses = set()
 for _probe in EVAL_SEM.get('probes', []):
     _covered_clauses |= set(_probe.get('covers') or [])
@@ -559,7 +612,8 @@ def check_removal_test(src, r, kind, required):
     """required: {(subject, removal): set-of-allowed-consequences}"""
     rt = r.get('removal_test')
     label = f"{src} --{r['type']}--> {r['target']}"
-    fp = {'subject': src, 'edge': f"{src} --{r['type']}--> {r['target']}",
+    fp = {'kind': 'edge_removal_test',
+          'subject': src, 'edge': f"{src} --{r['type']}--> {r['target']}",
           'identity_level': rt.get('identity_level') if isinstance(rt, dict) else None,
           'applicable_lenses': None,
           'matched_conditions': [], 'unmatched_conditions': [],
@@ -662,6 +716,54 @@ print("evidenced constitution instances per relation:")
 print(f"  co_constitutes: {n_co_ok} evidenced instances")
 print(f"  jointly_constitutes: {n_jointly_ok} evidenced instances")
 
+def _hypothesis_pattern(key):
+    """The outcome pattern a hypothesis key claims, under the corpus's
+    authored convention (v2.5, item 3): a key naming MUTUAL constitution
+    of the pair claims pair_mutual; a key naming the pair as constituted
+    BY a third thing claims by_third; a key naming neither claims
+    neither. The convention's limit: it reads the key's own words — a
+    hypothesis whose claim is not named in its key in one of these three
+    shapes is unrecognized here and fails, rather than being guessed."""
+    k = str(key or '').lower()
+    if 'neither' in k or 'no_constitution' in k or 'no-constitution' in k:
+        return 'neither'
+    if 'mutual' in k:
+        return 'pair_mutual'
+    if 'constituted_by' in k or 'constituted-by' in k or '_by_' in k:
+        return 'by_third'
+    return None
+
+def _derive_analysis_pattern(triples):
+    """Derive an analysis record's outcome pattern from its recorded
+    (subject, removal, consequence) triples alone (v2.5, item 6):
+    pair_mutual iff each party ceases on removal of the other; by_third
+    iff both parties cease on removal of a common third and persist or
+    change on removal of each other; neither iff no entry concludes
+    'ceases' at all; anything else is a pattern no hypothesis claims and
+    derives 'fail'."""
+    subjects = []
+    for s, _r, _c in triples:
+        if s not in subjects:
+            subjects.append(s)
+    if len(subjects) != 2:
+        return 'fail'
+    a, b = subjects
+    def _cons(s, r):
+        for s2, r2, c2 in triples:
+            if s2 == s and r2 == r:
+                return c2
+        return None
+    if _cons(a, b) == 'ceases' and _cons(b, a) == 'ceases':
+        return 'pair_mutual'
+    for t in {r for (_s, r, _c) in triples if r not in (a, b)}:
+        if _cons(a, t) == 'ceases' and _cons(b, t) == 'ceases' \
+                and _cons(a, b) in ('persists', 'changes') \
+                and _cons(b, a) in ('persists', 'changes'):
+            return 'by_third'
+    if not any(c == 'ceases' for (_s, _r, c) in triples):
+        return 'neither'
+    return 'fail'
+
 # Constitution analyses (a concept may carry a three-outcome test record —
 # e.g. the creditor/debtor test on the debt relationship). Since v2.4 there
 # is ONE governed standard: the analysis record is held to the identical
@@ -675,12 +777,84 @@ for cid, (f, c) in concepts.items():
     if not isinstance(ca, dict):
         fail(f"{label}: constitution_analysis is not a record", 'semantic')
         continue
-    _check_constitution_form(ca, label, None)
+    # v2.5, item 2: an analysis record emits its footprint through the same
+    # channel as an edge record, and is replayed identically.
+    afp = {'kind': 'constitution_analysis',
+           'subject': cid, 'edge': None,
+           'identity_level': ca.get('identity_level'),
+           'applicable_lenses': None,
+           'matched_conditions': [], 'unmatched_conditions': [],
+           'precedence_applied': 'analysis record held to the one governed form; '
+                                 'its verdict is derived from its own recorded '
+                                 'outcomes and must carry its graph representation',
+           'composition_rule': 'the stated verdict must be the hypothesis its own '
+                               'recorded outcomes derive',
+           'removal_tests': {'remove_first': None, 'remove_second': None,
+                             'remove_third_if_applicable': None},
+           'scope': ca.get('scope'),
+           'hypotheses': ca.get('hypotheses'),
+           'verdict': ca.get('verdict'),
+           'reason': ca.get('verdict_statement')}
+    FOOTPRINTS['constitution'].append(afp)
+    _check_constitution_form(ca, label, afp)
     hyps = ca.get('hypotheses')
     if not isinstance(hyps, dict) or ca.get('verdict') not in hyps:
         fail(f"{label}: verdict {ca.get('verdict')!r} does not answer any of the "
              f"record's declared hypotheses — the governed form requires the verdict "
              f"to be one of the hypotheses the record declared", 'semantic')
+    _slots = ('remove_first', 'remove_second', 'remove_third_if_applicable')
+    _by_removal = {}
+    for e in (ca.get('results') or []):
+        if isinstance(e, dict):
+            _by_removal.setdefault(e.get('removal'), []).append(
+                {'removed': e.get('removal'), 'subject': e.get('subject'),
+                 'consequence': e.get('consequence'), 'note': e.get('note')})
+    for _i, _ents in enumerate(_by_removal.values()):
+        if _i < len(_slots):
+            afp['removal_tests'][_slots[_i]] = _ents if len(_ents) > 1 else _ents[0]
+    _triples = [(e.get('subject'), e.get('removal'), e.get('consequence'))
+                for e in (ca.get('results') or []) if isinstance(e, dict)]
+    _claimed = _hypothesis_pattern(ca.get('verdict'))
+    _derived = 'fail' if afp['unmatched_conditions'] else \
+        _derive_analysis_pattern(_triples)
+    if _claimed is None:
+        fail(f"{label}: verdict {ca.get('verdict')!r} names no recognized hypothesis "
+             f"shape (direct mutual constitution / constituted by a third / neither) "
+             f"— the hypothesis-key convention cannot read it (v2.5)", 'semantic')
+    elif _derived != _claimed:
+        fail(f"{label}: stated verdict {ca.get('verdict')!r} does not follow from "
+             f"the record's own recorded outcomes — the outcomes derive "
+             f"{_derived!r}, not the pattern the verdict claims ({_claimed!r}) "
+             f"(v2.5)", 'semantic')
+    # v2.5, item 3: a constitution-asserting verdict requires its edge.
+    _subjects = []
+    for e in (ca.get('declared') or []):
+        if isinstance(e, dict) and e.get('subject') not in _subjects:
+            _subjects.append(e.get('subject'))
+    if _claimed == 'pair_mutual':
+        _co = {(s, t) for s, ty, t in rels if ty == 'co_constitutes'}
+        if len(_subjects) != 2 or (_subjects[0], _subjects[1]) not in _co \
+                or (_subjects[1], _subjects[0]) not in _co:
+            fail(f"{label}: verdict {ca.get('verdict')!r} asserts direct mutual "
+                 f"constitution of {_subjects} but the graph carries no "
+                 f"co_constitutes mirror pair between the declared subjects — a "
+                 f"constitution-asserting verdict requires its edge (v2.5)",
+                 'semantic')
+    elif _claimed == 'by_third':
+        _grounds = {(s, t) for s, ty, t in rels if ty == 'grounds'}
+        _thirds = {r for (_s, r, cons) in _triples
+                   if r not in _subjects and cons == 'ceases'
+                   and all(any(s2 == subj and r2 == r and c2 == 'ceases'
+                               for (s2, r2, c2) in _triples)
+                           for subj in _subjects)}
+        if not any(all((t, subj) in _grounds for subj in _subjects)
+                   for t in _thirds):
+            fail(f"{label}: verdict {ca.get('verdict')!r} asserts the pair is "
+                 f"constituted by a third thing, but the graph carries no grounds "
+                 f"edges from the constituting third (the removal whose removal "
+                 f"made both parties cease) to both parties {_subjects} — a "
+                 f"constitution-asserting verdict requires its representation "
+                 f"(v2.5)", 'semantic')
 
 coverage = {}
 for rt in sorted(VOCAB):
@@ -1127,46 +1301,96 @@ if os.path.exists(idx_path):
 else:
     fail("mtom-index.json missing", 'transformational')
 
-# Footprint replay (v2.4, item 3): emitted records are not yet evidence.
-# Each constitution verdict is reconstructed from its footprint trace alone
-# — the structured removal_tests entries, read edge-type-aware — and
-# compared against the trace's stated verdict. A trace whose verdict does
-# not follow from its own removals fails the run. The same replay is run
-# over any footprints artefact found in the corpus directory under test.
-def _replay_verdict(fp):
-    if fp.get('unmatched_conditions'):
-        return 'fail'
+# Footprint replay (v2.5, item 6): emitted records are not yet evidence.
+# Each constitution verdict is RECONSTRUCTED from its footprint trace
+# alone: the derivation re-applies the removal-test semantics to the
+# trace's recorded (subject, removal, consequence) entries, its identity
+# level, its scope, and its break-decider where the level requires one.
+# It never re-reads the checker's own verdict rule. The same replay runs
+# over the committed artefact of the corpus under test, resolved relative
+# to THAT corpus (v2.5, item 1). Traces are held to four properties —
+# fidelity, completeness, replayability, discriminability.
+def _trace_entries(fp):
     entries = []
     rt = fp.get('removal_tests') or {}
     for slot in ('remove_first', 'remove_second', 'remove_third_if_applicable'):
         v = rt.get(slot)
         if v:
             entries.extend(v if isinstance(v, list) else [v])
+    return entries
+
+def _replay_verdict(fp):
+    if fp.get('unmatched_conditions'):
+        return 'fail'
+    entries = _trace_entries(fp)
     if not entries:
         return 'fail'
+    if fp.get('identity_level') == 'relational' and not fp.get('break_decider'):
+        return 'fail'
+    if fp.get('kind') == 'constitution_analysis':
+        return _derive_analysis_pattern(
+            [(e.get('subject'), e.get('removed'), e.get('consequence'))
+             for e in entries])
     edge = fp.get('edge', '')
+    src_id = edge.split('--', 1)[0].strip() if '--' in edge else None
     target = edge.rsplit('-->', 1)[-1].strip() if '-->' in edge else None
-    if 'jointly_constitutes' in edge:
+    def _cons(s, r):
         for e in entries:
-            if e.get('subject') == target:
-                if e.get('consequence') != 'ceases':
-                    return 'fail'
-            elif e.get('removed') == target:
-                if e.get('consequence') not in ('persists', 'changes'):
-                    return 'fail'
-            else:
+            if e.get('subject') == s and e.get('removed') == r:
+                return e.get('consequence')
+        return None
+    pairs = {(e.get('subject'), e.get('removed')) for e in entries}
+    if 'jointly_constitutes' in edge:
+        ids = set()
+        for e in entries:
+            ids.add(e.get('subject')); ids.add(e.get('removed'))
+        parties = ids - {target}
+        if len(parties) != 2 or len(entries) != 4:
+            return 'fail'
+        expected = {(target, p) for p in parties} | {(p, target) for p in parties}
+        if pairs != expected:
+            return 'fail'
+        for p in parties:
+            if _cons(target, p) != 'ceases':
+                return 'fail'
+            if _cons(p, target) not in ('persists', 'changes'):
                 return 'fail'
         return 'constitution'
-    return ('constitution'
-            if all(e.get('consequence') == 'ceases' for e in entries) else 'fail')
+    # Pair trace: constitution is derived iff for each party, the entry
+    # whose subject is the OTHER party and whose removal is THIS party
+    # concludes 'ceases'. A self-removal or wrongly-paired entry does not
+    # count, and no other entry may stand in the trace.
+    if not src_id or not target or len(entries) != 2:
+        return 'fail'
+    if pairs != {(target, src_id), (src_id, target)}:
+        return 'fail'
+    if _cons(target, src_id) == 'ceases' and _cons(src_id, target) == 'ceases':
+        return 'constitution'
+    return 'fail'
+
+def _is_traced(fp):
+    return fp.get('verdict') in ('constitution', 'fail') or \
+        (fp.get('kind') == 'constitution_analysis'
+         and _hypothesis_pattern(fp.get('verdict')) is not None)
 
 def _replay_set(fps, where):
     n_ok = 0
     for fp in fps:
-        stated = fp.get('verdict')
-        if stated not in ('constitution', 'fail'):
+        if not _is_traced(fp):
             continue
         derived = _replay_verdict(fp)
+        if fp.get('kind') == 'constitution_analysis':
+            stated = fp.get('verdict')
+            claimed = _hypothesis_pattern(stated)
+            if derived != claimed:
+                fail(f"footprint replay ({where}): stated verdict {stated!r} for "
+                     f"{fp.get('subject')!r} does not reconstruct from its trace "
+                     f"— the trace's own removals derive {derived!r}, not the "
+                     f"pattern the verdict claims ({claimed!r})", 'enforcement')
+            else:
+                n_ok += 1
+            continue
+        stated = fp.get('verdict')
         if derived != stated:
             fail(f"footprint replay ({where}): stated verdict {stated!r} for "
                  f"{fp.get('edge') or fp.get('subject')!r} does not reconstruct "
@@ -1176,31 +1400,67 @@ def _replay_set(fps, where):
             n_ok += 1
     return n_ok
 
-_n_traced = sum(1 for fp in FOOTPRINTS['constitution']
-                if fp.get('verdict') in ('constitution', 'fail'))
+print("footprint traces are held to four properties — fidelity, "
+      "completeness, replayability, discriminability")
+_n_traced = sum(1 for fp in FOOTPRINTS['constitution'] if _is_traced(fp))
 _n_replayed = _replay_set(FOOTPRINTS['constitution'], 'this run')
 print(f"footprint replay: {_n_replayed}/{_n_traced} constitution verdicts "
       f"reconstruct from their traces")
-_ext_fp_path = os.path.join(JSON_DIR, 'evaluation-footprints.json')
-if os.path.isfile(_ext_fp_path):
+# The committed artefact belongs to the corpus under test, never to this
+# script: the validator is shared across corpora (the fixtures), while the
+# artefact is one corpus's own record. Resolution order (v2.5, item 1):
+# (a) inside the corpus directory itself; (b) in the tools/ directory
+# beside the corpus directory (repo layout data/+tools/ and staging
+# layout json/+tools/ alike). There is deliberately NO fallback to
+# beside-the-script as an independent candidate.
+_fp_candidates = [os.path.join(JSON_DIR, 'evaluation-footprints.json'),
+                  os.path.join(os.path.dirname(os.path.abspath(JSON_DIR)),
+                               'tools', 'evaluation-footprints.json')]
+_ext_fp_path = next((p for p in _fp_candidates if os.path.isfile(p)), None)
+COMMITTED_FP = None
+if _ext_fp_path:
     try:
-        _ext = json.load(open(_ext_fp_path))
-        _ext_fps = _ext.get('constitution', [])
-        _n_ext_traced = sum(1 for fp in _ext_fps
-                            if fp.get('verdict') in ('constitution', 'fail'))
+        COMMITTED_FP = json.load(open(_ext_fp_path))
+        _ext_fps = COMMITTED_FP.get('constitution', [])
+        _n_ext_traced = sum(1 for fp in _ext_fps if _is_traced(fp))
         _n_ext = _replay_set(_ext_fps, 'corpus artefact')
         print(f"footprint replay (corpus artefact): {_n_ext}/{_n_ext_traced} "
               f"constitution verdicts reconstruct from their traces")
     except Exception as e:
         fail(f"footprint replay: corpus artefact {_ext_fp_path} unreadable: {e}",
              'enforcement')
+elif FOOTPRINTS['constitution']:
+    fail(f"footprint artefact: no committed evaluation-footprints artefact "
+         f"found for the corpus under test; searched: "
+         f"{'; '.join(_fp_candidates)} — this run carries "
+         f"{len(FOOTPRINTS['constitution'])} constitution verdicts, and a corpus "
+         f"carrying constitution verdicts must carry its committed footprints "
+         f"artefact (v2.5)", 'enforcement')
 
 # Evaluation footprints: written by the evaluation itself, from the paths
 # above — never composed afterward. (Amendment 1, round 52.)
 fp_out = os.environ.get('MTOM_FOOTPRINTS_OUT') or os.path.join(BASE, 'evaluation-footprints.json')
+# Artefact freshness (v2.5, item 7): the committed artefact, when found,
+# must be THIS run's footprints — the constitution, certification and
+# self_check sections identical, and the run section's concept/relation
+# counts equal. The run section's json_dir is a location stamp (hand-
+# normalized to "data" in committed artefacts by standing practice) and
+# is NOT evidence: it is never compared.
+if COMMITTED_FP is not None:
+    _diff = [sec for sec in ('constitution', 'certification', 'self_check')
+             if COMMITTED_FP.get(sec) != FOOTPRINTS[sec]]
+    _run_c = COMMITTED_FP.get('run') or {}
+    if _run_c.get('concepts') != len(concepts) \
+            or _run_c.get('relations') != len(rels):
+        _diff.append('run (concepts/relations counts)')
+    if _diff:
+        fail(f"committed footprints artefact is stale: sections differ from "
+             f"this run's footprints: {', '.join(_diff)} — the committed "
+             f"artefact must be regenerated from the current corpus (v2.5)",
+             'enforcement')
 FOOTPRINTS['run'] = {'json_dir': os.path.abspath(JSON_DIR), 'concepts': len(concepts),
                      'relations': len(rels), 'failures': len(fails),
-                     'validator': 'validate_corpus.py v2.4'}
+                     'validator': 'validate_corpus.py v2.5'}
 try:
     json.dump(FOOTPRINTS, open(fp_out, 'w'), indent=1)
     print(f"evaluation footprints written: {fp_out} "

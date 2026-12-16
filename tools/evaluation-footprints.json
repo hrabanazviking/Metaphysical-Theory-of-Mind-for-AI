@@ -1,6 +1,7 @@
 {
  "constitution": [
   {
+   "kind": "edge_removal_test",
    "subject": "mtom.schema.philosophy",
    "edge": "mtom.schema.philosophy --jointly_constitutes--> mtom.schema.investigative-method",
    "identity_level": "functional",
@@ -53,6 +54,7 @@
    "reason": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
   },
   {
+   "kind": "edge_removal_test",
    "subject": "mtom.schema.engineering",
    "edge": "mtom.schema.engineering --jointly_constitutes--> mtom.schema.investigative-method",
    "identity_level": "functional",
@@ -103,6 +105,66 @@
    },
    "verdict": "constitution",
    "reason": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
+  },
+  {
+   "kind": "constitution_analysis",
+   "subject": "mtom.social.debt-relationship",
+   "edge": null,
+   "identity_level": "relational",
+   "applicable_lenses": null,
+   "matched_conditions": [
+    "declaration precedes outcomes precedes verdict",
+    "scope bounded (extent + bounds)",
+    "break-decider present (relational level)",
+    "verdict statement names its level"
+   ],
+   "unmatched_conditions": [],
+   "precedence_applied": "analysis record held to the one governed form; its verdict is derived from its own recorded outcomes and must carry its graph representation",
+   "composition_rule": "the stated verdict must be the hypothesis its own recorded outcomes derive",
+   "removal_tests": {
+    "remove_first": {
+     "removed": "mtom.social.debtor",
+     "subject": "mtom.social.creditor",
+     "consequence": "persists",
+     "note": "Remove this debtor \u2014 the debt assigned to a new counterparty \u2014 and the creditor remains creditor, now of the successor. The role survives substitution of the counterpart: succession, not ceasing."
+    },
+    "remove_second": {
+     "removed": "mtom.social.creditor",
+     "subject": "mtom.social.debtor",
+     "consequence": "persists",
+     "note": "Remove this creditor \u2014 the debt assigned to a new creditor \u2014 and the debtor remains debtor, owing now to another. The role survives substitution of the counterpart."
+    },
+    "remove_third_if_applicable": [
+     {
+      "removed": "mtom.social.debt-relationship",
+      "subject": "mtom.social.creditor",
+      "consequence": "ceases",
+      "note": "Remove the relationship \u2014 the debt discharged or forgiven \u2014 and nothing about the person is a creditor any longer. The person persists entire; the role was the relationship's."
+     },
+     {
+      "removed": "mtom.social.debt-relationship",
+      "subject": "mtom.social.debtor",
+      "consequence": "ceases",
+      "note": "Remove the relationship and the debtor-role ceases with it, while the person persists entire."
+     }
+    ]
+   },
+   "scope": {
+    "extent": "a particular debt relationship",
+    "bounds": "the two roles within one specified debt; not the persons, not debts in general, not creditorhood as a standing trait"
+   },
+   "hypotheses": {
+    "a_direct_mutual_constitution": "each role is constituted by the other role directly",
+    "b_constituted_by_the_relationship": "both roles are constituted by the debt relationship as a third thing",
+    "c_neither": "the roles are merely correlated labels, with no constitution in either direction"
+   },
+   "verdict": "b_constituted_by_the_relationship",
+   "reason": "Correlative, not co-constitutive, at the relational (role) level: creditor and debtor do not constitute each other AS ROLES; the debt relationship constitutes both roles and is recorded as grounding them. The roles are constituted as roles, not the people as people. Co_constitutes stands at zero evidenced instances \u2014 a legitimate finding: an empty category with a defensible definition is more valuable than a populated category with an indefensible one (V\u00e9yr\u00fann).",
+   "break_decider": {
+    "case": "A debt transferred to a new counterparty (assignment): the original counterpart is replaced while the debt, and the surviving party's role in it, continue.",
+    "outcome": "The role survives substitution of the counterpart \u2014 succession, not constitution. The pair's correlation is real, but the dependence runs through the relationship, not between the roles.",
+    "verdict_on_hypothesis_a": "fails"
+   }
   }
  ],
  "certification": [
@@ -29364,6 +29426,6 @@
   "concepts": 785,
   "relations": 2257,
   "failures": 0,
-  "validator": "validate_corpus.py v2.4"
+  "validator": "validate_corpus.py v2.5"
  }
 }

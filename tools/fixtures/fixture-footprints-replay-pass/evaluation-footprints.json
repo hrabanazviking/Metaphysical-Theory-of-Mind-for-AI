@@ -1,6 +1,7 @@
 {
  "constitution": [
   {
+   "kind": "edge_removal_test",
    "subject": "mtom.schema.engineering",
    "edge": "mtom.schema.engineering --jointly_constitutes--> mtom.schema.investigative-method",
    "identity_level": "functional",
@@ -53,6 +54,7 @@
    "reason": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
   },
   {
+   "kind": "edge_removal_test",
    "subject": "mtom.schema.fixture-pair-a",
    "edge": "mtom.schema.fixture-pair-a --co_constitutes--> mtom.schema.fixture-pair-b",
    "identity_level": "functional",
@@ -90,6 +92,7 @@
    "reason": "Mutual constitution at the functional level: each half of the fixture unit ceases to be what it was defined to be when the other is removed."
   },
   {
+   "kind": "edge_removal_test",
    "subject": "mtom.schema.fixture-pair-b",
    "edge": "mtom.schema.fixture-pair-b --co_constitutes--> mtom.schema.fixture-pair-a",
    "identity_level": "functional",
@@ -127,6 +130,7 @@
    "reason": "Mutual constitution at the functional level: each half of the fixture unit ceases to be what it was defined to be when the other is removed."
   },
   {
+   "kind": "edge_removal_test",
    "subject": "mtom.schema.philosophy",
    "edge": "mtom.schema.philosophy --jointly_constitutes--> mtom.schema.investigative-method",
    "identity_level": "functional",
@@ -2914,10 +2918,10 @@
   }
  ],
  "run": {
-  "json_dir": "/home/hatch/workspace/metaphysics-corpus/build/v6/tools/fixtures/fixture-footprints-replay-pass",
+  "json_dir": "/home/hatch/workspace/metaphysics-corpus/build/v7/tools/fixtures/fixture-footprints-replay-pass",
   "concepts": 81,
   "relations": 242,
-  "failures": 0,
-  "validator": "validate_corpus.py v2.4"
+  "failures": 1,
+  "validator": "validate_corpus.py v2.5"
  }
 }
