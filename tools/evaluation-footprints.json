@@ -29422,10 +29422,10 @@
   }
  ],
  "run": {
-  "json_dir": "data",
+  "json_dir": "/home/hatch/workspace/metaphysics-corpus/build/v9/json",
   "concepts": 785,
   "relations": 2257,
   "failures": 0,
-  "validator": "validate_corpus.py v2.6"
+  "validator": "validate_corpus.py v2.7"
  }
 }

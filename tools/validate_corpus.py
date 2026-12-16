@@ -1,5 +1,19 @@
 #!/usr/bin/env python3
-"""MTOM corpus validator — v2.6: the second mend wave — the certifying /
+"""MTOM corpus validator — v2.7: the third mend wave — the analysis
+replay's comparison target is the trace record's own claimed verdict
+('fail' exactly when the trace itself carries unmatched conditions),
+never a value computed from the replay's derivation, so a mutated or
+fabricated analysis trace fails its replay with 'does not reconstruct';
+the invariants gate derives its version threshold from EXPECTED_VERSION
+(no literal version list), so a concept whose provenance names the
+current version must carry invariants; a `neither` analysis verdict
+forbids its positive representations for ANY declared subject count
+(pair edges across all subject pairs, common-third grounds across the
+set); an on-demand freshness skip is a reported flag
+(freshness-skip-reported), never a silent pass; and freshness compares
+the validator version recorded in the run record. Version stamp 2.7.
+
+v2.6: the second mend wave — the certifying /
 non-certifying construction split is authored corpus data (declared on
 mtom.schema.evaluator-semantics) and the validator enforces
 declared-equals-implemented against the declaration, never against a
@@ -143,7 +157,7 @@ MATCH_MODES = {'word_boundary', 'substring'}
 # without changing the implementation fails the run.
 CERTIFICATION_CONSTRUCTIONS = {'single-field', 'branch-contrast'}
 NON_CERTIFYING_CONSTRUCTIONS = {'non-joined'}
-EXPECTED_VERSION = '2.6'
+EXPECTED_VERSION = '2.7'
 CONSEQUENCES = {'persists', 'changes', 'ceases'}
 
 fails = []
@@ -169,7 +183,7 @@ for f in sorted(glob.glob(os.path.join(JSON_DIR, 'mtom-*.json'))):
         fail(f"{base}: wrapper version stamp is {d.get('version')!r}, expected "
              f"{EXPECTED_VERSION!r} — the version stamp is the one field that must "
              f"move under a freeze, because freshness depends on trees being "
-             f"distinguishable (v2.6)")
+             f"distinguishable (v2.7)")
     for c in d['concepts']:
         if c['id'] in concepts:
             fail(f"duplicate concept id: {c['id']}", 'identity')
@@ -464,9 +478,22 @@ for cid, (f, c) in concepts.items():
     prov = c.get('provenance', {})
     if not prov.get('sources') or not prov.get('status'):
         fail(f"{cid}: provenance incomplete", 'epistemic')
-    if re.search(r'v2\.[1234]', str(prov.get('status', ''))) and not c.get('invariants'):
-        fail(f"{cid}: v2.1-v2.4 concept carries no invariants (the precise check the "
-             f"transformational section states)", 'transformational')
+    # v2.7, item 2: the invariants gate derives its threshold from the
+    # single declared EXPECTED_VERSION — no literal version list. Any
+    # provenance naming a version in the expected version's series at
+    # minor >= 1 (the current version, earlier versions in the series,
+    # and later ones alike) must carry invariants; a gate written as a
+    # literal list silently exempts every version named after the list
+    # was written.
+    _exp_major = int(EXPECTED_VERSION.split('.')[0])
+    _named_versions = [(int(a), int(b)) for a, b in
+                       re.findall(r'v(\d+)\.(\d+)', str(prov.get('status', '')))]
+    if any(a > _exp_major or (a == _exp_major and b >= 1)
+           for a, b in _named_versions) and not c.get('invariants'):
+        fail(f"{cid}: concept whose provenance names v{_named_versions[0][0]}."
+             f"{_named_versions[0][1]} (current version is v{EXPECTED_VERSION}) "
+             f"carries no invariants (the precise check the transformational "
+             f"section states) (v2.7)", 'transformational')
     for cc in c.get('common_confusions', []):
         for k in ('misreading', 'correction', 'example_dialogue'):
             if k not in cc:
@@ -820,6 +847,11 @@ def _derive_analysis_pattern(triples):
     for s, _r, _c in triples:
         if s not in subjects:
             subjects.append(s)
+    # v2.7, item 3: 'neither' is a claim about the whole outcome set —
+    # no entry concludes 'ceases' at all — and holds for ANY subject
+    # count; the pair shapes below remain pair-only.
+    if triples and not any(c == 'ceases' for (_s, _r, c) in triples):
+        return 'neither'
     if len(subjects) != 2:
         return 'fail'
     a, b = subjects
@@ -931,37 +963,52 @@ for cid, (f, c) in concepts.items():
                  f"constitution-asserting verdict requires its representation "
                  f"(v2.5)", 'semantic')
     elif _claimed == 'neither':
-        # v2.6, item 1 (neither-forbids-edge): a negative verdict is not
-        # silent about the graph — it FORBIDS the representations its
-        # positive alternatives would require. A `neither` analysis whose
-        # pair nevertheless carries a co_constitutes edge, a
-        # jointly_constitutes ternary, or a grounds representation of the
-        # by-third pattern lets a negative conclusion and its
-        # contradiction coexist, and fails on the contradiction.
+        # v2.6, item 1 (neither-forbids-edge), generalized v2.7 item 3
+        # for ANY subject count: a negative verdict is not silent about
+        # the graph — it FORBIDS the representations its positive
+        # alternatives would require. Pair edges are checked across ALL
+        # subject pairs; common-third grounds across the whole set; a
+        # single declared subject forbids any constitution edge or
+        # ternary it takes part in. A `neither` analysis whose graph
+        # nevertheless carries such a representation lets a negative
+        # conclusion and its contradiction coexist, and fails.
         _pair = set(_subjects)
         _contra = []
-        if len(_subjects) == 2:
-            a, b = _subjects
-            if any(ty == 'co_constitutes' and {s, t} == _pair
+        import itertools as _it
+        for a, b in _it.combinations(_subjects, 2):
+            if any(ty == 'co_constitutes' and {s, t} == {a, b}
                    for s, ty, t in rels):
                 _contra.append(f"a co_constitutes edge between {a} and {b} "
                                f"(the pair_mutual representation)")
             if any(r['type'] == 'jointly_constitutes'
-                   and _pair <= {s, r['target'], r.get('co_party')}
+                   and {a, b} <= {s, r['target'], r.get('co_party')}
                    for s, r in rel_entries):
                 _contra.append(f"a jointly_constitutes ternary involving both "
                                f"{a} and {b} (the ternary representation)")
+        if len(_subjects) == 1:
+            _only = _subjects[0]
+            if any(ty == 'co_constitutes' and _only in (s, t)
+                   for s, ty, t in rels):
+                _contra.append(f"a co_constitutes edge involving {_only} "
+                               f"(the pair_mutual representation)")
+            if any(r['type'] == 'jointly_constitutes'
+                   and _only in (s, r['target'], r.get('co_party'))
+                   for s, r in rel_entries):
+                _contra.append(f"a jointly_constitutes ternary involving "
+                               f"{_only} (the ternary representation)")
+        if len(_subjects) >= 2:
             _g = {(s, t) for s, ty, t in rels if ty == 'grounds'}
             _thirds_g = {s for (s, t) in _g if t in _pair}
             if any(all((t, subj) in _g for subj in _subjects)
                    for t in _thirds_g if t not in _pair):
-                _contra.append(f"grounds edges from a common third to both "
-                               f"{a} and {b} (the by_third representation)")
+                _contra.append(f"grounds edges from a common third to all of "
+                               f"{_subjects} (the by_third representation)")
         for _c in _contra:
             fail(f"{label}: verdict {ca.get('verdict')!r} is 'neither' but the "
                  f"graph carries {_c} — a negative verdict forbids the edges "
                  f"it denies; the conclusion and its contradiction may not "
-                 f"coexist (v2.6, neither-forbids-edge)", 'semantic')
+                 f"coexist (v2.6, neither-forbids-edge; v2.7, any subject "
+                 f"count)", 'semantic')
 
 coverage = {}
 for rt in sorted(VOCAB):
@@ -1397,7 +1444,7 @@ if os.path.exists(idx_path):
         fail(f"index version stamp is {idx.get('version')!r}, expected "
              f"{EXPECTED_VERSION!r} — the version stamp is the one field that must "
              f"move under a freeze, because freshness depends on trees being "
-             f"distinguishable (v2.6)", 'transformational')
+             f"distinguishable (v2.7)", 'transformational')
     idx_by_id = {c['id']: c for c in idx.get('concepts', [])}
     for cid, (f, c) in concepts.items():
         e = idx_by_id.get(cid, {})
@@ -1510,20 +1557,29 @@ def _replay_set(fps, where):
             # reported as the analysis failing its own replay (a verdict
             # the replay AGREES with), never as a pattern/'fail' category
             # error in the replay machinery.
-            run_verdict = claimed if (claimed is not None
-                                      and derived == claimed) else 'fail'
-            replayed = derived if derived == claimed else 'fail'
-            if replayed != run_verdict:
+            # v2.7, item 1: the comparison target comes from the trace
+            # RECORD alone — its claimed verdict, with 'fail' expected
+            # exactly when the trace itself carries unmatched
+            # conditions — and NEVER from `derived`. (The v2.6 form
+            # computed both sides from `derived == claimed`, making the
+            # comparison unsatisfiable: dead code that could never
+            # fail.) Both auditors' shapes hold here: Vince's —
+            # expected = 'fail' if the trace carries
+            # unmatched_conditions else claimed; Gemini's — the target
+            # is the outcome recorded on the footprint record at
+            # evaluation time (its stated verdict), not a re-derivation.
+            expected = 'fail' if fp.get('unmatched_conditions') else claimed
+            if derived != expected:
                 fail(f"footprint replay ({where}): stated verdict {stated!r} for "
                      f"{fp.get('subject')!r} does not reconstruct from its trace "
                      f"— the trace's own removals derive {derived!r}, not the "
                      f"pattern the verdict claims ({claimed!r})", 'enforcement')
-            elif replayed == 'fail':
+            elif derived == 'fail':
                 print(f"footprint replay ({where}): analysis "
                       f"{fp.get('subject')!r} replays to the failed-form "
                       f"verdict 'fail' — the analysis fails its own replay "
                       f"and the replay agrees (a verdict, not a replay "
-                      f"machinery error) (v2.6)")
+                      f"machinery error) (v2.6, kept v2.7)")
                 n_ok += 1
             else:
                 n_ok += 1
@@ -1631,14 +1687,29 @@ if COMMITTED_FP is not None:
     if _run_c.get('concepts') != len(concepts) \
             or _run_c.get('relations') != len(rels):
         _diff.append('run (concepts/relations counts)')
+    # v2.7, item 4b: freshness also compares the VALIDATOR VERSION
+    # recorded in the run record — an artefact produced by a different
+    # validator version is stale even when its counts agree.
+    if _run_c.get('validator') != f'validate_corpus.py v{EXPECTED_VERSION}':
+        _diff.append(f"run (validator version: artefact records "
+                     f"{_run_c.get('validator')!r}, this run is "
+                     f"'validate_corpus.py v{EXPECTED_VERSION}')")
     if _diff:
         fail(f"committed footprints artefact is stale: sections differ from "
              f"this run's footprints: {', '.join(_diff)} — the committed "
              f"artefact must be regenerated from the current corpus (v2.5)",
              'enforcement')
+else:
+    # v2.7, item 4a: an on-demand freshness SKIP is a REPORTED flag,
+    # printed where the freshness verdict would have printed — an
+    # invisible skip is a silent pass. (Slug: freshness-skip-reported.)
+    print(f"footprint freshness: SKIPPED — freshness-skip-reported: no "
+          f"artefact in play for this corpus (no committed artefact and "
+          f"MTOM_FOOTPRINTS_IN unset), so no freshness comparison was "
+          f"performed; this skip is reported, not silent (v2.7)")
 FOOTPRINTS['run'] = {'json_dir': os.path.abspath(JSON_DIR), 'concepts': len(concepts),
                      'relations': len(rels), 'failures': len(fails),
-                     'validator': 'validate_corpus.py v2.6'}
+                     'validator': f'validate_corpus.py v{EXPECTED_VERSION}'}
 try:
     json.dump(FOOTPRINTS, open(fp_out, 'w'), indent=1)
     print(f"evaluation footprints written: {fp_out} "

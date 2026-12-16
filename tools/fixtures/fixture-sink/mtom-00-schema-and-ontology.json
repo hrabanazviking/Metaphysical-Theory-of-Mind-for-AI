@@ -1,6 +1,6 @@
 {
   "document": "mtom-00-schema-and-ontology",
-  "version": "2.6",
+  "version": "2.7",
   "purpose": "The master schema and ontology for the Metaphysical Theory of Mind corpus. This document defines the machinery every other document uses: how a concept is written, how held content is tagged, how concepts relate to one another, how knowledge about another being is graded, where each claim comes from, and how a reader — human or AI — should hold what the corpus says. It expands, and never contradicts, the founder's Level 101 foundation: anchoring in manifest reality, explicit invocation of potential realities, the zero-bleed boundary, the axiom of explicit subjectivity, and objective observation of the metaphysical. Version 2.0 repairs the defects Gemini's audit found in version 1 and integrates Véyrúnn's Hidden Architecture — her relational schema proposals, confusion families, and proposed foundational doctrines — into the corpus's machinery.",
   "domains": [
     "being",
