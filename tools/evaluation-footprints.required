@@ -1,0 +1,1 @@
+This corpus declares its committed evaluation-footprints artefact required. The main corpus stands behind its committed artefact at tools/evaluation-footprints.json; its absence is an enforcement failure (v2.6, item 4 — the sentinel road that keeps the v2.5 absence rule for corpora that declare it).

@@ -1,6 +1,6 @@
 {
   "document": "mtom-index",
-  "version": "2.4",
+  "version": "2.6",
   "purpose": "fixture index",
   "generated_from": [
     "mtom-00-schema-and-ontology.json",

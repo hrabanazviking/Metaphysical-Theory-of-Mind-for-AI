@@ -1,0 +1,1 @@
+This corpus declares its committed evaluation-footprints artefact required. Its absence is this fixture's named defect, set deliberately at fixture-build time (v2.6, item 4) — never a stale accident.

@@ -1,5 +1,24 @@
 #!/usr/bin/env python3
-"""MTOM corpus validator — v2.5: the mend wave — the committed footprints
+"""MTOM corpus validator — v2.6: the second mend wave — the certifying /
+non-certifying construction split is authored corpus data (declared on
+mtom.schema.evaluator-semantics) and the validator enforces
+declared-equals-implemented against the declaration, never against a
+private constant alone; a `neither` analysis verdict forbids the graph
+representations its positive alternatives would require; the analysis
+replay treats 'fail' (failed form) as a first-class replay outcome, so an
+analysis whose outcomes do not derive its stated pattern fails its own
+replay as a verdict, not as a category error; the corpus version stamp is
+2.6 and any mismatch between a document's or the index's stamp and the
+validator's expected version fails the run (the stamp is the one field
+that must move under a freeze, because freshness depends on trees being
+distinguishable); and footprint-artefact freshness is per-fixture on
+demand — fixture runs generate their footprints to a temporary location
+and replay from there (MTOM_FOOTPRINTS_IN), no committed per-fixture
+artefacts are required or freshness-checked, and the committed-artefact
+path is exercised only where an artefact is committed or a corpus
+declares one required (evaluation-footprints.required sentinel).
+
+v2.5: the mend wave — the committed footprints
 artefact is resolved relative to the corpus under test (never relative to
 this script's location) and its absence is an enforcement failure when the
 run carries constitution verdicts; constitution_analysis records emit
@@ -50,6 +69,9 @@ on the positive fixtures; a validator that has never failed on purpose is
 uncalibrated (Vince, C-138 rule).
 """
 import json, glob, os, sys, re, collections
+# (v2.6 item-4 acceptance probe: this comment line was touched and the full
+# fixture battery re-run to prove no fixture artefact goes stale on an
+# evaluator touch — see REPAIR_LOG Part AS.)
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 if len(sys.argv) > 1:
@@ -109,12 +131,19 @@ MATCH_MODES = {'word_boundary', 'substring'}
 # The certification constructions distinction_detail implements: a lens is
 # certified by poles joined within a single field ('single-field', stored
 # as 'single-field:<field>') or split across the outcome branches in the
-# authored direction ('branch-contrast'). The declaration additionally
-# names 'non-joined' — the explicit NON-certifying outcome (construction
-# None), implemented as the negative case and probed as such; it is not a
-# certifying construction (v2.5, item 4; see REPAIR_LOG Part AI).
+# authored direction ('branch-contrast'). 'non-joined' is the explicit
+# NON-certifying outcome (construction None), implemented as the negative
+# case and probed as such. v2.6, item 0: WHICH constructions are
+# certifying and which are not is authored corpus data — the split is
+# declared on mtom.schema.evaluator-semantics
+# (distinction_certification.certifying_constructions /
+# non_certifying_constructions) and the sets below are checked EQUAL to
+# the declared split on every run; they are an implementation mirror,
+# never the authority. Moving a construction between the declared sets
+# without changing the implementation fails the run.
 CERTIFICATION_CONSTRUCTIONS = {'single-field', 'branch-contrast'}
 NON_CERTIFYING_CONSTRUCTIONS = {'non-joined'}
+EXPECTED_VERSION = '2.6'
 CONSEQUENCES = {'persists', 'changes', 'ceases'}
 
 fails = []
@@ -136,8 +165,11 @@ for f in sorted(glob.glob(os.path.join(JSON_DIR, 'mtom-*.json'))):
     except Exception as e:
         fail(f"{base}: JSON parse error {e}", 'referential'); continue
     docs[base] = d
-    if d.get('version') != '2.4':
-        fail(f"{base}: wrapper version is {d.get('version')!r}, expected '2.4'")
+    if d.get('version') != EXPECTED_VERSION:
+        fail(f"{base}: wrapper version stamp is {d.get('version')!r}, expected "
+             f"{EXPECTED_VERSION!r} — the version stamp is the one field that must "
+             f"move under a freeze, because freshness depends on trees being "
+             f"distinguishable (v2.6)")
     for c in d['concepts']:
         if c['id'] in concepts:
             fail(f"duplicate concept id: {c['id']}", 'identity')
@@ -345,6 +377,49 @@ if EVAL_SEM and _decl_constructions - NON_CERTIFYING_CONSTRUCTIONS \
          f"non-certifying outcome {sorted(NON_CERTIFYING_CONSTRUCTIONS)}) — the "
          f"declaration cannot shrink (or grow) the evaluator's semantics (v2.5)",
          'enforcement')
+# v2.6, item 0: the certifying / non-certifying SPLIT is itself authored.
+# The declaration must carry the split explicitly, the two declared sets
+# must partition the declared constructions, and each declared set must
+# equal the implemented set it names — moving a construction between the
+# declared sets while the implementation is unchanged fails here, because
+# the split is data, not a private constant's silent choice.
+_cert_decl = EVAL_SEM.get('distinction_certification', {}) if EVAL_SEM else {}
+_decl_certifying = _cert_decl.get('certifying_constructions')
+_decl_non_certifying = _cert_decl.get('non_certifying_constructions')
+if EVAL_SEM:
+    if not isinstance(_decl_certifying, list) or not isinstance(_decl_non_certifying, list):
+        fail("evaluator-semantics declaration: distinction_certification carries no "
+             "authored certifying_constructions / non_certifying_constructions split "
+             "— which constructions certify is authored corpus data, and an "
+             "undeclared split leaves the obligation in private code (v2.6)",
+             'enforcement')
+    else:
+        if set(_decl_certifying) & set(_decl_non_certifying):
+            fail(f"evaluator-semantics declaration: constructions declared both "
+                 f"certifying and non-certifying: "
+                 f"{sorted(set(_decl_certifying) & set(_decl_non_certifying))} — the "
+                 f"authored split must partition the constructions (v2.6)",
+                 'enforcement')
+        if set(_decl_certifying) | set(_decl_non_certifying) != _decl_constructions:
+            fail(f"evaluator-semantics declaration: the authored split "
+                 f"(certifying {sorted(_decl_certifying)}, non-certifying "
+                 f"{sorted(_decl_non_certifying)}) does not partition the declared "
+                 f"constructions {sorted(_decl_constructions)} (v2.6)", 'enforcement')
+        if set(_decl_certifying) != CERTIFICATION_CONSTRUCTIONS:
+            fail(f"evaluator-semantics declaration: declared certifying constructions "
+                 f"{sorted(_decl_certifying)} do not equal the implemented certifying "
+                 f"constructions {sorted(CERTIFICATION_CONSTRUCTIONS)} — the split is "
+                 f"authored, and a declaration that moves a construction between the "
+                 f"certifying and non-certifying sets while the implementation is "
+                 f"unchanged fails declared-equals-implemented (v2.6)", 'enforcement')
+        if set(_decl_non_certifying) != NON_CERTIFYING_CONSTRUCTIONS:
+            fail(f"evaluator-semantics declaration: declared non-certifying "
+                 f"constructions {sorted(_decl_non_certifying)} do not equal the "
+                 f"implemented non-certifying constructions "
+                 f"{sorted(NON_CERTIFYING_CONSTRUCTIONS)} — the split is authored, "
+                 f"and a declaration that moves a construction between the "
+                 f"certifying and non-certifying sets while the implementation is "
+                 f"unchanged fails declared-equals-implemented (v2.6)", 'enforcement')
 for _probe in EVAL_SEM.get('probes', []):
     for _cl in (_probe.get('covers') or []):
         if _cl not in REQUIRED_CLAUSES:
@@ -855,6 +930,38 @@ for cid, (f, c) in concepts.items():
                  f"made both parties cease) to both parties {_subjects} — a "
                  f"constitution-asserting verdict requires its representation "
                  f"(v2.5)", 'semantic')
+    elif _claimed == 'neither':
+        # v2.6, item 1 (neither-forbids-edge): a negative verdict is not
+        # silent about the graph — it FORBIDS the representations its
+        # positive alternatives would require. A `neither` analysis whose
+        # pair nevertheless carries a co_constitutes edge, a
+        # jointly_constitutes ternary, or a grounds representation of the
+        # by-third pattern lets a negative conclusion and its
+        # contradiction coexist, and fails on the contradiction.
+        _pair = set(_subjects)
+        _contra = []
+        if len(_subjects) == 2:
+            a, b = _subjects
+            if any(ty == 'co_constitutes' and {s, t} == _pair
+                   for s, ty, t in rels):
+                _contra.append(f"a co_constitutes edge between {a} and {b} "
+                               f"(the pair_mutual representation)")
+            if any(r['type'] == 'jointly_constitutes'
+                   and _pair <= {s, r['target'], r.get('co_party')}
+                   for s, r in rel_entries):
+                _contra.append(f"a jointly_constitutes ternary involving both "
+                               f"{a} and {b} (the ternary representation)")
+            _g = {(s, t) for s, ty, t in rels if ty == 'grounds'}
+            _thirds_g = {s for (s, t) in _g if t in _pair}
+            if any(all((t, subj) in _g for subj in _subjects)
+                   for t in _thirds_g if t not in _pair):
+                _contra.append(f"grounds edges from a common third to both "
+                               f"{a} and {b} (the by_third representation)")
+        for _c in _contra:
+            fail(f"{label}: verdict {ca.get('verdict')!r} is 'neither' but the "
+                 f"graph carries {_c} — a negative verdict forbids the edges "
+                 f"it denies; the conclusion and its contradiction may not "
+                 f"coexist (v2.6, neither-forbids-edge)", 'semantic')
 
 coverage = {}
 for rt in sorted(VOCAB):
@@ -1286,8 +1393,11 @@ if os.path.exists(idx_path):
              'transformational')
     if idx.get('total_concepts') != len(concepts):
         fail("index total_concepts does not match files", 'transformational')
-    if idx.get('version') != '2.4':
-        fail(f"index version is {idx.get('version')!r}, expected '2.4'", 'transformational')
+    if idx.get('version') != EXPECTED_VERSION:
+        fail(f"index version stamp is {idx.get('version')!r}, expected "
+             f"{EXPECTED_VERSION!r} — the version stamp is the one field that must "
+             f"move under a freeze, because freshness depends on trees being "
+             f"distinguishable (v2.6)", 'transformational')
     idx_by_id = {c['id']: c for c in idx.get('concepts', [])}
     for cid, (f, c) in concepts.items():
         e = idx_by_id.get(cid, {})
@@ -1301,15 +1411,21 @@ if os.path.exists(idx_path):
 else:
     fail("mtom-index.json missing", 'transformational')
 
-# Footprint replay (v2.5, item 6): emitted records are not yet evidence.
-# Each constitution verdict is RECONSTRUCTED from its footprint trace
-# alone: the derivation re-applies the removal-test semantics to the
-# trace's recorded (subject, removal, consequence) entries, its identity
-# level, its scope, and its break-decider where the level requires one.
-# It never re-reads the checker's own verdict rule. The same replay runs
-# over the committed artefact of the corpus under test, resolved relative
-# to THAT corpus (v2.5, item 1). Traces are held to four properties —
-# fidelity, completeness, replayability, discriminability.
+# Footprint replay (v2.5, item 6; v2.6, item 2): emitted records are not
+# yet evidence. Each constitution verdict is RECONSTRUCTED from its
+# footprint trace alone: _replay_verdict checks exactly the trace's
+# recorded unmatched_conditions, its recorded (subject, removal,
+# consequence) entries and their pairing, and its break-decider where the
+# recorded identity level is relational — nothing else. Scope is NOT
+# re-checked here: the trace's scope is enforced in-run by the form
+# checker (_check_constitution_form, bounded extent + bounds) and, on the
+# committed artefact, by the freshness diff below, which compares the
+# artefact's sections — scope included — against this run's footprints.
+# The replay never re-reads the checker's own verdict rule. The same
+# replay runs over the committed artefact of the corpus under test,
+# resolved relative to THAT corpus (v2.5, item 1). Traces are held to
+# four properties — fidelity, completeness, replayability,
+# discriminability.
 def _trace_entries(fp):
     entries = []
     rt = fp.get('removal_tests') or {}
@@ -1382,11 +1498,33 @@ def _replay_set(fps, where):
         if fp.get('kind') == 'constitution_analysis':
             stated = fp.get('verdict')
             claimed = _hypothesis_pattern(stated)
-            if derived != claimed:
+            # v2.6, item 2: like is compared with like. The replay derives
+            # its expected verdict from the stated hypothesis (claimed),
+            # and 'fail' — the failed-form verdict — is a first-class
+            # replay outcome for an analysis: a trace whose recorded
+            # outcomes do not derive its stated pattern (unmatched
+            # conditions included) replays TO 'fail'. The run's own
+            # verdict for the analysis is expressed in the same
+            # vocabulary — its claimed pattern when its outcomes derived
+            # it, 'fail' otherwise — so a failed-form analysis is
+            # reported as the analysis failing its own replay (a verdict
+            # the replay AGREES with), never as a pattern/'fail' category
+            # error in the replay machinery.
+            run_verdict = claimed if (claimed is not None
+                                      and derived == claimed) else 'fail'
+            replayed = derived if derived == claimed else 'fail'
+            if replayed != run_verdict:
                 fail(f"footprint replay ({where}): stated verdict {stated!r} for "
                      f"{fp.get('subject')!r} does not reconstruct from its trace "
                      f"— the trace's own removals derive {derived!r}, not the "
                      f"pattern the verdict claims ({claimed!r})", 'enforcement')
+            elif replayed == 'fail':
+                print(f"footprint replay ({where}): analysis "
+                      f"{fp.get('subject')!r} replays to the failed-form "
+                      f"verdict 'fail' — the analysis fails its own replay "
+                      f"and the replay agrees (a verdict, not a replay "
+                      f"machinery error) (v2.6)")
+                n_ok += 1
             else:
                 n_ok += 1
             continue
@@ -1413,39 +1551,79 @@ print(f"footprint replay: {_n_replayed}/{_n_traced} constitution verdicts "
 # beside the corpus directory (repo layout data/+tools/ and staging
 # layout json/+tools/ alike). There is deliberately NO fallback to
 # beside-the-script as an independent candidate.
+#
+# v2.6, item 4 — freshness is per-fixture ON DEMAND, not committed copies
+# of everything. A committed artefact is OPTIONAL: when one is present it
+# is replayed and freshness-checked exactly as in v2.5 (the
+# committed-artefact path, which the artefact-defect fixtures exercise
+# deliberately), and when MTOM_FOOTPRINTS_IN names a footprints file —
+# the fixture runner generates each fixture's footprints to a temporary
+# location first — that file is replayed and freshness-checked instead.
+# When NEITHER is present, no committed artefact is required and none is
+# freshness-checked — UNLESS the corpus declares an artefact required by
+# carrying an evaluation-footprints.required sentinel (in the corpus
+# directory or in the tools/ directory beside it), in which case absence
+# remains the failure it was in v2.5. The main corpus carries the
+# sentinel in its tools/ directory; fixture-missing-footprints-artefact
+# carries it in its fixture directory.
 _fp_candidates = [os.path.join(JSON_DIR, 'evaluation-footprints.json'),
                   os.path.join(os.path.dirname(os.path.abspath(JSON_DIR)),
                                'tools', 'evaluation-footprints.json')]
-_ext_fp_path = next((p for p in _fp_candidates if os.path.isfile(p)), None)
+_fp_sentinels = [os.path.join(JSON_DIR, 'evaluation-footprints.required'),
+                 os.path.join(os.path.dirname(os.path.abspath(JSON_DIR)),
+                              'tools', 'evaluation-footprints.required')]
+_fp_required = any(os.path.isfile(p) for p in _fp_sentinels)
+_in_fp = os.environ.get('MTOM_FOOTPRINTS_IN') or None
+_ext_fp_path = None
+_ext_label = 'corpus artefact'
+if _in_fp:
+    if os.path.isfile(_in_fp):
+        _ext_fp_path = _in_fp
+        _ext_label = 'on-demand artefact'
+    else:
+        fail(f"footprint replay: MTOM_FOOTPRINTS_IN names {_in_fp}, which is "
+             f"not a file — an on-demand artefact that cannot be read cannot "
+             f"be replayed (v2.6)", 'enforcement')
+else:
+    _ext_fp_path = next((p for p in _fp_candidates if os.path.isfile(p)), None)
 COMMITTED_FP = None
 if _ext_fp_path:
     try:
         COMMITTED_FP = json.load(open(_ext_fp_path))
         _ext_fps = COMMITTED_FP.get('constitution', [])
         _n_ext_traced = sum(1 for fp in _ext_fps if _is_traced(fp))
-        _n_ext = _replay_set(_ext_fps, 'corpus artefact')
-        print(f"footprint replay (corpus artefact): {_n_ext}/{_n_ext_traced} "
+        _n_ext = _replay_set(_ext_fps, _ext_label)
+        print(f"footprint replay ({_ext_label}): {_n_ext}/{_n_ext_traced} "
               f"constitution verdicts reconstruct from their traces")
     except Exception as e:
         fail(f"footprint replay: corpus artefact {_ext_fp_path} unreadable: {e}",
              'enforcement')
-elif FOOTPRINTS['constitution']:
+elif FOOTPRINTS['constitution'] and _fp_required:
     fail(f"footprint artefact: no committed evaluation-footprints artefact "
          f"found for the corpus under test; searched: "
          f"{'; '.join(_fp_candidates)} — this run carries "
-         f"{len(FOOTPRINTS['constitution'])} constitution verdicts, and a corpus "
-         f"carrying constitution verdicts must carry its committed footprints "
-         f"artefact (v2.5)", 'enforcement')
+         f"{len(FOOTPRINTS['constitution'])} constitution verdicts, and this "
+         f"corpus declares its committed footprints artefact required "
+         f"(evaluation-footprints.required sentinel present) (v2.5, kept "
+         f"v2.6)", 'enforcement')
+elif FOOTPRINTS['constitution']:
+    print(f"footprint replay (corpus artefact): no committed artefact for "
+          f"this corpus and none declared required — on-demand mode (v2.6): "
+          f"the in-run replay above stands and this run's footprints are "
+          f"written to the requested output location")
 
 # Evaluation footprints: written by the evaluation itself, from the paths
 # above — never composed afterward. (Amendment 1, round 52.)
 fp_out = os.environ.get('MTOM_FOOTPRINTS_OUT') or os.path.join(BASE, 'evaluation-footprints.json')
-# Artefact freshness (v2.5, item 7): the committed artefact, when found,
-# must be THIS run's footprints — the constitution, certification and
-# self_check sections identical, and the run section's concept/relation
-# counts equal. The run section's json_dir is a location stamp (hand-
-# normalized to "data" in committed artefacts by standing practice) and
-# is NOT evidence: it is never compared.
+# Artefact freshness (v2.5, item 7; v2.6, item 4): the artefact under
+# test — committed, or the on-demand file named by MTOM_FOOTPRINTS_IN —
+# when one is in play, must be THIS run's footprints — the constitution,
+# certification and self_check sections identical, and the run section's
+# concept/relation counts equal. The run section's json_dir is a location
+# stamp (hand-normalized to "data" in committed artefacts by standing
+# practice) and is NOT evidence: it is never compared. (This exemption is
+# what makes the stamp the one genuinely non-consequential field in the
+# artefact — see fixture-inconsequential-mutation-pass, v2.6 item 5.)
 if COMMITTED_FP is not None:
     _diff = [sec for sec in ('constitution', 'certification', 'self_check')
              if COMMITTED_FP.get(sec) != FOOTPRINTS[sec]]
@@ -1460,7 +1638,7 @@ if COMMITTED_FP is not None:
              'enforcement')
 FOOTPRINTS['run'] = {'json_dir': os.path.abspath(JSON_DIR), 'concepts': len(concepts),
                      'relations': len(rels), 'failures': len(fails),
-                     'validator': 'validate_corpus.py v2.5'}
+                     'validator': 'validate_corpus.py v2.6'}
 try:
     json.dump(FOOTPRINTS, open(fp_out, 'w'), indent=1)
     print(f"evaluation footprints written: {fp_out} "

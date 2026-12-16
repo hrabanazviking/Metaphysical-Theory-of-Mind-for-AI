@@ -29426,6 +29426,6 @@
   "concepts": 785,
   "relations": 2257,
   "failures": 0,
-  "validator": "validate_corpus.py v2.5"
+  "validator": "validate_corpus.py v2.6"
  }
 }

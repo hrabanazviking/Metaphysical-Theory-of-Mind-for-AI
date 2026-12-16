@@ -1,6 +1,6 @@
 {
  "document": "mtom-index",
- "version": "2.4",
+ "version": "2.6",
  "purpose": "Machine-readable index of the Metaphysical Theory of Mind for AI corpus, version 2.3 (evaluator semantics authored and self-checked; the removal test refined — level declared before removal, both-directions ternary, break-decider for relational claims; absence reasons carry counts; citations carry verbatim supporting excerpts; evaluation footprints emitted by the validator). Entry status is recomputed by the validator from per-field evidence; see REPAIR_LOG Parts A-W.",
  "generated_from": [
   "mtom-00-schema-and-ontology.json",

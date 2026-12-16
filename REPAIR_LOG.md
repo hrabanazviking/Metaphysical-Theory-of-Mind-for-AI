@@ -4873,3 +4873,273 @@ work/run_fixtures_v25.py, work/fixture-results.json,
 work/validator-output-v25.txt. The evaluation footprints artefact stands
 at tools/evaluation-footprints.json, regenerated from the final
 main-corpus run.*
+
+---
+
+## Appendix v2.6 — the second mend wave (Vince's FAIL of v2.5, six items)
+
+Vince's verdict on v2.5 (commit 5c12a4c) was FAIL. He accepted the Part AI
+deviation in substance — "correct in substance, and under-specified in
+mine" — and found the residue of it plus five more items. Gemini passed
+v2.5 cleanly; her one minor note rides along in Part AQ. This wave mends
+all six items. Corpus data stayed frozen except the two authorized
+changes: the version-stamp fields (Part AR) and the evaluator-semantics
+split declaration (Part AO) — verified by a structural diff of every
+json/ document against the v2.5 tree, which shows exactly those fields
+and no others.
+
+### Part AO — Item 0: the split must be authored, not coded
+
+The defect, as Vince stated it: CERTIFICATION_CONSTRUCTIONS and
+NON_CERTIFYING_CONSTRUCTIONS are private validator constants; moving a
+construction between sets silently changes its obligation. The split
+between what certifies and what does not was decided in code, where no
+reader of the corpus could see it, dispute it, or watch it change.
+
+The mend: the split is now declared in the authored corpus data, on
+mtom.schema.evaluator-semantics alongside the other evaluator semantics:
+`distinction_certification` carries `certifying_constructions`
+(['single-field', 'branch-contrast']), `non_certifying_constructions`
+(['non-joined']), and a `split_rule` statement naming the arrangement.
+The validator reads the split from the declaration and enforces
+declared-equals-implemented against it: the two declared sets must
+partition the declared constructions, the declared certifying set must
+equal the implemented CERTIFICATION_CONSTRUCTIONS, and the declared
+non-certifying set must equal NON_CERTIFYING_CONSTRUCTIONS. The private
+constants remain only as the implementation mirror the declaration is
+checked against — they are no longer the authority, and moving a
+construction between the declared sets while the implementation is
+unchanged fails the run. The non-certifying outcome stays covered by its
+probe: the distinction probe covering `distinction:non-joined` still
+expects no certification, and the main run's self-check stands at 12/12
+with clause coverage 8/8. Evidence: the main corpus passes with the
+authored split in place. Fixture: fixture-declaration-split-moved — the
+declaration moves 'branch-contrast' from certifying_constructions to
+non_certifying_constructions, implementation unchanged — fails with
+'do not equal the implemented certifying constructions'.
+
+### Part AP — Item 1: a `neither` verdict forbids the edge (neither-forbids-edge)
+
+The defect, as Vince stated it: pair_mutual and by_third verdicts require
+their representation in the graph; `neither` required nothing — a
+co_constitutes edge added beside a `neither` analysis failed nothing, so
+a negative conclusion and its contradiction could coexist in one corpus.
+
+The mend: negative verdicts now forbid the edges they deny. In the
+analysis loop, a verdict claiming the `neither` pattern (per the
+hypothesis-pattern helper's own terms) fails if the graph carries ANY of
+the representations its positive alternatives would require: a
+co_constitutes edge between the two declared subjects in either
+direction (the pair_mutual representation); a jointly_constitutes
+ternary whose parties, target, and co_party include both subjects (the
+ternary representation); or grounds edges from a common third to both
+subjects (the by_third representation, the same grounds form Part AH
+requires when by_third is asserted). Each contradiction found fails on
+its own line, naming the representation. Evidence: the main corpus's one
+analysis (the debt record) claims by_third, not neither, and the main run
+passes unchanged. Fixture: fixture-neither-forbids-edge — a `neither`
+analysis, its outcomes genuinely deriving `neither` (each party persists
+on removal of the other), on the fixture pair whose graph carries the
+co_constitutes mirror pair — fails with exactly one failure: 'a negative
+verdict forbids the edges it denies'.
+
+### Part AQ — Item 2: the analysis replay can express a failed form
+
+The defect, as Vince stated it: _replay_verdict returns 'fail' on any
+unmatched condition, but the analysis branch of the replay compared that
+against _hypothesis_pattern(stated), which only ever yields the three
+patterns — so an analysis with one unmatched condition produced a replay
+ERROR instead of a replayed verdict. A pattern was being compared
+against a failure as if they were the same kind of thing.
+
+The mend: the replay derives its expected verdict from the stated
+hypothesis, and 'fail' — the failed-form verdict — is a first-class
+replay outcome for analyses. _replay_set's analysis branch now expresses
+both sides in one vocabulary: the run's verdict for an analysis is its
+claimed pattern when its recorded outcomes derive it, and 'fail'
+otherwise; the replayed verdict is the derived pattern when it equals
+the claimed pattern, and 'fail' otherwise. Agreement between them is a
+verdict agreeing with itself; disagreement remains a genuine replay
+machinery failure ('does not reconstruct'). When both are 'fail', the
+run prints the agreement in so many words — "the analysis fails its own
+replay and the replay agrees (a verdict, not a replay machinery error)"
+— distinguishable in the output from a machinery error. Fixture:
+fixture-analysis-failed-form-replay — an analysis at the relational
+level with one unmatched condition (no break-decider) whose outcomes
+otherwise derive its stated pair_mutual pattern. The run FAILs on the
+analysis (two failures: the missing break-decider, and the stated
+verdict not following, the outcomes deriving 'fail'), the in-run replay
+reports 5/5 with the agreement line printed, and no 'does not
+reconstruct' machinery failure appears.
+
+Rider (Gemini's minor note on v2.5): the comment above the replay spoke
+of the derivation "re-applying" scope, while _replay_verdict in fact
+checks unmatched_conditions, the recorded entries and their pairing, and
+the break-decider where the level requires one. The comment now says
+exactly what the function checks, and states where scope belongs: scope
+is enforced in-run by the form checker (bounded extent + bounds) and, on
+the committed artefact, by the freshness diff, which compares the
+artefact's sections — scope included — against the run's footprints.
+
+### Part AR — Item 3: version drift, and the stamp doctrine
+
+The defect, as Vince stated it: the wrapper and index checks still
+expected '2.4' while the validator was v2.5, so successive trees were
+version-identical and freshness could not tell stale from current.
+
+The mend: the corpus version stamp advances to 2.6 in every place it
+lives — the version field of all seventeen documents and of the index,
+in the main corpus and in every fixture — and the validator holds one
+expected version (EXPECTED_VERSION = '2.6') against which every
+document's stamp and the index's stamp are checked; any mismatch fails
+the run, naming the stamp found and the stamp expected. Fixture:
+fixture-version-stamp-mismatch — one document's stamp left at '2.5' —
+fails with 'version stamp is'.
+
+The doctrine, recorded in full as ordered: **the version stamp is the
+one field that must move under a freeze, because freshness depends on
+trees being distinguishable.** A data freeze protects content; the stamp
+is not content, it is identity. If two successive trees carry the same
+stamp, no freshness check, no artefact diff, and no reader can tell the
+stale tree from the current one, and every guarantee built on that
+distinction — the committed-artefact freshness diff of Part AL included
+— silently degrades to comparing a tree against itself. So under any
+freeze, in any wave, the stamp moves and only the stamp moves: concept
+content is frozen, the stamp is not, and a validator that finds the
+wrong stamp fails the tree rather than guessing which tree it is
+looking at.
+
+### Part AS — Item 4: fixture artefact weight
+
+The defect, as Vince stated it: as of v2.5 each fixture effectively
+needed its own committed footprints artefact, byte-fresh — 31 artefacts
+to regenerate on any evaluator change, and a defect fixture whose
+artefact went stale failed spuriously, on a defect that was not its own.
+
+The mechanism, designed and reasoned here in full: **freshness is
+per-fixture on demand, not committed copies of everything.** A committed
+artefact is evidence about ONE corpus — the corpus that stands behind
+it. A fixture is not such a corpus: it is a probe, run to see the
+validator fail (or pass) on a named defect, and its footprints are
+needed only for the duration of its own run. So fixture runs now
+generate their footprints to a temporary location and replay from
+there: the fixture runner (work/run_fixtures_v26.py) runs each
+non-artefact fixture twice — a generation run with
+MTOM_FOOTPRINTS_OUT pointed at a temp file, then the verdict run with
+MTOM_FOOTPRINTS_IN naming that file, so the replay and the freshness
+diff run against the on-demand artefact the fixture itself just
+produced. The validator's side of the mechanism: a committed artefact
+remains optional and, when present, is replayed and freshness-checked
+exactly as in v2.5; MTOM_FOOTPRINTS_IN, when set, takes that role for
+the run; when neither is present, no committed artefact is required and
+none is freshness-checked — UNLESS the corpus declares one required by
+carrying an `evaluation-footprints.required` sentinel (in the corpus
+directory, or in the tools/ directory beside it), in which case absence
+fails with the v2.5 needle. The main corpus carries the sentinel in its
+tools/ directory and stands behind its committed artefact as before.
+The artefact-DEFECT fixtures — fixture-fabricated-footprints,
+fixture-mutated-trace-replay, fixture-missing-footprints-artefact,
+fixture-footprints-replay-pass — keep exercising the committed-artefact
+path inside their own fixture trees: their artefact state is their
+defect (or their pass condition), set deliberately at fixture-build
+time by work/build_fixtures_v26.py, never a stale accident.
+fixture-missing-footprints-artefact carries the sentinel in its fixture
+directory and no artefact — the absence itself, declared.
+
+Acceptance evidence: (a) committed fixture artefacts removed — 27, every
+fixture except the four artefact-path fixtures above:
+fixture-absent-reason-boilerplate, fixture-absent-reason-pass,
+fixture-absent-reason-wrong-count, fixture-analysis-unmirrored-mutual,
+fixture-asymmetry, fixture-co-constitutes-pass, fixture-cycle,
+fixture-declaration-missing-mode,
+fixture-discriminating-construction-pass, fixture-fabricated-citation,
+fixture-folded-dispute, fixture-level-after-verdict,
+fixture-mislabel-citation, fixture-mislabel-distinction,
+fixture-mislabel-observable, fixture-missing-coverage,
+fixture-near-miss-poles, fixture-probe-unknown-clause,
+fixture-relational-no-break-decider, fixture-self-certified-tag,
+fixture-shuffled-rules-pass, fixture-sink, fixture-stale-semantics,
+fixture-swapped-poles, fixture-vacuous-pass, fixture-vacuous-probes,
+fixture-word-boundary-artefact-pass. (b) After the battery first ran
+36/36, the evaluator was touched — a comment line added to
+validate_corpus.py, the change left in place as the probe's own record —
+and the full fixture battery re-ran: 36/36 calibrated, NO spurious
+failures. Under the v2.5 arrangement the same class of change put every
+fixture's committed artefact at risk; under on-demand freshness there is
+nothing committed to go stale. (c) All artefact-defect fixtures still
+fail/pass on their named needles: fabricated 'does not reconstruct',
+mutated-trace 'does not reconstruct', missing-artefact 'no committed
+evaluation-footprints artefact', replay-pass PASS with 'footprint
+replay (corpus artefact): 4/4'.
+
+### Part AT — Item 5: discriminability's other half
+
+The defect, as Vince stated it: v2.5 proved a consequential mutation
+changes the replayed verdict (fixture-mutated-trace-replay, Part AM);
+nothing proved an INCONSEQUENTIAL mutation leaves it unchanged. A replay
+that failed on every mutation, consequential or not, would discriminate
+nothing — it would merely be brittle.
+
+The mend: fixture-inconsequential-mutation-pass — a PASS fixture whose
+committed artefact was generated faithfully by running the validator on
+the fixture itself (that run passes), after which exactly one field was
+mutated: the run record's `json_dir`, set to '/nonexistent/stale-tree/data'.
+Why that field is genuinely non-consequential, argued: `json_dir` is a
+location stamp — it records where the corpus happened to sit when the
+artefact was generated, nothing about what was evaluated. The replay
+never reads it (the derivation consumes removal entries, identity level,
+and break-decider only), and the freshness diff never compares it (Part
+AL: the stamp "is NOT evidence; it is never compared" — hand-normalized
+to "data" in committed artefacts by standing practice, which is itself a
+routine, accepted mutation of exactly this field). Mutating it changes
+no verdict the artefact carries, by the validator's own stated rules.
+The fixture's run passes: replay (corpus artefact) 4/4, RESULT PASS —
+the same verdict as the faithful artefact reconstructs.
+
+The discriminability pair, named: **fixture-mutated-trace-replay** (one
+consequential entry changed — the verdict changes, the run fails) and
+**fixture-inconsequential-mutation-pass** (one non-consequential field
+changed — the verdict stands, the run passes). Together they bound the
+replay's sensitivity from both sides: it responds to what matters and
+is indifferent to what does not, which is what discriminability means.
+
+### Part AU — Tail note and the totals
+
+**Totals, before → after.** Concepts 785 → 785. Relations 2,257 →
+2,257. Constitution footprints 3, certification 929, self-check 12 —
+unchanged. Evidenced constitution instances — co_constitutes: 0,
+jointly_constitutes: 2 — unchanged. Evaluator self-check 12/12, clause
+coverage 8/8. Citation excerpts 18 verified / 4 authored-only /
+0 deferred — unchanged. Corpus data changes against the v2.5 tree,
+verified by structural diff: the version field of 17 documents + the
+index (Part AR) and the evaluator-semantics split declaration (Part AO);
+nothing else.
+
+**Fixtures: 36/36 calibrated** (work/fixture-results.json, recorded by
+work/run_fixtures_v26.py), and 36/36 again after the evaluator touch of
+Part AS. The thirty-one v2.5 fixtures keep their named defects and
+needles; five are new: fixture-declaration-split-moved (FAIL, split
+equality), fixture-neither-forbids-edge (FAIL, forbids the edges it
+denies), fixture-analysis-failed-form-replay (FAIL, fails its own
+replay), fixture-version-stamp-mismatch (FAIL, version stamp),
+fixture-inconsequential-mutation-pass (PASS, replay 4/4).
+
+**Validator output on the final tree** (quoted in full in
+work/validator-output-v26.txt; the footprints artefact was regenerated
+from the main-corpus run **last**, after all fixture runs, its run
+record's json_dir hand-normalized to "data" and no other hand edit, and
+its counts verified from the file itself: 3 constitution, 929
+certification, 12 self-check): PASS, 0 failures; footprint replay 3/3
+in-run and 3/3 from the committed artefact; THE SIX INTEGRITIES —
+identity PASS, semantic PASS, referential PASS, epistemic PASS,
+transformational PASS, enforcement PASS. The final proof run rewrote its
+footprints to a temporary location only; the committed artefact's three
+sections verified hash-identical before and after the proof run, and
+its json_dir stands at "data".
+
+*End of the v2.6 appendix. Working papers: work/build_fixtures_v26.py,
+work/run_fixtures_v26.py, work/fixture-results.json,
+work/validator-output-v26.txt. The evaluation footprints artefact stands
+at tools/evaluation-footprints.json, regenerated from the final
+main-corpus run; the main corpus's artefact-required sentinel stands at
+tools/evaluation-footprints.required.*

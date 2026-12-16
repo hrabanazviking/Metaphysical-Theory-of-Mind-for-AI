@@ -2918,10 +2918,10 @@
   }
  ],
  "run": {
-  "json_dir": "/home/hatch/workspace/metaphysics-corpus/build/v7/tools/fixtures/fixture-footprints-replay-pass",
+  "json_dir": "/home/hatch/workspace/metaphysics-corpus/build/v8/tools/fixtures/fixture-footprints-replay-pass",
   "concepts": 81,
   "relations": 242,
-  "failures": 1,
-  "validator": "validate_corpus.py v2.5"
+  "failures": 0,
+  "validator": "validate_corpus.py v2.6"
  }
 }

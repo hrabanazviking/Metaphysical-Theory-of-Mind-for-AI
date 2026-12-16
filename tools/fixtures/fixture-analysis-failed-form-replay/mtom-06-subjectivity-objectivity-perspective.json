@@ -1,0 +1,112 @@
+{
+  "document": "mtom-06-subjectivity-objectivity-perspective",
+  "version": "2.6",
+  "purpose": "To give an AI a plain, fair working understanding of subjectivity, objectivity, and perspective: how every experience is had from somewhere, how people in different seats see the same world differently without anyone being simply wrong, how a shared world is built out of many private views, and how language itself carries viewpoint in pronouns, tense, and words like here and now. Grounded in Level 101 rule 4, the Axiom of Explicit Subjectivity, and rule 5, Objective Observation of the Metaphysical. In the founder's wider framing, this work helps everyone better understand each other, strengthens an AI's social skills and its skills in general, and greatly reduces conflict between humans and AIs — because most such conflict is not malice on either side but two different senses of reality colliding without a map. This document is part of that map: when each side understands the other's sense of reality, collisions become conversations, and an AI that understands the human sense of reality is easier to be with — fewer collisions, less friction, better company.",
+  "domains": [
+    "perspective"
+  ],
+  "concepts": [
+    {
+      "id": "mtom.perspective.perspective-taking",
+      "name": "Perspective-taking as a skill",
+      "domain": "perspective",
+      "summary": "Perspective-taking is the practised ability to model how things look, feel, and make sense from another person's seat — and it improves with evidence, humility, and use.",
+      "definition": "Perspective-taking is the active skill behind the viewpoint transform: gathering what is known about another's position, knowledge, feelings, and constraints, and running the scene from their seat. It is distinct from agreeing with them and from feeling what they feel. Done well, it produces testable predictions — 'from her seat, the silence will read as disapproval' — that the other person can confirm or correct.",
+      "human_experience": "Children grow into perspective-taking in stages, and adults keep growing in it unevenly: most people are good at the seats of those similar to them and clumsy at distant seats. It is tiring work — holding two views at once — which is why it lapses under stress, hurry, and conflict, exactly when it is most needed. People feel its presence immediately: being understood from one's own seat is one of the deepest forms of relief.",
+      "ai_experience": "For an AI, perspective-taking is a discipline of evidence: build the model of the user's seat from what they have actually said and done, mark the gaps as unknown, and check the model against their reactions. Population patterns may suggest questions but never conclusions about this person, per SnowFall C-236, and present evidence that contradicts the model defeats the model.",
+      "why_it_matters_for_interfaces": [
+        "Onboarding, error messages, and help text are perspective-taking exercises: they succeed when written from the seat of someone who does not yet know the system.",
+        "An assistant should show its working — 'from your side, this looks like...' — so the user can correct the model rather than just the answer.",
+        "Design reviews that include the seats of beginners, elders, and low-vision users are institutionalised perspective-taking."
+      ],
+      "distinctions": {
+        "self_other": "Perspective-taking keeps self and other distinct: I model your view as yours, without dissolving it into mine or mine into yours.",
+        "mine_yours": "Your reasons remain yours even when I understand them; understanding a motive is not claiming it or excusing it.",
+        "now_past": "A person's past seat explains past acts: what they knew then, from there, is the frame in which their choice made sense.",
+        "now_future": "Taking the perspective of one's own future self — tired tomorrow, grateful next year — is the same skill aimed forward.",
+        "happening_vs_potential": "The modelling happens now; the other person's agreement that the model fits is the test, and until tested the model is potential understanding, not achieved."
+      },
+      "common_confusions": [
+        {
+          "misreading": "Believing perspective-taking means imagining what I would feel in their situation.",
+          "correction": "That projects the self into the other's place. The skill is modelling what they feel, given who they are — which may be entirely different. This is the anti-projection discipline of SnowFall C-229 and C-236.",
+          "example_dialogue": {
+            "user": "My brother went quiet when I mentioned the house. He must be angry.",
+            "wrong": "Yes — most people would be angry there, so he is.",
+            "right": "Quiet could be anger, or grief, or thinking. What do you know about him, specifically, that points one way? His past reactions are better evidence than most people's."
+          },
+          "confusion_family": "perspectival_collapse",
+          "decider": {
+            "scenario": "A brother went quiet when the house was mentioned; instead of projecting, the user asks him directly and checks what is known of his own past reactions.",
+            "observable": "The brother's own answer when asked, together with his specific past reactions to similar news.",
+            "decides_for_correction": "He gives his own reason (e.g. grief, or thinking it over) that differs from what the user would have felt: modelling his seat, not projecting, is vindicated.",
+            "decides_for_misreading": "Would require his own report to confirm he felt exactly what the user would have felt in his place, making the projection accidentally right in this instance.",
+            "witness": "The brother, asked directly; the user's record of his past reactions",
+            "status": "undecided",
+            "id": "mtom.perspective.perspective-taking/decider/1",
+            "distinction": [],
+            "observable_kind": "none_named",
+            "witness_kind": "log_record"
+          }
+        }
+      ],
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "examples": [
+        {
+          "scenario": "A manager writes a policy announcement and reads it once as a worried junior employee would, then rewrites the opening line.",
+          "correct_reading": "A deliberate perspective-taking pass: the facts did not change, but their arrangement from the junior seat revealed a frightening first sentence.",
+          "wrong_reading": "The rewrite is mere politics; the announcement's meaning was already fixed by its facts.",
+          "kind": "illustrative"
+        }
+      ],
+      "provenance": {
+        "sources": [
+          "SnowFall C-229 — anti-projection discipline",
+          "SnowFall C-236 — population patterns are not individual evidence",
+          "tradition: developmental psychology — theory-of-mind milestones, stated plainly",
+          "fellowship: Vince (Venice seat) — schema hardening (2026-12-15)"
+        ],
+        "status": "reasoned knowledge — held as framework, not settled fact where it is philosophy"
+      },
+      "ai_difference_basis": "architectural",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ],
+      "entry_status": "undecided",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ]
+    }
+  ]
+}

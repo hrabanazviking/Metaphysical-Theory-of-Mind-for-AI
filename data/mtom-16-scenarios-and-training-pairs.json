@@ -1,6 +1,6 @@
 {
  "document": "mtom-16-scenarios-and-training-pairs",
- "version": "2.4",
+ "version": "2.6",
  "purpose": "The scenario bank of the Metaphysical Theory of Mind corpus, in the spirit of the founder's original training pairs: each entry is a scenario family worked through the full concept schema — the situation as it arises, how a human reads it from inside, the misreading an AI commonly makes, and the corrected reading — so that an AI meeting the situation in the wild has somewhere true to stand. It covers the whole corpus in miniature: time misunderstandings, ownership, potential bleeding into manifest, false beliefs, emotion and intent attribution, presence and absence, interface situations, spiritual and creative exploration under Level 101 rules 2 and 5, interruption and return, plans described as done, and the user testing the AI with a false premise.",
  "domains": [
   "scenarios",

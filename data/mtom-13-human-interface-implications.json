@@ -1,6 +1,6 @@
 {
  "document": "mtom-13-human-interface-implications",
- "version": "2.4",
+ "version": "2.6",
  "purpose": "The bridge document of the Metaphysical Theory of Mind corpus, written for SnowFall. Human interfaces are built on the human sense of reality - persistence, place, attention, the lived present, the hand, social presence - so every major concept from the corpus's other domains is mapped here to the concrete UI conventions that presuppose it, and to what an AI must understand to use those conventions well. The corpus's wider purpose, in the founder's words in substance: this work helps everyone better understand each other; it improves AI social skills and skills in general; and it greatly reduces conflict between humans and AIs. Most human-AI conflict is not malice on either side - it is two different senses of reality colliding without a map; this corpus is the map. Shared reality is where collisions either harden into conflict or soften into understanding, and social skill is applied metaphysical theory of mind. An AI that understands the human sense of reality is not merely more accurate: it is easier to be with - fewer collisions, less friction, better company.",
  "domains": [
   "interface",

@@ -1,0 +1,4593 @@
+{
+  "document": "mtom-index",
+  "version": "2.6",
+  "purpose": "fixture index",
+  "generated_from": [
+    "mtom-00-schema-and-ontology.json",
+    "mtom-06-subjectivity-objectivity-perspective.json"
+  ],
+  "entry_status_summary": {
+    "rule": "fixture",
+    "decided": 0,
+    "disputed": 0,
+    "undecided": 79
+  },
+  "total_concepts": 79,
+  "documents": [],
+  "concepts": [
+    {
+      "id": "mtom.interface.history-and-activity-logs",
+      "name": "History and activity logs",
+      "domain": "interface",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:absent_with_stated_reason"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.interface.links-and-bookmarks",
+      "name": "Links and bookmarks",
+      "domain": "interface",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.interface.search-as-external-memory",
+      "name": "Search as externalised memory",
+      "domain": "interface",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.ai-experience-field",
+      "name": "AI experience field",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.human-experience-field"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.anti-projection-discipline"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.anchoring-in-manifest-reality",
+      "name": "Anchoring in manifest reality",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.manifest-state"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.tag-mine-yours"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.explicit-invocation"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.anti-projection-discipline",
+      "name": "Anti-projection discipline",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.knowledge-unknown"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.knowledge-generally-inferred"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.artefact-kinds",
+      "name": "Artefact kinds (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.citation-registry",
+      "name": "Citation registry (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.concept-entry",
+      "name": "Concept entry",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.corpus-document"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.concept-id"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.schema.summary-field"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.concept-id",
+      "name": "Concept id",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.domain"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.relation-manifests-as"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-id-convention",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "mtom.interface.links-and-bookmarks",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.constitution-removal-test",
+      "name": "The constitution removal test",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.relation-jointly-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-mutually-influences"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.corpus-document",
+      "name": "Corpus document",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.document-wrapper"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.how-to-read-corpus"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-document-wrapper-specification",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.decider-absent-reason",
+      "name": "Decider absence, stated",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.definition-field",
+      "name": "Definition field",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.human-experience-field"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.description-vs-reality",
+      "name": "Description vs reality",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.status-words"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.zero-bleed-boundary"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-238",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "mtom.interface.history-and-activity-logs"
+      ]
+    },
+    {
+      "id": "mtom.schema.distinction-poles",
+      "name": "Distinction poles (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "documents",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.distinctions-block",
+      "name": "Distinctions block",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.tag-me-you"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.tag-happening-vs-potential"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.zero-bleed-boundary"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.document-wrapper",
+      "name": "Document wrapper",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.corpus-document"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.domain"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.provenance"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-json-corpus-specification",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.domain",
+      "name": "Domain",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.document-wrapper"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.concept-id"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-part-of"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-domain-list-and-document-table",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.edge-rules",
+      "name": "Edge rules",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-part-of"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.how-to-read-corpus"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.enforcement-integrity",
+      "name": "Enforcement integrity — the sixth integrity",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.five-integrities"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.engineering",
+      "name": "Experimental engineering",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.philosophy",
+          "removal_test": {
+            "identity_level": "functional",
+            "scope": {
+              "extent": "this school's investigative method",
+              "bounds": "the method as practised in this school only; no claim about philosophy and engineering in general (Véyrúnn's scope restriction)"
+            },
+            "declared": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "consequence": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "consequence": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and philosophical inquiry persists as an activity, its local habits changed but itself intact — the direction that separates joint constitution from mutual constitution."
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and experimental engineering persists as an activity, changed in what it is aimed at but itself intact."
+              }
+            ],
+            "verdict": "constitution",
+            "verdict_statement": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.concept-entry"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.evaluator-semantics",
+      "name": "Evaluator semantics (authored data)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinction-poles"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.artefact-kinds"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.citation-registry"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.explicit-invocation",
+      "name": "Explicit invocation of potential realities",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.potential-state"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.anchoring-in-manifest-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.schema.explicit-invocation/decider/1",
+            "case": "A topic was explored under invocation in an earlier conversation, and a later conversation's framing is checked before the mode is assumed."
+          }
+        },
+        "now_future": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.schema.explicit-invocation/decider/1",
+            "case": "A topic was explored under invocation in an earlier conversation, and a later conversation's framing is checked before the mode is assumed."
+          }
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.explicit-subjectivity",
+      "name": "Explicit subjectivity (axiom of)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.anchoring-in-manifest-reality"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.knowledge-self-reported"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.five-integrities",
+      "name": "Five integrities",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.foundational-doctrines",
+      "name": "Foundational doctrines (proposed)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.anti-projection-discipline"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.status-words"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.how-to-read-corpus",
+      "name": "How to read the corpus",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.corpus-document"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.provenance"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.concept-entry"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.human-experience-field",
+      "name": "Human experience field",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.ai-experience-field"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.explicit-subjectivity"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.identifiers-resolved-not-quoted",
+      "name": "Identifiers are resolved, not quoted",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.interface-implications-field",
+      "name": "Interface implications field",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.human-experience-field"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.investigative-method",
+      "name": "The school's investigative method",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.philosophy"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.engineering"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.knowledge-generally-inferred",
+      "name": "Knowledge kind: generally inferred",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-individually-learned"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-observed"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.anti-projection-discipline"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.schema.knowledge-individually-learned"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.knowledge-individually-learned",
+      "name": "Knowledge kind: individually learned",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-generally-inferred"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.tag-now-past"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.knowledge-observed",
+      "name": "Knowledge kind: observed",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-self-reported"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-generally-inferred"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.knowledge-self-reported",
+      "name": "Knowledge kind: self-reported",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-observed"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-generally-inferred"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.knowledge-unknown",
+      "name": "Knowledge kind: unknown",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-generally-inferred"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-234",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.manifest-state",
+      "name": "Manifest state",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.potential-state"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-224",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "discriminated",
+          "discriminator": {
+            "kind": "decider",
+            "where": "common_confusions[0].decider",
+            "decider_id": "mtom.schema.manifest-state/decider/1",
+            "case": "A frequently discussed potential (a studio, a garden) is about to enter the manifest ledger, and the ledger entry's grounds are checked."
+          }
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "mtom.interface.search-as-external-memory"
+      ]
+    },
+    {
+      "id": "mtom.schema.mutual-influence-vs-mutual-constitution",
+      "name": "Mutual influence vs mutual constitution",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-co-constitutive"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x2",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.objective-observation-of-metaphysical",
+      "name": "Objective observation of the metaphysical",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.explicit-invocation"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.philosophy",
+      "name": "Philosophical inquiry",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "mutually_influences",
+          "target": "mtom.schema.engineering"
+        },
+        {
+          "type": "jointly_constitutes",
+          "target": "mtom.schema.investigative-method",
+          "co_party": "mtom.schema.engineering",
+          "removal_test": {
+            "identity_level": "functional",
+            "scope": {
+              "extent": "this school's investigative method",
+              "bounds": "the method as practised in this school only; no claim about philosophy and engineering in general (Véyrúnn's scope restriction)"
+            },
+            "declared": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "scope": "this school's investigative method only"
+              }
+            ],
+            "results": [
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.philosophy",
+                "consequence": "ceases",
+                "note": "Without philosophy's distinctions, the method's experiments lose the distinctions that make them meaningful: what remains is engineering activity, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.investigative-method",
+                "identity_level": "functional",
+                "removal": "mtom.schema.engineering",
+                "consequence": "ceases",
+                "note": "Without experimental engineering's evidence, the method's distinctions never meet constraint: what remains is philosophical inquiry, not this school's investigative method."
+              },
+              {
+                "subject": "mtom.schema.philosophy",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and philosophical inquiry persists as an activity, its local habits changed but itself intact — the direction that separates joint constitution from mutual constitution."
+              },
+              {
+                "subject": "mtom.schema.engineering",
+                "identity_level": "functional",
+                "removal": "mtom.schema.investigative-method",
+                "consequence": "persists",
+                "note": "Remove the method and experimental engineering persists as an activity, changed in what it is aimed at but itself intact."
+              }
+            ],
+            "verdict": "constitution",
+            "verdict_statement": "Joint constitution at the functional level: philosophy and engineering jointly constitute the school's investigative method, and each persists when the method is removed."
+          }
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.distinctions-block"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.potential-state",
+      "name": "Potential state",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.manifest-state"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.provenance",
+      "name": "Provenance",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.status-words"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.knowledge-unknown"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-provenance-field-specification",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-analogous-to",
+      "name": "Relation: analogous_to",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-is-a"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-applies",
+      "name": "Relation: applies",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-part-of"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-co-constitutes",
+      "name": "Relation: co_constitutes",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-analogous-to"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-presupposes"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-confused-with",
+      "name": "Relation: confused_with",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-contrasts-with"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-contradicts",
+      "name": "Relation: contradicts",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-supersedes"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-contrasts-with",
+      "name": "Relation: contrasts_with",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-part-of"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.manifest-state"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-documents",
+      "name": "Relation: documents",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.description-vs-reality"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-evidenced-by",
+      "name": "Relation: evidenced_by",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-documents"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.provenance"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-exemplifies",
+      "name": "Relation: exemplifies",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-manifests-as"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-grounds",
+      "name": "Relation: grounds",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-presupposes"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-is-a",
+      "name": "Relation: is_a",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-part-of"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-jointly-constitutes",
+      "name": "Relation: jointly_constitutes",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-manifests-as",
+      "name": "Relation: manifests_as",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-presupposes"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.manifest-state"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-mutually-influences",
+      "name": "Relation: mutually_influences",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-analogous-to"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.constitution-removal-test"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-part-of",
+      "name": "Relation: part_of",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-contrasts-with"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-manifests-as"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-presupposes",
+      "name": "Relation: presupposes",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-manifests-as"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.distinctions-block"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-semantics",
+      "name": "Relation semantics",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.five-integrities"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-supersedes",
+      "name": "Relation: supersedes",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-contradicts"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relation-violates",
+      "name": "Relation: violates",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-applies"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.edge-rules"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relationship-causal",
+      "name": "Relationship kind: causal",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-hierarchical"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relationship-co-constitutive",
+      "name": "Relationship kind: co-constitutive",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-co-constitutes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-reciprocal"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relationship-contextual",
+      "name": "Relationship kind: contextual",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-emergent"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relationship-dynamic",
+      "name": "Relationship kind: dynamic",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-supersedes"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-hierarchical"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relationship-emergent",
+      "name": "Relationship kind: emergent",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-manifests-as"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-contextual"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relationship-hierarchical",
+      "name": "Relationship kind: hierarchical",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-reciprocal"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "introspective",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.relationship-reciprocal",
+      "name": "Relationship kind: reciprocal",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.relation-semantics"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relationship-co-constitutive"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-relation-types",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.rule-interpretation-is-authority",
+      "name": "The interpretation of a rule is itself an exercise of authority",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.evaluator-semantics"
+        },
+        {
+          "type": "applies",
+          "target": "mtom.schema.enforcement-integrity"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.relation-semantics"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.status-words",
+      "name": "Status words",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.tag-happening-vs-potential"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.schema.provenance"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "ai_difference_basis:none",
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "none",
+      "ai_difference_citation": null,
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.summary-field",
+      "name": "Summary field",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.concept-entry"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.schema.definition-field"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.definition-field"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.corpus-plan-concept-field-specification",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.tag-happening-vs-potential",
+      "name": "Tag: happening now / discussed only as potential",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.manifest-state"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.potential-state"
+        },
+        {
+          "type": "confused_with",
+          "target": "mtom.schema.tag-now-future"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.tag-me-you",
+      "name": "Tag: me / you (self and other)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.tag-mine-yours"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.anti-projection-discipline"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.tag-mine-yours",
+      "name": "Tag: mine / yours (ownership and authorship)",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.tag-me-you"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.tag-now-future",
+      "name": "Tag: now / future",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.tag-now-past"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.potential-state"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.status-words"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.tag-now-past",
+      "name": "Tag: now / past",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "contrasts_with",
+          "target": "mtom.schema.tag-now-future"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.knowledge-individually-learned"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.schema.zero-bleed-boundary",
+      "name": "Zero-bleed boundary",
+      "domain": "schema",
+      "document": "mtom-00-schema-and-ontology",
+      "file": "mtom-00-schema-and-ontology.json",
+      "repo_path": "data/mtom-00-schema-and-ontology.json",
+      "relations": [
+        {
+          "type": "part_of",
+          "target": "mtom.schema.distinctions-block"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.manifest-state"
+        },
+        {
+          "type": "presupposes",
+          "target": "mtom.schema.potential-state"
+        },
+        {
+          "type": "manifests_as",
+          "target": "mtom.schema.tag-happening-vs-potential"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-223",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    },
+    {
+      "id": "mtom.perspective.perspective-taking",
+      "name": "Perspective-taking as a skill",
+      "domain": "perspective",
+      "document": "mtom-06-subjectivity-objectivity-perspective",
+      "file": "mtom-06-subjectivity-objectivity-perspective.json",
+      "repo_path": "data/mtom-06-subjectivity-objectivity-perspective.json",
+      "relations": [
+        {
+          "type": "exemplifies",
+          "target": "mtom.schema.description-vs-reality"
+        }
+      ],
+      "entry_status": "undecided",
+      "entry_blockers": [
+        "convention_ref:UNKNOWN x3",
+        "tag:self_other:tag_only",
+        "tag:mine_yours:tag_only",
+        "tag:now_past:tag_only",
+        "tag:now_future:tag_only",
+        "tag:happening_vs_potential:tag_only",
+        "decider:undecided x1"
+      ],
+      "ai_difference_basis": "architectural",
+      "ai_difference_citation": "mtom.citation.snowfall-claims-c-229",
+      "distinction_tag_status": {
+        "self_other": {
+          "status": "tag_only"
+        },
+        "mine_yours": {
+          "status": "tag_only"
+        },
+        "now_past": {
+          "status": "tag_only"
+        },
+        "now_future": {
+          "status": "tag_only"
+        },
+        "happening_vs_potential": {
+          "status": "tag_only"
+        }
+      },
+      "interface_convention_refs": [
+        "UNKNOWN",
+        "UNKNOWN",
+        "UNKNOWN"
+      ]
+    }
+  ]
+}
