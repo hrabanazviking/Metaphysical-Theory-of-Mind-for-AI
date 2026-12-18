@@ -29422,7 +29422,7 @@
   }
  ],
  "run": {
-  "json_dir": "/home/hatch/workspace/metaphysics-corpus/build/v9/json",
+  "json_dir": "data",
   "concepts": 785,
   "relations": 2257,
   "failures": 0,

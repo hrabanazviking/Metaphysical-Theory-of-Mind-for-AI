@@ -1,0 +1,317 @@
+{
+ "fixture-absent-reason-boilerplate": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "boilerplate",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-absent-reason-pass": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": null,
+  "needle_found": null,
+  "ok": true
+ },
+ "fixture-absent-reason-wrong-count": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "covers_count is",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-analysis-fabricated-verdict-replay": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "does not reconstruct",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-analysis-failed-form-replay": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "fails its own replay",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-analysis-mutated-trace-replay": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "does not reconstruct",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-analysis-unmirrored-mutual": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "requires its edge",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-analysis-unrecognized-verdict-replay": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "reported as untraced",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-asymmetry": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "manifests_as ASYMMETRY VIOLATION",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-co-constitutes-pass": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": null,
+  "needle_found": null,
+  "ok": true
+ },
+ "fixture-current-version-no-invariants": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "carries no invariants",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-cycle": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "presupposes CYCLE",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-declaration-missing-mode": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "do not equal the implemented MATCH_MODES",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-declaration-split-moved": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "do not equal the implemented certifying constructions",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-discriminating-construction-pass": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": null,
+  "needle_found": null,
+  "ok": true
+ },
+ "fixture-fabricated-citation": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "does not appear in its named source",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-fabricated-footprints": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "does not reconstruct",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-folded-dispute": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "decider:disputed",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-footprints-replay-pass": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": "footprint replay (corpus artefact): 4/4",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-freshness-skip-reported": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": "freshness-skip-reported",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-inconsequential-mutation-pass": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": "footprint replay (corpus artefact): 4/4",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-level-after-verdict": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "level-declared-before-removal",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-mislabel-citation": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "does not resolve",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-mislabel-distinction": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "!= recomputed",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-mislabel-observable": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "observable_kind",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-missing-coverage": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "missing coverage",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-missing-footprints-artefact": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "no committed evaluation-footprints artefact",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-mutated-trace-replay": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "does not reconstruct",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-near-miss-poles": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "!= recomputed",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-neither-forbids-edge": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "forbids the edges it denies",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-neither-one-subject": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "forbids the edges it denies",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-neither-three-subjects": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "forbids the edges it denies",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-next-major-no-invariants": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "carries no invariants",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-probe-unknown-clause": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "unknown clause",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-relational-no-break-decider": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "break-decider",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-self-certified-tag": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "must resolve discriminator",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-shuffled-rules-pass": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": null,
+  "needle_found": null,
+  "ok": true
+ },
+ "fixture-sink": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "non-schema->schema edge not allowed",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-stale-semantics": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "stale validator",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-swapped-poles": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "!= recomputed",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-vacuous-pass": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "empty decider set AND no decider_absent_reason",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-vacuous-probes": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "uncovered clause",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-validator-version-mismatch": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "run (validator version",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-version-stamp-mismatch": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "version stamp is",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-word-boundary-artefact-pass": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": "RESULT: PASS",
+  "needle_found": true,
+  "ok": true
+ }
+}

@@ -13,6 +13,19 @@ set); an on-demand freshness skip is a reported flag
 (freshness-skip-reported), never a silent pass; and freshness compares
 the validator version recorded in the run record. Version stamp 2.7.
 
+Round-58 mend (v2.7 mend wave, staging build v10; stamp unchanged —
+the mend repairs the v2.7 instrument, it does not move the corpus):
+the invariants gate is re-anchored on the version at which invariants
+became required (v2.1), a fact of the corpus's history, instead of on
+EXPECTED_VERSION, so a future major bump can no longer silence it for
+the prior series or for the new major itself; and a footprint whose
+verdict the replay does not recognize is reported as untraced and
+fails the run, never silently skipped out of the traced count. The
+three on-demand artefact-defect fixtures (validator-version-mismatch,
+analysis-mutated-trace-replay, analysis-fabricated-verdict-replay) now
+carry committed artefacts, so their defects calibrate standalone, and
+the fixture runner lives beside this validator at tools/run_fixtures.py.
+
 v2.6: the second mend wave — the certifying /
 non-certifying construction split is authored corpus data (declared on
 mtom.schema.evaluator-semantics) and the validator enforces
@@ -485,15 +498,30 @@ for cid, (f, c) in concepts.items():
     # and later ones alike) must carry invariants; a gate written as a
     # literal list silently exempts every version named after the list
     # was written.
-    _exp_major = int(EXPECTED_VERSION.split('.')[0])
+    # Round-58 mend (item F-2): the v2.7 anchor was EXPECTED_VERSION
+    # itself, so the gate was a property of the CURRENT validator, not
+    # of the corpus's history: bump EXPECTED_VERSION to a new major
+    # (3.0) and every v2.x provenance falls below the anchor while
+    # v3.0 itself (minor 0) escapes the minor >= 1 clause — the gate
+    # goes silent for the whole prior series AND for the new major.
+    # The requirement is re-anchored where it belongs: invariants have
+    # been required of every version-naming concept since v2.1, the
+    # first version whose concepts carry them. The floor is a fact
+    # about the corpus's history, fixed here once, and every named
+    # version at or past it — any prior series at or past the floor,
+    # the current version, and any later major, minor 0 included —
+    # must carry invariants.
+    _INVARIANTS_FLOOR = (2, 1)
     _named_versions = [(int(a), int(b)) for a, b in
                        re.findall(r'v(\d+)\.(\d+)', str(prov.get('status', '')))]
-    if any(a > _exp_major or (a == _exp_major and b >= 1)
+    if any((a, b) >= _INVARIANTS_FLOOR
            for a, b in _named_versions) and not c.get('invariants'):
         fail(f"{cid}: concept whose provenance names v{_named_versions[0][0]}."
-             f"{_named_versions[0][1]} (current version is v{EXPECTED_VERSION}) "
+             f"{_named_versions[0][1]} (current version is v{EXPECTED_VERSION}; "
+             f"invariants required since v{_INVARIANTS_FLOOR[0]}."
+             f"{_INVARIANTS_FLOOR[1]}) "
              f"carries no invariants (the precise check the transformational "
-             f"section states) (v2.7)", 'transformational')
+             f"section states) (v2.7, re-anchored round 58)", 'transformational')
     for cc in c.get('common_confusions', []):
         for k in ('misreading', 'correction', 'example_dialogue'):
             if k not in cc:
@@ -1540,6 +1568,22 @@ def _replay_set(fps, where):
     n_ok = 0
     for fp in fps:
         if not _is_traced(fp):
+            # Round-58 mend (item F-3): a footprint carrying a verdict
+            # the replay does not recognize was silently skipped here,
+            # so a tampered verdict shrank the traced set and the
+            # replay ratio stayed clean — the skip manufactured the
+            # pass. An unrecognized verdict is now REPORTED as an
+            # untraced footprint and fails the run: it is counted and
+            # named, never skipped. (A footprint carrying no verdict at
+            # all makes no claim and remains outside the replay, as
+            # before.)
+            if fp.get('verdict') is not None:
+                fail(f"footprint replay ({where}): verdict "
+                     f"{fp.get('verdict')!r} for "
+                     f"{fp.get('edge') or fp.get('subject')!r} is not a "
+                     f"recognized verdict — the footprint is reported as "
+                     f"untraced, never silently skipped (round-58 mend)",
+                     'enforcement')
             continue
         derived = _replay_verdict(fp)
         if fp.get('kind') == 'constitution_analysis':
@@ -1600,6 +1644,11 @@ _n_traced = sum(1 for fp in FOOTPRINTS['constitution'] if _is_traced(fp))
 _n_replayed = _replay_set(FOOTPRINTS['constitution'], 'this run')
 print(f"footprint replay: {_n_replayed}/{_n_traced} constitution verdicts "
       f"reconstruct from their traces")
+_n_untraced_run = sum(1 for fp in FOOTPRINTS['constitution']
+                      if not _is_traced(fp) and fp.get('verdict') is not None)
+print(f"footprint replay: {_n_untraced_run} untraced verdicts reported "
+      f"in this run's footprints (round-58 mend: untraced verdicts are "
+      f"reported, never silently skipped)")
 # The committed artefact belongs to the corpus under test, never to this
 # script: the validator is shared across corpora (the fixtures), while the
 # artefact is one corpus's own record. Resolution order (v2.5, item 1):
@@ -1651,6 +1700,11 @@ if _ext_fp_path:
         _n_ext = _replay_set(_ext_fps, _ext_label)
         print(f"footprint replay ({_ext_label}): {_n_ext}/{_n_ext_traced} "
               f"constitution verdicts reconstruct from their traces")
+        _n_ext_untraced = sum(1 for fp in _ext_fps
+                              if not _is_traced(fp)
+                              and fp.get('verdict') is not None)
+        print(f"footprint replay ({_ext_label}): {_n_ext_untraced} "
+              f"untraced verdicts reported (round-58 mend)")
     except Exception as e:
         fail(f"footprint replay: corpus artefact {_ext_fp_path} unreadable: {e}",
              'enforcement')

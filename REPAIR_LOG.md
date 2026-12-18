@@ -5143,3 +5143,509 @@ work/validator-output-v26.txt. The evaluation footprints artefact stands
 at tools/evaluation-footprints.json, regenerated from the final
 main-corpus run; the main corpus's artefact-required sentinel stands at
 tools/evaluation-footprints.required.*
+
+---
+
+## Appendix v2.7 — the third mend wave (Gemini's and Vince's FAILs of v2.6, six items)
+
+Both auditors FAILED v2.6 (commit d38790f). The severe finding was
+shared: the failed-form replay verdict of Part AQ, as implemented, made
+the analysis replay agree with itself by construction — a tautology —
+so the analysis branch of the replay could never fail. Gemini proved it
+live on v2.6: flipping `remove_third_if_applicable[0].consequence` from
+'ceases' to 'persists' in the committed debt trace no longer triggered
+'does not reconstruct' (it did on v2.5), and a fabricated stated verdict
+produced the same false agreement; only the freshness diff caught
+either tamper. This wave mends that and five further items. Corpus data
+stayed frozen except the version-stamp fields (Part BA) — verified by a
+deep structural diff against the v2.6 (build/v8) tree.
+
+### Part AV — Item 1: the tautology (severe), and the replay-path tautology audit
+
+The defect, in the code as shipped in v2.6
+(`_replay_set`'s constitution_analysis branch):
+
+    run_verdict = claimed if (claimed is not None and derived == claimed) else 'fail'
+    replayed = derived if derived == claimed else 'fail'
+    if replayed != run_verdict: fail(...)
+
+Both sides are functions of the single condition `derived == claimed`:
+when it holds, both sides equal `claimed`/`derived` (the same value);
+when it fails, both sides equal 'fail'. `replayed != run_verdict` is
+therefore unsatisfiable — dead code — and the analysis branch of the
+replay could never emit 'does not reconstruct'.
+
+The mend: the replay now derives its verdict from the trace ALONE and
+compares it against a target computed only from the trace RECORD:
+
+    expected = 'fail' if fp.get('unmatched_conditions') else claimed
+    if derived != expected: fail('does not reconstruct')
+
+`claimed` is the hypothesis pattern of the verdict recorded on the
+footprint record at evaluation time (the trace's stated verdict);
+`expected` is 'fail' exactly when the trace itself carries
+unmatched_conditions. Neither is computed from `derived`. Both
+auditors' shapes hold simultaneously: Vince's — expected is 'fail' if
+the trace carries unmatched conditions, else the claimed verdict, and a
+mismatch fails as does-not-reconstruct; Gemini's — the comparison
+target is the outcome recorded on the footprint record at evaluation
+time, not a re-derivation in the replay.
+
+Required behaviours, each proven:
+(a) Mutated debt trace FAILS replay. On a temp copy OUTSIDE the staging
+tree (`/tmp/mtom-tamper/tamper-a.json`, a copy of the committed
+artefact with exactly one entry changed:
+`remove_third_if_applicable[0]`, subject mtom.social.creditor, removal
+mtom.social.debt-relationship, consequence 'ceases' -> 'persists'),
+run via MTOM_FOOTPRINTS_IN: exit 1, "stated verdict
+'b_constituted_by_the_relationship' for 'mtom.social.debt-relationship'
+does not reconstruct from its trace — the trace's own removals derive
+'fail', not the pattern the verdict claims ('by_third')"
+(work/tamper-test-a-v27.txt).
+(b) Fabricated stated verdict FAILS replay. On a temp copy
+(`/tmp/mtom-tamper/tamper-b.json`, the committed artefact with only the
+analysis trace's verdict set to 'a_direct_mutual_constitution'): exit
+1, "stated verdict 'a_direct_mutual_constitution' for
+'mtom.social.debt-relationship' does not reconstruct from its trace —
+the trace's own removals derive 'by_third', not the pattern the
+verdict claims ('pair_mutual')" (work/tamper-test-b-v27.txt).
+The same two behaviours are also calibrated inside the fixture battery
+as on-demand fixtures (their defects are introduced by the runner into
+the generated artefact, so no committed artefact is added — see Part
+AZ): fixture-analysis-mutated-trace-replay (FAIL, 'does not
+reconstruct') and fixture-analysis-fabricated-verdict-replay (FAIL,
+'does not reconstruct'). Both fixtures' corpora are clean — the runner
+asserts each generation run PASSes before the mutation is applied.
+(c) A genuinely failed-form analysis still replays to 'fail' and
+AGREES: fixture-analysis-failed-form-replay keeps its v2.6 behaviour —
+the run FAILs on the analysis, the replay prints "the analysis fails
+its own replay and the replay agrees (a verdict, not a replay
+machinery error)", and no does-not-reconstruct failure appears.
+(d) The honest corpus replays 3/3: the main run reports "footprint
+replay: 3/3 constitution verdicts reconstruct from their traces" and
+"footprint replay (corpus artefact): 3/3".
+
+**Tautology audit — the entire replay path.** Every comparison in the
+replay path (`_replay_verdict`, `_derive_analysis_pattern`,
+`_replay_set`, `_is_traced`, and the freshness diff that guards the
+replayed artefact) was checked for the same disease: two sides derived
+from a single value, making the comparison unsatisfiable. Sites and
+verdicts:
+1. `_replay_set`, analysis branch — WAS the tautology; FIXED (above).
+   Target now from the record, derivation from the trace entries.
+2. `_replay_set`, edge branch — `derived != stated`, where `derived`
+   comes from `_replay_verdict` over the trace entries and `stated` is
+   the verdict field recorded at evaluation time. Two independent
+   sources. NOT tautological; proven failable by
+   fixture-mutated-trace-replay and fixture-fabricated-footprints.
+3. `_replay_verdict`, unmatched-conditions gate — returns 'fail' when
+   the trace's recorded unmatched_conditions list is non-empty. This is
+   a read of one recorded field, not a comparison of a value against
+   itself; downstream it is compared against the recorded verdict
+   (edge branch) or the record-derived expected (analysis branch), and
+   both comparisons can fail. NOT tautological.
+4. `_replay_verdict`, relational break-decider gate — returns 'fail'
+   when the recorded identity level is relational and no break-decider
+   is recorded. A presence check on recorded fields. NOT tautological.
+5. `_replay_verdict`, pair branch — the recorded entry pair-set is
+   compared against `{(target, src), (src, target)}`, where src/target
+   come from the trace's recorded edge string, and each party's
+   consequence is compared against the literal 'ceases'. Entry-set,
+   pairing, and consequences are three separately recorded contents;
+   changing any one (fixture-mutated-trace-replay) fails the check.
+   NOT tautological.
+6. `_replay_verdict`, jointly branch — parties are read from the
+   entries' ids minus the edge-string target; the entry count (== 4),
+   the party count (== 2), the pair-set completeness, and each
+   consequence against the literals 'ceases' / 'persists'/'changes'
+   are checked. The pair-set sub-check builds its expected set from
+   the same entries' ids, so on its own it is a completeness check
+   (it fails on missing, extra, duplicated, or cross-paired entries —
+   e.g. an entry pairing the two parties with each other); the
+   verdict content is carried by the independent consequence checks.
+   Verdict: NOT a verdict tautology; recorded here as the one site
+   whose expected set is entry-derived, with its actual failure modes
+   named.
+7. `_derive_analysis_pattern` — patterns are derived from the recorded
+   (subject, removal, consequence) triples against the literal
+   consequence vocabulary. Its two call sites compare the derivation
+   against independent records: in-run, against the hypothesis claimed
+   by the corpus record's verdict key; in replay, against the
+   record-derived expected of site 1. NOT tautological.
+8. `_is_traced` — a gate (verdict in ('constitution', 'fail'), or an
+   analysis verdict naming a recognized hypothesis), deciding WHICH
+   records are replayed. It compares no value against itself and
+   asserts no verdict. NOT a comparison site; noted for completeness.
+9. Freshness diff (the replayed artefact's guard) — the artefact's
+   constitution / certification / self_check sections are compared
+   against THIS run's independently produced footprints; the run
+   counts against counts computed live from the corpus; and (new in
+   v2.7, Part AY) the recorded validator version against this
+   validator's version. Two separately produced records throughout.
+   NOT tautological; proven failable by the stale-artefact failures in
+   fixtures and by the v2.6-artefact regeneration run of Part BA.
+No further tautological site was found; the one found was fixed.
+
+### Part AW — Item 2: the invariants version gate
+
+The defect: the invariants requirement was gated by
+`re.search(r'v2\.[1234]', prov.status)` — a literal version list. A
+concept whose provenance named v2.5, v2.6, or any later version escaped
+the requirement entirely: the gate exempted exactly the newest
+concepts, the ones the check exists for.
+
+The mend: the gate carries no literal version list. It extracts every
+`v<major>.<minor>` named in the provenance status and derives its
+threshold from the single declared constant EXPECTED_VERSION: any
+named version in the expected version's series at minor >= 1 — the
+current version, earlier versions in the series, and later ones alike
+— triggers the requirement. A concept whose provenance names the
+CURRENT version (2.7) must carry invariants. The failure message names
+the version found and the current version. Evidence: the main corpus
+passes (every version-naming concept in it carries invariants — 30
+naming v2.1, 20 v2.2, 8 v2.3, 8 v2.4, verified from the data).
+Fixture: fixture-current-version-no-invariants — a concept whose
+provenance status reads "v2.7 — authored in the v2.7 wave" and which
+carries no invariants — FAILs with 'carries no invariants'. Under the
+v2.6 gate this fixture's defect was invisible by construction.
+
+### Part AX — Item 3: neither-forbidding, any subject count
+
+The defect: the v2.6 neither-forbids-edge block sat inside
+`if len(_subjects) == 2:` with no else — a one- or three-subject
+`neither` analysis passed unexamined, its graph representations
+unchecked.
+
+The mend (the general implementation, not a loud failure): the
+forbidding check now applies for ANY declared subject count.
+`_derive_analysis_pattern` derives 'neither' for any subject count
+(no recorded entry concludes 'ceases' at all — a claim about the whole
+outcome set), while the pair shapes remain pair-only. The forbidding
+check examines: co_constitutes edges across ALL subject pairs;
+jointly_constitutes ternaries involving both members of any subject
+pair; grounds edges from a common third to ALL declared subjects
+(the by_third representation across the set); and, for a single
+declared subject, any co_constitutes edge or jointly_constitutes
+ternary that subject takes part in. Fixtures:
+fixture-neither-three-subjects — a three-subject `neither` analysis
+whose outcomes genuinely derive 'neither' on a graph carrying the
+co_constitutes mirror pair between two of the subjects — FAILs with
+'forbids the edges it denies'; fixture-neither-one-subject — a
+one-subject `neither` analysis on a subject carrying a co_constitutes
+edge — FAILs with the same needle. The v2.6 two-subject fixture
+(fixture-neither-forbids-edge) keeps its behaviour, and the main
+corpus's one analysis (by_third, not neither) is unaffected.
+
+### Part AY — Item 4: freshness guards
+
+(a) The reported skip. When no artefact is in play (no committed
+artefact and MTOM_FOOTPRINTS_IN unset) and none is declared required,
+freshness was previously skipped silently — an invisible skip is a
+silent pass. The freshness block now prints, exactly where the
+freshness verdict would have printed: "footprint freshness: SKIPPED —
+freshness-skip-reported: no artefact in play for this corpus (no
+committed artefact and MTOM_FOOTPRINTS_IN unset), so no freshness
+comparison was performed; this skip is reported, not silent (v2.7)".
+Fixture: fixture-freshness-skip-reported — a clean corpus run DIRECT
+(single-phase, no MTOM_FOOTPRINTS_IN) by the runner — PASSes with the
+slug 'freshness-skip-reported' in its output.
+(b) The validator version is freshness-compared. The run record has
+always stamped the validator's version at evaluation time; it is now
+stamped from EXPECTED_VERSION ('validate_corpus.py v2.7') and the
+freshness diff compares the artefact's recorded validator version
+against it — a mismatch appends "run (validator version: artefact
+records ..., this run is ...)" to the stale-sections list and FAILs
+the run. (Previously the comparison excluded the whole run section bar
+the two counts.) Live proof on this very tree: the first v2.7 main run
+against the still-v2.6 committed artefact failed with exactly one
+failure — "run (validator version: artefact records
+'validate_corpus.py v2.6', this run is 'validate_corpus.py v2.7')" —
+and passed after regeneration. Fixture:
+fixture-validator-version-mismatch — a clean corpus whose on-demand
+artefact's run.validator the runner sets to 'validate_corpus.py
+v0.0-fixture' — FAILs with 'run (validator version' in the stale
+message. The defect lives in the on-demand artefact, not a committed
+one, so item 5's count of committed fixture artefacts is untouched.
+
+### Part AZ — Item 5: fixture artefacts in staging, and the push-road lesson
+
+Verified by listing (`find tools/fixtures -name
+evaluation-footprints.json`): build/v9 contains EXACTLY the four
+deliberate artefact-path fixtures' artefacts and no others —
+tools/fixtures/fixture-fabricated-footprints/evaluation-footprints.json,
+tools/fixtures/fixture-footprints-replay-pass/evaluation-footprints.json,
+tools/fixtures/fixture-inconsequential-mutation-pass/evaluation-footprints.json,
+tools/fixtures/fixture-mutated-trace-replay/evaluation-footprints.json.
+All seven v2.7 fixtures were designed to need no committed artefact
+(their defects live in their corpora or in on-demand artefacts the
+runner generates into a temporary directory), so the count stays four.
+
+**The push-road lesson, recorded as ordered:** manifest pushes cannot
+delete. The v2.6 claim of 27 removed fixture artefacts was true of the
+staging tree and false of the repository tree: a push that carries a
+manifest of files to write can add and overwrite, but a file absent
+from the manifest is not thereby absent from the repo — deletions
+need a dedicated tree operation (an explicit delete / tree-rewriting
+step against the repository tree itself), verified afterward by
+listing the REPO tree, not the staging tree. Any future wave that
+removes files must treat the deletion as its own operation with its
+own verification, never as a side effect of pushing what remains.
+
+### Part BA — Item 6: close-out, totals, and the freeze audit
+
+Version stamp 2.7 enforced: EXPECTED_VERSION = '2.7'; the stamps in
+the corpus JSON data and the index advanced 2.6 -> 2.7 (the version
+field of all seventeen documents and of the index, in the main corpus
+and in every fixture — fixture-version-stamp-mismatch's doc-06 stamp
+stays at 2.5, its named defect, stale against 2.7 exactly as before).
+
+**Freeze audit.** Deep structural diff of the data (json/) between
+build/v8 and build/v9, parsed-JSON recursive comparison of all 18
+files: 18 differences in total, every one at path /version (2.6 ->
+2.7), and ZERO non-version differences. The only permitted data
+change is the one that occurred.
+
+**Totals, before -> after.** Concepts 785 -> 785. Relations 2,257 ->
+2,257. Constitution footprints 3, certification 929, self-check 12 —
+unchanged. Evidenced constitution instances — co_constitutes: 0,
+jointly_constitutes: 2 — unchanged. Evaluator self-check 12/12, clause
+coverage 8/8. Citation excerpts 18 verified / 4 authored-only /
+0 deferred — unchanged.
+
+**Fixtures: 43/43 calibrated** (work/fixture-results.json, recorded by
+work/run_fixtures_v27.py). The thirty-six v2.6 fixtures keep their
+named defects and needles; seven are new:
+fixture-current-version-no-invariants (FAIL, carries no invariants),
+fixture-neither-three-subjects (FAIL, forbids the edges it denies),
+fixture-neither-one-subject (FAIL, forbids the edges it denies),
+fixture-freshness-skip-reported (PASS, freshness-skip-reported),
+fixture-validator-version-mismatch (FAIL, run (validator version),
+fixture-analysis-mutated-trace-replay (FAIL, does not reconstruct),
+fixture-analysis-fabricated-verdict-replay (FAIL, does not
+reconstruct).
+
+**Validator output on the final tree** (quoted in full in
+work/validator-output-v27.txt; the footprints artefact was regenerated
+from the main-corpus run LAST, after all code, data, and fixture work
+was final, its run record's json_dir hand-normalized to "data" and no
+other hand edit, and its counts verified from the file itself: 3
+constitution, 929 certification, 12 self-check; run record
+{'json_dir': 'data', 'concepts': 785, 'relations': 2257, 'failures':
+0, 'validator': 'validate_corpus.py v2.7'}): PASS, 0 failures;
+footprint replay 3/3 in-run and 3/3 from the committed artefact; the
+standalone replay of the committed artefact from a copy of the
+artefact alone (MTOM_FOOTPRINTS_IN naming the copy,
+work/standalone-replay-v27.txt) also replays 3/3 and PASSes; THE SIX
+INTEGRITIES — identity PASS, semantic PASS, referential PASS,
+epistemic PASS, transformational PASS, enforcement PASS. The final
+proof run wrote its footprints to a temporary location only; the
+committed artefact's three sections verified identical to the proof
+run's sections.
+
+*End of the v2.7 appendix. Working papers: work/build_fixtures_v27.py,
+work/run_fixtures_v27.py, work/fixture-results.json,
+work/validator-output-v27.txt, work/standalone-replay-v27.txt,
+work/tamper-test-a-v27.txt, work/tamper-test-b-v27.txt. The evaluation
+footprints artefact stands at tools/evaluation-footprints.json,
+regenerated from the final main-corpus run; the main corpus's
+artefact-required sentinel stands at
+tools/evaluation-footprints.required.*
+
+## Appendix v2.7 round 58 — the fourth mend wave (both auditors' FAILs of v2.7, five items)
+
+Round 58: BOTH auditors FAIL v2.7 (tree 1ef2c4c427e1921a1042d37a412261a315a4af0a).
+Gemini's items: G-1 (the three artefact-defect fixtures carry no committed
+evaluation-footprints.json and exit 0 standalone; the two analysis fixtures
+are blob-for-blob identical directories) and G-2 (REPAIR_LOG.md split in the
+repo: the full v2.7 log at tools/REPAIR_LOG.md, the root copy stale at v2.6),
+plus a hygiene note (the staging artefact's run record stamps json_dir with
+a build-machine path). Vince's items: F-1 (the same fixture defect, his
+severe item), F-2 (the invariants gate anchored on EXPECTED_VERSION goes
+silent across a major bump — for the whole prior series and for the new
+major itself), F-3 (_is_traced admits only recognized verdicts, so a
+tampered verdict is silently skipped and the traced count shrinks, keeping
+the replay ratio clean). The SnowFall re-sync gate stays closed. This wave
+is validator logic, fixtures, and log packaging ONLY: the corpus data is
+byte-identical to v2.7 (verified by recursive diff of json/ and pages/
+between staging builds v9 and v10 — no differences), and the totals stand
+at 785 concepts / 2,257 relations. The validator's version stamp is
+unchanged (2.7): the mend repairs the v2.7 instrument; it does not move
+the corpus. Built in staging build/v10 by work/build_fixtures_v28.py; the
+fixture runner now lives on-tree at tools/run_fixtures.py.
+
+### Part BB — Item 1 (G-1 + F-1): committed artefacts for the artefact-defect fixtures; the runner on-tree
+
+The v2.6/v2.7 doctrine — fixture freshness on demand, exactly four
+committed fixture artefacts — had one hole shaped exactly like these
+three fixtures: a defect that lives in an artefact cannot calibrate
+without the artefact. fixture-validator-version-mismatch,
+fixture-analysis-mutated-trace-replay, and
+fixture-analysis-fabricated-verdict-replay each carried a clean corpus
+and NO committed artefact, so a bare validator run over any of them
+exited 0 (verified in staging v9 before the mend): the defect existed
+only in the runner's hands, never in the tree. Worse, the two analysis
+fixtures were blob-for-blob IDENTICAL directories (verified by
+recursive diff: same three files, same SHAs) — two named negative
+controls that were one control written twice.
+
+The mend: each of the three now carries a committed
+evaluation-footprints.json, generated faithfully from its own corpus by
+the mended validator (generation run + faithful verification run, both
+PASS) and then given exactly its own named defect:
+
+- fixture-validator-version-mismatch: only the artefact's run.validator
+  is wrong ('validate_corpus.py v0.0-fixture'). Standalone it FAILs
+  with exactly one failure — the freshness validator-version refusal —
+  its replay clean at 2/2.
+- fixture-analysis-mutated-trace-replay: the analysis footprint's
+  trace was mutated AFTER its verdict was recorded — one removal
+  outcome flipped ('persists' -> 'ceases' on remove_first: pair B on
+  removal of pair A) while the verdict 'c_neither' and even the entry's
+  own note ("persists as a label") stand as recorded. Standalone it
+  FAILs 'does not reconstruct' (the trace's removals derive 'fail',
+  not the claimed 'neither').
+- fixture-analysis-fabricated-verdict-replay: the analysis footprint
+  carries the same verdict 'c_neither' with NO trace behind it —
+  removal_tests emptied, matched_conditions cleared. Standalone it
+  FAILs 'does not reconstruct' (no entries derive 'fail', not the
+  claimed pattern).
+
+The two analysis fixtures are now genuinely distinct: identical clean
+corpora, different committed artefacts, differing only in
+evaluation-footprints.json (recursive diff recorded in
+work/standalone-replay-v28.txt alongside the standalone outputs: all
+three fixtures exit 1 bare, each for its own named reason). Committed
+fixture artefacts in the tree rise from four to seven; the "exactly
+four" rule is retired by this Part — a defect that lives in an artefact
+must carry its artefact.
+
+The tamper proof moves on-tree with them: tools/run_fixtures.py (this
+tree) supersedes work/run_fixtures_v27.py — same EXPECTED table, the
+three fixtures moved from MUTATED_ON_DEMAND to COMMITTED_PATH, and the
+two round-58 additions below. The runner that proves the negative
+controls is now part of the corpus's own instrument, in the repo tree,
+not an off-tree work script.
+
+### Part BC — Item 2 (F-2): the invariants gate re-anchored
+
+The v2.7 gate derived its threshold from EXPECTED_VERSION: a provenance
+naming a version in the current series at minor >= 1, or any later
+major, must carry invariants. Vince's catch: the anchor is the CURRENT
+validator, so the gate is a property of the instrument, not of the
+corpus. Bump EXPECTED_VERSION to 3.0 and a v2.x provenance falls below
+the anchor (a < 3, not == 3) while v3.0 itself escapes on minor 0 — the
+gate goes silent for the whole prior series AND for the new major.
+Demonstrated before the mend (work/round58-demos.txt): the new fixture
+below, with its stamps and a validator copy's EXPECTED_VERSION both at
+3.0, PASSes under the v2.7 gate — 0 failures, the defect invisible.
+
+The mend: the requirement is re-anchored on the version at which
+invariants became required — v2.1, the first version whose concepts
+carry them — as a fixed floor (_INVARIANTS_FLOOR = (2, 1)), a fact
+about the corpus's history. Every named version at or past the floor,
+any series, minor 0 included, must carry invariants. The failure
+message keeps its needle ('carries no invariants') and now names the
+floor it enforces.
+
+Pinned by fixture-next-major-no-invariants (new): a concept whose
+provenance names v3.0 and carries no invariants. The on-tree runner
+runs it in MAJOR_BUMP mode — fixture copied to a temp tree with its
+stamps bumped to 3.0, validator copied with EXPECTED_VERSION bumped to
+3.0, so the only failure available is the gate itself. Under the
+re-anchored gate it FAILs 'carries no invariants' (demonstration
+recorded in work/round58-demos.txt, beside the v9-gate PASS on the
+identical setup).
+
+### Part BD — Item 3 (F-3): untraced verdicts are reported, never skipped
+
+_is_traced admits a footprint only when its verdict is 'constitution',
+'fail', or a recognized analysis hypothesis pattern. _replay_set then
+skipped every other footprint in silence, and the traced count
+(_n_traced) shrank to match — so a tampered or unrecognized verdict
+removed itself from the denominator and the replay ratio stayed clean:
+the skip manufactured the pass. Demonstrated before the mend
+(work/round58-demos.txt): an on-demand artefact whose analysis verdict
+was replaced with 'z_unfalsifiable_harmony' replays under the v2.7
+validator as "2/2 constitution verdicts reconstruct" — the artefact
+carries three constitution footprints; the tampered one is simply not
+counted. (Only the freshness diff caught that mutation, as a side
+effect of a different mechanism; the replay itself saw nothing.)
+
+The mend: _replay_set now REPORTS any footprint carrying a verdict it
+does not recognize — a named enforcement failure ("verdict ... is not
+a recognized verdict — the footprint is reported as untraced, never
+silently skipped") — and both replay summaries print their untraced
+counts ("N untraced verdicts reported"). A footprint carrying no
+verdict at all makes no claim and remains outside the replay, as
+before. Under the mend the same tampered artefact reports "1 untraced
+verdicts reported" and FAILs by name.
+
+Pinned by fixture-analysis-unrecognized-verdict-replay (new): a clean
+`neither` corpus (the third sibling of the Part BB pair); the runner
+mutates its on-demand artefact's analysis verdict to
+'z_unfalsifiable_harmony' and the verdict run must FAIL with the needle
+'reported as untraced'. Its generation run PASSes first — the corpus
+is clean; only the tampered verdict fails, and it fails in the replay,
+by name.
+
+### Part BE — Item 4 (G-2): REPAIR_LOG consolidated at the root
+
+In the repo at 1ef2c4c the log is split: the full v2.7 log (5,452
+lines) sits at tools/REPAIR_LOG.md — because the v9 staging layout
+mapped the staging-root log to that repo path — while the repo's root
+REPAIR_LOG.md stands stale at v2.6 (5,145 lines). Two logs, one of
+them wrong about which version it describes, is the Part U defect at
+the scale of the whole record.
+
+The intended end state, made unambiguous by this staging: the FULL
+current log lives at the staging root (this file, REPAIR_LOG.md at the
+root of build/v10, the only REPAIR_LOG.md in the staging tree —
+verified by file listing), and NO tools/ copy exists in the v10 tree.
+At banking, the push must land this file at the repo ROOT
+(REPAIR_LOG.md) and DELETE the repo's tools/REPAIR_LOG.md as a
+dedicated tree operation (the deletion road of Part BA / round 56:
+verified by tree listing after the push). One log, at the root,
+current.
+
+### Part BF — Item 5 (hygiene), close-out, totals, and the freeze audit
+
+Hygiene: the v9 staging artefact (tools/evaluation-footprints.json)
+stamped its run record's json_dir with a build-machine path
+(…/build/v9/json). The v10 main artefact was regenerated from the
+final main-corpus run (after all code and fixture work) and its run
+record's json_dir hand-normalized to "data" — the standing practice of
+every prior wave, and the only hand edit; the three new fixture
+artefacts carry "data" likewise. The regenerated artefact's three
+sections (3 constitution, 929 certification, 12 self-check) verified
+IDENTICAL to the v9 artefact's sections and to the final proof run's —
+the mend changed no data-derived output.
+
+**Fixtures: 45/45 calibrated** (tools/run_fixtures.py; results at
+tools/fixture-results.json and work/fixture-results.json). The
+forty-three v2.7 fixtures keep their named defects and needles, the
+three artefact-defect fixtures among them now calibrating from their
+committed artefacts; two are new: fixture-next-major-no-invariants
+(FAIL, carries no invariants — under a 3.0-bumped validator) and
+fixture-analysis-unrecognized-verdict-replay (FAIL, reported as
+untraced).
+
+**Validator output on the final tree** (quoted in full in
+work/validator-output-v28.txt): PASS, 0 failures; footprint replay 3/3
+in-run and 3/3 from the committed artefact; 0 untraced verdicts
+reported on the main corpus; THE SIX INTEGRITIES — identity PASS,
+semantic PASS, referential PASS, epistemic PASS, transformational
+PASS, enforcement PASS. Totals unchanged: 785 concepts, 2,257
+relations. Freeze audit: json/ and pages/ byte-identical between
+staging v9 and v10 (recursive diff, no differences); the wave's whole
+footprint is tools/validate_corpus.py (docstring addendum, the F-2
+re-anchor, the F-3 reporting), tools/run_fixtures.py (new, on-tree),
+tools/evaluation-footprints.json (regenerated; json_dir only),
+tools/fixtures/ (three committed artefacts added; two fixture
+directories added), and this log.
+
+*End of the round-58 appendix. Working papers: work/build_fixtures_v28.py,
+work/run_fixtures_v27.py (superseded by tools/run_fixtures.py),
+work/fixture-results.json, work/validator-output-v28.txt,
+work/standalone-replay-v28.txt, work/round58-demos.txt. Awaiting the
+auditors: when both pass this tree, the SnowFall corpus re-sync fires;
+Yrsa tamper-tests and banks personally.*
