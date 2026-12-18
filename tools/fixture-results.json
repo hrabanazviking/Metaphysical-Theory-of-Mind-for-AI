@@ -90,6 +90,17 @@
   "needle_found": true,
   "ok": true
  },
+ "fixture-declaration-sensitivity": {
+  "expected": "PASS",
+  "got": "PASS",
+  "needle": [
+   "ternary_directions",
+   "break-decider",
+   "split_rule"
+  ],
+  "needle_found": true,
+  "ok": true
+ },
  "fixture-declaration-split-moved": {
   "expected": "FAIL",
   "got": "FAIL",
@@ -143,6 +154,13 @@
   "expected": "PASS",
   "got": "PASS",
   "needle": "footprint replay (corpus artefact): 4/4",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-invariants-offending-stamp-named": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "names v2.5",
   "needle_found": true,
   "ok": true
  },
@@ -230,6 +248,17 @@
   "needle_found": true,
   "ok": true
  },
+ "fixture-next-major-shipped-validator": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": [
+   "version stamp is",
+   "carries no invariants",
+   "names v3.0"
+  ],
+  "needle_found": true,
+  "ok": true
+ },
  "fixture-probe-unknown-clause": {
   "expected": "FAIL",
   "got": "FAIL",
@@ -276,6 +305,27 @@
   "expected": "FAIL",
   "got": "FAIL",
   "needle": "!= recomputed",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-unmatched-break-decider-satisfied": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "matched, not unmatched",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-unmatched-empty-list-asserted": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "empty condition list asserted as present",
+  "needle_found": true,
+  "ok": true
+ },
+ "fixture-unmatched-pattern-outside-recognizer": {
+  "expected": "FAIL",
+  "got": "FAIL",
+  "needle": "outside the recognizer set",
   "needle_found": true,
   "ok": true
  },

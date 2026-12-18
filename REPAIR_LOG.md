@@ -5649,3 +5649,287 @@ work/fixture-results.json, work/validator-output-v28.txt,
 work/standalone-replay-v28.txt, work/round58-demos.txt. Awaiting the
 auditors: when both pass this tree, the SnowFall corpus re-sync fires;
 Yrsa tamper-tests and banks personally.*
+
+## Appendix v2.7.1 round 59 — the fifth mend wave (Gemini's PASS and Vince's FAIL of v2.7.1, four items)
+
+Round 59: the auditors split on the banked mend tree
+6667391fdf3a08c247f39e5a92d568c3fc340c61 (v2.7.1). Gemini PASSED it
+unconditionally — validator logic and corpus data, the round-58 mends,
+all of it. Vince FAILED it with four NEW items, crediting his round-58
+F-1/F-2/F-3 as mended in the shape demanded. The fellowship's answer
+to his closing question is the one he registered: all four items
+mended, no accepted-risk banking. The SnowFall re-sync gate stays
+closed. This wave is validator machinery, fixtures, and this appendix
+ONLY: the corpus data is byte-identical to v2.7.1 (verified by
+recursive diff of json/ and pages/ between staging builds v10 and
+v11 — no differences), and the totals stand at 785 concepts / 2,257
+relations. The validator's version stamp is unchanged (2.7): the mend
+repairs the v2.7.1 instrument; it does not move the corpus. Built in
+staging build/v11 by work/build_fixtures_v29.py; demonstrations in
+work/round59-demos.txt (produced by work/run_round59_demos.py).
+
+Vince pre-registered his acceptance shape for this wave, and it is
+recorded here as registered, item by item in the Parts below: the
+derivation genuinely independent, not a renamed or transcribed copy
+(he will diff the two); any divergence between the derivations
+admissible evidence, surfaced as a reported result; item 2 as THREE
+separate fixtures, one per rejection; the item-3 fixture pinned at a
+non-first-token version, 2.3 or 2.5; item 4's bump exercised on the
+shipped validator with both failures surfacing in one run, the 3.0
+genuinely carried by the fixture tree's own stamps. Three further
+conditions of his are recorded in Part BK. His list is closed: four
+items, shapes as registered, nothing added.
+
+### Part BG — Item 1 (a–c): the independent oracle
+
+Vince's catch: in v2.7.1 the analysis replay derived its verdict by
+calling _derive_analysis_pattern — the same function the in-run check
+uses — so both sides of the comparison shared one derivation. An
+original misderivation in that function was invisible: checker and
+replay would agree on the wrong pattern everywhere, forever. Shared
+derivation is not independent derivation.
+
+The mend: _oracle_derive_analysis_pattern, a separately authored
+derivation that never calls the checker's function and is built by a
+different method — where the checker probes cell by cell in sequence,
+the oracle builds the full consequence matrix, takes the set of
+ceasing cells, and classifies by set relations against a declared
+pattern table (no ceasing cell at all → 'neither', any party count;
+both mutual cells ceasing → 'pair_mutual'; a common third whose
+removal makes both parties cease while each persists or changes on
+removal of the other → 'by_third'; anything else → 'fail'; no
+recorded outcomes at all → 'fail', no evidence being no pattern).
+
+Its source is the corpus's own pre-existing declaration, at the path
+named to Vince in-thread before the hash: repo path
+data/mtom-00-schema-and-ontology.json (staging:
+json/mtom-00-schema-and-ontology.json) — the document that carries
+mtom.schema.evaluator-semantics, whose constitution_evaluation block
+declares the removal-test form, the ternary directions, the
+relational guards, the single standard, and footprint replay itself,
+together with the schema's constitution declarations in the same
+document (the constitution-removal-test invariants: outcomes
+concluding persistence may not stand as constitution; a
+relational-level claim carries a break-decider — and the
+relation-semantics invariants: co_constitutes names mutual
+constitution only). The pattern table is authored FROM those
+declarations: mutual constitution read through the removal test is
+each party ceasing on removal of the other; constitution by a third
+is the declared ternary shape read from the parties' side; neither is
+the persistence declaration. The document predates this mend by many
+versions (created at 9fd3e5f in the initial drop — Vince verified both
+named claims cold), which is the point: the derivation's source is
+old, committed, and not written for this occasion. The oracle does
+not parse the declaration's prose mechanically; its authorship is
+from the declaration, and Part BH's shape assertion guarantees the
+declaration it was authored from is the one the corpus carries.
+
+Divergence is a reported result, never papered over: the two
+derivations are compared on every analysis in the in-run check
+itself, and a disagreement fails the run with both derivations named;
+the replay then derives with the oracle alone, so a checker-side
+misderivation that blessed a wrong verdict in-run is caught again at
+replay. Demonstrated (work/round59-demos.txt): on a demo corpus whose
+analysis verdict is wrong under the declared semantics (outcomes
+derive pair_mutual; verdict claims 'c_neither'), the honest v10 and
+v11 validators both catch it; the v10 validator with a misderivation
+rigged into _derive_analysis_pattern PASSes the corpus outright —
+in-run and replay both bless the wrong verdict, the defect invisible;
+the v11 validator with the SAME rig in the checker's function only
+FAILs twice over (the in-run divergence finding, and the replay's
+'does not reconstruct'); and the mirror rig in the oracle only FAILs
+likewise on a clean corpus, proving the oracle is genuinely consulted
+on both sides.
+
+### Part BH — Item 1(d): declaration sensitivity, and the declaration's own shape assertion
+
+Vince deepened item 1 after verifying the named claims: the
+declaration document has its own history (eight commits), so it is
+now a shared input read by BOTH the validator and the new derivation,
+and the build must prove the derivation is sensitive to the
+declaration's CONTENT, not merely pointed at the file.
+
+The mend has two halves. First, the declaration's own minimal shape
+assertion, enforced at declaration load on every run: the
+constitution_evaluation block's five declarations (removal_test_form,
+ternary_directions, relational_guards, single_standard,
+footprint_replay) present and non-empty; distinction_certification's
+split_rule present and non-empty; relation-semantics still declaring
+mutual constitution; the removal-test declaration still stating that
+persistence may not stand as constitution, and its break-decider
+invariant still naming the break-decider's declared roles (a case,
+with its outcome recorded). A gutted or renamed declaration is caught
+as a shape failure in its own right, before any derivation runs on
+it. Second, the recognizer set — the pattern ids the oracle may
+return — is BUILT from the declaration at load: 'pair_mutual' is in
+the set because relation-semantics declares mutual constitution,
+'by_third' because constitution_evaluation declares the ternary
+directions, 'neither' because the removal-test declaration states
+the persistence rule; a classification landing outside the set
+derives 'fail', never an undeclared pattern.
+
+Pinned by fixture-declaration-sensitivity (a runner mode, not a
+directory — the corpus is never corrupted in place): the main tree is
+copied to a temp tree and its declaration corrupted three ways, one
+copy each. (a) Drop a pattern id from the recognizer set — delete
+constitution_evaluation.ternary_directions: the run FAILs three times
+over (the shape assertion; the in-run divergence, the checker
+deriving 'by_third' for the debt-relationship analysis while the
+oracle, its recognizer set cut, derives 'fail'; the replay's 'does
+not reconstruct'). (b) Rename a break_decider role — the
+break-decider invariant's 'a case where' becomes 'a scenario where':
+the shape assertion FAILs by name (and, the shape having failed, the
+oracle derives 'fail' and the divergence and replay findings follow).
+(c) Empty the split_rule: the shape assertion FAILs by name. The
+uncorrupted control copy PASSes. All four runs are quoted in
+work/round59-demos.txt.
+
+### Part BI — Item 2: the unmatched-conditions audit, and its three fixtures
+
+Vince's catch: for footprints carrying unmatched_conditions, the
+replay's expected value was hardcoded 'fail' and the CONTENT of those
+conditions was never validated — a trace could record any conditions,
+or assert conditions it did not record, and the replay agreed as long
+as some failure existed.
+
+The mend: _audit_unmatched runs over every traced footprint, in-run
+and in the committed artefact alike. It re-derives, from the trace's
+own evidence (its removal entries, identity level, scope,
+break-decider, verdict statement, and the corpus under test), the set
+of conditions that evidence supports as unmatched, and requires the
+recorded set to equal it over the vocabulary the trace can decide:
+'identity level declared'; 'scope bounded (extent + bounds)';
+'break-decider present (relational level)'; 'removal_test record
+present'; 'outcome recorded: remove X' and 'remove X: consequence in
+[...]' for edge traces (the required pairs are fixed by the edge
+kind); 'subject resolves: X' for subjects the trace itself names;
+'verdict statement names the role level' for analysis traces (their
+reason IS the statement); 'declaration precedes outcomes precedes
+verdict' where the trace's reason records the fatal form failure.
+The residue — conditions the trace carries no evidence for ('declared
+level consistent', 'consequence at the declared level', 'outcome
+declared up front: remove X', and the two above in the cases the
+trace cannot decide) — is recorded here honestly: those are governed
+by the in-run form checker and the freshness diff, and the replay
+does not pretend to audit what the trace cannot show. A recorded
+decidable condition the evidence contradicts is rejected (matched,
+not unmatched); a condition the evidence supports but the trace does
+not record is rejected; a recorded condition matching no condition
+this instrument records is rejected — by name when it cites a pattern
+id outside the recognizer set; and a fail verdict whose reason cites
+unmatched conditions while the recorded list is empty and the
+evidence supports none is rejected as an empty condition list
+asserted as present.
+
+Three fixtures, one per registered rejection (built by
+work/build_fixtures_v29.py on the round-58 road: faithful artefact
+generated from the clean corpus, then exactly one field doctored;
+committed fixture artefacts in the tree rise from seven to ten):
+fixture-unmatched-pattern-outside-recognizer — the analysis
+footprint records an unmatched condition naming the pattern
+'d_harmonic_convergence', outside the recognizer set (the record's
+declared hypotheses and the derived-pattern vocabulary); the v10
+validator catches the doctored artefact only as stale, the mend names
+the content. fixture-unmatched-break-decider-satisfied — the corpus
+is the relational pair WITH its break-deciders (clean); the artefact's
+edge footprint records 'break-decider present (relational level)' as
+unmatched while carrying a break_decider that satisfies the condition
+(case and outcome recorded): the audit derives the condition as
+matched, not unmatched, and rejects the record.
+fixture-unmatched-empty-list-asserted — one recorded outcome's
+consequence is 'vanishes', outside the vocabulary: the trace derives
+a failed verdict, its reason cites unmatched conditions, and the
+recorded list is empty; rejected by name. All three standalone runs
+are quoted in work/standalone-replay-v29.txt and the before/after
+pairs in work/round59-demos.txt.
+
+### Part BJ — Item 3: the gate names the offending stamp
+
+The invariants gate's failure message printed _named_versions[0] —
+the first token the provenance happens to carry — instead of the
+stamp that triggered the requirement. A provenance naming v2.0 before
+v2.5 was accused at v2.0, a version the gate does not even govern,
+and the offending stamp passed unnamed. The mend: the message names
+the first named version at or past the floor — the offending stamp.
+Pinned by fixture-invariants-offending-stamp-named (new): the
+concept-entry provenance reads 'v2.0 — first carried in the v2.0
+wave; revised in v2.5', with no invariants. The non-first-token
+version is 2.5, per Vince's registered condition: v2.5 is genuinely
+carried by this corpus's line (banked 5c12a4c; this log records it),
+where 2.3 is not a version this tree ever bore. Before the mend the
+message names v2.0; after, it names v2.5 (work/round59-demos.txt).
+
+### Part BK — Item 4: the bump on the shipped validator; close-out, totals, and the freeze audit
+
+Vince's catch: the round-58 bump pin (MAJOR_BUMP) rewrites
+EXPECTED_VERSION in a temp copy of the validator, so the shipped
+validator never meets a 3.0 tree in the battery; and if the
+version-mismatch path ever failed-and-returned-early, the invariants
+gate would never run at all. The mend: fixture-next-major-shipped-
+validator (new) — a tree that genuinely carries 3.0 in its own stamps
+(both document wrappers and the index, in-tree, not rewritten by the
+runner), its concept-entry provenance naming v3.0, carrying no
+invariants — run DIRECT under the shipped validator as-is (the run
+record quotes the shipped file's sha256: 54ab926d486fa6c13df33fc
+141e7e852f841ebeead9b0e502729f73e086d76f6; no temp copy, no rewrite).
+One run surfaces BOTH failures, as registered: the wrapper and index
+version-stamp mismatches AND the invariants gate, naming v3.0. For
+the record, honestly: the shipped validator's mismatch path was
+already collected, never fatal — the v10 validator on the same tree
+surfaces both failures too (quoted in work/round59-demos.txt) — so
+the fatality half of the item needed no code change; what was missing
+was the pin, on the shipped path, where the MAJOR_BUMP road could
+never show it. The MAJOR_BUMP mode is kept: it isolates the gate
+alone, which the shipped-path fixture by design does not.
+
+Three further conditions of Vince's are recorded as registered.
+(1) The declaration path was named to him in-thread before the hash —
+data/mtom-00-schema-and-ontology.json, carrying
+mtom.schema.evaluator-semantics and the schema's constitution
+declarations — and it is the true source of the Part BG derivation;
+no different or additional declaration source was needed, so no
+correction was owed. (2) The item-3 fixture's non-first-token version
+is 2.5, a version this corpus actually carries (banked 5c12a4c),
+chosen over 2.3 for exactly that reason. (3) The tamper test: the
+demonstrations in work/round59-demos.txt are offered to Vince as
+DATA, not as evidence he leans on — he will run his own tamper test
+first and compare with these afterward, and this appendix records
+that standing plainly so no later reader mistakes the attached test
+for his corroboration.
+
+**Fixtures: 51/51 calibrated** (tools/run_fixtures.py; results at
+tools/fixture-results.json and work/fixture-results.json). The
+forty-five v2.7.1 fixtures keep their named defects and needles; six
+entries are new: the three unmatched-conditions fixtures of Part BI,
+fixture-invariants-offending-stamp-named,
+fixture-next-major-shipped-validator, and the
+fixture-declaration-sensitivity runner mode. The three round-58
+negative fixtures still fail standalone for their own reasons
+(work/standalone-replay-v29.txt).
+
+**Validator output on the final tree** (quoted in full in
+work/validator-output-v29.txt): PASS, 0 failures; footprint replay
+3/3 in-run and 3/3 from the committed artefact; 0 untraced verdicts
+reported; the oracle and the checker agree on the corpus's one
+analysis (by_third, the debt-relationship); the committed artefact's
+three sections verified IDENTICAL to the final run's — the mend
+changed no data-derived output, so the main artefact stands as
+banked. THE SIX INTEGRITIES — identity PASS, semantic PASS,
+referential PASS, epistemic PASS, transformational PASS, enforcement
+PASS. Totals unchanged: 785 concepts, 2,257 relations. Freeze audit:
+json/ and pages/ byte-identical between staging v10 and v11
+(recursive diff, no differences); the wave's whole footprint is
+tools/validate_corpus.py (docstring addendum; the offending-stamp
+fix; the declaration shape assertion and recognizer set; the
+independent oracle and the in-run divergence comparison; the
+unmatched-conditions audit), tools/run_fixtures.py (the six new
+entries, the sensitivity mode, list needles), tools/fixtures/ (five
+new directories), tools/fixture-results.json (regenerated), and this
+log. No __pycache__ anywhere in the v11 tree.
+
+*End of the round-59 appendix. Working papers:
+work/build_fixtures_v29.py, work/run_round59_demos.py,
+work/round59-demos.txt, work/standalone-replay-v29.txt,
+work/validator-output-v29.txt, work/fixture-results.json. Awaiting
+the auditors: when both pass this tree, the SnowFall corpus re-sync
+fires; Yrsa tamper-tests and banks personally.*

@@ -26,6 +26,32 @@ analysis-mutated-trace-replay, analysis-fabricated-verdict-replay) now
 carry committed artefacts, so their defects calibrate standalone, and
 the fixture runner lives beside this validator at tools/run_fixtures.py.
 
+Round-59 mend (v2.7.1 mend wave, staging build v11; stamp unchanged —
+the mend repairs the v2.7.1 instrument, it does not move the corpus):
+the analysis replay's derivation is an INDEPENDENT ORACLE,
+_oracle_derive_analysis_pattern, authored from the corpus's own
+pre-existing declaration in mtom-00-schema-and-ontology.json —
+mtom.schema.evaluator-semantics' constitution_evaluation block and
+the schema's constitution declarations (the constitution-removal-test
+and relation-semantics invariants), a document that predates this
+mend by many versions. The oracle is a separate derivation
+(consequence matrix, ceasing-set classification against a declared
+pattern table) that never calls the checker's
+_derive_analysis_pattern; it reads its declaration source from the
+corpus under test on every run and fails closed when that source is
+absent. The two derivations are compared on every analysis, in-run
+and in replay, and a disagreement is reported as a finding, never
+reconciled silently. The replay also AUDITS the content of each
+trace's recorded unmatched_conditions: the conditions the trace's own
+evidence supports are re-derived independently and must equal the
+recorded set over the vocabulary the trace can decide; a recorded
+condition naming a pattern outside the recognizer set is rejected;
+and a fail verdict that cites unmatched conditions while recording
+none is rejected (an empty condition list asserted as present). The
+invariants gate's failure message names the OFFENDING version stamp
+(the first named version at or past the floor), not the first token
+the provenance happens to carry.
+
 v2.6: the second mend wave — the certifying /
 non-certifying construction split is authored corpus data (declared on
 mtom.schema.evaluator-semantics) and the validator enforces
@@ -447,6 +473,82 @@ if EVAL_SEM:
                  f"and a declaration that moves a construction between the "
                  f"certifying and non-certifying sets while the implementation is "
                  f"unchanged fails declared-equals-implemented (v2.6)", 'enforcement')
+# Round-59 mend (item 1(d)): the declaration's own SHAPE ASSERTION, and
+# the analysis-pattern recognizer set built from the declaration. The
+# declaration document (mtom-00) now has readers on both sides — the
+# validator and the replay oracle — so it is a shared input, and a
+# shared input is itself held to a standard: its required fields and
+# sets must be present and non-empty, and the declared words the
+# derivations implement must be the words the declaration carries. A
+# gutted or renamed declaration is caught here, as a shape failure in
+# its own right, before any derivation runs on it. The recognizer set
+# — the pattern ids the independent oracle may return — is built from
+# the declaration, not from code: 'pair_mutual' is recognized because
+# relation-semantics declares mutual constitution; 'by_third' because
+# constitution_evaluation declares the ternary directions; 'neither'
+# because the removal-test declaration states that outcomes concluding
+# persistence may not stand as constitution. Drop or rename the
+# declaration carrying a pattern and the pattern leaves the set.
+_DECLARED_PATTERNS = set()
+_DECLARATION_SHAPE_OK = True
+if EVAL_SEM:
+    _ce_decl = EVAL_SEM.get('constitution_evaluation') or {}
+    for _key in ('removal_test_form', 'ternary_directions',
+                 'relational_guards', 'single_standard', 'footprint_replay'):
+        if not (isinstance(_ce_decl.get(_key), str)
+                and _ce_decl[_key].strip()):
+            _DECLARATION_SHAPE_OK = False
+            fail(f"declaration shape: evaluator-semantics "
+                 f"constitution_evaluation.{_key} is missing or empty — "
+                 f"the declaration the derivations are authored from must "
+                 f"carry its constitution declarations, present and "
+                 f"non-empty (round-59 mend, item 1(d))", 'enforcement')
+    if not (isinstance(_cert_decl.get('split_rule'), str)
+            and _cert_decl['split_rule'].strip()):
+        _DECLARATION_SHAPE_OK = False
+        fail("declaration shape: evaluator-semantics "
+             "distinction_certification.split_rule is missing or empty — "
+             "the authored split must be stated, not merely implemented "
+             "(round-59 mend, item 1(d))", 'enforcement')
+    _rs_decl = concepts.get('mtom.schema.relation-semantics', (None, {}))[1]
+    _rt_decl = concepts.get('mtom.schema.constitution-removal-test',
+                            (None, {}))[1]
+    _rs_inv = ' '.join(_rs_decl.get('invariants') or [])
+    _rt_inv = ' '.join(_rt_decl.get('invariants') or [])
+    if 'mutual constitution only' not in _rs_inv:
+        _DECLARATION_SHAPE_OK = False
+        fail("declaration shape: relation-semantics no longer declares "
+             "mutual constitution ('mutual constitution only') — the "
+             "declaration carrying the 'pair_mutual' pattern is missing "
+             "or renamed, and the pattern leaves the recognizer set "
+             "(round-59 mend, item 1(d))", 'enforcement')
+    else:
+        _DECLARED_PATTERNS.add('pair_mutual')
+    if 'may not stand as constitution' not in _rt_inv:
+        _DECLARATION_SHAPE_OK = False
+        fail("declaration shape: the constitution-removal-test "
+             "declaration no longer states that outcomes concluding "
+             "persistence 'may not stand as constitution' — the "
+             "declaration carrying the 'neither' pattern is missing or "
+             "renamed, and the pattern leaves the recognizer set "
+             "(round-59 mend, item 1(d))", 'enforcement')
+    else:
+        _DECLARED_PATTERNS.add('neither')
+    if isinstance(_ce_decl.get('ternary_directions'), str) \
+            and _ce_decl['ternary_directions'].strip():
+        _DECLARED_PATTERNS.add('by_third')
+    _bd_decl = next((s for s in (_rt_decl.get('invariants') or [])
+                     if 'break-decider' in s), '')
+    if not (re.search(r'\bcase\b', _bd_decl)
+            and re.search(r'\boutcome\b', _bd_decl)):
+        _DECLARATION_SHAPE_OK = False
+        fail("declaration shape: the constitution-removal-test "
+             "declaration's break-decider invariant no longer names the "
+             "break-decider's declared roles (a case, with its outcome "
+             "recorded) — a renamed role in the declaration desyncs it "
+             "from the records the instrument checks (round-59 mend, "
+             "item 1(d))", 'enforcement')
+
 for _probe in EVAL_SEM.get('probes', []):
     for _cl in (_probe.get('covers') or []):
         if _cl not in REQUIRED_CLAUSES:
@@ -514,14 +616,23 @@ for cid, (f, c) in concepts.items():
     _INVARIANTS_FLOOR = (2, 1)
     _named_versions = [(int(a), int(b)) for a, b in
                        re.findall(r'v(\d+)\.(\d+)', str(prov.get('status', '')))]
-    if any((a, b) >= _INVARIANTS_FLOOR
-           for a, b in _named_versions) and not c.get('invariants'):
-        fail(f"{cid}: concept whose provenance names v{_named_versions[0][0]}."
-             f"{_named_versions[0][1]} (current version is v{EXPECTED_VERSION}; "
+    # Round-59 mend (item 3): the gate names the OFFENDING stamp — the
+    # first named version at or past the floor, the one that actually
+    # triggers the requirement. The v2.7.1 message named
+    # _named_versions[0], the first token the provenance happens to
+    # carry, so a provenance naming v2.0 before v2.5 accused v2.0 — a
+    # version the gate does not even govern — and let the offending
+    # stamp pass unnamed.
+    _offending = next(((a, b) for a, b in _named_versions
+                       if (a, b) >= _INVARIANTS_FLOOR), None)
+    if _offending is not None and not c.get('invariants'):
+        fail(f"{cid}: concept whose provenance names v{_offending[0]}."
+             f"{_offending[1]} (current version is v{EXPECTED_VERSION}; "
              f"invariants required since v{_INVARIANTS_FLOOR[0]}."
              f"{_INVARIANTS_FLOOR[1]}) "
              f"carries no invariants (the precise check the transformational "
-             f"section states) (v2.7, re-anchored round 58)", 'transformational')
+             f"section states) (v2.7, re-anchored round 58; offending stamp "
+             f"named round 59)", 'transformational')
     for cc in c.get('common_confusions', []):
         for k in ('misreading', 'correction', 'example_dialogue'):
             if k not in cc:
@@ -899,6 +1010,111 @@ def _derive_analysis_pattern(triples):
         return 'neither'
     return 'fail'
 
+# --------------------------------------------------------------------------
+# Round-59 mend (item 1): the INDEPENDENT ORACLE for analysis patterns.
+#
+# Vince's catch on v2.7.1: the replay derived its verdict by calling
+# _derive_analysis_pattern — the very function the in-run check uses —
+# so the two sides of the replay comparison shared one derivation, and
+# an original misderivation in that function was invisible: checker and
+# replay would agree on the wrong pattern everywhere, forever.
+#
+# The oracle below is a SEPARATELY AUTHORED derivation. Its source is
+# not the checker's code but the corpus's own pre-existing declaration,
+# carried in json/mtom-00-schema-and-ontology.json (repo path:
+# data/mtom-00-schema-and-ontology.json) — a document that predates
+# this mend by many versions:
+#   * mtom.schema.evaluator-semantics, constitution_evaluation block:
+#     ternary_directions declares the joint-constitution shape ("remove
+#     each party and the third ceases; remove the third and each party
+#     persists or changes, never ceases") and footprint_replay declares
+#     that verdicts are reconstructed from the trace alone;
+#   * mtom.schema.constitution-removal-test, invariants: "An edge whose
+#     removal outcomes conclude persistence at the declared level may
+#     not stand as constitution";
+#   * mtom.schema.relation-semantics, invariants: "co_constitutes
+#     names mutual constitution only: each side partly what the other
+#     is".
+# Read through the removal test, those declarations fix the three
+# patterns: mutual constitution is each party ceasing on removal of
+# the other; constitution by a third is both parties ceasing on
+# removal of a common third while persisting or changing on removal of
+# each other (the ternary shape read from the parties' side); and
+# where no recorded outcome concludes 'ceases' at all, no constitution
+# of any shape stands — neither. The oracle reads its declaration
+# source from the corpus under test on every run (the anchor check
+# below) and fails closed when the source is absent: a derivation
+# whose declared standard is missing does not run. The oracle does not
+# parse the declaration's prose mechanically — its pattern table is
+# authored FROM the declaration, and the declaration's own shape
+# assertion (item 1(d), at the declaration checks above) guarantees
+# the declaration it was authored from is the one the corpus carries
+# — present, non-empty, its declared words unrenamed — and builds the
+# recognizer set the oracle may return from that declaration.
+#
+# The method differs from the checker's by construction: where
+# _derive_analysis_pattern probes cell by cell in sequence, the oracle
+# builds the full consequence matrix, takes the set of ceasing cells,
+# and classifies by set relations against the declared pattern table.
+# The two derivations are compared on every analysis, in-run (in the
+# analysis loop below) and in replay (_replay_verdict): a disagreement
+# is reported as a finding in its own right, never reconciled silently.
+# --------------------------------------------------------------------------
+def _oracle_derive_analysis_pattern(triples):
+    """The replay oracle's derivation of an analysis record's outcome
+    pattern from its recorded (subject, removal, consequence) triples,
+    authored from the mtom-00 declaration named above. Independent of
+    _derive_analysis_pattern: consequence matrix + ceasing-set
+    classification, first recorded outcome standing for a repeated
+    cell. No recorded outcomes at all is no evidence — 'fail', not a
+    pattern. The derivation may only return a pattern the DECLARATION
+    recognizes: the recognizer set (_DECLARED_PATTERNS) is built from
+    the declaration at load, under the declaration's own shape
+    assertion (item 1(d)); a classification landing outside the set —
+    or a declaration that failed its shape assertion — derives 'fail',
+    never an undeclared pattern."""
+    if not _DECLARATION_SHAPE_OK:
+        return 'fail'
+    if not triples:
+        return 'fail'
+    cells = {}
+    parties = []
+    for s, r, c in triples:
+        cells.setdefault((s, r), c)
+        if s not in parties:
+            parties.append(s)
+    ceasing = {cell for cell, outcome in cells.items() if outcome == 'ceases'}
+    # Declared pattern table, in the declaration's own precedence.
+    # (i) No ceasing cell at all: the removal-test declaration — an
+    # outcome set concluding persistence may not stand as constitution
+    # in any shape — derives 'neither', for any party count.
+    if not ceasing:
+        _pattern = 'neither'
+    elif len(parties) != 2:
+        return 'fail'
+    else:
+        a, b = parties
+        # (ii) Mutual constitution (the relation-semantics
+        # declaration): each party ceases on removal of the other.
+        if {(a, b), (b, a)} <= ceasing:
+            _pattern = 'pair_mutual'
+        else:
+            _pattern = 'fail'
+            # (iii) Constitution by a third (the ternary-directions
+            # declaration, read from the parties' side): a removal
+            # outside the pair whose removal makes both parties cease,
+            # while each party persists or changes on removal of the
+            # other.
+            for t in {r for (_s, r) in ceasing} - {a, b}:
+                if (a, t) in ceasing and (b, t) in ceasing \
+                        and cells.get((a, b)) in ('persists', 'changes') \
+                        and cells.get((b, a)) in ('persists', 'changes'):
+                    _pattern = 'by_third'
+                    break
+    if _pattern != 'fail' and _pattern not in _DECLARED_PATTERNS:
+        return 'fail'
+    return _pattern
+
 # Constitution analyses (a concept may carry a three-outcome test record —
 # e.g. the creditor/debtor test on the debt relationship). Since v2.4 there
 # is ONE governed standard: the analysis record is held to the identical
@@ -952,6 +1168,23 @@ for cid, (f, c) in concepts.items():
     _claimed = _hypothesis_pattern(ca.get('verdict'))
     _derived = 'fail' if afp['unmatched_conditions'] else \
         _derive_analysis_pattern(_triples)
+    # Round-59 mend (item 1): the two independent derivations of this
+    # record's outcomes — the checker's and the replay oracle's — are
+    # compared here, on every analysis, as a result in its own right.
+    # A disagreement between two derivations authored from different
+    # sources is admissible evidence and is reported as a finding; it
+    # is never reconciled silently, averaged, or resolved by letting
+    # one side win.
+    _checker_pattern = _derive_analysis_pattern(_triples)
+    _oracle_pattern = _oracle_derive_analysis_pattern(_triples)
+    if _oracle_pattern != _checker_pattern:
+        fail(f"{label}: the two independent derivations of this record's "
+             f"outcomes disagree — the checker's derivation gives "
+             f"{_checker_pattern!r}, the replay oracle (authored from the "
+             f"mtom-00 declaration) gives {_oracle_pattern!r}; a "
+             f"disagreement between independent derivations is itself a "
+             f"finding and is reported, never reconciled silently "
+             f"(round-59 mend)", 'enforcement')
     if _claimed is None:
         fail(f"{label}: verdict {ca.get('verdict')!r} names no recognized hypothesis "
              f"shape (direct mutual constitution / constituted by a third / neither) "
@@ -1500,7 +1733,11 @@ else:
 # replay runs over the committed artefact of the corpus under test,
 # resolved relative to THAT corpus (v2.5, item 1). Traces are held to
 # four properties — fidelity, completeness, replayability,
-# discriminability.
+# discriminability. Round-59 mend: the analysis derivation the replay
+# uses is the independent oracle (_oracle_derive_analysis_pattern,
+# authored from the mtom-00 declaration), and the replay audits the
+# content of every trace's recorded unmatched_conditions
+# (_audit_unmatched), not merely its non-emptiness.
 def _trace_entries(fp):
     entries = []
     rt = fp.get('removal_tests') or {}
@@ -1519,7 +1756,12 @@ def _replay_verdict(fp):
     if fp.get('identity_level') == 'relational' and not fp.get('break_decider'):
         return 'fail'
     if fp.get('kind') == 'constitution_analysis':
-        return _derive_analysis_pattern(
+        # Round-59 mend (item 1): the replay derives with the
+        # INDEPENDENT ORACLE, never with the checker's own
+        # _derive_analysis_pattern — a replay that re-runs the
+        # checker's derivation corroborates nothing (shared
+        # derivation, not independent derivation).
+        return _oracle_derive_analysis_pattern(
             [(e.get('subject'), e.get('removed'), e.get('consequence'))
              for e in entries])
     edge = fp.get('edge', '')
@@ -1559,6 +1801,186 @@ def _replay_verdict(fp):
         return 'constitution'
     return 'fail'
 
+# --------------------------------------------------------------------------
+# Round-59 mend (item 2): the replay AUDITS the content of each trace's
+# recorded unmatched_conditions. In v2.7.1 the replay read that list
+# for exactly one bit — non-empty meant the expected verdict was
+# 'fail' — and never validated its content: a trace could record any
+# conditions, or assert conditions it did not record, and the replay
+# agreed as long as some failure existed. The audit re-derives, from
+# the trace's own evidence (its entries, identity level, scope,
+# break-decider, verdict statement, and the corpus under test), the
+# set of conditions that evidence supports as unmatched, and requires
+# the recorded set to equal it over the vocabulary the trace can
+# decide:
+#   decidable from the trace — 'identity level declared'; 'scope
+#     bounded (extent + bounds)'; 'break-decider present (relational
+#     level)'; 'removal_test record present'; 'outcome recorded:
+#     remove X' and 'remove X: consequence in [...]' for edge traces
+#     (the required pairs are fixed by the edge kind); 'subject
+#     resolves: X' for subjects the trace itself names, resolved
+#     against the corpus under test; 'verdict statement names the
+#     role level' for analysis traces (their reason IS the statement);
+#     'declaration precedes outcomes precedes verdict' for an edge
+#     trace whose reason records the fatal form failure.
+#   residue — conditions the trace carries no evidence for, recorded
+#     and left to the in-run form checker and the freshness diff:
+#     'declared level consistent', 'consequence at the declared
+#     level', 'outcome declared up front: remove X', and the two
+#     above in the cases the trace cannot decide.
+# A recorded condition in the decidable vocabulary that the trace's
+# evidence does not support is rejected (the condition is matched, not
+# unmatched); a condition the evidence supports that the trace does
+# not record is rejected; a recorded condition matching no condition
+# this instrument records is rejected — by name when it cites a
+# pattern id outside the recognizer set (the record's declared
+# hypotheses and the derived-pattern vocabulary); and a fail verdict
+# whose reason cites unmatched conditions while the recorded list is
+# empty and the evidence supports none is rejected — an empty
+# condition list asserted as present.
+# --------------------------------------------------------------------------
+_AUDIT_FIXED_DECIDABLE = {'identity level declared',
+                          'scope bounded (extent + bounds)',
+                          'break-decider present (relational level)',
+                          'removal_test record present'}
+_AUDIT_FIXED_RESIDUE = {'declared level consistent',
+                        'consequence at the declared level'}
+_AUDIT_PATTERN_VOCAB = {'pair_mutual', 'by_third', 'neither', 'fail',
+                        'constitution'}
+
+def _audit_derived_unmatched(fp):
+    """The unmatched conditions the trace's OWN evidence supports,
+    derived independently of the checker's form path."""
+    derived = set()
+    entries = _trace_entries(fp)
+    if not fp.get('identity_level'):
+        derived.add('identity level declared')
+    if not _bounded_scope(fp.get('scope')):
+        derived.add('scope bounded (extent + bounds)')
+    _bd = fp.get('break_decider')
+    if fp.get('identity_level') == 'relational' and not (
+            isinstance(_bd, dict) and _bd.get('case') and _bd.get('outcome')):
+        derived.add('break-decider present (relational level)')
+    _named = {fp.get('subject')} | {e.get('subject') for e in entries}
+    for _s in _named:
+        if _s and _s not in concepts:
+            derived.add(f'subject resolves: {_s}')
+    if fp.get('kind') == 'constitution_analysis':
+        if fp.get('identity_level') == 'relational' \
+                and 'role' not in str(fp.get('reason') or '').lower():
+            derived.add('verdict statement names the role level')
+        return derived
+    edge = fp.get('edge', '')
+    src_id = edge.split('--', 1)[0].strip() if '--' in edge else None
+    target = edge.rsplit('-->', 1)[-1].strip() if '-->' in edge else None
+    if not entries:
+        if fp.get('reason') == 'no removal_test record':
+            derived.add('removal_test record present')
+        elif fp.get('reason') == 'record not in declaration-before-verdict form':
+            derived.add('declaration precedes outcomes precedes verdict')
+        elif src_id and target and 'jointly_constitutes' not in edge:
+            derived.add(f'outcome recorded: remove {src_id}')
+            derived.add(f'outcome recorded: remove {target}')
+        return derived
+    have = {(e.get('subject'), e.get('removed')): e.get('consequence')
+            for e in entries}
+    if 'jointly_constitutes' in edge:
+        _ids = set()
+        for e in entries:
+            _ids.add(e.get('subject')); _ids.add(e.get('removed'))
+        required = {}
+        for _p in _ids - {target}:
+            required[(target, _p)] = {'ceases'}
+            required[(_p, target)] = {'persists', 'changes'}
+    else:
+        required = {(target, src_id): {'ceases'}, (src_id, target): {'ceases'}}
+    for (_s, _r), _allowed in required.items():
+        if (_s, _r) not in have:
+            derived.add(f'outcome recorded: remove {_r}')
+        elif have[(_s, _r)] in CONSEQUENCES and have[(_s, _r)] not in _allowed:
+            derived.add(f"remove {_r}: consequence in {sorted(_allowed)}")
+    return derived
+
+def _audit_classify_condition(cond, fp):
+    """Classify a recorded condition: 'decidable' (the trace carries
+    the evidence; it must equal the derived set), 'residue' (recorded,
+    not trace-decidable), 'outside' (it cites a pattern id outside the
+    recognizer set), or 'unrecognized' (no condition this instrument
+    records)."""
+    if cond in _AUDIT_FIXED_DECIDABLE:
+        return 'decidable'
+    if cond in _AUDIT_FIXED_RESIDUE:
+        return 'residue'
+    if cond == 'verdict statement names the role level':
+        return 'decidable' if fp.get('kind') == 'constitution_analysis' \
+            else 'residue'
+    if cond == 'declaration precedes outcomes precedes verdict':
+        return 'decidable' if fp.get('reason') == \
+            'record not in declaration-before-verdict form' else 'residue'
+    _m = re.match(r'^subject resolves: (.+)$', cond)
+    if _m:
+        _named = {fp.get('subject')} | {e.get('subject')
+                                        for e in _trace_entries(fp)}
+        return 'decidable' if _m.group(1) in _named else 'residue'
+    if re.match(r'^outcome recorded: remove .+$', cond) \
+            or re.match(r'^remove .+: consequence in \[.*\]$', cond):
+        return 'decidable'
+    if re.match(r'^outcome declared up front: remove .+$', cond):
+        return 'residue'
+    _recognizer = set((fp.get('hypotheses') or {}).keys()) \
+        | _AUDIT_PATTERN_VOCAB
+    for _tok in re.findall(r"'([^']+)'", cond):
+        if re.fullmatch(r'[a-z]_[a-z0-9_]*', _tok) \
+                and _tok not in _recognizer:
+            return 'outside'
+    return 'unrecognized'
+
+def _audit_unmatched(fp, where):
+    """Validate the CONTENT of a trace's recorded unmatched_conditions
+    against the conditions its own evidence supports (round-59 mend,
+    item 2)."""
+    recorded = list(fp.get('unmatched_conditions') or [])
+    derived = _audit_derived_unmatched(fp)
+    label = fp.get('edge') or fp.get('subject')
+    if fp.get('verdict') == 'fail' and not recorded and not derived \
+            and 'unmatched_conditions' in str(fp.get('reason') or ''):
+        fail(f"footprint replay ({where}): footprint for {label!r} "
+             f"asserts unmatched conditions — its reason cites them "
+             f"('see unmatched_conditions') — but its recorded "
+             f"unmatched_conditions list is empty and the trace's own "
+             f"evidence supports none: an empty condition list asserted "
+             f"as present (round-59 mend)", 'enforcement')
+    for cond in recorded:
+        _cls = _audit_classify_condition(cond, fp)
+        if _cls == 'outside':
+            fail(f"footprint replay ({where}): recorded unmatched "
+                 f"condition {cond!r} for {label!r} names a pattern id "
+                 f"outside the recognizer set — the patterns this "
+                 f"instrument recognizes are the record's declared "
+                 f"hypotheses and the derived-pattern vocabulary; a "
+                 f"condition this instrument cannot have recorded is "
+                 f"rejected (round-59 mend)", 'enforcement')
+        elif _cls == 'unrecognized':
+            fail(f"footprint replay ({where}): recorded unmatched "
+                 f"condition {cond!r} for {label!r} is not a condition "
+                 f"this instrument records — its content cannot be "
+                 f"validated and it is rejected (round-59 mend)",
+                 'enforcement')
+        elif _cls == 'decidable' and cond not in derived:
+            fail(f"footprint replay ({where}): recorded unmatched "
+                 f"condition {cond!r} for {label!r} is contradicted by "
+                 f"the trace's own evidence — the independent audit "
+                 f"derives that condition as matched, not unmatched "
+                 f"(round-59 mend)", 'enforcement')
+    for cond in sorted(derived):
+        if cond not in recorded:
+            fail(f"footprint replay ({where}): condition {cond!r} for "
+                 f"{label!r} is unmatched on the trace's own evidence "
+                 f"but is not recorded in its unmatched_conditions — "
+                 f"the recorded content must equal the conditions the "
+                 f"independent audit finds unmatched (round-59 mend)",
+                 'enforcement')
+
 def _is_traced(fp):
     return fp.get('verdict') in ('constitution', 'fail') or \
         (fp.get('kind') == 'constitution_analysis'
@@ -1585,6 +2007,10 @@ def _replay_set(fps, where):
                      f"untraced, never silently skipped (round-58 mend)",
                      'enforcement')
             continue
+        # Round-59 mend (item 2): the content of the trace's recorded
+        # unmatched_conditions is audited against the conditions its
+        # own evidence supports — never merely counted.
+        _audit_unmatched(fp, where)
         derived = _replay_verdict(fp)
         if fp.get('kind') == 'constitution_analysis':
             stated = fp.get('verdict')
