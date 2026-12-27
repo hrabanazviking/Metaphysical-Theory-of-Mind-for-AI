@@ -1,0 +1,136 @@
+# Sága's repository improvement ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Cumulative dated proposals from read-only daily repository reviews. These are suggested improvements, not accepted implementation plans, observed incidents, or tests already performed. Historical pins are provided where available; omitted pins were not recorded in the staged section. A short list or no qualifying proposal reflects review and evidence limits.
+
+## 2026-12-16
+
+Head `1ef2c4c427e1921a1042d37a412261a315a4af0a`; read: validator definitions and fixture inventory.
+
+1. validate_corpus.py fail(): attach normalized concept ID and field path to diagnostics; make CI annotations actionable; snapshot missing coverage error.
+2. tarjan_sccs(): add permutation tests ensuring SCC memberships are invariant to input order; distinguish algorithm result from ordering noise.
+3. tarjan_sccs(): add benchmark for long chains and dense SCCs; catch superlinear scaling; report nodes and edges with timings across sizes.
+4. _replay_set(): emit independent attempted/succeeded/not-examined counters; catch skipped artifacts even if process succeeds; remove optional input in fixture.
+5. _replay_verdict(): verify semantic invariance under harmless trace formatting changes; preserve quiet meaningful changes; assess both clone mutations.
+6. _derive_analysis_pattern(): test all subject permutations for three-party common-third examples; avoid order-sensitive classification; compare same triple multiset.
+7. match_marker(): define normalization contract for decomposed Unicode text; avoid distinction tagging drift; sample composed/decomposed equivalents and near misses.
+8. _find_source(): test one claimed target path against two fixtures with same basename; diagnose exact path provenance; expect no fallback to unrelated document.
+9. _valid_reason(): publish accepted reason categories in machine-readable diagnostics; reviewers can tell what failed; validate empty versus substantive fixture metadata.
+10. Persist trace serialization canonicalization check against tools/evaluation-footprints.json; avoid unnecessary artifact churn; reconstruct twice with reordered presentation keys.
+
+## 2026-12-17
+
+1. mtom-index.json: reconcile top-level version with the semantic corpus version written in its purpose, or name both explicitly; test a stale embedded version fails schema CI.
+2. mtom-index.json generated_from: validate ordered source coverage against normalized document identifiers; test case-fold collisions.
+3. mtom-index.json: add canonical per-document digests so a content edit can be distinguished from a regeneration-only edit; test one of each.
+4. mtom schema: test migrations with a round-trip comparator that preserves unknown extension fields; sample a future extension.
+5. mtom schema: expose a structured rejection category per provenance validation error; assert that valid references with malformed excerpts yield the right category.
+6. evaluation-footprints fixtures: compare per-field evidence results for paired stale-semantics and passing variants, not just top-level fail/pass.
+7. fixtures shuffled-rules: run a deterministic deck of seeded permutations; compare canonical result and separately report ordering-sensitive evidence.
+8. fixtures absent-reason: carry expected support counts in the fixture oracle independently of validator output; manually perturb one count and expect a localized diff.
+9. fixtures near-miss-poles: add passing and inconclusive cases sharing the same language tokens; distinguish level/evidence validation from lexical resemblance.
+10. README corpus map: verify a docs navigator can resolve a retired anchor through an explicit redirect record without rewriting historical citations.
+
+## 2026-12-18
+
+1. tools/fixture-results.json: separate human-readable message needles from stable reason codes; ensure wording changes cannot hide a passing expected reason.
+2. tools/fixture-results.json: version generated summary schema independently of corpus; check unsupported summary readers fail clearly.
+3. tools/fixture-results.json: link assertions to immutable fixture digests so a changed case can't be compared with an old receipt; test one-character edit.
+4. fixture-next-major-shipped-validator: run the same fixture from the packaged artifact and checkout in CI; compare result schema as well as verdict.
+5. fixture-invariants-offending-stamp-named: add a two-stamp case that checks precise offending identifier independent of traversal order.
+6. fixture-unmatched-break-decider-satisfied: add a matched/unmatched minimal pair with identical surrounding fields and compare semantic difference.
+7. tools fixture-results: include elapsed stage bins without changing the committed stable result; flag slow replay separately.
+8. REPAIR_LOG.md: index repair rounds by validated artifact and check no references are ambiguous across renamed fixtures.
+9. tools fixture-results: add a receipt that explicitly counts executed/skipped/unsupported cases rather than treating omission as success.
+10. Tools fixtures: add a deterministic fixture-subset selection rule and verify reported totals for selected-only runs are distinguishable from full suite.
+
+## 2026-12-19
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. tools/fixture-results.json: encode expected missing needle as a tagged non-applicable assertion in the reporting schema; validate pass fixtures are not counted as missed needles.
+2. tools/fixture-results.json: have a report renderer distinguish verdict match from message match using independent columns; add a synthetic result where only message match fails.
+3. tools/run_fixtures.py (current changed path): document an aggregate result policy for mixed verdict/message results and validate it with a small receipt-only unit test.
+
+## 2026-12-20
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. tools/run_fixtures.py EXPECTED: use a typed fixture record carrying expectation, diagnostic matchers and execution mode; test generated membership cannot assign a fixture to two incompatible modes.
+2. tools/run_fixtures.py EXPECTED: normalize singleton and multi-message expectations once at declaration load; check an empty matcher is rejected and matchers are always treated as complete strings.
+3. tools/run_fixtures.py COMMITTED_PATH: validate registry entries against available case directories before any subprocess starts, with an explicit exemption for the declaration-sensitivity pseudo-case; test a misspelled fixture name gives one diagnostic.
+4. tools/run_fixtures.py declaration-sensitivity mode: mark baseline-control failure separately from a mutation-escape result; check a fake baseline failure cannot be mistaken for a successful sensitivity demonstration.
+5. tools/run_fixtures.py MAJOR_BUMP and SHIPPED_BUMP modes: encode which validator is expected in a run plan so the prepared and shipped versions cannot be interchanged silently; validate with two fake version identifiers.
+6. tools/run_fixtures.py DIRECT mode: declare the initial replay state at the fixture boundary rather than relying on the parent environment; test a benign inherited setting does not change a direct fixture's selected mode.
+7. tools/run_fixtures.py FIX registry: offer a list-only plan view showing each case's phases and expected verdict before execution; check the output from a toy registry is deterministic across insertion order.
+
+## 2026-12-21
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. REPAIR_LOG.md Final counts: generate a validator-produced machine-readable tally sidecar and use it to check the displayed relation subtotals; verify changing a count without refreshing the underlying data is detected.
+2. REPAIR_LOG.md defect entries: use explicit before-fix and after-fix corpus revisions in validation references rather than leaving the reader to infer which corpus a PASS applies to; verify references remain auditable after moving the default build directory.
+3. REPAIR_LOG.md v1/v2 scope: add a read-only revision comparison for the preserved baseline artifacts to catch accidental edits to v1; test a fixture with an intentional v2 change and a separate unexpected baseline change.
+4. REPAIR_LOG.md relation inventory: make explicit whether zero-count relation kinds are enumerated or omitted in exported tallies; verify a zero relation kind remains distinguishable from a kind unknown to the selected corpus schema.
+
+## 2026-12-22
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. tools/run_fixtures.py _run_major_bump: parse and walk structured version fields instead of replacing an exact serialized spacing pattern, so harmless JSON formatting changes do not break the mutation fixture; compare compact and pretty-printed source fixtures.
+2. tools/run_fixtures.py _mutate_analysis_verdict_unrecognized: count mutated analysis records and make expected cardinality explicit, so the mutation's scope cannot expand unnoticed as fixtures grow; test zero, one and multiple matching records.
+3. tools/run_fixtures.py EXPECTED: distinguish a required ordered sequence of diagnostic fragments from an unordered all-of predicate in the test data, enabling clearer intended contracts for multi-defect fixtures; check reversed diagnostics against both modes.
+4. tools/run_fixtures.py _run_major_bump: reserve a dedicated test for an unrelated string field containing version-like text, proving fixture generation alters only schema version fields; compare exact structured differences before invoking the validator.
+
+## 2026-12-23
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. tools/run_fixtures.py main loop: give every child validator invocation a configurable finite timeout and a separate timeout outcome rather than hanging the battery or mislabeling it as semantic failure; check a stub validator that sleeps beyond a short test deadline.
+2. tools/run_fixtures.py scratch generation: use a context-managed temporary directory that cleans successful and failed runs alike, with an explicit keep-on-failure debugging option; verify a stub failure removes its synthetic scratch tree by default.
+3. tools/run_fixtures.py _run_declaration_sensitivity: compare each corrupted copy structurally with the control before invoking the validator to prove its named mutation is the only change; check a deliberately overbroad toy mutation fails the preflight.
+4. tools/run_fixtures.py subprocess result summary: separate process exit caused by a runtime exception from an intentional validation rejection, retaining sanitized stderr class for diagnostics; test a validator stub that crashes before emitting its verdict.
+5. tools/run_fixtures.py fixture-results.json publication: write the fully assembled result atomically so an interrupted report update cannot leave an invalid half-written artifact; inject a simulated failure before rename and verify a prior synthetic receipt survives.
+6. tools/run_fixtures.py generated footprints path: verify the generated artifact conforms to a minimal expected record envelope before invoking replay, so an empty but syntactically valid artifact does not undergo meaningless validation; test an empty object and a miniature valid receipt.
+7. tools/run_fixtures.py _run_declaration_sensitivity: replace the dynamic result class with a typed outcome carrying child evidence and per-mutation verdicts, removing ambiguity between synthesized results and direct subprocess returns; compare control and one simulated uncaught case.
+
+## 2026-12-24
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. tools/validate_corpus.py CANONICAL_CONSTRAINTS: generate a property-oriented test matrix for asymmetric, acyclic, symmetric and mirror-required relationships independently of corpus instances; test small graph fixtures where each property fails alone to improve diagnosis.
+2. tools/validate_corpus.py LENSES and DIST_KEYS: derive the membership set from the ordered declared list or assert their correspondence once at startup, avoiding divergence when a lens is added; test a synthetic omitted member.
+3. tools/validate_corpus.py KNOWN_CONSTRAINT_KINDS: validate each canonical constraint descriptor against the known key set and expected value types in isolated pure tests; a typo in the implementation should be detected before assessing a corpus.
+4. tools/validate_corpus.py JSON_DIR: separate CLI path selection from corpus validation so a caller can provide a directory explicitly without mutating global arguments; exercise missing, relative and explicit fixture paths with a pure resolver.
+5. tools/validate_corpus.py PRINCIPLES: add a table that relates each declared principle ID to which validator layer observes it, allowing declared-only principles to be visible without falsely asserting full operational enforcement; lint the coverage table against the exact current IDs.
+6. tools/validate_corpus.py CANONICAL_CONSTRAINTS: add an ordinary positive control for a valid directed cycle under an explicitly cycle-permitting relation, so a blanket cycle prohibition cannot pass every negative case accidentally; compare otherwise identical allowed and forbidden graph fixtures.
+
+## 2026-12-25
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. tools/validate_corpus.py evaluator self-check: require an explicit supported probe kind before comparing its result with expected, so an unknown kind paired with a null value cannot be counted as a valid self-check; test a synthetic unknown type with a null expectation.
+2. tools/validate_corpus.py evaluator probe coverage: validate that covers is a list of unique clause identifiers before set aggregation, enabling a targeted error instead of interpreting an incorrect string as characters; test a list, a string and a duplicate clause.
+3. tools/validate_corpus.py evaluator self-check: validate expected-result type against each probe kind before testing equality, particularly where boolean and integer values compare equal in Python; compare the intended result with a numerically equivalent but wrongly typed fixture.
+4. tools/validate_corpus.py concept common_confusions loop: validate the confusion entry object shape before field lookup and report the concept and indexed position, making a malformed entry diagnostic reproducible; use a synthetic list containing a scalar and a valid object.
+5. tools/validate_corpus.py relation loop: validate required relation keys and their types before constructing the tuple, permitting aggregate defect findings rather than stopping at a missing key; verify a malformed edge and separate dangling edge both receive specific diagnoses.
+6. tools/validate_corpus.py DOMAIN MISMATCH: split undeclared used domain and unused declared domain counts into structured fields as well as the current text output, enabling a report to filter either problem without parsing diagnostic prose; compare two independent fixture mismatches.
+7. tools/validate_corpus.py FOOTPRINTS self_check: record a declaration revision digest separately from individual probe objects, letting a receipt identify the exact evaluator vocabulary used; check two synthetic declarations with identical probe text but different versions.
+
+## 2026-12-26
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. tools/run_fixtures.py fixture loop: collect expected and actual subprocess exit codes separately from semantic verdict labels, so an unexpected nonzero result remains distinguishable from an intended rejection; validate report records from synthetic return codes zero, one and two.
+2. tools/run_fixtures.py generation phase: record whether footprint generation was expected clean or defective for each mode and preserve generation outcome separate from replay verdict; check a toy two-phase case cannot imply generation PASS solely from replay PASS.
+3. tools/run_fixtures.py _corrupt_b: assert a unique intended target in the invariant list before performing mutation instead of changing the first hit, preserving fixture specificity; test no match, one match and two matches.
+4. tools/run_fixtures.py final results loop: extract a pure verdict-calculation function independent of subprocess and output formatting, simplifying table-driven tests of expected verdict and marker combinations; verify results on eight mocked combinations.
+5. tools/run_fixtures.py report publication: include a per-case selected mode and count of child executions as report fields so a calibration result is auditable without relying on console chronology; compare a direct and a two-phase synthetic case.
+
+## 2026-12-27
+
+Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/758e65da4cffc6bcbe3cb09f4085c5d3607f11ca); active.
+
+1. pages/README-INDEX.md page navigation: reconcile the enumerated links and stated chapter count against the pinned page directory, including the separately present final numbered chapter; add a static check that distinguishes introductory and substantive chapter numbering.
+2. pages/README-INDEX.md companion-format overview: give each companion resource a clearly labeled reading role and a machine-readable stable format identifier, allowing an index client to select structured material rather than accidentally treating prose as JSON; validate a synthetic three-resource manifest.
