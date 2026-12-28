@@ -134,3 +134,16 @@ Default branch `main` at [`758e65da4cff`](https://github.com/hrabanazviking/Meta
 
 1. pages/README-INDEX.md page navigation: reconcile the enumerated links and stated chapter count against the pinned page directory, including the separately present final numbered chapter; add a static check that distinguishes introductory and substantive chapter numbering.
 2. pages/README-INDEX.md companion-format overview: give each companion resource a clearly labeled reading role and a machine-readable stable format identifier, allowing an index client to select structured material rather than accidentally treating prose as JSON; validate a synthetic three-resource manifest.
+
+## 2026-12-28
+
+Default branch `main` at [`f3fa33b4f52d`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/f3fa33b4f52d2b41b9d4526c7fc1e215847de663); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: code/static analysis.
+
+1. tools/validate_corpus.py tarjan_sccs: remove process-wide recursionlimit mutation from iterative graph traversal so calling validation helpers cannot alter unrelated host code; test recursionlimit before and after a synthetic long chain.
+2. tools/validate_corpus.py tarjan_sccs: cache sorted adjacency on frame creation rather than sorting the same neighbors anew after each child returns; verify identical SCC result on a high-fanout graph and count sorting invocations.
+3. tools/validate_corpus.py tarjan_sccs: define whether a singleton self-loop should count as a cyclic component separately from isolated singleton, preserving documented graph semantics; test isolated node, self-loop and two-node cycle.
+4. tools/validate_corpus.py tarjan_sccs: make returned component ordering canonical under different node/adjacency iteration order, so fixtures generated from equivalent graphs are comparable; generate all permutations of a toy graph.
+
+Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
