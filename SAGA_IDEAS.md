@@ -147,3 +147,20 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: code/static a
 4. tools/validate_corpus.py tarjan_sccs: make returned component ordering canonical under different node/adjacency iteration order, so fixtures generated from equivalent graphs are comparable; generate all permutations of a toy graph.
 
 Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
+
+## 2026-12-29
+
+Default branch `main` at [`e8fb40734243`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/e8fb40734243c02f5a4ea6988098218d0e782b17); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Code: tools/run_fixtures.py fixture harness and validator structure.
+
+1. tools/run_fixtures.py _run_declaration_sensitivity: resolve the actual corpus directory from one validated path configuration, since its current ../json path differs from the visible data tree; test a missing corpus directory and a tiny synthetic valid copy.
+2. tools/run_fixtures.py _run_major_bump: distinguish a missing expected stamp in a particular file from validator rejection in structured outcomes, so failed fixture preparation does not masquerade as expected failure; mock preparation results.
+3. tools/run_fixtures.py _run_declaration_sensitivity _eval_sem: require exactly one matching concept in the declaration before mutating the scratch copy; exercise zero, one and duplicate synthetic IDs.
+4. tools/validate_corpus.py _check_marker: require nonempty non-whitespace marker text so an empty substring cannot classify every observation; test empty, spaces and a valid authored marker.
+5. tools/validate_corpus.py match_marker: distinguish unrecognized match mode from a valid substring request instead of silently defaulting to substring; test supported modes and an unrecognized mode.
+6. tools/validate_corpus.py _pole_hits: define duplicate marker behavior and preserve canonical distinct evidence in the footprint, avoiding redundant hit labels; test repeated identical configured markers.
+7. tools/validate_corpus.py distinction_detail: guard malformed decider field types before string conversion so list/dict renderings cannot become text evidence; test malformed nested field and valid text.
+8. tools/validate_corpus.py distinction-poles loader: initialize a consistent malformed-lens state including BRANCH for invalid authored pole records, enabling enforcement findings without secondary KeyError; test a missing/invalid pole and valid control.
+
+Limitations: Static source review only; no tests executed or code changed.
