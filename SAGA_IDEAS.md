@@ -164,3 +164,44 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Code: tools/r
 8. tools/validate_corpus.py distinction-poles loader: initialize a consistent malformed-lens state including BRANCH for invalid authored pole records, enabling enforcement findings without secondary KeyError; test a missing/invalid pole and valid control.
 
 Limitations: Static source review only; no tests executed or code changed.
+
+
+## 2026-12-30
+
+Default branch `main` at [`5a38d821f037`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/5a38d821f0374abf654c2e47077e7edf11094884); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static review: tools/validate_corpus.py; cumulative SAGA_IDEAS.md reviewed. Second sample: validator lines 351–650.
+
+1. **tools/validate_corpus.py corpus ingestion loop** — Validate document wrapper is a mapping and concepts is an array before reading version and iterating.
+   - Payoff: A syntactically legal JSON scalar reports controlled failure rather than an incidental exception.
+   - Check: Fixture top-level array, missing concepts and valid wrapper.
+2. **tools/validate_corpus.py corpus ingestion loop** — Validate each concept is an object with a string id before dictionary indexing.
+   - Payoff: Malformed authored rows contribute actionable indexed diagnostics instead of aborting all later checks.
+   - Check: Fixtures non-object, missing id and two valid records.
+3. **tools/validate_corpus.py duplicate concept id handling** — Retain both conflicting source filenames in the duplicate diagnostic; avoid treating the second definition as authoritative for later checks.
+   - Payoff: Cross-document conflicts become traceable without silently selecting one version.
+   - Check: Two fictional files sharing a concept identifier.
+4. **tools/validate_corpus.py JSON load** — Use explicit UTF-8 context-managed reads and reject duplicate JSON object keys in governed input documents.
+   - Payoff: Resource cleanup and ambiguous authored metadata are handled consistently.
+   - Check: Fixture duplicate relation keys, valid UTF-8 and deliberately unreadable file.
+5. **tools/validate_corpus.py corpus ingestion loop** — Record discovery count separately from successfully parsed document count in the summary.
+   - Payoff: A failed document cannot disappear from coverage reporting.
+   - Check: Mock three discovered files with one parse rejection.
+6. **tools/validate_corpus.py corpus ingestion loop** — Separate fatal missing corpus/index discovery from ordinary semantic failures and preserve a typed outcome before downstream evaluation.
+   - Payoff: Empty fixture directories cannot appear as meaningful corpus evidence.
+   - Check: Empty directory and valid minimal corpus fixture.
+7. **tools/validate_corpus.py _carrier** — Distinguish missing concept identifier from present concept with missing field and validate carrier mapping before access.
+   - Payoff: Useful diagnostics distinguish absent governing standards from malformed standards.
+   - Check: Three synthetic carrier inputs.
+8. **tools/validate_corpus.py _poles_raw loader** — Validate pole_a and pole_b mapping types before nested get calls.
+   - Payoff: Malformed authored pole structure yields enforceable failure rather than an AttributeError.
+   - Check: Fixture pole_a list, scalar and mapping with markers.
+9. **tools/validate_corpus.py declaration invariants collection** — Check relation-semantics and constitution-removal-test invariants are a list of nonempty strings before joining text or applying regex.
+   - Payoff: Malformed authored declaration cannot interrupt the validator before recording enforcement failure.
+   - Check: Synthetic invariants array containing integer, scalar string and valid nonempty string list.
+10. **tools/validate_corpus.py provenance named-version gate** — Validate provenance.status type as nonempty string before regex scanning, so stringifying a nested object cannot accidentally trigger historical version policy.
+   - Payoff: Preserves the authored provenance contract and distinguishes malformed data from an actual version statement.
+   - Check: Synthetic nested status containing v2.5 text versus real string.
+
+Coverage note: First 650 lines of large validator reviewed; source sample only, no tests executed.
+
