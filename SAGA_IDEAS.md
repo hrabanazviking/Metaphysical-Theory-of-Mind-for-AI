@@ -205,3 +205,34 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static
 
 Coverage note: First 650 lines of large validator reviewed; source sample only, no tests executed.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`c4fdf3d08ae4`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/c4fdf3d08ae4c9c1e6f106c9ef709724e1239ea9); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **tools/run_fixtures.py final results loop** — Place fixture execution behind main guard so definitions can be imported without launching a battery
+   - Payoff: Allows fast isolated unit checks of runner helpers
+   - Check: Import with stub subprocess and confirm no calls
+2. **tools/run_fixtures.py _run_major_bump** — Sort JSON fixture paths before processing
+   - Payoff: Preparation diagnostics stable across filesystem enumeration
+   - Check: Compare inverted synthetic listing
+3. **tools/run_fixtures.py _run_major_bump** — Replace assertion-controlled mutation preconditions with explicit invariant failures that survive optimized Python
+   - Payoff: Keeps instrumentation meaningful regardless interpreter optimization mode
+   - Check: Exercise missing target with and without optimization
+4. **tools/run_fixtures.py generation path** — Separate artifact-created but malformed output from absent artifact as a named runner state
+   - Payoff: Clarifies infrastructure versus semantic rejection
+   - Check: Stub bad JSON and missing file outputs
+5. **tools/run_fixtures.py final results loop** — Include actual expected fixture count and discovered test-case count separately
+   - Payoff: Makes added unregistered cases visible without implying tested coverage
+   - Check: Compare fixture directories with registry and exemptions
+6. **tools/run_fixtures.py DIRECT / COMMITTED_PATH** — Derive shared invocation setup in one helper
+   - Payoff: Reduces drift between independently defined modes
+   - Check: Mock each mode and assert distinct replay contract
+7. **tools/run_fixtures.py _run_declaration_sensitivity** — Report each mutation's separate matched diagnostic and return code in structured output
+   - Payoff: Makes a failed individual negative control traceable
+   - Check: Fixture one uncaught mutation among passing controls
+
+Coverage note: 7 qualifying public proposals; bounded sample, no code changes or tests executed.
