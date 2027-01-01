@@ -236,3 +236,43 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Fixture one uncaught mutation among passing controls
 
 Coverage note: 7 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`5f16a700ee8a`](https://github.com/hrabanazviking/Metaphysical-Theory-of-Mind-for-AI/tree/5f16a700ee8a181f42503891bb369245aaa2741b); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **tools/validate_corpus.py JSON_DIR** — Explicit corpus location selection: Make fallback discovery return chosen candidate and record whether it came from explicit argument or default search.
+   - Payoff: Helps compare validations from different checkout shapes.
+   - Check: Mock explicit and two available default directories..
+2. **tools/validate_corpus.py JSON_DIR** — Ambiguous data roots: Expose ambiguity warning when multiple candidate corpus directories exist instead of relying solely on order.
+   - Payoff: Prevents misleading validation of stale alternate copy.
+   - Check: Create fixture with both data and json roots..
+3. **tools/validate_corpus.py VOCAB/FAMILIES** — Vocabulary compatibility matrix: Add static versioned vocabulary contract fixture that distinguishes additions, renames and removals.
+   - Payoff: Supports intentional corpus upgrades without silently moving rule meanings.
+   - Check: Compare synthetic previous and next vocabulary snapshots..
+4. **tools/validate_corpus.py DIST_KEYS/LENSES** — Declared lens order: Validate ordered lens definitions contain same distinct keys as required field set, with explicit separate ordering semantics.
+   - Payoff: Avoids manually diverging display and validation contracts.
+   - Check: Duplicate and missing synthetic list entries..
+5. **tools/validate_corpus.py CLI invocation** — No side effects on help: Add explicit CLI help and validate argument count before attempting corpus discovery.
+   - Payoff: Improves diagnostic clarity for novice maintainers.
+   - Check: Mock help, extra argument and valid chosen root..
+6. **tools/validate_corpus.py ALLOWED_INTO_SCHEMA/VOCAB** — Schema edge vocabulary: Add subset invariant test so restricted destination edge declarations cannot introduce relation names outside supported vocabulary.
+   - Payoff: Catches maintenance drift early.
+   - Check: Inject one invented edge in a local fixture..
+7. **tools/run_fixtures.py EXPECTED/COMMITTED_PATH/DIRECT** — Registry partition: Preflight fixture registry overlap across mutually exclusive mode collections.
+   - Payoff: Each fixture executes intended one mode.
+   - Check: Synthetic overlapping mode declarations fail preflight..
+8. **tools/run_fixtures.py EXPECTED** — Marker shape: Validate marker type as None, nonempty text or nonempty list of text before launch.
+   - Payoff: Bad test configuration cannot be confused with validator failure.
+   - Check: Mock unsupported mapping and valid three marker forms..
+9. **tools/run_fixtures.py EXPECTED** — Calibration coverage summary: Report positive/negative control counts grouped by declared fixture mode.
+   - Payoff: Highlights unbalanced calibration rather than overall count alone.
+   - Check: Toy registry with pass, fail, generated and direct rows..
+10. **tools/run_fixtures.py MUTATED_ON_DEMAND** — Named mutation records: Attach mutator identifier and revision to result receipt without attaching temporary data.
+   - Payoff: Keeps reproduction trace usable when mutator implementations evolve.
+   - Check: Compare two synthetic mutator version labels..
+
+Coverage note: 10 qualifying public proposals; bounded sample, no code changes or tests executed.
